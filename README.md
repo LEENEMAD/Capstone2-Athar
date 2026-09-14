@@ -1,0 +1,498 @@
+# ATHAR
+
+**ATHAR** is an AI co-scientist for identifying potential new medical uses for approved drugs using biomedical knowledge graphs, graph-based link prediction, and explainable evidence paths.
+
+> **Research use only.** ATHAR is a university capstone project and is not intended to provide medical advice, diagnosis, or treatment recommendations.
+
+---
+
+## Project Goal
+
+ATHAR aims to rank approved drugs for a given disease by predicting missing:
+
+```text
+Drug --[INDICATION]--> Disease
+```
+
+relationships in a biomedical knowledge graph.
+
+The current pipeline uses **OptimusKG** as the main knowledge graph. The project originally used Hetionet for feasibility and integrity testing, but OptimusKG was selected for the main modelling stage because it provides much richer drug-disease supervision and useful drug metadata such as approval and withdrawal status.
+
+---
+
+## Current Status
+
+### Completed
+
+- **T2.1 Environment Setup** ✅
+- **T2.2 Knowledge Graph Setup / Loading** ✅
+- **T2.3 Graph Integrity and Data Quality Checks** ✅
+- **T2.4 Train / Validation / Test Split** ✅
+- **T2.5 Evaluation Harness** ✅
+
+### Next
+
+The next teammate should start the **model development / experiments stage**:
+
+1. Run simple Random and Popularity baselines.
+2. Train **TransE**.
+3. Train **DistMult**.
+4. Train **ComplEx**.
+5. Train **R-GCN**.
+6. Compare all models using the same frozen validation protocol.
+7. Select the best graph variant and model using validation metrics only.
+8. Run the final test evaluation only after model selection is complete.
+
+---
+
+# Main Dataset: OptimusKG
+
+The raw OptimusKG files are intentionally **not stored in GitHub** because they are large.
+
+Place them manually in:
+
+```text
+data/raw/optimuskg/
+├── nodes/
+│   ├── drug.parquet
+│   ├── disease.parquet
+│   ├── gene.parquet
+│   └── pathway.parquet
+└── edges/
+    ├── drug_disease.parquet
+    ├── drug_gene.parquet
+    ├── disease_gene.parquet
+    └── pathway_gene.parquet
+```
+
+## Raw OptimusKG Statistics
+
+| Data | Count |
+|---|---:|
+| Drugs | 18,640 |
+| Diseases | 36,753 |
+| Genes | 61,306 |
+| Pathways | 2,805 |
+| Drug-Disease edges | 70,380 |
+| Drug-Gene edges | 36,611 |
+| Disease-Gene edges | 9,734,774 |
+| Pathway-Gene edges | 46,977 |
+
+Drug-Disease relations:
+
+| Relation | Count |
+|---|---:|
+| INDICATION | 58,174 |
+| CONTRAINDICATION | 11,379 |
+| OFF_LABEL_USE | 827 |
+
+---
+
+# ATHAR Target Dataset
+
+ATHAR currently restricts drug candidates to:
+
+```text
+is_approved == True
+AND
+has_been_withdrawn == False or null
+```
+
+Drug-disease edges marked with a relation conflict are excluded from the primary target dataset.
+
+After filtering:
+
+| Relation | Clean Count |
+|---|---:|
+| INDICATION | 39,196 |
+| CONTRAINDICATION | 9,311 |
+| OFF_LABEL_USE | 679 |
+
+Primary INDICATION coverage:
+
+- **3,366 drugs**
+- **2,191 diseases**
+- **39,196 clean indication edges**
+
+`INDICATION` is the main supervised prediction target.
+
+`CONTRAINDICATION` is kept as a separate safety relation.
+
+`OFF_LABEL_USE` is excluded from the training graph and reserved for later repurposing-oriented evaluation.
+
+---
+
+# Disease-Gene Evidence Analysis
+
+The raw Disease-Gene table contains:
+
+```text
+9,734,774 relationships
+21,923 diseases
+30,476 genes
+```
+
+Evidence score distribution:
+
+| Filter | Disease-Gene Edges |
+|---|---:|
+| All | 9,734,774 |
+| evidence_score >= 0.01 | 6,020,786 |
+| evidence_score >= 0.05 | 3,086,065 |
+| evidence_score >= 0.10 | 1,842,190 |
+
+For ATHAR's 2,191 target diseases:
+
+| Variant | Disease-Gene Edges | Disease Coverage |
+|---|---:|---:|
+| FULL | 3,982,321 | 99.09% |
+| SCORE >= 0.01 | 2,241,024 | 97.85% |
+| SCORE >= 0.05 | 1,198,417 | 93.61% |
+
+Three graph variants were therefore created and will be compared experimentally instead of choosing an evidence threshold arbitrarily.
+
+---
+
+# Frozen Transductive Split
+
+The primary benchmark uses an **entity-safe transductive split**.
+
+| Split | Edges | Percentage |
+|---|---:|---:|
+| Train | 35,276 | 90% |
+| Validation | 1,960 | 5% |
+| Test | 1,960 | 5% |
+| Total | 39,196 | 100% |
+
+Important constraints:
+
+- Every one of the **2,191 diseases** remains represented in training.
+- Validation/test INDICATION edges are absent from the training graph.
+- Every held-out drug remains connected elsewhere in the training graph through another INDICATION, Drug-Gene relation, or CONTRAINDICATION.
+- Split overlap is zero.
+- Duplicate target edges are zero.
+- Random seed is **42**.
+
+## Frozen Split Hashes
+
+Do **not regenerate or modify the split** unless the evaluation design is intentionally changed.
+
+```text
+Train SHA256:
+70b70d1fa88a6572b2492993980426e27efa03c928a0eabd1029ede5b6939385
+
+Validation SHA256:
+ef2259a156984fc51e379bb9156fa30c6bd21975f3049f8b74e62eba2143160e
+
+Test SHA256:
+0022e447d4c2cc2d0cf286fd8bb85d867045c0cac1d1d5c51d35bfca5eb3eae8
+```
+
+---
+
+# Model Graph Variants
+
+All graph variants use the **same frozen target split**.
+
+They all contain:
+
+- Training INDICATION edges only
+- Clean CONTRAINDICATION edges
+- Clean Drug-Gene edges
+- Pathway-Gene edges
+- Disease-Gene edges according to the graph variant
+
+They exclude:
+
+- Validation INDICATION edges
+- Test INDICATION edges
+- OFF_LABEL_USE edges
+- Conflicted drug-disease edges
+
+## Variant Statistics
+
+| Variant | Nodes | Edges | Relations | Disease-Gene Edges |
+|---|---:|---:|---:|---:|
+| `full` | 45,239 | 4,110,494 | 37 | 3,982,321 |
+| `score_001` | 40,606 | 2,369,197 | 37 | 2,241,024 |
+| `score_005` | 35,581 | 1,326,590 | 37 | 1,198,417 |
+
+All three variants passed:
+
+- duplicate node checks
+- entity type collision checks
+- dangling edge checks
+- duplicate triple checks
+- validation leakage checks
+- test leakage checks
+- held-out entity coverage checks
+
+Final graph validation result:
+
+```text
+PASS - All model graph variants are valid and leakage-free.
+```
+
+---
+
+# Evaluation Harness
+
+The primary task is filtered drug ranking:
+
+```text
+Given:
+Disease D
+
+Predict:
+(?drug, INDICATION, Disease D)
+
+Candidates:
+approved + non-withdrawn drugs present in every graph variant
+```
+
+Final candidate set:
+
+```text
+3,700 drugs
+```
+
+Evaluation queries:
+
+```text
+Validation: 1,960
+Test:       1,960
+```
+
+All held-out target drugs are present in the candidate set.
+
+## Primary Metrics
+
+- MRR
+- Hits@1
+- Hits@3
+- Hits@10
+- Mean Rank
+- Median Rank
+
+The evaluator uses **filtered ranking**. Other known correct INDICATION drugs for the same disease are removed from the competing candidate list while evaluating the current target.
+
+Tie handling uses **average rank**.
+
+The ranking metric self-test passed successfully.
+
+> Use the **validation set** for model and hyperparameter selection. Keep the **test set untouched** until the final model and graph variant have been selected.
+
+---
+
+# Recommended Experiment Order
+
+Use the exact same split, candidate set, and evaluator for every experiment.
+
+```text
+Random baseline
+        ↓
+Popularity baseline
+        ↓
+TransE
+        ↓
+DistMult
+        ↓
+ComplEx
+        ↓
+R-GCN
+        ↓
+Compare validation MRR / Hits@K
+        ↓
+Select best graph variant + model
+        ↓
+Lock configuration
+        ↓
+Run final test evaluation
+```
+
+Do not select models using test-set performance.
+
+---
+
+# Important Files
+
+Main data preparation scripts:
+
+```text
+src/data/analyze_optimuskg_targets.py
+src/data/prepare_optimuskg_targets.py
+src/data/analyze_disease_gene_quality.py
+src/data/compare_disease_gene_filters.py
+src/data/analyze_indication_distribution.py
+src/data/create_indication_splits.py
+src/data/validate_indication_splits.py
+src/data/check_heldout_drug_connectivity.py
+src/data/build_model_graphs.py
+src/data/validate_model_graphs.py
+```
+
+Graph inspection:
+
+```text
+src/graph/inspect_optimuskg.py
+```
+
+Evaluation:
+
+```text
+src/evaluation/prepare_evaluation_harness.py
+src/evaluation/ranking_metrics.py
+```
+
+The next optional baseline script is:
+
+```text
+src/evaluation/run_simple_baselines.py
+```
+
+If it is not yet present in the repository, create/run it before starting TransE.
+
+---
+
+# Project Structure
+
+```text
+ATHAR/
+├── data/
+│   ├── raw/                 # ignored by Git
+│   │   ├── optimuskg/
+│   │   └── Hetionet files
+│   └── processed/           # ignored by Git
+│
+├── notebooks/
+│
+├── src/
+│   ├── data/
+│   ├── evaluation/
+│   ├── explanation/
+│   ├── graph/
+│   ├── models/
+│   └── validation/
+│
+├── tests/
+├── .gitignore
+├── README.md
+├── requirements.txt
+└── test_setup.py
+```
+
+---
+
+# Setup for a New Teammate
+
+## 1. Clone the repository
+
+```bash
+git clone https://github.com/sama-arr/ATHAR.git
+cd ATHAR
+```
+
+## 2. Create a virtual environment
+
+Windows:
+
+```cmd
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+## 3. Install requirements
+
+```cmd
+pip install -r requirements.txt
+```
+
+## 4. Download the OptimusKG Parquet files manually
+
+Place the eight files in the exact structure shown in the **Main Dataset: OptimusKG** section above.
+
+## 5. Reproduce the processed target data
+
+Run the scripts in this order:
+
+```cmd
+python src\graph\inspect_optimuskg.py
+python src\data\analyze_optimuskg_targets.py
+python src\data\prepare_optimuskg_targets.py
+python src\data\analyze_disease_gene_quality.py
+python src\data\compare_disease_gene_filters.py
+python src\data\analyze_indication_distribution.py
+python src\data\create_indication_splits.py
+python src\data\validate_indication_splits.py
+python src\data\check_heldout_drug_connectivity.py
+python src\data\build_model_graphs.py
+python src\data\validate_model_graphs.py
+python src\evaluation\prepare_evaluation_harness.py
+python src\evaluation\ranking_metrics.py
+```
+
+The final validation scripts should return `PASS`.
+
+The split hashes should match the frozen hashes documented above.
+
+---
+
+# Earlier Hetionet Work
+
+Hetionet was used during the initial feasibility stage.
+
+Completed Hetionet checks included:
+
+- 47,031 nodes
+- 2,250,197 relationships
+- 0 duplicate nodes
+- 0 duplicate relationships
+- 0 invalid source references
+- 0 invalid target references
+- 0 invalid relationship types
+- 0 self loops
+- 1,873 orphan nodes
+- 755 `Compound treats Disease` edges
+
+This work should be kept as part of the project history and dataset-selection justification, but **OptimusKG is the main graph for the current modelling stage**.
+
+---
+
+# Handoff Notes
+
+Current checkpoint:
+
+```text
+Data engineering        COMPLETE
+Primary transductive split COMPLETE
+Leakage checks          COMPLETE
+Evaluation harness      COMPLETE
+
+NEXT:
+Simple validation baselines → TransE → DistMult → ComplEx → R-GCN
+```
+
+Do not:
+
+- regenerate the frozen split unnecessarily
+- tune using the test set
+- add validation/test INDICATION edges to the training graph
+- add OFF_LABEL_USE edges to the primary training graph
+- treat every unknown drug-disease pair as a confirmed negative
+- commit the raw or processed datasets to GitHub
+
+Keep all experiments reproducible and record:
+
+- graph variant
+- random seed
+- hyperparameters
+- validation MRR
+- validation Hits@1 / Hits@3 / Hits@10
+- training time
+- final selected configuration
+
+---
+
+## Team
+
+ATHAR is a university capstone project developed by the project team under academic supervision.
