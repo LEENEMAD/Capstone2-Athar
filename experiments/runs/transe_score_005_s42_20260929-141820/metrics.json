@@ -1,0 +1,20 @@
+{
+    "run_name": "transe_score_005_s42_20260929-141820",
+    "model": "transe",
+    "variant": "score_005",
+    "seed": 42,
+    "split": "validation",
+    "best_epoch": 5,
+    "epochs_run": 20,
+    "training_seconds": 433.4385221004486,
+    "parameters": 7123600,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.0364426704341135,
+        "Hits@1": 0.011224489795918367,
+        "Hits@3": 0.030612244897959183,
+        "Hits@10": 0.08010204081632653,
+        "MeanRank": 588.2344387755102,
+        "MedianRank": 255.5
+    }
+}

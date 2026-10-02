@@ -1,0 +1,20 @@
+{
+    "run_name": "popularity_score_005_s42_20260929-111910",
+    "model": "popularity",
+    "variant": "score_005",
+    "seed": 42,
+    "split": "validation",
+    "best_epoch": null,
+    "epochs_run": 0,
+    "training_seconds": 0.07741117477416992,
+    "parameters": 0,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.042319073313046074,
+        "Hits@1": 0.015306122448979591,
+        "Hits@3": 0.03826530612244898,
+        "Hits@10": 0.08571428571428572,
+        "MeanRank": 582.977806122449,
+        "MedianRank": 247.75
+    }
+}

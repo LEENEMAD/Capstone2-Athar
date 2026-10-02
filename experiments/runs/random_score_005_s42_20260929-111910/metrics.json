@@ -1,0 +1,20 @@
+{
+    "run_name": "random_score_005_s42_20260929-111910",
+    "model": "random",
+    "variant": "score_005",
+    "seed": 42,
+    "split": "validation",
+    "best_epoch": null,
+    "epochs_run": 0,
+    "training_seconds": 0.10935401916503906,
+    "parameters": 0,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.004015432354842979,
+        "Hits@1": 0.001530612244897959,
+        "Hits@3": 0.0020408163265306124,
+        "Hits@10": 0.00510204081632653,
+        "MeanRank": 1793.1183673469388,
+        "MedianRank": 1780.0
+    }
+}

@@ -1,0 +1,86 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   transe
+Variant: score_005
+Device:  mps
+
+GRAPH VARIANT: score_005
+------------------------
+Entities:  35,581
+Relations: 37
+Triples:   1,326,590
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/transe_score_005_s42_20260929-152449
+Parameters: 7,123,600
+Positive triples per epoch: 1,644,074
+Epoch   1 | loss 0.6328 | 23.3s
+Epoch   2 | loss 0.6145 | 22.5s
+Epoch   3 | loss 0.6085 | 22.1s
+Epoch   4 | loss 0.6053 | 22.8s
+Epoch   5 | loss 0.6036 | 21.2s
+          validation MRR 0.0585 | Hits@1 0.0224 | Hits@10 0.1199 | median rank 110.0
+Epoch   6 | loss 0.6026 | 21.7s
+Epoch   7 | loss 0.6019 | 21.2s
+Epoch   8 | loss 0.6015 | 20.8s
+Epoch   9 | loss 0.6012 | 20.8s
+Epoch  10 | loss 0.6009 | 20.8s
+          validation MRR 0.0653 | Hits@1 0.0240 | Hits@10 0.1311 | median rank 103.0
+Epoch  11 | loss 0.6008 | 22.3s
+Epoch  12 | loss 0.6006 | 20.8s
+Epoch  13 | loss 0.6005 | 20.8s
+Epoch  14 | loss 0.6005 | 20.8s
+Epoch  15 | loss 0.6004 | 20.8s
+          validation MRR 0.0627 | Hits@1 0.0219 | Hits@10 0.1362 | median rank 108.0
+Epoch  16 | loss 0.6003 | 20.8s
+Epoch  17 | loss 0.6003 | 22.2s
+Epoch  18 | loss 0.6003 | 22.4s
+Epoch  19 | loss 0.6002 | 22.4s
+Epoch  20 | loss 0.6002 | 20.8s
+          validation MRR 0.0635 | Hits@1 0.0235 | Hits@10 0.1378 | median rank 103.5
+Epoch  21 | loss 0.6002 | 20.8s
+Epoch  22 | loss 0.6001 | 20.8s
+Epoch  23 | loss 0.6001 | 20.8s
+Epoch  24 | loss 0.6001 | 20.8s
+Epoch  25 | loss 0.6001 | 20.8s
+          validation MRR 0.0660 | Hits@1 0.0250 | Hits@10 0.1372 | median rank 103.5
+Epoch  26 | loss 0.6000 | 22.3s
+Epoch  27 | loss 0.6000 | 22.4s
+Epoch  28 | loss 0.6000 | 22.3s
+Epoch  29 | loss 0.6000 | 22.4s
+Epoch  30 | loss 0.6000 | 22.4s
+          validation MRR 0.0727 | Hits@1 0.0327 | Hits@10 0.1403 | median rank 100.5
+Epoch  31 | loss 0.6000 | 22.3s
+Epoch  32 | loss 0.6000 | 22.1s
+Epoch  33 | loss 0.6000 | 20.8s
+Epoch  34 | loss 0.6000 | 20.8s
+Epoch  35 | loss 0.6000 | 20.8s
+          validation MRR 0.0683 | Hits@1 0.0281 | Hits@10 0.1352 | median rank 101.5
+Epoch  36 | loss 0.5999 | 20.9s
+Epoch  37 | loss 0.5999 | 20.8s
+Epoch  38 | loss 0.5999 | 20.8s
+Epoch  39 | loss 0.5999 | 20.8s
+Epoch  40 | loss 0.5999 | 20.8s
+          validation MRR 0.0642 | Hits@1 0.0245 | Hits@10 0.1306 | median rank 102.0
+Epoch  41 | loss 0.5999 | 20.8s
+Epoch  42 | loss 0.5999 | 20.8s
+Epoch  43 | loss 0.5999 | 20.8s
+Epoch  44 | loss 0.5999 | 20.8s
+Epoch  45 | loss 0.5999 | 21.2s
+          validation MRR 0.0652 | Hits@1 0.0240 | Hits@10 0.1342 | median rank 102.0
+
+Early stopping: no improvement for 3 evaluations.
+
+BEST VALIDATION RESULT
+----------------------
+Best epoch: 30
+queries: 1960
+MRR: 0.0727
+Hits@1: 0.0327
+Hits@3: 0.0673
+Hits@10: 0.1403
+MeanRank: 329.6842
+MedianRank: 100.5000
+
+Training time: 16.1 min
+Saved to: /Users/leenemad/Desktop/ATHAR/experiments/runs/transe_score_005_s42_20260929-152449

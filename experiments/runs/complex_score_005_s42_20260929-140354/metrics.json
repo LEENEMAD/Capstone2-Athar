@@ -1,0 +1,20 @@
+{
+    "run_name": "complex_score_005_s42_20260929-140354",
+    "model": "complex",
+    "variant": "score_005",
+    "seed": 42,
+    "split": "validation",
+    "best_epoch": 15,
+    "epochs_run": 30,
+    "training_seconds": 862.7395179271698,
+    "parameters": 7123600,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.13974222188870244,
+        "Hits@1": 0.07244897959183673,
+        "Hits@3": 0.14642857142857144,
+        "Hits@10": 0.2755102040816326,
+        "MeanRank": 228.57984693877552,
+        "MedianRank": 44.5
+    }
+}

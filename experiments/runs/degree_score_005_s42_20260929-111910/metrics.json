@@ -1,0 +1,20 @@
+{
+    "run_name": "degree_score_005_s42_20260929-111910",
+    "model": "degree",
+    "variant": "score_005",
+    "seed": 42,
+    "split": "validation",
+    "best_epoch": null,
+    "epochs_run": 0,
+    "training_seconds": 0.07696199417114258,
+    "parameters": 0,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.028405103950465842,
+        "Hits@1": 0.001530612244897959,
+        "Hits@3": 0.029081632653061223,
+        "Hits@10": 0.0663265306122449,
+        "MeanRank": 668.3818877551021,
+        "MedianRank": 327.75
+    }
+}

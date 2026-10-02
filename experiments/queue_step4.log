@@ -1,0 +1,14 @@
+15:14 START distmult_score_001
+15:28 END distmult_score_001 (exit 0)
+15:28 START distmult_full
+15:51 END distmult_full (exit 0)
+15:51 START distmult_score_005_s43
+16:01 END distmult_score_005_s43 (exit 0)
+16:01 START distmult_score_005_s44
+16:14 END distmult_score_005_s44 (exit 0)
+16:14 START rgcn_score_005_e100
+14:07 END rgcn_score_005_e100 (exit 0)
+10-01 14:07 START rgcn_score_005_e100_s43
+10-02 00:52 END rgcn_score_005_e100_s43 (exit 0)
+10-02 00:52 START rgcn_score_005_e100_s44
+10-02 06:59 END rgcn_score_005_e100_s44 (exit 0)

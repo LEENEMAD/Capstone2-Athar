@@ -1,0 +1,20 @@
+{
+    "run_name": "rgcn_score_005_s42_20260929-155718",
+    "model": "rgcn",
+    "variant": "score_005",
+    "seed": 42,
+    "split": "validation",
+    "best_epoch": 50,
+    "epochs_run": 50,
+    "training_seconds": 17099.163353919983,
+    "parameters": 7524592,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.14088263231227796,
+        "Hits@1": 0.06785714285714285,
+        "Hits@3": 0.1510204081632653,
+        "Hits@10": 0.2897959183673469,
+        "MeanRank": 207.15663265306122,
+        "MedianRank": 43.0
+    }
+}

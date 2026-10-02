@@ -1,0 +1,128 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   rgcn
+Variant: score_005
+Device:  mps
+
+GRAPH VARIANT: score_005
+------------------------
+Entities:  35,581
+Relations: 37
+Triples:   1,326,590
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/rgcn_score_005_s43_20261001-140756
+Parameters: 7,524,592
+Positive triples per epoch: 1,644,074
+Epoch   1 | loss 0.6527 | 219.2s
+Epoch   2 | loss 0.6439 | 221.8s
+Epoch   3 | loss 0.6389 | 224.0s
+Epoch   4 | loss 0.6344 | 221.9s
+Epoch   5 | loss 0.6300 | 219.7s
+          validation MRR 0.0745 | Hits@1 0.0260 | Hits@10 0.1597 | median rank 78.0
+Epoch   6 | loss 0.6264 | 219.6s
+Epoch   7 | loss 0.6235 | 219.6s
+Epoch   8 | loss 0.6211 | 220.3s
+Epoch   9 | loss 0.6188 | 219.6s
+Epoch  10 | loss 0.6168 | 219.2s
+          validation MRR 0.1040 | Hits@1 0.0413 | Hits@10 0.2204 | median rank 51.5
+Epoch  11 | loss 0.6149 | 220.5s
+Epoch  12 | loss 0.6133 | 219.8s
+Epoch  13 | loss 0.6119 | 220.3s
+Epoch  14 | loss 0.6105 | 219.0s
+Epoch  15 | loss 0.6093 | 219.5s
+          validation MRR 0.1053 | Hits@1 0.0454 | Hits@10 0.2388 | median rank 49.0
+Epoch  16 | loss 0.6082 | 219.5s
+Epoch  17 | loss 0.6072 | 219.0s
+Epoch  18 | loss 0.6062 | 219.5s
+Epoch  19 | loss 0.6053 | 220.9s
+Epoch  20 | loss 0.6044 | 219.7s
+          validation MRR 0.1244 | Hits@1 0.0587 | Hits@10 0.2490 | median rank 44.0
+Epoch  21 | loss 0.6034 | 219.5s
+Epoch  22 | loss 0.6028 | 219.6s
+Epoch  23 | loss 0.6021 | 220.0s
+Epoch  24 | loss 0.6015 | 220.2s
+Epoch  25 | loss 0.6008 | 219.6s
+          validation MRR 0.1205 | Hits@1 0.0510 | Hits@10 0.2607 | median rank 45.0
+Epoch  26 | loss 0.6003 | 219.9s
+Epoch  27 | loss 0.5996 | 219.7s
+Epoch  28 | loss 0.5989 | 219.6s
+Epoch  29 | loss 0.5985 | 219.4s
+Epoch  30 | loss 0.5978 | 219.7s
+          validation MRR 0.1228 | Hits@1 0.0561 | Hits@10 0.2638 | median rank 44.0
+Epoch  31 | loss 0.5976 | 220.1s
+Epoch  32 | loss 0.5970 | 219.2s
+Epoch  33 | loss 0.5968 | 220.1s
+Epoch  34 | loss 0.5960 | 219.9s
+Epoch  35 | loss 0.5960 | 219.7s
+          validation MRR 0.1260 | Hits@1 0.0592 | Hits@10 0.2633 | median rank 42.0
+Epoch  36 | loss 0.5955 | 218.9s
+Epoch  37 | loss 0.5952 | 220.7s
+Epoch  38 | loss 0.5951 | 218.9s
+Epoch  39 | loss 0.5942 | 219.2s
+Epoch  40 | loss 0.5942 | 219.5s
+          validation MRR 0.1331 | Hits@1 0.0638 | Hits@10 0.2786 | median rank 41.0
+Epoch  41 | loss 0.5940 | 220.0s
+Epoch  42 | loss 0.5935 | 219.3s
+Epoch  43 | loss 0.5932 | 219.6s
+Epoch  44 | loss 0.5931 | 219.6s
+Epoch  45 | loss 0.5929 | 219.4s
+          validation MRR 0.1328 | Hits@1 0.0633 | Hits@10 0.2673 | median rank 42.0
+Epoch  46 | loss 0.5927 | 219.8s
+Epoch  47 | loss 0.5924 | 219.5s
+Epoch  48 | loss 0.5921 | 219.8s
+Epoch  49 | loss 0.5921 | 219.6s
+Epoch  50 | loss 0.5918 | 219.6s
+          validation MRR 0.1392 | Hits@1 0.0699 | Hits@10 0.2791 | median rank 40.0
+Epoch  51 | loss 0.5917 | 220.0s
+Epoch  52 | loss 0.5916 | 219.7s
+Epoch  53 | loss 0.5913 | 220.2s
+Epoch  54 | loss 0.5911 | 219.1s
+Epoch  55 | loss 0.5910 | 3302.7s
+          validation MRR 0.1374 | Hits@1 0.0648 | Hits@10 0.2791 | median rank 41.0
+Epoch  56 | loss 0.5908 | 15310.6s
+Epoch  57 | loss 0.5905 | 220.2s
+Epoch  58 | loss 0.5906 | 219.4s
+Epoch  59 | loss 0.5903 | 219.8s
+Epoch  60 | loss 0.5901 | 3018.2s
+          validation MRR 0.1418 | Hits@1 0.0689 | Hits@10 0.2796 | median rank 40.0
+Epoch  61 | loss 0.5902 | 220.8s
+Epoch  62 | loss 0.5901 | 219.7s
+Epoch  63 | loss 0.5899 | 219.8s
+Epoch  64 | loss 0.5897 | 219.0s
+Epoch  65 | loss 0.5896 | 220.1s
+          validation MRR 0.1504 | Hits@1 0.0806 | Hits@10 0.2847 | median rank 41.0
+Epoch  66 | loss 0.5893 | 219.5s
+Epoch  67 | loss 0.5895 | 219.5s
+Epoch  68 | loss 0.5891 | 218.9s
+Epoch  69 | loss 0.5890 | 219.6s
+Epoch  70 | loss 0.5892 | 218.9s
+          validation MRR 0.1439 | Hits@1 0.0745 | Hits@10 0.2893 | median rank 39.0
+Epoch  71 | loss 0.5890 | 220.4s
+Epoch  72 | loss 0.5889 | 218.5s
+Epoch  73 | loss 0.5886 | 220.3s
+Epoch  74 | loss 0.5886 | 220.3s
+Epoch  75 | loss 0.5885 | 220.2s
+          validation MRR 0.1495 | Hits@1 0.0791 | Hits@10 0.2908 | median rank 39.0
+Epoch  76 | loss 0.5886 | 220.4s
+Epoch  77 | loss 0.5884 | 220.2s
+Epoch  78 | loss 0.5885 | 220.1s
+Epoch  79 | loss 0.5880 | 220.5s
+Epoch  80 | loss 0.5881 | 220.1s
+          validation MRR 0.1483 | Hits@1 0.0745 | Hits@10 0.2862 | median rank 40.5
+
+Early stopping: no improvement for 3 evaluations.
+
+BEST VALIDATION RESULT
+----------------------
+Best epoch: 65
+queries: 1960
+MRR: 0.1504
+Hits@1: 0.0806
+Hits@3: 0.1597
+Hits@10: 0.2847
+MeanRank: 198.0429
+MedianRank: 41.0000
+
+Training time: 644.8 min
+Saved to: /Users/leenemad/Desktop/ATHAR/experiments/runs/rgcn_score_005_s43_20261001-140756

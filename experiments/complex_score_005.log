@@ -1,0 +1,68 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   complex
+Variant: score_005
+Device:  mps
+
+GRAPH VARIANT: score_005
+------------------------
+Entities:  35,581
+Relations: 37
+Triples:   1,326,590
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/complex_score_005_s42_20260929-140354
+Parameters: 7,123,600
+Positive triples per epoch: 1,644,074
+Epoch   1 | loss 0.6529 | 30.0s
+Epoch   2 | loss 0.5903 | 28.6s
+Epoch   3 | loss 0.5701 | 28.6s
+Epoch   4 | loss 0.5623 | 28.6s
+Epoch   5 | loss 0.5585 | 28.6s
+          validation MRR 0.1249 | Hits@1 0.0577 | Hits@10 0.2556 | median rank 45.0
+Epoch   6 | loss 0.5561 | 28.7s
+Epoch   7 | loss 0.5553 | 28.6s
+Epoch   8 | loss 0.5547 | 28.6s
+Epoch   9 | loss 0.5541 | 28.7s
+Epoch  10 | loss 0.5541 | 28.6s
+          validation MRR 0.1369 | Hits@1 0.0663 | Hits@10 0.2781 | median rank 41.0
+Epoch  11 | loss 0.5541 | 28.7s
+Epoch  12 | loss 0.5540 | 28.6s
+Epoch  13 | loss 0.5541 | 28.6s
+Epoch  14 | loss 0.5539 | 28.7s
+Epoch  15 | loss 0.5539 | 28.7s
+          validation MRR 0.1397 | Hits@1 0.0724 | Hits@10 0.2755 | median rank 44.5
+Epoch  16 | loss 0.5539 | 28.7s
+Epoch  17 | loss 0.5539 | 28.8s
+Epoch  18 | loss 0.5542 | 28.9s
+Epoch  19 | loss 0.5540 | 28.8s
+Epoch  20 | loss 0.5536 | 29.5s
+          validation MRR 0.1324 | Hits@1 0.0663 | Hits@10 0.2735 | median rank 45.0
+Epoch  21 | loss 0.5540 | 28.6s
+Epoch  22 | loss 0.5539 | 28.6s
+Epoch  23 | loss 0.5540 | 28.6s
+Epoch  24 | loss 0.5539 | 28.6s
+Epoch  25 | loss 0.5538 | 28.6s
+          validation MRR 0.1333 | Hits@1 0.0679 | Hits@10 0.2638 | median rank 46.0
+Epoch  26 | loss 0.5537 | 28.6s
+Epoch  27 | loss 0.5536 | 28.6s
+Epoch  28 | loss 0.5538 | 28.6s
+Epoch  29 | loss 0.5537 | 28.6s
+Epoch  30 | loss 0.5537 | 28.6s
+          validation MRR 0.1337 | Hits@1 0.0689 | Hits@10 0.2582 | median rank 47.0
+
+Early stopping: no improvement for 3 evaluations.
+
+BEST VALIDATION RESULT
+----------------------
+Best epoch: 15
+queries: 1960
+MRR: 0.1397
+Hits@1: 0.0724
+Hits@3: 0.1464
+Hits@10: 0.2755
+MeanRank: 228.5798
+MedianRank: 44.5000
+
+Training time: 14.4 min
+Saved to: /Users/leenemad/Desktop/ATHAR/experiments/runs/complex_score_005_s42_20260929-140354
