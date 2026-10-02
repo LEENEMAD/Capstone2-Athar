@@ -58,6 +58,9 @@ python -m src.models.rank_candidates --run <best-run-name> --disease "alzheimer"
 
 # 8. Where the model ranks badly (validation only)
 python -m src.models.analyze_failures --run <best-run-name>
+
+# 9. Choose Phase 4 diseases with a validation track record, then rank each
+python -m src.models.select_diseases --run <best-run-name>
 ```
 
 Each run writes `experiments/runs/<run-name>/` with `config.json`, `history.csv`, `metrics.json`, `validation_ranks.parquet` and `model.pt` (best validation checkpoint). Checkpoints and rank files are git-ignored; configs and metrics can be committed as the experiment record.
