@@ -55,6 +55,9 @@ python -m src.models.final_test --run <best-run-name> --confirm-locked
 
 # 7. Candidate rankings for Phase 4
 python -m src.models.rank_candidates --run <best-run-name> --disease "alzheimer"
+
+# 8. Where the model ranks badly (validation only)
+python -m src.models.analyze_failures --run <best-run-name>
 ```
 
 Each run writes `experiments/runs/<run-name>/` with `config.json`, `history.csv`, `metrics.json`, `validation_ranks.parquet` and `model.pt` (best validation checkpoint). Checkpoints and rank files are git-ignored; configs and metrics can be committed as the experiment record.
