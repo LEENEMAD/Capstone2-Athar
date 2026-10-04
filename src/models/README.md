@@ -61,6 +61,9 @@ python -m src.models.analyze_failures --run <best-run-name>
 
 # 9. Choose Phase 4 diseases with a validation track record, then rank each
 python -m src.models.select_diseases --run <best-run-name>
+
+# 10. Blend trained models (weights cross-validated on validation)
+python -m src.models.ensemble --runs <rgcn-run> <distmult-run>
 ```
 
 Each run writes `experiments/runs/<run-name>/` with `config.json`, `history.csv`, `metrics.json`, `validation_ranks.parquet` and `model.pt` (best validation checkpoint). Checkpoints and rank files are git-ignored; configs and metrics can be committed as the experiment record.
