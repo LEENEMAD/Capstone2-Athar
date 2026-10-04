@@ -1,0 +1,20 @@
+{
+    "run_name": "distmult_score_005_s43_20260930-155154",
+    "model": "distmult",
+    "variant": "score_005",
+    "seed": 43,
+    "split": "validation",
+    "best_epoch": 15,
+    "epochs_run": 30,
+    "training_seconds": 578.5961709022522,
+    "parameters": 7123600,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.14070234805570844,
+        "Hits@1": 0.07193877551020408,
+        "Hits@3": 0.14846938775510204,
+        "Hits@10": 0.28520408163265304,
+        "MeanRank": 234.82857142857142,
+        "MedianRank": 40.0
+    }
+}

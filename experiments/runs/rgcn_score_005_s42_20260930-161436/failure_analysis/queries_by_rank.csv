@@ -1,0 +1,1961 @@
+drug_name,disease_name,filtered_rank,drug_train_indications,drug_gene_edges,disease_train_indications,disease_gene_edges
+FOSAMPRENAVIR CALCIUM,Laryngopharyngeal Reflux,3437.0,2,0,2,2
+CALCIUM HYDROXIDE,dental pulp exposure,3366.0,2,0,1,0
+FLUORODOPA,Parkinson disease,3259.0,3,0,127,1884
+METHYLERGONOVINE MALEATE,hemorrhage,3170.0,0,2,85,237
+CILTACABTAGENE AUTOLEUCEL,multiple myeloma,3147.0,0,1,206,1225
+FLUPHENAZINE HYDROCHLORIDE,multiple myeloma,3127.0,1,1,206,1225
+FERRIC CARBOXYMALTOSE,chronic obstructive pulmonary disease,3107.0,7,0,105,1383
+FRUCTOSE,cutaneous melanoma,3046.0,2,0,107,2408
+FOSAMPRENAVIR,Laryngopharyngeal Reflux,3031.0,3,1,2,2
+ALCLOMETASONE DIPROPIONATE,non-small cell lung carcinoma,2963.0,1,1,236,5199
+CEFTAROLINE FOSAMIL ACETATE,bacterial pneumonia,2936.0,1,0,55,21
+TRILACICLIB DIHYDROCHLORIDE,small cell lung carcinoma,2896.0,0,2,95,1237
+PAFOLACIANINE,multiple sclerosis,2839.0,1,0,143,1330
+SETMELANOTIDE ACETATE,obesity,2800.0,0,1,124,1096
+PAFOLACIANINE,skin neoplasm,2757.0,1,0,10,3174
+BENEGRASTIM,neutropenia,2747.0,2,1,28,883
+NORETHYNODREL,endometriosis,2742.0,0,5,39,515
+GANIRELIX ACETATE,orthostatic intolerance,2734.0,3,1,19,14
+FOSCARNET SODIUM,gastrointestinal disease,2632.0,5,0,54,12419
+TERLIPRESSIN,hemorrhage,2543.0,4,3,85,237
+QUINIDINE SULFATE,autism,2459.0,0,10,49,457
+INSULIN PORK,bone fracture,2427.0,4,1,37,574
+KANAMYCIN,colorectal neoplasm,2386.0,9,0,69,4491
+POTASSIUM CHLORIDE,brain neoplasm,2357.0,9,6,94,1482
+LEVOLEUCOVORIN CALCIUM,autism spectrum disorder,2317.0,6,0,33,1095
+PENICILLAMINE,cystinuria,2303.0,7,1,3,44
+LEVOBUPIVACAINE,post-operative sign or symptom,2256.0,3,4,18,75
+VILTOLARSEN,Duchenne muscular dystrophy,2160.0,0,1,24,165
+RILMENIDINE,hypertension,2147.0,0,2,195,2975
+TENOXICAM,pain,2139.0,1,4,272,925
+DEXBROMPHENIRAMINE MALEATE,seasonal allergic rhinitis,2133.0,0,1,69,46
+DILTIAZEM HYDROCHLORIDE,colorectal carcinoma,2096.0,7,4,164,4000
+CARTEOLOL HYDROCHLORIDE,open-angle glaucoma,2051.0,0,3,36,647
+PRIMAQUINE,obesity,2032.0,4,8,124,1096
+FINGOLIMOD,breast carcinoma,1981.0,15,13,84,5720
+RABEPRAZOLE,amyotrophic lateral sclerosis,1922.0,13,10,93,544
+POLYETHYLENE GLYCOL 3350,commensal Clostridium infectious disease,1916.0,6,0,9,53
+EPOPROSTENOL SODIUM,pulmonary arterial hypertension,1849.0,0,1,49,474
+METHYLNALTREXONE BROMIDE,pancreatic carcinoma,1832.0,2,1,181,1720
+NORELGESTROMIN,HIV infection,1732.0,1,1,233,560
+LINACLOTIDE,constipation disorder,1719.0,2,1,26,6
+RANITIDINE HYDROCHLORIDE,HIV infection,1712.0,3,1,233,560
+TROMETHAMINE,cystic fibrosis,1709.0,6,1,79,307
+LASMIDITAN SUCCINATE,migraine disorder,1703.0,0,1,99,610
+MEBEVERINE,gastrointestinal disease,1619.0,1,0,54,12419
+LEVAMLODIPINE MALEATE,hypertension,1597.0,0,4,195,2975
+RIMEGEPANT,trigeminal neuralgia,1579.0,3,10,7,17
+NALTREXONE HYDROCHLORIDE,alcohol drinking,1574.0,6,3,14,437
+METHYL AMINOLEVULINATE,skin aging,1547.0,8,0,4,1
+HYDRALAZINE HYDROCHLORIDE,Alzheimer disease,1541.0,4,0,137,2752
+SULFASALAZINE,osteomyelitis,1539.0,10,16,156,67
+FENTANYL,adenoma,1529.0,29,9,10,938
+GALLIUM GA 68 GOZETOTIDE,soft tissue sarcoma,1525.0,1,0,76,1179
+ESCITALOPRAM OXALATE,irritable bowel syndrome,1504.0,5,1,45,262
+SPIRAMYCIN,congenital toxoplasmosis,1495.0,1,0,2,0
+SINECATECHINS,basal cell carcinoma,1476.0,3,0,22,1070
+ZINC ACETATE ANHYDROUS,movement disorder,1454.0,8,130,15,2567
+PACRITINIB,COVID-19,1453.0,15,2,276,1841
+IMIPRAMINE HYDROCHLORIDE,glioblastoma multiforme,1435.0,2,2,152,3879
+IRON SUCROSE,lymphoid neoplasm,1425.0,3,0,64,3374
+BUTORPHANOL,anxiety,1420.0,1,2,102,436
+CYSTEINE,liver disease,1409.0,5,14,122,6995
+DARATUMUMAB,Alzheimer disease,1343.0,35,1,137,2752
+MIFAMURTIDE,bone osteosarcoma,1333.0,2,1,2,63
+TERAZOSIN HYDROCHLORIDE,benign prostatic hyperplasia,1333.0,0,3,22,371
+AFATINIB DIMALEATE,multiple myeloma,1331.0,1,3,206,1225
+IFENPRODIL,cardiovascular disease,1316.0,3,5,209,9234
+OSELTAMIVIR PHOSPHATE,influenza,1285.0,2,0,68,379
+AZILSARTAN KAMEDOXOMIL,hypertension,1279.0,1,1,195,2975
+VARENICLINE,Friedreich ataxia,1271.0,17,2,12,29
+IDOXURIDINE,viral disease,1271.0,3,0,69,3243
+MELPHALAN HYDROCHLORIDE,ovarian neoplasm,1258.0,16,0,40,4327
+RAMATROBAN,COVID-19,1246.0,2,2,276,1841
+OCTREOTIDE ACETATE,kidney failure,1242.0,16,5,46,174
+NICLOSAMIDE,rheumatoid arthritis,1241.0,7,2,167,1127
+LINACLOTIDE,irritable bowel syndrome,1211.0,2,1,45,262
+REMIMAZOLAM BESYLATE,pain,1206.0,1,16,272,925
+ESTRAMUSTINE PHOSPHATE,carcinoma,1166.0,4,1,85,12525
+GLYCOPYRROLATE,kidney disease,1159.0,6,2,110,6468
+EMAPALUMAB,systemic lupus erythematosus,1149.0,7,1,72,878
+PEGVISOMANT,prostate adenocarcinoma,1136.0,7,1,143,1309
+NEBIVOLOL HYDROCHLORIDE,hypertension,1127.0,1,2,195,2975
+PAROXETINE,chronic hepatitis C virus infection,1109.0,17,43,59,77
+PAPAVERINE,non-small cell lung carcinoma,1108.0,8,2,236,5199
+MOGAMULIZUMAB,tropical spastic paraparesis,1088.0,9,1,7,86
+MOLGRAMOSTIM,cutaneous melanoma,1088.0,5,0,107,2408
+TESAMORELIN,type 2 diabetes mellitus,1085.0,3,1,174,2895
+MIFAMURTIDE ACID,bone osteosarcoma,1070.0,2,1,2,63
+ICATIBANT,hypotension,1066.0,6,2,29,85
+AFAMELANOTIDE,Vitiligo,1062.0,5,1,26,251
+GANIRELIX,polycystic ovary syndrome,1059.0,3,1,39,552
+CAPMATINIB,liver disease,1058.0,10,8,122,6995
+FULVESTRANT,systemic lupus erythematosus,1056.0,32,4,72,878
+METHIONINE,pulmonary alveolar proteinosis,1036.0,6,16,8,49
+RIMEGEPANT,sinusitis,1029.0,3,10,63,201
+ALBUMIN HUMAN,edema,1023.0,27,0,11,102
+FERRIC CITRATE ANHYDROUS,chronic kidney disease,1012.0,2,0,182,1096
+ARGININE HYDROCHLORIDE,sickle cell anemia,1005.0,4,0,87,137
+OLIVE OIL,systemic lupus erythematosus,994.0,10,0,72,878
+SODIUM ASCORBATE,folate deficiency,993.0,3,0,13,2
+ETHOSUXIMIDE,irritable bowel syndrome,991.0,6,8,45,262
+MALTODEXTRIN,central serous retinopathy,985.0,15,0,8,16
+INOSINE PRANOBEX,viral disease,981.0,1,0,69,3243
+HETASTARCH,infertility,980.0,3,0,66,1911
+MILRINONE,ischemia reperfusion injury,957.0,6,1,26,104
+TILDRAKIZUMAB,immune system disease,955.0,3,2,97,10327
+DRONABINOL,psoriatic arthritis,945.0,21,7,38,160
+ESTRAMUSTINE PHOSPHATE SODIUM,carcinoma,943.0,4,1,85,12525
+BIMATOPROST,Graves ophthalmopathy,941.0,10,5,21,23
+MOMETASONE FUROATE,sickle cell anemia,937.0,27,5,87,137
+LUMACAFTOR,cystic fibrosis,930.0,1,8,79,307
+LEVOCETIRIZINE DIHYDROCHLORIDE,Fish-eye disease,917.0,3,1,25,33
+CYSTEAMINE BITARTRATE,non-alcoholic fatty liver disease,903.0,3,0,37,930
+TEDIZOLID PHOSPHATE,liver disease,892.0,7,2,122,6995
+ABARELIX,prostate cancer,885.0,1,1,277,3461
+GLYCOPYRRONIUM TOSYLATE,chronic obstructive pulmonary disease,883.0,3,5,105,1383
+PREDNICARBATE,candidiasis,870.0,8,2,16,21
+SODIUM HYPOCHLORITE,infection,869.0,4,0,272,1529
+ANTAZOLINE,pterygium,862.0,4,1,7,62
+SELUMETINIB SULFATE,pancreatic carcinoma,860.0,6,2,181,1720
+MYCOPHENOLATE SODIUM,chronic kidney disease,854.0,5,2,182,1096
+ABACAVIR,psoriasis,852.0,10,4,108,1048
+CAPTOPRIL,glioblastoma multiforme,852.0,14,9,152,3879
+NICARDIPINE,pain,849.0,9,28,272,925
+MINOXIDIL,hypertension,835.0,4,6,195,2975
+NICLOSAMIDE,COVID-19,829.0,7,2,276,1841
+APOMORPHINE,erectile dysfunction,829.0,3,37,26,29
+TOLTERODINE,pelvic organ prolapse,827.0,5,9,4,66
+ROLAPITANT HYDROCHLORIDE,sarcoma,800.0,1,1,121,2499
+TIVOZANIB,liver disease,798.0,10,5,122,6995
+DAPAGLIFLOZIN,brain neoplasm,790.0,30,11,94,1482
+TRIFLURIDINE,keratoconjunctivitis,788.0,16,8,5,140
+LIFITEGRAST,graft versus host disease,788.0,3,5,85,189
+MAGNESIUM CHLORIDE,stroke,787.0,5,0,130,589
+RIVASTIGMINE,progressive supranuclear palsy,787.0,12,2,7,108
+CALCITRIOL,COVID-19,777.0,33,5,276,1841
+ALLOPURINOL,tuberculosis,775.0,37,6,71,252
+PIRTOBRUTINIB,neoplasm,774.0,3,1,453,15916
+QUININE,COVID-19,771.0,3,19,276,1841
+GONADORELIN,osteoporosis,769.0,10,1,50,209
+ENALAPRILAT,dilated cardiomyopathy,761.0,2,1,7,762
+TENOFOVIR DISOPROXIL,lymphoma,760.0,15,15,246,3348
+OPRELVEKIN,hemophilia A,758.0,5,1,20,101
+CALCIUM CARBONATE,cirrhosis of liver,751.0,20,0,44,498
+CALCIUM ACETATE,chronic kidney disease,749.0,1,0,182,1096
+COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,ulcer disease,747.0,9,25,16,426
+DORNASE ALFA,head and neck malignant neoplasia,746.0,14,0,115,4752
+DARIDOREXANT,post-traumatic stress disorder,734.0,4,2,60,208
+SILODOSIN,prostate cancer,733.0,5,7,277,3461
+CHLOROQUINE PHOSPHATE,atrial fibrillation,730.0,7,0,73,1590
+DIAZEPAM,injury,717.0,12,28,79,1982
+CAPIVASERTIB,meningioma,706.0,17,3,20,345
+FOSAPREPITANT,female reproductive system neoplasm,704.0,7,3,14,6833
+CALCIFEDIOL ANHYDROUS,COVID-19,703.0,6,3,276,1841
+THIOSULFURIC ACID,COVID-19,696.0,12,1,276,1841
+APIXABAN,acute lymphoblastic leukemia,695.0,21,10,125,1982
+MYCOPHENOLATE SODIUM,kidney disease,690.0,5,2,110,6468
+NORTRIPTYLINE HYDROCHLORIDE,major depressive disorder,688.0,4,2,146,1192
+BELANTAMAB MAFODOTIN,neoplasm,683.0,2,16,453,15916
+ESTRONE,premenstrual tension,679.0,0,20,2,1
+VENLAFAXINE BESYLATE,major depressive disorder,675.0,1,0,146,1192
+POLYMYXIN B SULFATE,inflammation,673.0,3,0,94,187
+VILTOLARSEN,muscular dystrophy,672.0,0,1,5,1478
+TENOFOVIR DISOPROXIL FUMARATE,lymphoma,668.0,15,0,246,3348
+BUROSUMAB,X-linked hypophosphatemia,666.0,3,1,3,21
+TIVOZANIB,glioblastoma multiforme,656.0,10,5,152,3879
+SAMIDORPHAN L-MALATE,bipolar I disorder,641.0,1,3,31,107
+SALMETEROL,Spinal cord injury,640.0,7,13,40,479
+AMINOCAPROIC ACID,rosacea,636.0,4,4,35,109
+SETMELANOTIDE,Bardet-Biedl syndrome,633.0,4,1,1,194
+SODIUM BICARBONATE,brain edema,632.0,16,5,11,3
+RIMEGEPANT,migraine disorder,630.0,3,10,99,610
+SILVER NITRATE,Chlamydia trachomatis infectious disease,628.0,4,0,6,13
+PODOFILOX,anogenital venereal wart,627.0,2,3,10,7
+FENTANYL,pancreatic carcinoma,621.0,29,9,181,1720
+SOTALOL HYDROCHLORIDE,heart failure,617.0,1,3,141,648
+TICARCILLIN,pleural empyema,602.0,11,0,3,70
+BUPROPION,Wilson disease,595.0,32,10,9,41
+LAMIVUDINE,small cell lung carcinoma,592.0,18,19,95,1237
+AZACITIDINE,acute kidney failure,590.0,54,3,4,6
+TALIMOGENE LAHERPAREPVEC,Kaposi's sarcoma,580.0,8,0,36,90
+BIOTIN,neonatal anemia,580.0,9,11,1,3
+BASILIXIMAB,glioblastoma multiforme,577.0,17,3,152,3879
+PEGFILGRASTIM,coronary artery disease,576.0,58,1,104,1676
+OMALIZUMAB,malignant colon neoplasm,575.0,24,1,77,1082
+IRBESARTAN,chronic hepatitis C virus infection,564.0,12,10,59,77
+KETOROLAC,pancreatic ductal adenocarcinoma,564.0,30,5,64,830
+INFLUENZA VIRUS VACCINE,acute coronary syndrome,561.0,22,0,42,122
+PROTRIPTYLINE,depressive disorder,560.0,0,3,141,1449
+SIPULEUCEL-T,neoplasm,559.0,2,1,453,15916
+HEPARIN SODIUM,proliferative vitreoretinopathy,558.0,44,1,6,38
+PECTIN,cancer,557.0,5,0,335,14570
+CEFOTAXIME SODIUM,pneumonia,554.0,2,0,136,296
+DAPAGLIFLOZIN PROPANEDIOL,heart failure,551.0,2,1,141,648
+IMIPRAMINE,myocardial infarction,550.0,13,39,107,911
+NICOTINE,sarcoidosis,548.0,22,31,33,218
+ISAVUCONAZONIUM SULFATE,fungal infectious disease,548.0,2,0,29,308
+RAVULIZUMAB,acute lung injury,547.0,11,1,16,240
+OCTREOTIDE ACETATE,intestinal obstruction,543.0,16,5,5,102
+GOSERELIN,Hodgkins lymphoma,538.0,19,2,109,860
+RALTEGRAVIR,primary biliary cirrhosis,536.0,10,1,19,248
+ATAZANAVIR SULFATE,HIV-1 infection,535.0,2,0,85,153
+DOCUSATE,anemia (phenotype),529.0,1,0,91,842
+TESTOSTERONE,muscular disease,529.0,30,24,13,3421
+ADEMETIONINE,primary biliary cirrhosis,528.0,6,10,19,248
+FUROSEMIDE,metastatic melanoma,524.0,30,13,80,146
+MALTODEXTRIN,metabolic syndrome,523.0,15,0,35,930
+GADOTERIDOL,glioblastoma multiforme,518.0,1,0,152,3879
+CLINDAMYCIN PALMITATE,osteomyelitis,517.0,1,0,156,67
+FOSTEMSAVIR TROMETHAMINE,HIV infection,515.0,2,0,233,560
+RIFAXIMIN,systolic heart failure,514.0,22,4,5,69
+KETOPROFEN,post operative nausea and vomiting,513.0,13,13,35,57
+DORNASE ALFA,injury,512.0,14,0,79,1982
+HYDROMORPHONE,ileus,512.0,8,7,20,57
+RIFAXIMIN,cirrhosis of liver,511.0,22,4,44,498
+TREOSULFAN,Ewing sarcoma,511.0,15,0,34,195
+LENACAPAVIR SODIUM,HIV-1 infection,508.0,1,0,85,153
+LUMEFANTRINE,HIV infection,507.0,4,2,233,560
+EMPAGLIFLOZIN,severe acute respiratory syndrome,506.0,23,10,62,554
+INAMRINONE,cardiovascular disease,503.0,0,8,209,9234
+IOFLUPANE,multiple system atrophy,503.0,2,0,14,120
+CARMUSTINE,colorectal carcinoma,503.0,43,1,164,4000
+NITAZOXANIDE,periodontitis,501.0,20,1,38,302
+TIPRANAVIR,viral disease,498.0,2,9,69,3243
+PRAMLINTIDE,type 1 diabetes mellitus,496.0,3,4,126,834
+RILPIVIRINE HYDROCHLORIDE,HIV-1 infection,494.0,1,0,85,153
+ACETAZOLAMIDE,hepatocellular carcinoma,489.0,23,10,131,5073
+GLUCARPIDASE,bone sarcoma,487.0,5,0,7,546
+OCRELIZUMAB,primary progressive multiple sclerosis,484.0,6,1,14,72
+NIZATIDINE,gastroparesis,482.0,7,3,18,48
+"GONADOTROPIN, CHORIONIC",pregnancy,480.0,10,1,57,92
+SARILUMAB,systemic mastocytosis,480.0,14,1,10,105
+ZOPICLONE,major depressive disorder,477.0,6,14,146,1192
+FOSCARNET,graft versus host disease,477.0,9,2,85,189
+PARICALCITOL,breast cancer,476.0,16,4,350,7703
+LEVOTHYROXINE,bipolar disorder,466.0,12,18,72,595
+ACIPIMOX,hyperlipoproteinemia,466.0,6,0,1,374
+TIRBANIBULIN,acute myeloid leukemia,464.0,4,15,184,2568
+TRALOKINUMAB,asthma,462.0,5,1,152,979
+TERAZOSIN,benign prostatic hyperplasia,462.0,6,8,22,371
+TENOFOVIR DISOPROXIL,COVID-19,460.0,15,15,276,1841
+ACENOCOUMAROL,atrial fibrillation,457.0,2,8,73,1590
+METHADONE,hepatitis C virus infection,453.0,14,27,77,167
+PRALSETINIB,cancer,451.0,3,3,335,14570
+MEGESTROL ACETATE,head and neck malignant neoplasia,449.0,16,4,115,4752
+CLOTRIMAZOLE,bacterial vaginosis,448.0,12,15,15,9
+DALTEPARIN SODIUM,Central Nervous System Neoplasm,448.0,18,1,94,5901
+ROZANOLIXIZUMAB,chronic inflammatory demyelinating polyradiculoneuropathy,446.0,3,1,6,11
+DISULFIRAM,non-small cell lung carcinoma,444.0,17,6,236,5199
+QUININE,malaria,443.0,3,19,63,289
+SELUMETINIB SULFATE,cutaneous melanoma,443.0,6,2,107,2408
+HYDROCODONE BITARTRATE,osteoarthritis,440.0,7,3,95,1410
+EDOXABAN,severe acute respiratory syndrome,425.0,13,2,62,554
+CLONIDINE,cancer,424.0,31,15,335,14570
+ETORICOXIB,ankylosing spondylitis,424.0,11,7,45,372
+IBUDILAST,asthma,420.0,11,8,152,979
+RIOCIGUAT,ulcer disease,420.0,9,11,16,426
+INDOMETHACIN,orthostatic hypotension,419.0,30,31,34,25
+PREDNICARBATE,psoriasis,418.0,8,2,108,1048
+FENTANYL,gastric cancer,418.0,29,9,93,4050
+FLUNISOLIDE,asthma,417.0,2,3,152,979
+IOBENGUANE I 131,neuroblastoma,416.0,3,1,78,816
+NICOTINE POLACRILEX,depressive disorder,414.0,2,2,141,1449
+NALMEFENE,smoking cessation,409.0,7,6,23,293
+METYRAPONE,cocaine dependence,405.0,4,6,82,101
+"LIPOIC ACID, ALPHA",severe cutaneous adverse reaction,402.0,20,0,9,23
+SODIUM STIBOGLUCONATE,injury,399.0,6,0,79,1982
+CLINDAMYCIN PALMITATE HYDROCHLORIDE,osteomyelitis,398.0,1,0,156,67
+CHLORPROPAMIDE,diabetes mellitus,398.0,0,8,117,4894
+REGORAFENIB,macular degeneration,392.0,30,26,20,902
+PHENELZINE SULFATE,breast cancer,389.0,1,2,350,7703
+BASILIXIMAB,multiple myeloma,389.0,17,3,206,1225
+EDOTREOTIDE GALLIUM GA-68,neuroendocrine neoplasm,389.0,2,0,48,1544
+HUMAN IMMUNOGLOBULIN G,whooping cough,387.0,57,0,2,8
+METHOTREXATE SODIUM,psoriasis,386.0,11,1,108,1048
+OXYBATE,fibromyalgia,385.0,9,7,40,136
+ABAMETAPIR,lice infestation,385.0,1,3,5,1
+LORAZEPAM,voice disorders,384.0,20,18,2,1
+MASITINIB,asthma,380.0,15,4,152,979
+SODIUM STIBOGLUCONATE,injury,376.0,7,0,79,1982
+DESOXIMETASONE,skin disease,375.0,6,1,78,7309
+METOLAZONE,chronic kidney disease,373.0,5,1,182,1096
+ROMIPLOSTIM,thrombotic thrombocytopenic purpura,372.0,10,1,8,19
+PEGFILGRASTIM,infection,371.0,58,1,272,1529
+HOMATROPINE,peptic ulcer disease,371.0,4,6,29,173
+LINAGLIPTIN,non-small cell lung carcinoma,370.0,7,6,236,5199
+PIOGLITAZONE,thyroid cancer,362.0,58,8,51,2182
+CISPLATIN,xerostomia,361.0,159,0,9,6
+MIDOSTAURIN,rectum cancer,359.0,6,27,91,937
+DIGOXIN,epilepsy,358.0,35,16,68,1307
+AMBRISENTAN,asthma,353.0,9,11,152,979
+DICLOFENAC POTASSIUM,rheumatoid arthritis,352.0,6,2,167,1127
+THIAMINE,respiratory failure,352.0,9,0,22,355
+ENOXAPARIN SODIUM,lymphoma,351.0,29,1,246,3348
+HISTRELIN ACETATE,prostate adenocarcinoma,348.0,1,1,143,1309
+LYSINE,type 2 diabetes mellitus,347.0,3,7,174,2895
+DIPYRIDAMOLE,Henoch-Schoenlein purpura,347.0,14,34,9,6
+RIFAXIMIN,sickle cell anemia,345.0,22,4,87,137
+TOFACITINIB,granuloma annulare,344.0,34,7,18,2
+METHYLPREDNISOLONE SODIUM SUCCINATE,pain,342.0,32,1,272,925
+CLOMIPRAMINE,,342.0,4,12,13,25
+DAPAGLIFLOZIN,depressive disorder,340.0,30,11,141,1449
+NELFINAVIR,pancreatic neoplasm,340.0,21,17,27,2174
+MILRINONE,congenital heart disease,336.0,6,1,19,1085
+FINGOLIMOD HYDROCHLORIDE,amyotrophic lateral sclerosis,336.0,3,5,93,544
+ENCORAFENIB,multiple myeloma,335.0,15,5,206,1225
+ITRACONAZOLE,neuropathic pain,335.0,53,0,59,77
+ROSUVASTATIN CALCIUM,type 1 diabetes mellitus,332.0,14,1,126,834
+FENTANYL,interstitial lung disease,331.0,29,9,13,1033
+CROMOLYN SODIUM,asthma,328.0,6,0,152,979
+BEMPEDOIC ACID,type 2 diabetes mellitus,327.0,5,8,174,2895
+MEPERIDINE,pain,326.0,1,24,272,925
+MUPIROCIN,sinusitis,326.0,10,0,63,201
+MEPOLIZUMAB,chronic rhinosinusitis,325.0,10,1,2,71
+PIROXICAM,renal colic,323.0,5,9,13,25
+FERRIC CARBOXYMALTOSE,anemia,322.0,7,0,27,2632
+CEDAZURIDINE,neoplasm,321.0,5,1,453,15916
+PREDNISOLONE,schizophrenia,320.0,153,6,177,1638
+OMADACYCLINE,cystitis,318.0,7,2,11,69
+GLYCERIN,atopic eczema,313.0,12,15,93,387
+LEVOCARNITINE,sarcopenia,309.0,25,14,14,67
+HYPOCHLOROUS ACID,pain,309.0,4,0,272,925
+FERRIC CARBOXYMALTOSE,female reproductive system neoplasm,308.0,7,0,14,6833
+LAROTRECTINIB SULFATE,cancer,307.0,2,3,335,14570
+DARBEPOETIN ALFA,brain ischemia,304.0,18,1,17,92
+VASOPRESSIN,pulmonary hypertension,303.0,16,3,31,503
+VOXELOTOR,anemia,303.0,5,7,27,2632
+DOBESILIC ACID,postpartum hemorrhage,301.0,5,0,15,11
+CHLORDIAZEPOXIDE,alcohol withdrawal,300.0,7,16,7,15
+ACALABRUTINIB MALEATE,chronic lymphocytic leukemia,300.0,1,1,123,1441
+PERAMPANEL,post-traumatic stress disorder,298.0,14,8,60,208
+CARIPRAZINE,generalized anxiety disorder,298.0,6,8,20,96
+PROGUANIL,Plasmodium falciparum malaria,297.0,3,4,26,34
+DIMETHYL SULFOXIDE,cystitis,294.0,9,4,11,69
+LITHIUM CARBONATE,osteoarthritis,291.0,38,8,95,1410
+PROCARBAZINE,brain neoplasm,291.0,7,3,94,1482
+ALOGLIPTIN,diabetes mellitus,291.0,1,3,117,4894
+ROCURONIUM BROMIDE,spinal stenosis,287.0,1,5,7,99
+TRIAMCINOLONE HEXACETONIDE,rheumatoid arthritis,287.0,3,1,167,1127
+LACOSAMIDE,alcohol dependence,287.0,19,13,69,148
+AVIBACTAM,systemic inflammatory response syndrome,285.0,6,2,3,45
+LENOGRASTIM,neoplasm,284.0,5,1,453,15916
+HYDROMORPHONE,opioid dependence,284.0,8,7,58,82
+MESORIDAZINE,schizophrenia,283.0,1,3,177,1638
+OXICONAZOLE NITRATE,tinea,283.0,1,0,16,68
+LORLATINIB,non-small cell lung carcinoma,283.0,6,10,236,5199
+ABACAVIR SULFATE,AIDS dementia,283.0,3,0,6,31
+FENOPROFEN,rheumatoid arthritis,280.0,2,5,167,1127
+ISOTRETINOIN,COVID-19,280.0,46,5,276,1841
+AMLODIPINE,breast cancer,279.0,28,17,350,7703
+GALLIUM GA 68 GOZETOTIDE,prostate cancer,279.0,1,0,277,3461
+METHYLPHENIDATE,prostate carcinoma,277.0,28,3,69,2492
+FLUCONAZOLE,vulvovaginitis,276.0,30,5,8,0
+RIVAROXABAN,cirrhosis of liver,276.0,25,6,44,498
+AMMONIUM LACTATE,atopic eczema,274.0,4,0,93,387
+RITUXIMAB,diabetic neuropathy,272.0,116,1,43,155
+TICAGRELOR,type 2 diabetes mellitus,270.0,22,5,174,2895
+ZIPRASIDONE,mood disorder,270.0,12,35,13,1741
+GABAPENTIN ENACARBIL,alcohol dependence,268.0,5,28,69,148
+MEPHOBARBITAL,epilepsy with generalized tonic-clonic seizures,267.0,1,13,11,40
+FLUOCINOLONE ACETONIDE,hemorrhoid,267.0,18,8,31,167
+CEFADROXIL,infection,266.0,4,5,272,1529
+METRELEPTIN,liver disease,266.0,11,1,122,6995
+GANAXOLONE,status epilepticus,265.0,9,16,15,57
+NITROPRUSSIDE,schizophrenia,264.0,13,4,177,1638
+LASOFOXIFENE,breast cancer,264.0,4,3,350,7703
+CLENBUTEROL,amyotrophic lateral sclerosis,262.0,3,6,93,544
+TEMSIROLIMUS,rheumatoid arthritis,261.0,66,7,167,1127
+INTERFERON ALFA,skin cancer,261.0,40,0,32,2834
+NABILONE,diabetic neuropathy,260.0,8,1,43,155
+CEFTRIAXONE SODIUM,gonorrhea,259.0,8,0,31,18
+MORPHINE SULFATE,sickle cell anemia,255.0,12,1,87,137
+TRIMETHOPRIM,Leber congenital amaurosis,254.0,30,7,3,231
+ERDAFITINIB,urogenital neoplasm,254.0,14,13,29,944
+ELTROMBOPAG,chronic lymphocytic leukemia,254.0,18,8,123,1441
+IVABRADINE,atrial fibrillation,254.0,15,3,73,1590
+TAMOXIFEN,bipolar disorder,254.0,41,47,72,595
+OCTREOTIDE ACETATE,lymphoma,252.0,16,5,246,3348
+PARICALCITOL,neoplasm,252.0,16,4,453,15916
+RITLECITINIB,cicatricial alopecia,252.0,8,6,1,11
+MILRINONE,pulmonary hypertension,251.0,6,1,31,503
+EFAVIRENZ,hepatitis C virus infection,251.0,12,13,77,167
+CERITINIB,thyroid cancer,251.0,10,6,51,2182
+VERAPAMIL,bipolar disorder,250.0,18,38,72,595
+IXAZOMIB CITRATE,cancer,248.0,13,38,335,14570
+CLOFIBRATE,myocardial infarction,248.0,3,7,107,911
+GLYCERIN,peanut allergic reaction,247.0,12,15,5,6
+ATORVASTATIN,colorectal adenocarcinoma,243.0,96,26,63,975
+BICALUTAMIDE,peritoneum cancer,243.0,14,6,91,297
+CHLOROPROCAINE,pain,241.0,2,12,272,925
+ESOMEPRAZOLE,hemorrhage,240.0,30,7,85,237
+ACYCLOVIR,B-cell acute lymphoblastic leukemia,237.0,19,26,35,670
+CAPSAICIN,Herpes Zoster,234.0,26,11,7,89
+HYALURONIDASE,pain,233.0,17,0,272,925
+MORPHINE SULFATE,idiopathic pulmonary fibrosis,233.0,12,1,47,454
+AMPRENAVIR,HIV infection,232.0,2,9,233,560
+OXYMETAZOLINE,sinusitis,232.0,10,6,63,201
+FAMOTIDINE,osteoarthritis,232.0,25,6,95,1410
+ALITRETINOIN,neoplasm,231.0,5,12,453,15916
+EPOETIN ALFA,peritoneal neoplasm,230.0,31,1,26,341
+OLODATEROL HYDROCHLORIDE,chronic bronchitis,230.0,1,1,45,29
+NITAZOXANIDE,sexually transmitted disease,229.0,20,1,1,639
+RIVASTIGMINE TARTRATE,orthostatic hypotension,229.0,1,2,34,25
+ANAKINRA,asymptomatic myeloma,228.0,49,1,8,13
+QUINIDINE,COVID-19,228.0,14,37,276,1841
+PHENYTOIN,schizophrenia,228.0,17,63,177,1638
+DYDROGESTERONE,habitual abortion,227.0,5,2,10,559
+MASITINIB,pancreatic carcinoma,227.0,15,4,181,1720
+HUMAN IMMUNOGLOBULIN G,infection,226.0,57,0,272,1529
+TETRACYCLINE,meibomian cyst,226.0,29,8,3,9
+RIVAROXABAN,antiphospholipid syndrome,226.0,25,6,5,6
+INSULIN DEGLUDEC,diabetes mellitus,226.0,2,1,117,4894
+PRAMLINTIDE ACETATE,obesity,226.0,2,4,124,1096
+DORIPENEM,bacterial disease,226.0,7,2,165,1205
+SEBELIPASE ALFA,Wolman disease,225.0,2,0,3,3
+BRIVARACETAM,epilepsy,225.0,5,19,68,1307
+CLONIDINE,radiculopathy,224.0,31,15,13,17
+PASIREOTIDE,lung carcinoma,224.0,28,5,12,5502
+BEZAFIBRATE,sclerosing cholangitis,223.0,8,11,14,259
+MORPHINE,myocardial infarction,223.0,34,14,107,911
+PAROMOMYCIN,amebiasis,222.0,4,0,13,4
+BACITRACIN,blepharoconjunctivitis,220.0,8,2,10,1
+BENRALIZUMAB,bullous pemphigoid,219.0,7,1,13,27
+DIGOXIN,hepatitis C virus infection,218.0,35,16,77,167
+SARILUMAB,localised scleroderma,218.0,14,1,6,10
+SODIUM NITRITE,Plasmodium falciparum malaria,218.0,15,0,26,34
+FOSTAMATINIB,ovarian cancer,216.0,11,306,160,3231
+DORIPENEM,appendicitis,216.0,7,2,21,110
+TIRBANIBULIN,neoplasm,216.0,4,15,453,15916
+TIGECYCLINE,streptococcal pneumonia,214.0,13,0,38,0
+IMATINIB MESYLATE,asthma,213.0,68,4,152,979
+SULFAMETHOXAZOLE,B-cell acute lymphoblastic leukemia,213.0,29,6,35,670
+LORLATINIB,kidney disease,211.0,6,10,110,6468
+SIMVASTATIN,ovarian cancer,210.0,89,20,160,3231
+INSULIN LISPRO,type 2 diabetes mellitus,210.0,2,1,174,2895
+TRIAMCINOLONE,neuropathic pain,210.0,71,8,59,77
+OLARATUMAB,prostate cancer,210.0,9,1,277,3461
+PEMETREXED DISODIUM,pancreatic neoplasm,210.0,26,3,27,2174
+CEMIPLIMAB,urogenital neoplasm,210.0,31,1,29,944
+ALECTINIB,lymphoid neoplasm,209.0,19,5,64,3374
+RIBOCICLIB,acute lymphoblastic leukemia,209.0,30,3,125,1982
+TETRACYCLINE,bacterial vaginosis,208.0,29,8,15,9
+EDARAVONE,kidney disease,208.0,5,2,110,6468
+XENON,brain injury,207.0,11,0,60,115
+MECLOFENAMIC ACID,juvenile idiopathic arthritis,207.0,3,8,37,196
+MIRABEGRON,polycystic ovary syndrome,206.0,11,8,39,552
+ALITRETINOIN,hand dermatosis,204.0,5,12,1,7
+PANTOPRAZOLE,diabetes mellitus,203.0,20,8,117,4894
+LEVOLEUCOVORIN CALCIUM,pancreatic carcinoma,203.0,6,0,181,1720
+ESLICARBAZEPINE ACETATE,diabetic neuropathy,203.0,6,14,43,155
+LOPERAMIDE,fecal incontinence,202.0,8,12,7,13
+BEZLOTOXUMAB,pseudomembranous enterocolitis,200.0,2,0,4,0
+FLURANDRENOLIDE,atopic eczema,199.0,6,3,93,387
+BICALUTAMIDE,fallopian tube cancer,198.0,14,6,97,228
+DEXTROMETHORPHAN,metastatic melanoma,198.0,37,32,80,146
+PEGASPARGASE,hemophagocytic syndrome,197.0,11,0,20,118
+DEXTROTHYROXINE,hyperlipidemia,197.0,4,8,30,594
+SILDENAFIL,lymphangioma,196.0,55,15,1,120
+CHLOROQUINE,multiple myeloma,196.0,23,15,206,1225
+INTERFERON GAMMA-1B,chronic granulomatous disease,195.0,42,2,12,61
+KETAMINE,mental or behavioural disorder,195.0,57,34,16,8295
+MAZINDOL,cocaine dependence,193.0,2,4,82,101
+CLONIDINE,autism spectrum disorder,192.0,31,15,33,1095
+VALACYCLOVIR HYDROCHLORIDE,psychosis,191.0,8,0,58,1644
+IBUPROFEN,major depressive disorder,189.0,59,27,146,1192
+AFATINIB,multiple myeloma,188.0,24,5,206,1225
+RABEPRAZOLE,dyspepsia,188.0,13,10,30,29
+TOCILIZUMAB,Erdheim-Chester disease,188.0,63,1,5,4
+IPRATROPIUM,chronic obstructive pulmonary disease,188.0,9,8,105,1383
+PROBENECID,heart failure,187.0,12,29,141,648
+CLONAZEPAM,REM sleep behavior disorder,186.0,13,21,1,17
+TRAMETINIB,leukemia,184.0,38,4,188,3607
+FOLIC ACID,uveitis,183.0,61,13,45,246
+CYANOCOBALAMIN,breast carcinoma,183.0,36,0,84,5720
+ACALABRUTINIB,cancer,183.0,21,8,335,14570
+CEPHALOTHIN,urinary tract infection,183.0,3,8,102,112
+CLARITHROMYCIN,idiopathic hypersomnia,181.0,48,8,5,8
+NADOLOL,myocardial infarction,178.0,7,2,107,911
+EPOPROSTENOL,subarachnoid hemorrhage,177.0,8,3,24,309
+ISOSORBIDE,small cell lung carcinoma,177.0,10,3,95,1237
+INTERFERON BETA-1A,ulcerative colitis,176.0,13,2,77,1333
+ABROCITINIB,kidney disease,176.0,7,1,110,6468
+CAFFEINE,memory impairment,175.0,44,45,12,44
+LAPATINIB DITOSYLATE,pancreatic carcinoma,175.0,17,2,181,1720
+IMIQUIMOD,soft tissue sarcoma,175.0,48,3,76,1179
+PREDNISONE,type 2 diabetes mellitus,174.0,181,16,174,2895
+BRIMONIDINE TARTRATE,allergic conjunctivitis,173.0,11,3,76,62
+ROPIVACAINE,appendicitis,172.0,19,13,21,110
+DEXTROSE,congestive heart failure,172.0,45,0,67,213
+TAFENOQUINE,Plasmodium falciparum malaria,172.0,3,4,26,34
+METHOXSALEN,acute graft vs. host disease,172.0,14,4,44,36
+EDOXABAN,peripheral arterial disease,171.0,13,2,29,191
+INFLUENZA VIRUS VACCINE,multiple sclerosis,171.0,22,0,143,1330
+ERGOLOID MESYLATES,fragile X syndrome,171.0,2,13,16,127
+ACALABRUTINIB,leukemia,169.0,21,8,188,3607
+HISTAMINE,inflammation,169.0,10,10,94,187
+DIMETHYL FUMARATE,chronic lymphocytic leukemia,168.0,13,2,123,1441
+TRABECTEDIN,malignant pleural mesothelioma,168.0,22,6,25,376
+DORNASE ALFA,graft versus host disease,167.0,14,0,85,189
+ILOPERIDONE,bipolar I disorder,166.0,4,16,31,107
+TRIMETHOPRIM,idiopathic pulmonary fibrosis,166.0,30,7,47,454
+FOSTEMSAVIR,viral disease,166.0,2,17,69,3243
+VILAZODONE,cannabis dependence,166.0,4,5,30,143
+REBOXETINE,post-traumatic stress disorder,165.0,8,1,60,208
+PANTOPRAZOLE,neoplasm,165.0,20,8,453,15916
+SELUMETINIB,triple-negative breast cancer,165.0,36,16,82,1542
+EPIRUBICIN,germ cell tumor,165.0,36,4,26,729
+LEUPROLIDE,pain,164.0,23,1,272,925
+LONCASTUXIMAB TESIRINE,B-cell non-Hodgkins lymphoma,164.0,8,1,5,2157
+BEXAROTENE,myelodysplastic syndrome,163.0,22,5,143,856
+PITAVASTATIN,coronary artery disease,161.0,9,16,104,1676
+LEUPROLIDE ACETATE,multiple myeloma,160.0,20,1,206,1225
+ENOXAPARIN SODIUM,cirrhosis of liver,160.0,29,1,44,498
+TRABECTEDIN,liposarcoma,160.0,22,6,16,265
+KETAMINE,mucositis,160.0,57,34,20,56
+PATISIRAN,amyloidosis,159.0,2,1,18,215
+VARENICLINE,substance abuse,158.0,17,2,15,609
+ANAKINRA,pulmonary arterial hypertension,158.0,49,1,49,474
+ATORVASTATIN,Ebola hemorrhagic fever,158.0,96,26,13,2
+IMIDAPRIL,hypertension,156.0,3,1,195,2975
+DEXAMETHASONE PHOSPHORIC ACID,peripheral arterial disease,155.0,62,1,29,191
+UMBRALISIB TOSYLATE,follicular lymphoma,155.0,13,3,86,158
+VANDETANIB,metastasis,154.0,43,35,72,137
+DONEPEZIL,type 2 diabetes mellitus,154.0,23,19,174,2895
+LETROZOLE,angiosarcoma,153.0,37,7,32,503
+MOXIFLOXACIN,restless legs syndrome,153.0,77,2,22,291
+DIACEREIN,"osteoarthritis, knee",153.0,10,11,63,705
+EPIRUBICIN,neoplasm of mature B-cells,153.0,36,4,76,2384
+IVABRADINE,diastolic heart failure,153.0,15,3,4,19
+EPOETIN ALFA,anemia,151.0,31,1,27,2632
+NICARDIPINE,stroke,150.0,9,28,130,589
+RANITIDINE,T-cell leukemia,150.0,19,9,4,660
+SEMAGLUTIDE,nicotine dependence,150.0,14,1,64,126
+BICTEGRAVIR,HIV infection,150.0,2,4,233,560
+TERBUTALINE,dry eye syndrome,149.0,6,4,48,140
+NILOTINIB,pigmented villonodular synovitis,149.0,24,12,1,0
+PEGINTERFERON ALFA-2A,myelofibrosis,148.0,23,2,40,156
+ERGOCALCIFEROL,tuberculosis,148.0,71,34,71,252
+OXCARBAZEPINE,neuropathic pain,146.0,7,25,59,77
+ABIRATERONE ACETATE,salivary gland neoplasm,146.0,9,1,6,374
+NEBIVOLOL,essential hypertension,146.0,7,7,41,212
+PIRTOBRUTINIB,chronic lymphocytic leukemia,146.0,3,1,123,1441
+ACLIDINIUM,emphysema,145.0,3,6,32,136
+METHOTREXATE,fungal infectious disease,145.0,142,35,29,308
+CLINDAMYCIN PHOSPHATE,bacterial vaginosis,144.0,12,0,15,9
+CHOLESTEROL,autism,143.0,4,6,49,457
+CLOPIDOGREL,systemic lupus erythematosus,143.0,41,12,72,878
+FLUCONAZOLE,premature birth,142.0,30,5,41,208
+PENICILLIN G PROCAINE,osteomyelitis,142.0,2,0,156,67
+METOCLOPRAMIDE,injury,142.0,16,9,79,1982
+INSULIN SUSP ISOPHANE RECOMBINANT HUMAN,hypertension,141.0,4,1,195,2975
+THALIDOMIDE,proctitis,141.0,76,16,6,22
+LEVOCETIRIZINE DIHYDROCHLORIDE,"Rhinitis, Allergic, Perennial",140.0,3,1,31,14
+VINDESINE,adult T-cell leukemia/lymphoma,140.0,13,2,28,349
+AMINOLEVULINIC ACID HYDROCHLORIDE,actinic keratosis,139.0,14,0,23,278
+CYANOCOBALAMIN,psychosis,139.0,36,0,58,1644
+MIRTAZAPINE,alcohol dependence,139.0,13,14,69,148
+COLCHICINE,asthma,138.0,38,15,152,979
+NABILONE,obsessive-compulsive disorder,138.0,8,1,44,294
+CERITINIB,inflammatory myofibroblastic tumor,138.0,10,6,1,74
+KETAMINE,renal colic,138.0,57,34,13,25
+PROMAZINE,schizophrenia,137.0,5,13,177,1638
+LABETALOL HYDROCHLORIDE,preeclampsia,136.0,2,9,43,1186
+CEFOPERAZONE,osteomyelitis,136.0,1,5,156,67
+ERLOTINIB,hematopoietic and lymphoid cell neoplasm,136.0,73,15,67,4848
+ACRIVASTINE,common cold,135.0,4,1,60,35
+DUVELISIB,cancer,135.0,18,5,335,14570
+EPINEPHRINE,non-small cell lung carcinoma,135.0,38,17,236,5199
+LIDOCAINE,infertility,135.0,93,24,66,1911
+BUMETANIDE,chronic kidney disease,134.0,8,12,182,1096
+FOSAMPRENAVIR,HIV infection,133.0,3,1,233,560
+PROBENECID,urinary tract infection,133.0,12,29,102,112
+TIAGABINE,cocaine dependence,132.0,6,3,82,101
+AMIVANTAMAB,gastric cancer,132.0,4,2,93,4050
+PAZOPANIB HYDROCHLORIDE,cutaneous melanoma,131.0,25,11,107,2408
+SODIUM BICARBONATE,pain,131.0,16,5,272,925
+AZACITIDINE,osteosarcoma,131.0,54,3,63,1589
+"LIPOIC ACID, ALPHA",diabetic polyneuropathy,131.0,20,0,5,38
+CLOFAZIMINE,Mycobacterium avium complex disease,130.0,6,0,16,8
+ELTROMBOPAG,hemorrhage,130.0,18,8,85,237
+ATOMOXETINE,sleep apnea,130.0,17,17,14,504
+ALBUTEROL,lung disease,130.0,23,4,31,7064
+TOCILIZUMAB,pulmonary arterial hypertension,129.0,63,1,49,474
+RIFAPENTINE,pulmonary tuberculosis,129.0,3,8,32,153
+STANNOUS FLUORIDE,gingivitis,129.0,2,0,8,0
+MOXIFLOXACIN,septicemic plague,129.0,77,2,2,0
+ERLOTINIB,myelodysplastic syndrome,129.0,73,15,143,856
+ERIBULIN MESYLATE,soft tissue sarcoma,128.0,19,15,76,1179
+CAPSAICIN,sprain,128.0,26,11,19,39
+CLINDAMYCIN PHOSPHATE,pseudomembranous enterocolitis,128.0,12,0,4,0
+CEMIPLIMAB,Merkel cell skin cancer,128.0,31,1,25,636
+DEXTROMETHORPHAN,Crohn's disease,128.0,37,32,102,783
+PREDNISOLONE SODIUM PHOSPHATE,allergic rhinitis,127.0,15,1,97,474
+PANITUMUMAB,fallopian tube cancer,127.0,28,1,97,228
+NIMODIPINE,stroke,127.0,8,11,130,589
+PEMETREXED DISODIUM,urogenital neoplasm,127.0,26,3,29,944
+NILOTINIB,chordoma,127.0,24,12,13,49
+DEXTROSE,respiratory failure,126.0,45,0,22,355
+CEFIDEROCOL,gram-negative bacterial infections,126.0,7,1,4,199
+CAPTOPRIL,hypertension,125.0,14,9,195,2975
+BRODALUMAB,hidradenitis suppurativa,125.0,10,1,24,144
+FREMANEZUMAB,pain,125.0,3,2,272,925
+RADIUM DICHLORIDE,metastasis,124.0,10,0,72,137
+BELIMUMAB,antiphospholipid syndrome,123.0,16,1,5,6
+BETAHISTINE,obesity,123.0,3,4,124,1096
+CYPROTERONE ACETATE,prostate cancer,122.0,5,6,277,3461
+BUSERELIN,prostate cancer,122.0,4,1,277,3461
+PIOGLITAZONE,inflammation,122.0,58,8,94,187
+CEFUROXIME AXETIL,osteomyelitis,121.0,6,0,156,67
+BETAHISTINE,attention deficit hyperactivity disorder,121.0,3,4,56,1466
+MIFEPRISTONE,male breast carcinoma,120.0,30,14,48,84
+INFLUENZA VIRUS VACCINE,oligodendroglioma,120.0,22,0,16,128
+FINASTERIDE,hyperplasia,120.0,11,6,5,653
+DICLOXACILLIN,infection,120.0,6,3,272,1529
+ATORVASTATIN,glioblastoma multiforme,119.0,96,26,152,3879
+AFLIBERCEPT,cancer,119.0,43,2,335,14570
+RUXOLITINIB,breast carcinoma,119.0,61,3,84,5720
+TIPIRACIL,neoplasm,119.0,17,3,453,15916
+CLAVULANIC ACID,COVID-19,119.0,37,1,276,1841
+RIVASTIGMINE,anxiety,118.0,12,2,102,436
+GANCICLOVIR SODIUM,anterior uveitis,116.0,6,0,15,33
+TALAZOPARIB,metastatic prostate cancer,116.0,24,4,67,123
+FLUMAZENIL,anxiety,115.0,9,16,102,436
+DEXAMETHASONE PHOSPHORIC ACID,ischemia,114.0,62,1,16,545
+LENVATINIB,mesothelioma,114.0,51,25,71,584
+FLUDARABINE PHOSPHATE,medullary thyroid gland carcinoma,113.0,114,14,20,164
+RUXOLITINIB,kidney disease,113.0,61,3,110,6468
+SACUBITRIL,pulmonary hypertension,113.0,10,3,31,503
+AVACOPAN,vasculitis,113.0,8,1,14,441
+BENDAMUSTINE,plasma cell leukemia,113.0,28,1,27,33
+FLUTICASONE FUROATE,vasomotor rhinitis,112.0,8,10,26,9
+BENDROFLUMETHIAZIDE,cardiovascular disease,112.0,2,6,209,9234
+PROTHIPENDYL,depressive disorder,112.0,3,0,141,1449
+ANAKINRA,multiple sclerosis,111.0,49,1,143,1330
+STARCH,temporomandibular joint disorder,111.0,14,0,14,175
+LONAFARNIB,liver cancer,111.0,18,17,66,5258
+TRASTUZUMAB DERUXTECAN,inflammatory breast carcinoma,111.0,14,2,40,95
+TETRACYCLINE,vulvovaginal candidiasis,110.0,29,8,17,0
+HYDROMORPHONE,mucositis,110.0,8,7,20,56
+KETOROLAC,heart disease,110.0,30,5,49,5984
+TADALAFIL,neoplasm,110.0,29,4,453,15916
+CANDESARTAN CILEXETIL,congestive heart failure,109.0,16,6,67,213
+CHLORPHENIRAMINE,pharyngitis,109.0,12,10,49,32
+PEGINTERFERON ALFA-2A,diffuse intrinsic pontine glioma,108.0,23,2,16,49
+MINOCYCLINE,hemorrhage,108.0,76,23,85,237
+IDELALISIB,multiple myeloma,108.0,15,14,206,1225
+ONDANSETRON,brain disease,108.0,31,12,11,10301
+GUANFACINE,alcohol dependence,107.0,13,8,69,148
+BITOLTEROL,emphysema,106.0,3,1,32,136
+ALTEPLASE,congestive heart failure,106.0,27,1,67,213
+RILONACEPT,immune system disease,106.0,11,1,97,10327
+MELATONIN,relapsing-remitting multiple sclerosis,106.0,55,19,73,120
+IFOSFAMIDE,lung cancer,105.0,65,10,156,5924
+PYRIDOXINE,attention deficit hyperactivity disorder,105.0,23,5,56,1466
+RIVASTIGMINE,vascular dementia,105.0,12,2,8,57
+MIDAZOLAM,rheumatoid arthritis,105.0,90,20,167,1127
+FLUVOXAMINE,melancholia,104.0,12,14,4,4
+LITHIUM CARBONATE,bone fracture,103.0,38,8,37,574
+INDOCYANINE GREEN,colorectal carcinoma,103.0,23,0,164,4000
+.ALPHA.1-PROTEINASE INHIBITOR HUMAN,cystic fibrosis,103.0,11,1,79,307
+HYALURONATE SODIUM,"Hepatitis, Alcoholic",103.0,9,0,15,34
+ALCOHOL,acne,103.0,36,68,61,184
+KETOPROFEN,tendinitis,103.0,13,13,13,32
+NALTREXONE,acute respiratory distress syndrome,102.0,37,4,40,293
+DEXMEDETOMIDINE HYDROCHLORIDE,delirium,102.0,6,3,28,57
+LEVOCARNITINE,HIV infection,101.0,25,14,233,560
+LEVOCARNITINE,multiple sclerosis,100.0,25,14,143,1330
+PORACTANT ALFA,acute respiratory distress syndrome,100.0,5,0,40,293
+SUNITINIB MALATE,metastatic melanoma,100.0,49,9,80,146
+BREXANOLONE,essential tremor,100.0,9,17,13,236
+SORAFENIB TOSYLATE,prostate adenocarcinoma,99.0,53,9,143,1309
+SERTACONAZOLE,tinea pedis,99.0,2,0,35,24
+PIOGLITAZONE,multiple myeloma,99.0,58,8,206,1225
+DULOXETINE HYDROCHLORIDE,anxiety,98.0,11,2,102,436
+CEFEPIME,septic peritonitis,98.0,17,3,8,1
+OXALIPLATIN,gliosarcoma,98.0,90,0,74,113
+CASIMERSEN,Duchenne muscular dystrophy,98.0,1,1,24,165
+MONTELUKAST,acute myeloid leukemia,98.0,26,8,184,2568
+ERLOTINIB HYDROCHLORIDE,skin cancer,97.0,43,1,32,2834
+OMEGA-3-ACID ETHYL ESTERS,breast carcinoma in situ,97.0,56,0,14,286
+QUETIAPINE FUMARATE,generalized anxiety disorder,97.0,16,3,20,96
+SIROLIMUS,urinary bladder carcinoma,97.0,124,9,43,1544
+PRILOCAINE,pain,96.0,7,10,272,925
+INFLIXIMAB,chronic granulomatous disease,95.0,43,1,12,61
+MIFEPRISTONE,pregnancy,95.0,30,14,57,92
+LENALIDOMIDE,anemia (phenotype),95.0,71,8,91,842
+FAMCICLOVIR,eye infection,95.0,7,1,34,1
+INDINAVIR,AIDS,94.0,8,13,60,69
+VALGANCICLOVIR,ulcerative colitis,94.0,14,3,77,1333
+LURASIDONE HYDROCHLORIDE,bipolar disorder,94.0,2,2,72,595
+REGORAFENIB,melanoma,94.0,30,26,157,3732
+TRETINOIN,adenoid cystic carcinoma,94.0,37,31,9,291
+PREDNISOLONE PHOSPHORIC ACID,allergic rhinitis,93.0,16,19,97,474
+CLADRIBINE,relapsing-remitting multiple sclerosis,93.0,22,12,73,120
+ANIFROLUMAB,systemic lupus erythematosus,93.0,7,1,72,878
+VITAMIN E,liver disease,93.0,63,0,122,6995
+ALBENDAZOLE,cysticercosis,92.0,14,7,3,6
+SIROLIMUS,bronchitis,92.0,124,9,34,40
+IBUPROFEN,malaria,92.0,59,27,63,289
+LEFLUNOMIDE,HIV infection,92.0,20,6,233,560
+METFORMIN,sickle cell anemia,91.0,137,60,87,137
+PALBOCICLIB,Ewing sarcoma,91.0,46,9,34,195
+TALIMOGENE LAHERPAREPVEC,breast cancer,91.0,8,0,350,7703
+MORPHINE,cardiac arrest,91.0,34,14,23,155
+KETAMINE,sickle cell anemia,91.0,57,34,87,137
+DEXTROSE,metabolic disease,90.0,45,0,9,11124
+MOGAMULIZUMAB,Cutaneous T-cell lymphoma,90.0,9,1,26,188
+SECUKINUMAB,osteoarthritis,90.0,28,1,95,1410
+INTERFERON GAMMA-1B,peritoneum cancer,89.0,42,2,91,297
+ALTEPLASE,cancer,89.0,27,1,335,14570
+AMIFOSTINE,neuroblastoma,88.0,32,2,78,816
+MAGNESIUM SULFATE,malignant glioma,87.0,48,0,46,4105
+TAMOXIFEN CITRATE,inflammatory breast carcinoma,87.0,44,1,40,95
+MOXETUMOMAB PASUDOTOX,non-Hodgkins lymphoma,86.0,7,2,160,2664
+CAPIVASERTIB,triple-negative breast cancer,86.0,17,3,82,1542
+VOGLIBOSE,type 2 diabetes mellitus,86.0,2,4,174,2895
+OLAPARIB,inflammatory breast carcinoma,86.0,66,8,40,95
+FLUORESCEIN SODIUM,hyperemia,85.0,3,0,4,3
+EMPAGLIFLOZIN,inappropriate ADH syndrome,85.0,23,10,1,3
+NORETHINDRONE,relapsing-remitting multiple sclerosis,84.0,10,16,73,120
+TEMSIROLIMUS,adenocarcinoma,84.0,66,7,41,9417
+MYCOPHENOLATE MOFETIL,amyotrophic lateral sclerosis,84.0,111,19,93,544
+AZACITIDINE,acute monocytic leukemia,84.0,54,3,18,43
+DIPHENHYDRAMINE HYDROCHLORIDE,pain,84.0,16,1,272,925
+DABRAFENIB,cancer,84.0,17,15,335,14570
+"CEFPROZIL, (E)-",osteomyelitis,84.0,6,0,156,67
+MESNA,hepatocellular carcinoma,84.0,50,0,131,5073
+SELUMETINIB,squamous cell carcinoma,83.0,36,16,66,5249
+CLADRIBINE,unspecified peripheral T-cell lymphoma,83.0,22,12,53,216
+MENTHOL,muscle cramp,83.0,21,2,20,38
+CLINDAMYCIN PHOSPHATE,empyema,83.0,12,0,3,4
+ATORVASTATIN,depressive disorder,82.0,96,26,141,1449
+CABOTEGRAVIR,HIV infection,82.0,3,2,233,560
+OSELTAMIVIR,influenza,81.0,8,6,68,379
+MINOCYCLINE,malignant glioma,81.0,76,23,46,4105
+TRIENTINE HYDROCHLORIDE,movement disorder,81.0,4,0,15,2567
+CYCLOPHOSPHAMIDE ANHYDROUS,tuberculosis,81.0,227,9,71,252
+AMIKACIN SULFATE,lung disease,80.0,8,0,31,7064
+LUTETIUM OXODOTREOTIDE LU-177,grade III meningioma,80.0,9,5,10,27
+TORIPALIMAB,colonic neoplasm,80.0,48,1,18,1170
+BOSENTAN,congestive heart failure,80.0,22,5,67,213
+ONABOTULINUMTOXINA,injury,79.0,68,1,79,1982
+OCRELIZUMAB,multiple sclerosis,79.0,6,1,143,1330
+LINAGLIPTIN,diabetes mellitus,79.0,7,6,117,4894
+CEMIPLIMAB,triple-negative breast cancer,79.0,31,1,82,1542
+INSULIN HUMAN,chronic progressive multiple sclerosis,78.0,38,1,25,148
+ESOMEPRAZOLE SODIUM,gastroesophageal reflux disease,77.0,2,2,41,245
+ONABOTULINUMTOXINA,dry eye syndrome,77.0,68,1,48,140
+MINOCYCLINE,head and neck malignant neoplasia,77.0,76,23,115,4752
+MAGNESIUM SULFATE ANHYDROUS,rectum cancer,77.0,56,9,91,937
+TREOSULFAN,Hodgkins lymphoma,77.0,15,0,109,860
+COLCHICINE,cirrhosis of liver,76.0,38,15,44,498
+METFORMIN,melanoma,76.0,137,60,157,3732
+AZTREONAM,respiratory tract infectious disorder,76.0,18,0,23,1904
+PRAZOSIN,post-traumatic stress disorder,76.0,9,11,60,208
+ELACESTRANT,breast neoplasm,76.0,3,1,123,7792
+ACETAMINOPHEN,nephrolithiasis,75.0,78,21,28,234
+ALBUMIN HUMAN,chronic obstructive pulmonary disease,75.0,27,0,105,1383
+SODIUM BICARBONATE,pneumonia,75.0,16,5,136,296
+CARIPRAZINE,major depressive disorder,75.0,6,8,146,1192
+PEGASPARGASE,lymphoma,75.0,11,0,246,3348
+ASPIRIN,HIV-1 infection,75.0,130,35,85,153
+OXYTOCIN,opioid dependence,75.0,44,1,58,82
+GEFITINIB,salivary gland cancer,75.0,43,11,23,358
+SELEGILINE,major depressive disorder,75.0,9,12,146,1192
+SORAFENIB,cervical carcinoma,74.0,92,27,26,1831
+URSODIOL,hepatitis D virus infection,74.0,23,9,15,15
+INFIGRATINIB PHOSPHATE,cholangiocarcinoma,74.0,2,4,50,760
+PIOGLITAZONE,chronic granulomatous disease,74.0,58,8,12,61
+CYCLOSERINE,bacterial urinary tract infection,74.0,30,2,34,88
+GEMTUZUMAB OZOGAMICIN,leukemia,73.0,6,1,188,3607
+BENPERIDOL,anxiety,73.0,3,1,102,436
+MISOPROSTOL,spontaneous abortion,73.0,17,4,4,48
+GEFITINIB,esophageal cancer,73.0,43,11,70,2934
+RANITIDINE,Autosomal dominant hyper-IgE syndrome,72.0,19,9,1,4
+DABRAFENIB,malignant glioma,72.0,17,15,46,4105
+REGORAFENIB,acute myeloid leukemia,71.0,30,26,184,2568
+PREDNISONE,sarcoma,71.0,181,16,121,2499
+NITROGLYCERIN,congestive heart failure,71.0,25,6,67,213
+LOXAPINE,anxiety,71.0,8,32,102,436
+LITHIUM CARBONATE,brain cancer,70.0,38,8,36,1044
+OXYGEN,concussion,70.0,64,5,9,30
+PACRITINIB,breast cancer,70.0,15,2,350,7703
+INEBILIZUMAB,multiple myeloma,70.0,11,1,206,1225
+BENDAMUSTINE,unspecified peripheral T-cell lymphoma,70.0,28,1,53,216
+AMITRIPTYLINE,neuropathy,70.0,16,46,11,3567
+TEMOZOLOMIDE,hematopoietic and lymphoid system neoplasm,70.0,69,0,12,5098
+INFLIXIMAB,type 1 diabetes mellitus,69.0,43,1,126,834
+BARICITINIB,allergic contact dermatitis,69.0,26,12,4,10
+DACARBAZINE,Hodgkins lymphoma,69.0,20,5,109,860
+PSEUDOEPHEDRINE HYDROCHLORIDE,allergic rhinitis,68.0,7,1,97,474
+FOLIC ACID,mesothelioma,68.0,61,13,71,584
+DALBAVANCIN,bacteriemia,68.0,6,0,24,26
+HYDROXYUREA,acute promyelocytic leukemia,68.0,38,4,23,113
+BENZNIDAZOLE,Chagas disease,67.0,3,0,6,4
+DIPHENHYDRAMINE,rhinitis,67.0,61,8,20,489
+CALCIUM CARBONATE,obesity,66.0,20,0,124,1096
+CAPIVASERTIB,gastric adenocarcinoma,66.0,17,3,39,1850
+"LIPOIC ACID, ALPHA",age-related macular degeneration,66.0,20,0,36,739
+MORPHINE,post-operative sign or symptom,66.0,34,14,18,75
+BUSULFAN,thrombotic disease,66.0,80,6,35,58
+VARENICLINE,methamphetamine dependence,65.0,17,2,29,72
+ERLOTINIB HYDROCHLORIDE,melanoma,65.0,43,1,157,3732
+ENZALUTAMIDE,ovarian cancer,65.0,16,10,160,3231
+IDARUBICIN,acute promyelocytic leukemia,65.0,23,4,23,113
+PANITUMUMAB,Fallopian Tube Carcinoma,65.0,28,1,52,87
+RABEPRAZOLE,Laryngopharyngeal Reflux,65.0,13,10,2,2
+TOCILIZUMAB,polyarticular juvenile idiopathic arthritis,65.0,63,1,1,17
+POSACONAZOLE,acute myeloid leukemia,65.0,15,2,184,2568
+RELUGOLIX,uterine fibroid,65.0,5,11,16,366
+ACETAZOLAMIDE,cysticercosis,65.0,23,10,3,6
+ATEZOLIZUMAB,metastatic prostate cancer,65.0,86,1,67,123
+BUPROPION,non-small cell lung carcinoma,65.0,32,10,236,5199
+CEFACLOR,sprain,64.0,8,0,19,39
+SARGRAMOSTIM,Cytomegalovirus Retinitis,64.0,90,3,10,3
+MINOCYCLINE,Spinal cord injury,64.0,76,23,40,479
+RELEBACTAM,pyelonephritis,64.0,6,0,40,12
+NITROUS ACID,diabetes mellitus,63.0,13,4,117,4894
+ALDESLEUKIN,prostate adenocarcinoma,63.0,98,3,143,1309
+METRONIDAZOLE,sclerosing cholangitis,63.0,50,8,14,259
+TIBOLONE,postmenopausal osteoporosis,63.0,4,5,45,28
+PEMETREXED,thyroid cancer,63.0,64,7,51,2182
+BLEOMYCIN,ovarian cancer,63.0,36,0,160,3231
+SIROLIMUS,liver disease,63.0,124,9,122,6995
+OXALIPLATIN,follicular lymphoma,63.0,90,0,86,158
+NITRAZEPAM,depressive disorder,62.0,4,19,141,1449
+PALBOCICLIB,soft tissue sarcoma,62.0,46,9,76,1179
+HYDROCORTISONE ACETATE,multiple sclerosis,61.0,41,16,143,1330
+ASCORBIC ACID,atrial flutter,61.0,87,28,9,390
+CAPIVASERTIB,uterine corpus cancer,61.0,17,3,24,270
+PIOGLITAZONE,cardiovascular disease,61.0,58,8,209,9234
+CHLORPROTHIXENE,schizophrenia,61.0,3,26,177,1638
+BASILIXIMAB,type 1 diabetes mellitus,60.0,17,3,126,834
+COPANLISIB HYDROCHLORIDE,Hodgkins lymphoma,60.0,8,2,109,860
+DAPAGLIFLOZIN,pulmonary arterial hypertension,60.0,30,11,49,474
+SIMVASTATIN,vascular disease,59.0,89,20,17,7029
+LENVATINIB MESYLATE,pancreatic ductal adenocarcinoma,59.0,9,3,64,830
+QUETIAPINE,anorexia nervosa,59.0,29,32,17,185
+SODIUM CHLORIDE,glioblastoma multiforme,58.0,266,0,152,3879
+HYDROCORTISONE,opioid dependence,58.0,111,22,58,82
+HISTAMINE,osteoarthritis,58.0,10,10,95,1410
+CLOPIDOGREL,vascular disease,57.0,41,12,17,7029
+VONOPRAZAN FUMARATE,gastric ulcer,57.0,3,2,22,67
+BEMPEDOIC ACID,atherosclerosis,57.0,5,8,49,897
+LENVATINIB,melanoma,56.0,51,25,157,3732
+FLUTICASONE PROPIONATE,polyp,56.0,24,11,8,735
+ESTRADIOL,Myocardial Ischemia,55.0,34,41,53,362
+METRONIDAZOLE,gingivitis,55.0,50,8,8,0
+CEMIPLIMAB,gastric cancer,55.0,31,1,93,4050
+OMEGA-3-ACID ETHYL ESTERS,pancreatic carcinoma,54.0,56,0,181,1720
+ONABOTULINUMTOXINA,ventricular tachycardia,54.0,68,1,11,367
+NESIRITIDE,myocardial infarction,54.0,12,1,107,911
+SARGRAMOSTIM,refractory anemia with excess blasts,54.0,90,3,16,26
+NIVOLUMAB,hematopoietic and lymphoid cell neoplasm,54.0,136,1,67,4848
+BLEOMYCIN SULFATE,lymphoma,54.0,30,0,246,3348
+TISOTUMAB VEDOTIN,neoplasm,54.0,5,16,453,15916
+TIMOLOL,portal hypertension,54.0,15,5,8,47
+LOVASTATIN,metabolic disease,54.0,28,18,9,11124
+AMINOLEVULINIC ACID,neoplasm,54.0,26,3,453,15916
+RILUZOLE,multiple system atrophy,54.0,21,14,14,120
+EPTIFIBATIDE,myocardial infarction,53.0,9,2,107,911
+DOXYCYCLINE,oral squamous cell carcinoma,53.0,65,4,20,1663
+SAPROPTERIN,pulmonary arterial hypertension,53.0,21,5,49,474
+CEFADROXIL,bacterial disease,53.0,4,5,165,1205
+TAZOBACTAM,influenza,53.0,25,2,68,379
+LENALIDOMIDE,urethra cancer,53.0,71,8,36,117
+LITHIUM CITRATE ANHYDROUS,bipolar disorder,52.0,1,5,72,595
+NAPROXEN,duodenal ulcer,52.0,34,18,26,62
+TORIPALIMAB,cervical adenocarcinoma,52.0,48,1,27,195
+ITRACONAZOLE,asthma,52.0,53,0,152,979
+QUETIAPINE,obstructive sleep apnea,52.0,29,32,42,327
+ACETAMINOPHEN,Crohn's disease,51.0,78,21,102,783
+LINEZOLID,meningitis,51.0,20,2,14,57
+AZATHIOPRINE,myelodysplastic syndrome,51.0,37,19,143,856
+CAPSAICIN,arthritis,51.0,26,11,10,2934
+ENCORAFENIB,colon adenocarcinoma,51.0,15,5,12,793
+PASIREOTIDE,pituitary-dependent Cushing's disease,51.0,28,5,7,35
+ETOPOSIDE,carcinoma,51.0,109,18,85,12525
+MESNA,Burkitts lymphoma,51.0,50,0,42,420
+INSULIN HUMAN,septic shock,50.0,38,1,53,90
+QUINIDINE,atrial fibrillation,50.0,14,37,73,1590
+CEPHAPIRIN,rhinoscleroma,50.0,8,0,22,0
+ERIBULIN MESYLATE,male breast carcinoma,50.0,19,15,48,84
+PALBOCICLIB,squamous cell lung carcinoma,50.0,46,9,32,1700
+VINORELBINE,desmoplastic small round cell tumor,50.0,44,17,9,38
+METHYL SALICYLATE,arthritis,49.0,4,0,10,2934
+PIRBUTEROL,emphysema,49.0,4,2,32,136
+SORAFENIB TOSYLATE,cutaneous melanoma,49.0,53,9,107,2408
+DECITABINE,non-small cell lung carcinoma,49.0,51,9,236,5199
+MEDRYSONE,eye inflammation,49.0,6,7,19,11
+DEXAMETHASONE PHOSPHORIC ACID,influenza,49.0,62,1,68,379
+PEGINTERFERON ALFA-2B,cirrhosis of liver,49.0,38,2,44,498
+PREDNISOLONE,colitis,49.0,153,6,9,1665
+DURVALUMAB,skin cancer,49.0,82,1,32,2834
+THALIDOMIDE,head and neck malignant neoplasia,49.0,76,16,115,4752
+PAZOPANIB,dermatofibrosarcoma protuberans,49.0,61,21,5,34
+DEXTROMETHORPHAN,Rett syndrome,49.0,37,32,11,28
+MISOPROSTOL,postpartum hemorrhage,49.0,17,4,15,11
+LENALIDOMIDE,rectum cancer,49.0,71,8,91,937
+MELPHALAN,cutaneous melanoma,49.0,92,2,107,2408
+CEFMETAZOLE,pneumonia,48.0,6,3,136,296
+CETUXIMAB,chordoma,48.0,68,1,13,49
+DRONEDARONE,atrial flutter,48.0,2,48,9,390
+PLERIXAFOR,follicular lymphoma,48.0,33,1,86,158
+CABOZANTINIB S-MALATE,astrocytoma,48.0,21,2,12,3944
+DOCETAXEL,prostate adenocarcinoma,48.0,103,15,143,1309
+TIGECYCLINE,gram-positive bacterial infections,48.0,13,0,11,153
+ENALAPRIL,preeclampsia,48.0,26,8,43,1186
+INSULIN HUMAN,insulin resistance,47.0,38,1,27,687
+"ESTROGENS, CONJUGATED",intermediate coronary syndrome,47.0,28,2,13,66
+ETELCALCETIDE HYDROCHLORIDE,secondary hyperparathyroidism,47.0,1,1,6,91
+METHADONE,premature birth,47.0,14,27,41,208
+LIDOCAINE,peripheral neuropathy,47.0,93,24,21,1884
+ERLOTINIB HYDROCHLORIDE,esophageal cancer,46.0,43,1,70,2934
+ESTRADIOL ACETATE,Atrophy,46.0,0,37,11,132
+IMATINIB MESYLATE,malignant epithelial tumor of ovary,46.0,68,4,24,1065
+METHOXSALEN,Sezary's disease,46.0,14,4,33,65
+DRONABINOL,anorexia nervosa,46.0,21,7,17,185
+LIDOCAINE,colorectal neoplasm,46.0,93,24,69,4491
+DISULFIRAM,cancer,46.0,17,6,335,14570
+SORAFENIB TOSYLATE,myeloid sarcoma,45.0,53,9,7,409
+CHOLESTYRAMINE,familial hypercholesterolemia,45.0,10,0,23,305
+RIBOCICLIB,breast carcinoma,45.0,30,3,84,5720
+EPIRUBICIN,prostate cancer,45.0,36,4,277,3461
+IBUPROFEN,cerebral palsy,45.0,59,27,18,128
+IMATINIB,asthma,45.0,100,25,152,979
+VALPROIC ACID,alcohol dependence,44.0,66,46,69,148
+FLUDEOXYGLUCOSE F 18,cervical cancer,44.0,30,0,84,2541
+AXITINIB,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",44.0,38,10,30,106
+ZIDOVUDINE,pneumocystosis,44.0,18,19,19,25
+CLINDAMYCIN PHOSPHATE,respiratory tract infectious disorder,44.0,12,0,23,1904
+BEDAQUILINE,drug-resistant tuberculosis,44.0,6,1,7,0
+VERTEPORFIN,nevoid basal cell carcinoma syndrome,44.0,14,0,4,8
+BUSULFAN,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",44.0,80,6,30,106
+NIRAPARIB,metastatic prostate cancer,43.0,43,3,67,123
+OMEGA-3-ACID ETHYL ESTERS,familial hypercholesterolemia,43.0,56,0,23,305
+EPOETIN ALFA,stroke,43.0,31,1,130,589
+BENZYDAMINE,stomatitis,43.0,3,2,9,32
+AXITINIB,gastric cancer,43.0,38,10,93,4050
+OXYTOCIN,social anxiety disorder,43.0,44,1,21,15
+SIROLIMUS,Beta-thalassemia,43.0,124,9,21,162
+VENLAFAXINE,breast cancer,43.0,21,7,350,7703
+DEFERIPRONE,hemochromatosis,43.0,12,1,4,4
+LENALIDOMIDE,urinary bladder cancer,43.0,71,8,97,2083
+CHOLECALCIFEROL,papilloma,42.0,92,9,6,57
+HYDROXYCHLOROQUINE,insulin resistance,42.0,71,11,27,687
+CYCLOSPORINE,Leber hereditary optic neuropathy,42.0,111,18,1,25
+CLOPIDOGREL,pneumonia,42.0,41,12,136,296
+PEMETREXED DISODIUM,lung neoplasm,42.0,26,3,28,6122
+CALCIUM,pain,42.0,36,0,272,925
+SIMVASTATIN,HIV infection,41.0,89,20,233,560
+CAPECITABINE,rectal neoplasm,41.0,77,6,2,978
+HEPATITIS B IMMUNE GLOBULIN,chronic hepatitis B virus infection,41.0,2,0,35,184
+TAZOBACTAM,acute pyelonephritis,41.0,25,2,1,5
+SIROLIMUS,glioblastoma multiforme,41.0,124,9,152,3879
+DOXORUBICIN,esophageal cancer,41.0,134,31,70,2934
+KETAMINE,epilepsy,41.0,57,34,68,1307
+SOMATROPIN,pituitary gland disease,40.0,39,1,1,927
+SAPROPTERIN DIHYDROCHLORIDE,coronary artery disease,40.0,10,1,104,1676
+AZACITIDINE,Beta-thalassemia,40.0,54,3,21,162
+NORTRIPTYLINE,major depressive disorder,40.0,9,32,146,1192
+PAZOPANIB,salivary gland carcinoma,40.0,61,21,16,349
+ENALAPRIL,stroke,40.0,26,8,130,589
+MITOXANTRONE,metastatic prostate cancer,40.0,37,7,67,123
+DIPHENHYDRAMINE,acute graft vs. host disease,40.0,61,8,44,36
+RUCAPARIB,mesothelioma,39.0,21,23,71,584
+NITRIC OXIDE,brain injury,39.0,42,10,60,115
+AZACITIDINE,head and neck malignant neoplasia,39.0,54,3,115,4752
+CLARITHROMYCIN,tuberculosis,39.0,48,8,71,252
+SILDENAFIL,Becker muscular dystrophy,39.0,55,15,3,108
+EPOETIN BETA,Foster-Kennedy syndrome,39.0,40,1,1,1
+IXAZOMIB,leukemia,39.0,18,45,188,3607
+EMAPALUMAB,immune system disease,39.0,7,1,97,10327
+LENALIDOMIDE,thyroid neoplasm,39.0,71,8,8,2319
+VINCRISTINE,precursor T-cell lymphoblastic leukemia-lymphoma,39.0,75,15,8,0
+ACETAMINOPHEN,hemorrhage,38.0,78,21,85,237
+CYCLOPHOSPHAMIDE,kidney disease,38.0,220,0,110,6468
+METRONIDAZOLE,lymphoma,38.0,50,8,246,3348
+CEFUROXIME,Staphylococcus aureus infection,38.0,17,2,50,57
+TOPOTECAN HYDROCHLORIDE,cutaneous melanoma,38.0,64,1,107,2408
+CLADRIBINE,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",38.0,22,12,30,106
+GEMCITABINE HYDROCHLORIDE,cervical adenocarcinoma,38.0,49,14,27,195
+AFLIBERCEPT,metastatic melanoma,38.0,43,2,80,146
+EVOLOCUMAB,ST Elevation Myocardial Infarction,38.0,13,1,33,44
+CEDAZURIDINE,myelodysplastic syndrome,38.0,5,1,143,856
+DOCETAXEL,metastatic melanoma,38.0,103,15,80,146
+ERLOTINIB,lung neoplasm,38.0,73,15,28,6122
+TRAZODONE,schizophrenia,38.0,10,12,177,1638
+NITRIC OXIDE,malaria,37.0,42,10,63,289
+VINBLASTINE,lymphoid neoplasm,37.0,36,27,64,3374
+ESTRAMUSTINE PHOSPHATE,prostate cancer,37.0,4,1,277,3461
+TIOTROPIUM,chronic bronchitis,37.0,6,9,45,29
+EBASTINE,allergic disease,37.0,3,2,86,1055
+VINBLASTINE SULFATE,ovarian cancer,37.0,17,15,160,3231
+ATORVASTATIN CALCIUM,epilepsy,37.0,97,1,68,1307
+RITLECITINIB,Vitiligo,37.0,8,6,26,251
+TIMOLOL,anterior ischemic optic neuropathy,37.0,15,5,10,7
+RALOXIFENE,Alzheimer disease,37.0,8,21,137,2752
+ALEMTUZUMAB,fallopian tube cancer,36.0,58,1,97,228
+METFORMIN,follicular lymphoma,36.0,137,60,86,158
+MIRVETUXIMAB SORAVTANSINE,fallopian tube cancer,36.0,8,16,97,228
+AMITRIPTYLINE,gastrointestinal disease,36.0,16,46,54,12419
+SIMVASTATIN,bipolar disorder,35.0,89,20,72,595
+WATER,acne,35.0,22,0,61,184
+POVIDONE-IODINE,Acanthamoeba keratitis,35.0,18,0,7,36
+ANASTROZOLE,male breast carcinoma,35.0,19,10,48,84
+LOSARTAN,sarcopenia,35.0,41,16,14,67
+ACETYLCYSTEINE,bipolar I disorder,35.0,102,12,31,107
+FENTANYL CITRATE,neuropathic pain,35.0,7,1,59,77
+GEFITINIB,peritoneal neoplasm,35.0,43,11,26,341
+CHOLECALCIFEROL,in situ carcinoma,34.0,92,9,5,432
+INDOCYANINE GREEN ACID FORM,renal cell carcinoma,34.0,23,0,101,3000
+OXYGEN,heart failure,34.0,64,5,141,648
+MITOXANTRONE HYDROCHLORIDE,multiple myeloma,34.0,35,1,206,1225
+AMIKACIN,eye infection,34.0,24,0,34,1
+ROFLUMILAST,major depressive disorder,34.0,18,6,146,1192
+TEGAFUR,neuroendocrine carcinoma,34.0,39,7,30,1344
+DEXTROMETHORPHAN,bipolar disorder,34.0,37,32,72,595
+ALUMINUM HYDROXIDE,avian influenza,33.0,23,0,3,0
+INFLIXIMAB,ischemia reperfusion injury,33.0,43,1,26,104
+NATALIZUMAB,relapsing-remitting multiple sclerosis,33.0,13,3,73,120
+MIFEPRISTONE,leiomyoma,33.0,30,14,7,433
+METFORMIN,peripheral neuropathy,33.0,137,60,21,1884
+NIVOLUMAB,chronic myelogenous leukemia,33.0,136,1,72,607
+DAPTOMYCIN,bacterial endocarditis,33.0,15,0,10,0
+NALIDIXIC ACID,osteomyelitis,33.0,2,3,156,67
+UMECLIDINIUM BROMIDE,emphysema,33.0,3,1,32,136
+GEMCITABINE,leiomyosarcoma,33.0,100,24,21,238
+SIMVASTATIN,subarachnoid hemorrhage,32.0,89,20,24,309
+TIMOLOL MALEATE,low tension glaucoma,32.0,7,2,1,26
+LEVETIRACETAM,glioblastoma multiforme,32.0,30,3,152,3879
+ALLOPURINOL,non-Hodgkins lymphoma,32.0,37,6,160,2664
+RIVAROXABAN,total joint arthroplasty,32.0,25,6,2,164
+GENTAMICIN,Becker muscular dystrophy,32.0,33,0,3,108
+QUETIAPINE FUMARATE,social anxiety disorder,32.0,16,3,21,15
+BUSULFAN,sarcoma,32.0,80,6,121,2499
+VORINOSTAT,Juvenile Myelomonocytic Leukemia,32.0,81,5,9,63
+SORAFENIB TOSYLATE,prostate cancer,31.0,53,9,277,3461
+FILGRASTIM,Fanconi anemia,31.0,148,1,18,140
+ANAKINRA,inner ear disease,31.0,49,1,1,238
+CORTICOTROPIN,epilepsy,31.0,18,1,68,1307
+TRIAMCINOLONE,multiple sclerosis,31.0,71,8,143,1330
+OMEPRAZOLE,melanoma,31.0,61,15,157,3732
+METHOTREXATE,childhood ependymoma,31.0,142,35,11,14
+ATEZOLIZUMAB,chronic lymphocytic leukemia,31.0,86,1,123,1441
+CARMUSTINE,brain cancer,31.0,43,1,36,1044
+LAPATINIB,renal cell carcinoma,31.0,41,8,101,3000
+MIRTAZAPINE,schizophrenia,31.0,13,14,177,1638
+DASATINIB,diffuse intrinsic pontine glioma,30.0,71,34,16,49
+FLUTICASONE PROPIONATE,asthma,30.0,24,11,152,979
+GEMCITABINE HYDROCHLORIDE,mycosis fungoides,30.0,49,14,61,110
+CALCIUM,chronic kidney disease,30.0,36,0,182,1096
+SUNITINIB,liver cancer,30.0,65,16,66,5258
+CAFFEINE,migraine disorder,29.0,44,45,99,610
+PREDNISOLONE,cancer,29.0,153,6,335,14570
+METFORMIN,leprosy,29.0,137,60,8,136
+TOPIRAMATE,Parkinson disease,29.0,36,59,127,1884
+METHOTREXATE,squamous cell carcinoma,29.0,142,35,66,5249
+THALIDOMIDE,Langerhans Cell Histiocytosis,29.0,76,16,23,77
+PENICILLIN V,Staphylococcus aureus infection,29.0,10,1,50,57
+PREDNISONE,congestive heart failure,29.0,181,16,67,213
+METHYLPREDNISOLONE,hematopoietic and lymphoid cell neoplasm,29.0,159,14,67,4848
+IFOSFAMIDE,leiomyosarcoma,28.0,65,10,21,238
+TEMSIROLIMUS,renal cell carcinoma,28.0,66,7,101,3000
+BEVACIZUMAB,myeloproliferative disorder,28.0,183,1,40,1070
+IMATINIB MESYLATE,Central Nervous System Neoplasm,28.0,68,4,94,5901
+RIBAVIRIN,viral disease,28.0,19,6,69,3243
+AFLIBERCEPT,leukemia,28.0,43,2,188,3607
+CYANOCOBALAMIN,,28.0,36,0,13,25
+RALTITREXED,gastric cancer,28.0,15,2,93,4050
+DURVALUMAB,bile duct cancer,28.0,82,1,6,1329
+FUROSEMIDE,kidney disease,28.0,30,13,110,6468
+BELINOSTAT,Cutaneous T-cell lymphoma,28.0,30,17,26,188
+HUMAN C1-ESTERASE INHIBITOR,angioedema,28.0,5,4,23,51
+NORTRIPTYLINE,dyspepsia,28.0,9,32,30,29
+ERYTHROMYCIN,Staphylococcus aureus infection,28.0,28,11,50,57
+ACETYLCYSTEINE,alcohol dependence,28.0,102,12,69,148
+THIOTEPA,adenocarcinoma,28.0,44,3,41,9417
+CIPROFLOXACIN,hearing loss,28.0,60,10,12,726
+GEMCITABINE,esophageal cancer,28.0,100,24,70,2934
+ALDESLEUKIN,male breast carcinoma,27.0,98,3,48,84
+CANAKINUMAB,CINCA syndrome,27.0,36,1,1,27
+DOXYCYCLINE ANHYDROUS,emphysema,27.0,85,7,32,136
+SELUMETINIB,non-small cell lung carcinoma,27.0,36,16,236,5199
+IMATINIB MESYLATE,wet macular degeneration,27.0,68,4,18,88
+ATEZOLIZUMAB,Transitional Cell Carcinoma,27.0,86,1,10,978
+TISLELIZUMAB,ovarian cancer,27.0,53,1,160,3231
+MITOXANTRONE,acute myeloid leukemia,27.0,37,7,184,2568
+PENICILLIN V,infection,27.0,10,1,272,1529
+MESALAMINE,eosinophilic esophagitis,27.0,15,8,22,103
+FOLIC ACID,Myocardial Ischemia,26.0,61,13,53,362
+CORTISONE ACETATE,lymphoma,26.0,80,3,246,3348
+MAGNESIUM SULFATE ANHYDROUS,myocardial infarction,26.0,56,9,107,911
+VANCOMYCIN,eye infection,26.0,43,3,34,1
+PROPRANOLOL,chronic obstructive pulmonary disease,26.0,69,17,105,1383
+RIBOCICLIB,Fallopian Tube Carcinoma,26.0,30,3,52,87
+SIROLIMUS,carcinoma of liver and intrahepatic biliary tract,26.0,124,9,4,5135
+CIDOFOVIR,cytomegalovirus infection,26.0,13,0,17,62
+ARSENIC TRIOXIDE,cancer,26.0,35,1,335,14570
+PILOCARPINE,ocular hypertension,26.0,7,6,20,45
+LEUCOVORIN CALCIUM,renal cell carcinoma,25.0,95,0,101,3000
+SORAFENIB,colorectal adenocarcinoma,25.0,92,27,63,975
+MODAFINIL,insomnia,25.0,26,8,44,830
+DOXYCYCLINE ANHYDROUS,lymphoma,25.0,85,7,246,3348
+HYDROXYCHLOROQUINE,renal cell carcinoma,25.0,71,11,101,3000
+CEFOTAXIME,bacterial pneumonia,25.0,14,7,55,21
+PEMETREXED DISODIUM,urinary bladder cancer,25.0,26,3,97,2083
+DOCETAXEL ANHYDROUS,hepatocellular carcinoma,25.0,99,31,131,5073
+ACETAMINOPHEN,autoimmune thrombocytopenic purpura,24.0,78,21,42,153
+CISPLATIN,rhabdomyosarcoma,24.0,159,0,28,436
+NITROUS OXIDE,opioid dependence,24.0,13,0,58,82
+CARBOPLATIN,Burkitts lymphoma,24.0,158,0,42,420
+GANCICLOVIR,anterior uveitis,24.0,20,6,15,33
+CABOZANTINIB,adrenal cortex carcinoma,24.0,56,6,19,380
+IRINOTECAN HYDROCHLORIDE,Ewing sarcoma,24.0,93,1,34,195
+PROPAFENONE,cardiac arrhythmia,24.0,3,17,37,2029
+LAMOTRIGINE,major depressive disorder,24.0,23,57,146,1192
+ZONISAMIDE,nicotine dependence,24.0,16,40,64,126
+SERTRALINE,brain injury,24.0,25,16,60,115
+TERBINAFINE,tinea pedis,24.0,5,11,35,24
+TRANEXAMIC ACID,epistaxis,24.0,49,2,2,16
+DOXYCYCLINE,cystic fibrosis,23.0,65,4,79,307
+NORGESTIMATE,osteoporosis,23.0,6,11,50,209
+GOSERELIN,infertility,23.0,19,2,66,1911
+ANTAZOLINE,allergic rhinitis,23.0,4,1,97,474
+MINOCYCLINE,retinitis pigmentosa,23.0,76,23,11,592
+OMEPRAZOLE,infection,23.0,61,15,272,1529
+LEUCOVORIN,diffuse large B-cell lymphoma,23.0,105,1,120,1258
+NALTREXONE,post-traumatic stress disorder,23.0,37,4,60,208
+PROPRANOLOL,hypotension,23.0,69,17,29,85
+CLINDAMYCIN PHOSPHATE,rosacea,23.0,12,0,35,109
+DRONABINOL,drug dependence,23.0,21,7,58,315
+TRIAMTERENE,preeclampsia,23.0,8,5,43,1186
+ACETYLCYSTEINE,influenza,23.0,102,12,68,379
+MIDOSTAURIN,acute myeloid leukemia,23.0,6,27,184,2568
+CLAVULANIC ACID,abscess,23.0,37,1,18,218
+TADALAFIL,benign prostatic hyperplasia,23.0,29,4,22,371
+GEMCITABINE,bone sarcoma,23.0,100,24,7,546
+LORATADINE,vasomotor rhinitis,23.0,16,17,26,9
+BUPIVACAINE,postherpetic neuralgia,22.0,46,6,20,30
+CINACALCET HYDROCHLORIDE,hyperparathyroidism,22.0,4,1,4,158
+INSULIN PORK,diabetes mellitus,22.0,4,1,117,4894
+RITUXIMAB,primary progressive multiple sclerosis,22.0,116,1,14,72
+HEPARIN SODIUM,intermediate coronary syndrome,22.0,44,1,13,66
+IMIQUIMOD,hepatitis B virus infection,22.0,48,3,31,242
+ANASTROZOLE,endometrial cancer,22.0,19,10,81,2711
+MINOCYCLINE,schizoaffective disorder,22.0,76,23,43,106
+ATORVASTATIN,HIV infection,22.0,96,26,233,560
+ERGOCALCIFEROL,X-linked hypophosphatemia,22.0,71,34,3,21
+OBINUTUZUMAB,focal segmental glomerulosclerosis,22.0,26,1,21,266
+SODIUM THIOSULFATE,anaplastic oligodendroglioma,22.0,13,0,30,341
+VANDETANIB,urethra cancer,22.0,43,35,36,117
+ASPIRIN,non-allergic rhinitis,22.0,130,35,4,14
+TACROLIMUS ANHYDROUS,cutaneous lupus erythematosus,22.0,112,8,12,72
+TACROLIMUS ANHYDROUS,Myasthenia gravis,22.0,112,8,42,196
+DOCETAXEL,multiple myeloma,22.0,103,15,206,1225
+VINBLASTINE SULFATE,childhood germ cell tumor,22.0,17,15,15,13
+ZINC OXIDE,sunburn,22.0,14,0,20,77
+VUTRISIRAN,polyneuropathy,22.0,2,1,6,90
+LOMUSTINE,cutaneous melanoma,22.0,23,3,107,2408
+IBUPROFEN,bronchopulmonary dysplasia,22.0,59,27,15,75
+ERLOTINIB,lung adenocarcinoma,22.0,73,15,37,3788
+LENALIDOMIDE,hepatocellular carcinoma,22.0,71,8,131,5073
+AMIFOSTINE,non-Hodgkins lymphoma,21.0,32,2,160,2664
+MOMETASONE FUROATE,skin disease,21.0,27,5,78,7309
+SODIUM CHLORIDE,brain neoplasm,21.0,266,0,94,1482
+CYCLOPHOSPHAMIDE,squamous cell carcinoma,21.0,220,0,66,5249
+METHYLPREDNISOLONE SODIUM SUCCINATE,anemia,21.0,32,1,27,2632
+MIFEPRISTONE,alcohol abuse,21.0,30,14,12,68
+SUNITINIB MALATE,chronic lymphocytic leukemia,21.0,49,9,123,1441
+TOPOTECAN HYDROCHLORIDE,multiple myeloma,21.0,64,1,206,1225
+RIFAXIMIN,irritable bowel syndrome,21.0,22,4,45,262
+SECUKINUMAB,multiple sclerosis,21.0,28,1,143,1330
+COBIMETINIB,breast cancer,21.0,20,7,350,7703
+TRIMETHOPRIM,osteomyelitis,21.0,30,7,156,67
+DURVALUMAB,stomach neoplasm,21.0,82,1,33,4063
+METHOTREXATE,kidney cancer,21.0,142,35,92,3119
+SELPERCATINIB,medullary thyroid gland carcinoma,21.0,6,3,20,164
+THALIDOMIDE,leukemia,21.0,76,16,188,3607
+THALIDOMIDE,non-Hodgkins lymphoma,21.0,76,16,160,2664
+PROPOFOL,insomnia,21.0,42,34,44,830
+BUSULFAN,neoplasm,21.0,80,6,453,15916
+FAMCICLOVIR,viral disease,21.0,7,1,69,3243
+BUPIVACAINE,hip fracture,20.0,46,6,17,23
+BUPIVACAINE,Dupuytren Contracture,20.0,46,6,3,173
+TESTOSTERONE ENANTHATE,prostate cancer,20.0,10,29,277,3461
+FILGRASTIM,relapsing-remitting multiple sclerosis,20.0,148,1,73,120
+PEGFILGRASTIM,acute lymphoblastic leukemia,20.0,58,1,125,1982
+SORAFENIB,carcinoma of liver and intrahepatic biliary tract,20.0,92,27,4,5135
+MITOXANTRONE HYDROCHLORIDE,unspecified peripheral T-cell lymphoma,20.0,35,1,53,216
+TETRACYCLINE,osteomyelitis,20.0,29,8,156,67
+LETROZOLE,pregnancy,20.0,37,7,57,92
+FOLIC ACID,Cutaneous T-cell lymphoma,20.0,61,13,26,188
+RELUGOLIX,prostate adenocarcinoma,20.0,5,11,143,1309
+EPOETIN BETA,chronic kidney disease,20.0,40,1,182,1096
+ASPIRIN,acute respiratory distress syndrome,20.0,130,35,40,293
+ROMIDEPSIN,Cutaneous T-cell lymphoma,20.0,41,19,26,188
+DEXAMETHASONE,skin disease,20.0,255,27,78,7309
+DEXAMETHASONE,cerebral toxoplasmosis,20.0,255,27,6,1
+TISLELIZUMAB,squamous cell lung carcinoma,20.0,53,1,32,1700
+ZOLEDRONIC ACID,prostate adenocarcinoma,20.0,48,1,143,1309
+PROBENECID,avian influenza,20.0,12,29,3,0
+ERLOTINIB HYDROCHLORIDE,rectum cancer,19.0,43,1,91,937
+FLUDARABINE PHOSPHATE,Crohn's disease,19.0,114,14,102,783
+BUPIVACAINE,pregnancy,19.0,46,6,57,92
+ACETAMINOPHEN,rheumatoid arthritis,19.0,78,21,167,1127
+DEXLANSOPRAZOLE,peptic esophagitis,19.0,3,5,9,5
+MYCOPHENOLATE MOFETIL,bullous pemphigoid,19.0,111,19,13,27
+OMEPRAZOLE,hepatitis C virus infection,19.0,61,15,77,167
+PROCAINE BENZYLPENICILLIN,bacterial disease,19.0,14,0,165,1205
+LEUCOVORIN,childhood acute lymphoblastic leukemia,19.0,105,1,47,59
+DARATUMUMAB,myelodysplastic syndrome,19.0,35,1,143,856
+EVEROLIMUS,medullary thyroid gland carcinoma,19.0,122,8,20,164
+SELINEXOR,non-small cell lung carcinoma,19.0,38,3,236,5199
+IMIPENEM,bacterial disease,19.0,11,0,165,1205
+CARMUSTINE,acinar cell carcinoma,19.0,43,1,4,309
+CELECOXIB,renal cell carcinoma,18.0,92,12,101,3000
+DECITABINE,lymphoma,18.0,51,9,246,3348
+RITUXIMAB,kidney disease,18.0,116,1,110,6468
+TRASTUZUMAB,vulva cancer,18.0,67,1,9,79
+LENVATINIB,follicular thyroid carcinoma,18.0,51,25,19,258
+DESMOPRESSIN,hemorrhage,18.0,12,5,85,237
+TOPOTECAN HYDROCHLORIDE,Fallopian Tube Carcinoma,18.0,64,1,52,87
+OCTREOTIDE,intestinal obstruction,18.0,29,10,5,102
+EVEROLIMUS,lymphoblastic lymphoma,18.0,122,8,55,69
+OLIVE OIL,periodontitis,18.0,10,0,38,302
+NILOTINIB,cutaneous melanoma,18.0,24,12,107,2408
+PRAMIPEXOLE,cocaine dependence,18.0,13,8,82,101
+PRAMIPEXOLE,schizoaffective disorder,18.0,13,8,43,106
+PYRIMETHAMINE,toxoplasmosis,18.0,20,5,4,44
+SIROLIMUS,heart failure,18.0,124,9,141,648
+DOXORUBICIN,hepatocellular carcinoma,18.0,134,31,131,5073
+MIRTAZAPINE,depressive disorder,18.0,13,14,141,1449
+TAMOXIFEN CITRATE,hyperplasia,18.0,44,1,5,653
+DICLOFENAC SODIUM,inflammation,17.0,14,2,94,187
+COLCHICINE,viral pneumonia,17.0,38,15,18,37
+CYCLOPHOSPHAMIDE,colorectal carcinoma,17.0,220,0,164,4000
+NATALIZUMAB,multiple sclerosis,17.0,13,3,143,1330
+DEXTROSE,hyperlipidemia,17.0,45,0,30,594
+CARBOPLATIN,glioma,17.0,158,0,46,5476
+CYCLOSPORINE,pterygium,17.0,111,18,7,62
+AFLIBERCEPT,histoplasmosis,17.0,43,2,3,2
+IPILIMUMAB,diffuse large B-cell lymphoma,17.0,92,1,120,1258
+EVEROLIMUS,metastatic melanoma,17.0,122,8,80,146
+VINDESINE,diffuse large B-cell lymphoma,17.0,13,2,120,1258
+VINDESINE,lymphoma,17.0,13,2,246,3348
+IBREXAFUNGERP,histoplasmosis,17.0,9,0,3,2
+CALCIUM,colorectal adenoma,17.0,36,0,8,342
+BUSULFAN,HIV infection,17.0,80,6,233,560
+TAMSULOSIN,prostatitis,17.0,11,6,26,39
+FLUDARABINE PHOSPHATE,hepatocellular carcinoma,16.0,114,14,131,5073
+PERAMPANEL,bipolar disorder,16.0,14,8,72,595
+LINCOMYCIN,pneumococcal infection,16.0,7,0,5,15
+SELUMETINIB,gallbladder neoplasm,16.0,36,16,7,680
+CEFEPIME,infection,16.0,17,3,272,1529
+CABOZANTINIB,soft tissue sarcoma,16.0,56,6,76,1179
+NIVOLUMAB,bladder tumor,16.0,136,1,14,2084
+PEMETREXED DISODIUM,urothelial carcinoma,16.0,26,3,57,977
+PEMETREXED DISODIUM,colorectal carcinoma,16.0,26,3,164,4000
+DURVALUMAB,lymphoid neoplasm,16.0,82,1,64,3374
+HYDROCORTISONE,multiple sclerosis,16.0,111,22,143,1330
+MAGNESIUM SULFATE,postmenopausal osteoporosis,16.0,48,0,45,28
+RELATLIMAB,cancer,16.0,25,1,335,14570
+ACETYLCYSTEINE,Gaucher disease type 1,16.0,102,12,3,8
+EPIRUBICIN HYDROCHLORIDE,mesothelioma,15.0,30,0,71,584
+LEUCOVORIN CALCIUM,brain neoplasm,15.0,95,0,94,1482
+LISINOPRIL ANHYDROUS,hypertension,15.0,20,4,195,2975
+TOCILIZUMAB,ankylosing spondylitis,15.0,63,1,45,372
+CARBOPLATIN,biliary tract cancer,15.0,158,0,41,1357
+CEFAZOLIN,cellulitis,15.0,20,9,16,147
+TETRACYCLINE,granuloma inguinale,15.0,29,8,6,0
+CYCLOSPORINE,hereditary angioedema,15.0,111,18,13,29
+GEMCITABINE HYDROCHLORIDE,urinary bladder carcinoma,15.0,49,14,43,1544
+RUXOLITINIB,lymphoid neoplasm,15.0,61,3,64,3374
+REGORAFENIB,rhabdomyosarcoma,15.0,30,26,28,436
+NITROPRUSSIDE,cardiovascular disease,15.0,13,4,209,9234
+NIVOLUMAB,cancer,15.0,136,1,335,14570
+ASPARAGINASE,lymphoid leukemia,15.0,20,0,38,2092
+TRIMETHOPRIM,bacteriemia,15.0,30,7,24,26
+TIGECYCLINE,bacterial disease,15.0,13,0,165,1205
+ETOPOSIDE,ependymoma,15.0,109,18,13,295
+DONEPEZIL,autism spectrum disorder,15.0,23,19,33,1095
+PIOGLITAZONE,atherosclerosis,15.0,58,8,49,897
+ITRACONAZOLE,neoplasm,15.0,53,0,453,15916
+TEMOZOLOMIDE,embryonal rhabdomyosarcoma,15.0,69,0,13,264
+MELPHALAN,sickle cell anemia,15.0,92,2,87,137
+FLUDARABINE PHOSPHATE,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",14.0,114,14,30,106
+CEFAMANDOLE,pneumonia,14.0,8,4,136,296
+CELECOXIB,migraine disorder,14.0,92,12,99,610
+LEUCOVORIN CALCIUM,peritoneum cancer,14.0,95,0,91,297
+PEGFILGRASTIM,peritoneum cancer,14.0,58,1,91,297
+SARGRAMOSTIM,non-small cell lung carcinoma,14.0,90,3,236,5199
+ESTRADIOL,Turner syndrome,14.0,34,41,5,10
+FULVESTRANT,breast ductal carcinoma in situ,14.0,32,4,21,213
+MYCOPHENOLATE MOFETIL,chronic lymphocytic leukemia,14.0,111,19,123,1441
+AZATHIOPRINE,encephalomyelitis,14.0,37,19,2,684
+METFORMIN HYDROCHLORIDE,Stargardt disease,14.0,38,51,3,325
+SODIUM PHENYLBUTYRATE,spinal muscular atrophy,14.0,16,0,17,284
+ASPIRIN,heart disease,14.0,130,35,49,5984
+COPANLISIB,chronic lymphocytic leukemia,14.0,19,10,123,1441
+IRINOTECAN HYDROCHLORIDE,colorectal neoplasm,14.0,93,1,69,4491
+TRABECTEDIN,peritoneum cancer,14.0,22,6,91,297
+BENDAMUSTINE,anaplastic oligodendroglioma,14.0,28,1,30,341
+DOXORUBICIN,acute leukemia of ambiguous lineage,14.0,134,31,16,123
+ERLOTINIB,pancreatic adenocarcinoma,14.0,73,15,4,1490
+FLURBIPROFEN,rheumatoid arthritis,14.0,10,11,167,1127
+BETAMETHASONE,psoriatic arthritis,14.0,68,14,38,160
+CILASTATIN,pneumonia,14.0,16,3,136,296
+LENALIDOMIDE,diffuse intrinsic pontine glioma,14.0,71,8,16,49
+BOSENTAN,scleroderma,14.0,22,5,16,465
+AMOXICILLIN,bacterial pneumonia,13.0,60,5,55,21
+FILGRASTIM,multiple myeloma,13.0,148,1,206,1225
+SARGRAMOSTIM,neutropenia,13.0,90,3,28,883
+RILONACEPT,cryopyrin-associated periodic syndrome,13.0,11,1,1,172
+LINEZOLID,Staphylococcus aureus infection,13.0,20,2,50,57
+MEROPENEM,gram-negative bacterial infections,13.0,25,0,4,199
+MINOCYCLINE,Angelman syndrome,13.0,76,23,3,29
+WARFARIN,atherosclerosis,13.0,52,10,49,897
+AMLODIPINE,congestive heart failure,13.0,28,17,67,213
+AZATHIOPRINE,sickle cell anemia,13.0,37,19,87,137
+LEUCOVORIN,urothelial carcinoma,13.0,105,1,57,977
+SILDENAFIL,brain injury,13.0,55,15,60,115
+ARFORMOTEROL TARTRATE,chronic bronchitis,13.0,3,1,45,29
+IDELALISIB,acute lymphoblastic leukemia,13.0,15,14,125,1982
+EPIRUBICIN,adenocarcinoma,13.0,36,4,41,9417
+CLAVULANIC ACID,sinusitis,13.0,37,1,63,201
+METOCLOPRAMIDE,intestinal obstruction,13.0,16,9,5,102
+ZOLEDRONIC ACID ANHYDROUS,complex regional pain syndrome,13.0,45,3,9,115
+ERLOTINIB HYDROCHLORIDE,malignant colon neoplasm,12.0,43,1,77,1082
+CARBAMAZEPINE,Lennox-Gastaut syndrome,12.0,14,26,11,101
+FLUDARABINE PHOSPHATE,polycythemia vera,12.0,114,14,37,200
+SODIUM CHLORIDE,heart disease,12.0,266,0,49,5984
+VENLAFAXINE HYDROCHLORIDE,prostate cancer,12.0,21,2,277,3461
+LEUCOVORIN CALCIUM,Burkitts lymphoma,12.0,95,0,42,420
+TEMSIROLIMUS,uterine corpus cancer,12.0,66,7,24,270
+TRASTUZUMAB,esophageal carcinoma,12.0,67,1,25,2177
+TOCILIZUMAB,follicular lymphoma,12.0,63,1,86,158
+CARBOPLATIN,malignant peritoneal mesothelioma,12.0,158,0,6,11
+PIMOZIDE,schizophrenia,12.0,5,14,177,1638
+ATORVASTATIN,tuberculosis,12.0,96,26,71,252
+ALISKIREN,essential hypertension,12.0,14,3,41,212
+TAFAMIDIS,polyneuropathy,12.0,6,4,6,90
+CABOZANTINIB S-MALATE,uterine corpus cancer,12.0,21,2,24,270
+ASPIRIN,vitamin D deficiency,12.0,130,35,9,30
+DOCETAXEL,squamous cell lung carcinoma,12.0,103,15,32,1700
+DEXAMETHASONE,Otitis media,12.0,255,27,29,64
+ETORICOXIB,osteoarthritis,12.0,11,7,95,1410
+DAPAGLIFLOZIN,Myocardial Ischemia,12.0,30,11,53,362
+LAPATINIB,gastric cancer,12.0,41,8,93,4050
+MITOXANTRONE,lymphoblastic lymphoma,12.0,37,7,55,69
+METHADONE,drug dependence,12.0,14,27,58,315
+MELPHALAN,retinoblastoma,12.0,92,2,20,187
+ECULIZUMAB,hemolysis,11.0,19,1,1,27
+TRAMADOL,neuropathic pain,11.0,17,1,59,77
+TRIAMCINOLONE ACETONIDE,alopecia areata,11.0,55,1,24,225
+CORTISONE ACETATE,mycosis fungoides,11.0,80,3,61,110
+CLARITHROMYCIN,osteomyelitis,11.0,48,8,156,67
+METHYLENE BLUE CATION,COVID-19,11.0,12,1,276,1841
+FOSTAMATINIB,lymphoma,11.0,11,306,246,3348
+MALTODEXTRIN,pouchitis,11.0,15,0,6,12
+EPOETIN BETA,asphyxia neonatorum,11.0,40,1,5,7
+ASPIRIN,vascular disease,11.0,130,35,17,7029
+ABEMACICLIB,mesothelioma,11.0,47,16,71,584
+METHOTREXATE,COVID-19,11.0,142,35,276,1841
+PACLITAXEL,endometrioid carcinoma,11.0,144,32,19,777
+SUNITINIB,ovarian cancer,11.0,65,16,160,3231
+ISOTRETINOIN,myelodysplastic syndrome,11.0,46,5,143,856
+PENTAMIDINE,"Lymphoma, AIDS-Related",11.0,15,6,28,31
+ERLOTINIB,bronchoalveolar adenocarcinoma,11.0,73,15,8,290
+MELOXICAM,"osteoarthritis, knee",11.0,12,8,63,705
+PREDNISONE,anaplastic large cell lymphoma,11.0,181,16,47,178
+AMANTADINE,secondary Parkinson disease,11.0,17,15,3,18
+PIPERACILLIN,Otitis media,11.0,22,2,29,64
+SERTRALINE,schizophrenia,11.0,25,16,177,1638
+LENALIDOMIDE,unspecified peripheral T-cell lymphoma,11.0,71,8,53,216
+GEMCITABINE,follicular lymphoma,11.0,100,24,86,158
+MESNA,B-cell non-Hodgkins lymphoma,11.0,50,0,5,2157
+SODIUM CHLORIDE,tuberculosis,10.0,266,0,71,252
+NELARABINE,lymphoblastic lymphoma,10.0,13,4,55,69
+LEUCOVORIN CALCIUM,anaplastic large cell lymphoma,10.0,95,0,47,178
+ECHOTHIOPHATE,glaucoma,10.0,2,3,56,1101
+LINEZOLID,staphylococcal pneumonia,10.0,20,2,28,0
+LETROZOLE,uterine neoplasm,10.0,37,7,10,4547
+TICARCILLIN,Escherichia coli Infections,10.0,11,0,19,13
+ATORVASTATIN,venous thromboembolism,10.0,96,26,19,308
+CORTISONE ACETATE,juvenile idiopathic arthritis,10.0,80,3,37,196
+LEUCOVORIN,Langerhans Cell Histiocytosis,10.0,105,1,23,77
+OCTREOTIDE,liver cancer,10.0,29,10,66,5258
+ERIBULIN,cancer,10.0,31,16,335,14570
+ALFUZOSIN HYDROCHLORIDE,ureterolithiasis,10.0,2,3,2,54
+IDELALISIB,diffuse large B-cell lymphoma,10.0,15,14,120,1258
+ABEMACICLIB,endometrial cancer,10.0,47,16,81,2711
+OSIMERTINIB,carcinoma,10.0,9,5,85,12525
+RIFAMPIN,non-Hodgkins lymphoma,10.0,43,30,160,2664
+HYDROCORTISONE,anaplastic large cell lymphoma,10.0,111,22,47,178
+TRIFLUOPERAZINE,psychosis,10.0,3,14,58,1644
+NETARSUDIL,glaucoma,10.0,4,2,56,1101
+FENTANYL,bone fracture,10.0,29,9,37,574
+CYTARABINE,Granulocytic Sarcoma,10.0,71,20,1,22
+GEMCITABINE,nasopharyngeal neoplasm,10.0,100,24,52,1081
+ERLOTINIB HYDROCHLORIDE,neoplasm,9.0,43,1,453,15916
+CEFAMANDOLE,osteomyelitis,9.0,8,4,156,67
+DIAZEPAM,alcohol withdrawal delirium,9.0,12,28,2,0
+SODIUM CHLORIDE,Japanese encephalitis,9.0,266,0,9,15
+MARAVIROC,diffuse large B-cell lymphoma,9.0,15,2,120,1258
+CARBIDOPA ANHYDROUS,fibromyalgia,9.0,23,1,40,136
+INSULIN SUSP ISOPHANE RECOMBINANT HUMAN,atherosclerosis,9.0,4,1,49,897
+PEGFILGRASTIM,sarcoma,9.0,58,1,121,2499
+RITUXIMAB,hematopoietic and lymphoid cell neoplasm,9.0,116,1,67,4848
+CORTICOTROPIN,optic neuritis,9.0,18,1,16,37
+METFORMIN,ulcerative colitis,9.0,137,60,77,1333
+METFORMIN,triple-negative breast cancer,9.0,137,60,82,1542
+ERGOCALCIFEROL,polycystic ovary syndrome,9.0,71,34,39,552
+CYCLOSPORINE,B-Cell Prolymphocytic Leukemia,9.0,111,18,2,64
+ERIBULIN,Fallopian Tube Carcinoma,9.0,31,16,52,87
+FLUOROURACIL,endometrial carcinoma,9.0,95,20,38,883
+NIVOLUMAB,nasopharyngeal neoplasm,9.0,136,1,52,1081
+TRIMETHOPRIM,brain neoplasm,9.0,30,7,94,1482
+AMPHOTERICIN B,lymphogranuloma venereum,9.0,44,1,5,0
+PEMBROLIZUMAB,lymphoma,9.0,165,1,246,3348
+ABEMACICLIB,pancreatic carcinoma,9.0,47,16,181,1720
+DOCETAXEL,sarcoma,9.0,103,15,121,2499
+DEXAMETHASONE,keratitis,9.0,255,27,13,320
+DEXAMETHASONE,metastasis,9.0,255,27,72,137
+HYDROCORTISONE,childhood acute lymphoblastic leukemia,9.0,111,22,47,59
+RISANKIZUMAB,pustulosis palmaris et plantaris,9.0,9,2,5,16
+OXALIPLATIN,head and neck carcinoma,9.0,90,0,16,4492
+OXALIPLATIN,malignant colon neoplasm,9.0,90,0,77,1082
+FARICIMAB,macular retinal edema,9.0,5,2,20,15
+TISLELIZUMAB,colorectal cancer,9.0,53,1,25,4478
+ETOPOSIDE,seminoma,9.0,109,18,4,218
+PROPOFOL,chronic kidney disease,9.0,42,34,182,1096
+CEFACLOR ANHYDROUS,Staphylococcus aureus infection,9.0,10,5,50,57
+ZIPRASIDONE,drug dependence,9.0,12,35,58,315
+METOCLOPRAMIDE,hyperemesis gravidarum,9.0,16,9,7,15
+CYCLOPHOSPHAMIDE ANHYDROUS,cervical carcinoma,9.0,227,9,26,1831
+VINCRISTINE,classic Hodgkin lymphoma,9.0,75,15,48,295
+AZATADINE,seasonal allergic rhinitis,9.0,6,2,69,46
+IFOSFAMIDE,acute myeloid leukemia,8.0,65,10,184,2568
+CHLORTHALIDONE,preeclampsia,8.0,14,4,43,1186
+ERLOTINIB HYDROCHLORIDE,hepatocellular carcinoma,8.0,43,1,131,5073
+VALPROIC ACID,Huntington disease,8.0,66,46,27,364
+CISPLATIN,breast carcinoma,8.0,159,0,84,5720
+SODIUM CHLORIDE,macular degeneration,8.0,266,0,20,902
+DESONIDE,atopic eczema,8.0,11,2,93,387
+TEMSIROLIMUS,hepatocellular carcinoma,8.0,66,7,131,5073
+DEXAMETHASONE PHOSPHORIC ACID,keratitis,8.0,62,1,13,320
+ANAKINRA,familial Mediterranean fever,8.0,49,1,4,31
+ADALIMUMAB,Dupuytren Contracture,8.0,26,1,3,173
+BENDAMUSTINE HYDROCHLORIDE,Hodgkins lymphoma,8.0,17,0,109,860
+CARBOPLATIN,brain neoplasm,8.0,158,0,94,1482
+THIAMINE ION,Thiamine deficiency,8.0,11,10,1,0
+CYCLOSPORINE,chronic granulomatous disease,8.0,111,18,12,61
+CETIRIZINE HYDROCHLORIDE,allergic conjunctivitis,8.0,6,1,76,62
+LEUCOVORIN,gastric cancer,8.0,105,1,93,4050
+IPILIMUMAB,adenocarcinoma,8.0,92,1,41,9417
+IPILIMUMAB,endometrial carcinoma,8.0,92,1,38,883
+FLUOROURACIL,pancreatic carcinoma,8.0,95,20,181,1720
+CANNABIDIOL,Crohn's disease,8.0,62,54,102,783
+REGORAFENIB,gastrointestinal stromal tumor,8.0,30,26,47,628
+DEXAMETHASONE SODIUM PHOSPHATE,juvenile idiopathic arthritis,8.0,59,1,37,196
+NIVOLUMAB,classic Hodgkin lymphoma,8.0,136,1,48,295
+DILTIAZEM,Myocardial Ischemia,8.0,23,14,53,362
+SECRETIN,chronic pancreatitis,8.0,5,1,11,137
+PEMBROLIZUMAB,uterine cancer,8.0,165,1,12,4164
+CLINDAMYCIN PHOSPHATE,osteomyelitis,8.0,12,0,156,67
+OXALIPLATIN,esophageal carcinoma,8.0,90,0,25,2177
+PACLITAXEL,cholangiocarcinoma,8.0,144,32,50,760
+VINCRISTINE SULFATE,kidney Wilms tumor,8.0,52,15,10,256
+AMANTADINE,schizophrenia,8.0,17,15,177,1638
+MESALAMINE,collagenous colitis,8.0,15,8,2,5
+MEDROXYPROGESTERONE ACETATE,kidney cancer,8.0,20,24,92,3119
+TAMOXIFEN CITRATE,malignant epithelial tumor of ovary,8.0,44,1,24,1065
+FAMOTIDINE,gastric ulcer,8.0,25,6,22,67
+AMOXICILLIN,Escherichia coli Infections,7.0,60,5,19,13
+DESLORATADINE,allergic rhinitis,7.0,14,2,97,474
+SORAFENIB TOSYLATE,urinary bladder cancer,7.0,53,9,97,2083
+FILGRASTIM,follicular lymphoma,7.0,148,1,86,158
+ANAKINRA,severe acute respiratory syndrome,7.0,49,1,62,554
+BEVACIZUMAB,colonic neoplasm,7.0,183,1,18,1170
+TRASTUZUMAB,ovarian cancer,7.0,67,1,160,3231
+PHENYLEPHRINE,vasomotor rhinitis,7.0,30,7,26,9
+SORAFENIB,adrenal cortex carcinoma,7.0,92,27,19,380
+RITONAVIR,pregnancy,7.0,33,33,57,92
+GEMCITABINE HYDROCHLORIDE,plasmacytoma,7.0,49,14,18,94
+RANITIDINE,breast carcinoma in situ,7.0,19,9,14,286
+CANNABIDIOL,autism spectrum disorder,7.0,62,54,33,1095
+PERTUZUMAB,breast carcinoma,7.0,23,1,84,5720
+VANCOMYCIN,diabetic foot,7.0,43,3,38,69
+AMPHOTERICIN B,granuloma inguinale,7.0,44,1,6,0
+VENETOCLAX,neoplasm of mature B-cells,7.0,41,5,76,2384
+VENETOCLAX,acute monocytic leukemia,7.0,41,5,18,43
+PEMBROLIZUMAB,neuroendocrine neoplasm,7.0,165,1,48,1544
+DOCETAXEL,esophageal carcinoma,7.0,103,15,25,2177
+DEXAMETHASONE,chronic lymphocytic leukemia,7.0,255,27,123,1441
+DEXAMETHASONE,pulmonary tuberculosis,7.0,255,27,32,153
+SIROLIMUS,IGA glomerulonephritis,7.0,124,9,23,294
+FARICIMAB,ocular vascular disease,7.0,5,2,5,756
+DOXORUBICIN,angiosarcoma,7.0,134,31,32,503
+ERLOTINIB,lung cancer,7.0,73,15,156,5924
+NELFINAVIR,HIV infection,7.0,21,17,233,560
+EMEDASTINE,allergic conjunctivitis,7.0,2,1,76,62
+ACETYLCYSTEINE,homocystinuria,7.0,102,12,2,25
+PREDNISONE,osteoarthritis,7.0,181,16,95,1410
+TETRACAINE,pain,7.0,10,12,272,925
+MORPHINE,cancer pain,7.0,34,14,9,22
+LAMOTRIGINE,epilepsy with generalized tonic-clonic seizures,7.0,23,57,11,40
+TEMOZOLOMIDE,Central Nervous System Neoplasm,7.0,69,0,94,5901
+TOPOTECAN,lymphoma,7.0,63,7,246,3348
+DOCETAXEL ANHYDROUS,breast ductal carcinoma in situ,7.0,99,31,21,213
+FLUDARABINE PHOSPHATE,non-small cell lung carcinoma,6.0,114,14,236,5199
+ACETAMINOPHEN,HIV infection,6.0,78,21,233,560
+CISPLATIN,mesothelioma,6.0,159,0,71,584
+CISPLATIN,esophageal carcinoma,6.0,159,0,25,2177
+SODIUM CHLORIDE,erectile dysfunction,6.0,266,0,26,29
+ESTROPIPATE,hypogonadism,6.0,3,1,26,1265
+MARAVIROC,viral disease,6.0,15,2,69,3243
+DEXAMETHASONE PHOSPHORIC ACID,Stevens-Johnson syndrome,6.0,62,1,9,14
+ALDESLEUKIN,acute lymphoblastic leukemia,6.0,98,3,125,1982
+ANAKINRA,influenza,6.0,49,1,68,379
+HUMAN IMMUNOGLOBULIN G,acute graft vs. host disease,6.0,57,0,44,36
+MEROPENEM,pneumococcal meningitis,6.0,25,0,4,6
+CARBOPLATIN,neoplasm,6.0,158,0,453,15916
+CARBOPLATIN,male breast carcinoma,6.0,158,0,48,84
+METFORMIN,pregnancy,6.0,137,60,57,92
+METFORMIN,gliosarcoma,6.0,137,60,74,113
+CEFUROXIME,bacterial meningitis,6.0,17,2,10,24
+LEUCOVORIN,ovarian carcinoma,6.0,105,1,61,1062
+IPILIMUMAB,nerve sheath neoplasm,6.0,92,1,1,239
+FLUOROURACIL,biliary tract cancer,6.0,95,20,41,1357
+PALBOCICLIB,breast neoplasm,6.0,46,9,123,7792
+CANNABIDIOL,anxiety,6.0,62,54,102,436
+TRAMETINIB,papillary thyroid carcinoma,6.0,38,4,29,852
+INTERFERON ALFA,kidney cancer,6.0,40,0,92,3119
+PEGASPARGASE,acute lymphoblastic leukemia,6.0,11,0,125,1982
+CYANOCOBALAMIN,atherosclerosis,6.0,36,0,49,897
+PEMETREXED,urinary bladder cancer,6.0,64,7,97,2083
+DALBAVANCIN,skin disease caused by bacterial infection,6.0,6,0,5,169
+SELINEXOR,metastatic melanoma,6.0,38,3,80,146
+DEXAMETHASONE,autoimmune thrombocytopenic purpura,6.0,255,27,42,153
+BELINOSTAT,T-cell non-Hodgkin lymphoma,6.0,30,17,26,780
+PACLITAXEL,inflammatory breast carcinoma,6.0,144,32,40,95
+DOXORUBICIN,Wilms tumor,6.0,134,31,11,284
+SUNITINIB,neuroendocrine neoplasm,6.0,65,16,48,1544
+METHYLPREDNISOLONE,specific language disorder,6.0,159,14,1,6
+CYTARABINE,acute lymphoblastic leukemia,6.0,71,20,125,1982
+MEMANTINE,substance abuse,6.0,41,36,15,609
+LENALIDOMIDE,diffuse large B-cell lymphoma,6.0,71,8,120,1258
+VINCRISTINE,Ewing sarcoma,6.0,75,15,34,195
+DICLOFENAC SODIUM,toothache,5.0,14,2,17,15
+PREGABALIN,restless legs syndrome,5.0,41,28,22,291
+HYDROCORTISONE ACETATE,atopic eczema,5.0,41,16,93,387
+HYDROCORTISONE ACETATE,asthma,5.0,41,16,152,979
+NIRAPARIB,urinary bladder cancer,5.0,43,3,97,2083
+2-MERCAPTOETHANESULFONIC ACID,acute myeloid leukemia,5.0,49,1,184,2568
+ACETAMINOPHEN,toothache,5.0,78,21,17,15
+CISPLATIN,urinary bladder carcinoma,5.0,159,0,43,1544
+SODIUM CHLORIDE,Duchenne muscular dystrophy,5.0,266,0,24,165
+CYCLOPHOSPHAMIDE,kidney neoplasm,5.0,220,0,14,3224
+CYCLOPHOSPHAMIDE,systemic lupus erythematosus,5.0,220,0,72,878
+EPIRUBICIN HYDROCHLORIDE,fallopian tube cancer,5.0,30,0,97,228
+TEMSIROLIMUS,endometrial carcinoma,5.0,66,7,38,883
+FILGRASTIM,adrenal cortex carcinoma,5.0,148,1,19,380
+CETUXIMAB,mouth neoplasm,5.0,68,1,12,1867
+BEVACIZUMAB,gastric carcinoma,5.0,183,1,22,1974
+CARBOPLATIN,urothelial carcinoma,5.0,158,0,57,977
+DASATINIB,multiple myeloma,5.0,71,34,206,1225
+MINOCYCLINE,anthrax infection,5.0,76,23,15,15
+MINOCYCLINE,neuralgia,5.0,76,23,11,53
+IMATINIB MESYLATE,lung cancer,5.0,68,4,156,5924
+LEUCOVORIN,Merkel cell skin cancer,5.0,105,1,25,636
+SOLIFENACIN,overactive bladder,5.0,2,10,28,53
+FLUOROURACIL,colon adenocarcinoma,5.0,95,20,12,793
+EVEROLIMUS,tuberous sclerosis,5.0,122,8,3,45
+RIVAROXABAN,ischemia,5.0,25,6,16,545
+NIVOLUMAB,renal cell carcinoma,5.0,136,1,101,3000
+NIVOLUMAB,gliosarcoma,5.0,136,1,74,113
+NIVOLUMAB,urinary bladder cancer,5.0,136,1,97,2083
+IXAZOMIB,acute myeloid leukemia,5.0,18,45,184,2568
+BENZYLPENICILLIN,bacteriemia,5.0,41,12,24,26
+BENZYLPENICILLIN,diphtheria,5.0,41,12,3,7
+PEMBROLIZUMAB,breast cancer,5.0,165,1,350,7703
+FUSIDIC ACID,sinusitis,5.0,53,7,63,201
+HYDROCORTISONE,mycosis fungoides,5.0,111,22,61,110
+IRINOTECAN HYDROCHLORIDE,Hepatoblastoma,5.0,93,1,20,253
+REMDESIVIR,viral pneumonia,5.0,6,11,18,37
+PACLITAXEL,mesothelioma,5.0,144,32,71,584
+TORIPALIMAB,biliary tract neoplasm,5.0,48,1,28,1558
+APREMILAST,atopic eczema,5.0,25,8,93,387
+PROPOFOL,post operative nausea and vomiting,5.0,42,34,35,57
+PENTOXIFYLLINE,cirrhosis of liver,5.0,40,28,44,498
+PREDNISONE,systemic lupus erythematosus,5.0,181,16,72,878
+TEMOZOLOMIDE,optic nerve glioblastoma,5.0,69,0,5,4
+RISPERIDONE,cocaine dependence,5.0,28,17,82,101
+CYCLOPHOSPHAMIDE ANHYDROUS,myeloproliferative disorder,5.0,227,9,40,1070
+CHOLECALCIFEROL,obesity,4.0,92,9,124,1096
+CEFUROXIME AXETIL,Otitis media,4.0,6,0,29,64
+NITROUS ACID,subarachnoid hemorrhage,4.0,13,4,24,309
+CELECOXIB,major depressive disorder,4.0,92,12,146,1192
+CYCLOPHOSPHAMIDE,ovarian carcinoma,4.0,220,0,61,1062
+LEUCOVORIN CALCIUM,gastric carcinoma,4.0,95,0,22,1974
+ALDESLEUKIN,type 1 diabetes mellitus,4.0,98,3,126,834
+CETUXIMAB,cervical cancer,4.0,68,1,84,2541
+BEVACIZUMAB,neoplasm,4.0,183,1,453,15916
+SARGRAMOSTIM,osteosarcoma,4.0,90,3,63,1589
+MERCAPTOPURINE ANHYDROUS,T-cell acute lymphoblastic leukemia,4.0,18,14,39,577
+TRIAMCINOLONE,adrenocortical insufficiency,4.0,71,8,10,264
+TRIAMCINOLONE,Blackfan-Diamond anemia,4.0,71,8,8,584
+ATORVASTATIN,Hypertriglyceridemia,4.0,96,26,17,271
+SELUMETINIB,follicular thyroid carcinoma,4.0,36,16,19,258
+FLUOROURACIL,colorectal cancer,4.0,95,20,25,4478
+SILDENAFIL,Duchenne muscular dystrophy,4.0,55,15,24,165
+TRAMETINIB,thyroid cancer,4.0,38,4,51,2182
+NIVOLUMAB,Mantle cell lymphoma,4.0,136,1,91,474
+ASPARAGINASE,leukemia,4.0,20,0,188,3607
+AMPHOTERICIN B,"Candidiasis, Invasive",4.0,44,1,9,6
+TACROLIMUS ANHYDROUS,myelodysplastic/myeloproliferative disease,4.0,112,8,19,210
+PEMBROLIZUMAB,urinary bladder cancer,4.0,165,1,97,2083
+LEVOFLOXACIN ANHYDROUS,eye infection,4.0,39,11,34,1
+"LIPOIC ACID, ALPHA",multiple sclerosis,4.0,20,0,143,1330
+DOCETAXEL,oral squamous cell carcinoma,4.0,103,15,20,1663
+DOXORUBICIN HYDROCHLORIDE,neoplasm,4.0,94,1,453,15916
+DEXAMETHASONE,adrenal gland hyperfunction,4.0,255,27,4,207
+DAPTOMYCIN,bacterial disease,4.0,15,0,165,1205
+HYDROCORTISONE,seborrheic dermatitis,4.0,111,22,35,77
+ATORVASTATIN CALCIUM,atherosclerosis,4.0,97,1,49,897
+EDOTREOTIDE GALLIUM GA-68,follicular thyroid carcinoma,4.0,2,0,19,258
+NETARSUDIL,corneal edema,4.0,4,2,7,14
+IRINOTECAN,fallopian tube cancer,4.0,125,18,97,228
+IBUPROFEN,muscle cramp,4.0,59,27,20,38
+DOXORUBICIN,lymphoblastic lymphoma,4.0,134,31,55,69
+ERLOTINIB,glioblastoma multiforme,4.0,73,15,152,3879
+PREDNISONE,multiple sclerosis,4.0,181,16,143,1330
+METHYLPREDNISOLONE,chronic kidney disease,4.0,159,14,182,1096
+DIPHENHYDRAMINE,orthostatic hypotension,4.0,61,8,34,25
+THIOTEPA,brain neoplasm,4.0,44,3,94,1482
+OLANZAPINE,schizophrenia,4.0,21,44,177,1638
+TEMOZOLOMIDE,malignant glioma,4.0,69,0,46,4105
+OXACILLIN,bacterial disease,4.0,8,2,165,1205
+TOPOTECAN,peritoneal neoplasm,4.0,63,7,26,341
+SIMVASTATIN,Disorder of lipid metabolism,3.0,89,20,29,609
+VALPROIC ACID,diffuse large B-cell lymphoma,3.0,66,46,120,1258
+FLUDARABINE PHOSPHATE,diffuse large B-cell lymphoma,3.0,114,14,120,1258
+ARIPIPRAZOLE,autism spectrum disorder,3.0,20,49,33,1095
+ACETAMINOPHEN,injury,3.0,78,21,79,1982
+SODIUM CHLORIDE,injury,3.0,266,0,79,1982
+SODIUM CHLORIDE,periodontal disorder,3.0,266,0,10,329
+MERCAPTOPURINE,T-lymphoblastic lymphoma,3.0,20,1,29,48
+CYCLOPHOSPHAMIDE,B-cell neoplasm,3.0,220,0,8,2590
+CYCLOPHOSPHAMIDE,retinoblastoma,3.0,220,0,20,187
+PIPERACILLIN SODIUM,infection,3.0,8,0,272,1529
+DORZOLAMIDE HYDROCHLORIDE,glaucoma,3.0,2,1,56,1101
+ONABOTULINUMTOXINA,cardiac arrhythmia,3.0,68,1,37,2029
+BEVACIZUMAB,central serous retinopathy,3.0,183,1,8,16
+TRASTUZUMAB,pericardial effusion,3.0,67,1,3,5
+ALTEPLASE,retinal artery occlusion,3.0,27,1,3,7
+HUMAN IMMUNOGLOBULIN G,Stiff-Person syndrome,3.0,57,0,12,27
+TOCILIZUMAB,Behcet's syndrome,3.0,63,1,14,160
+CARBOPLATIN,uterine neoplasm,3.0,158,0,10,4547
+CARBOPLATIN,vaginal cancer,3.0,158,0,6,35
+CARBOPLATIN,prostate cancer,3.0,158,0,277,3461
+CARBOPLATIN,malignant tumor of parathyroid gland,3.0,158,0,1,102
+FULVESTRANT,endometrial cancer,3.0,32,4,81,2711
+ANASTROZOLE,hypogonadism,3.0,19,10,26,1265
+DASATINIB,acute lymphoblastic leukemia,3.0,71,34,125,1982
+METFORMIN,metabolic syndrome,3.0,137,60,35,930
+DOXYCYCLINE ANHYDROUS,polyp,3.0,85,7,8,735
+MYCOPHENOLATE MOFETIL,extranodal nasal NK/T cell lymphoma,3.0,111,19,24,568
+ROSUVASTATIN,cardiovascular disease,3.0,67,15,209,9234
+OMEPRAZOLE,ulcerative colitis,3.0,61,15,77,1333
+TRIAMCINOLONE ACETONIDE,injury,3.0,55,1,79,1982
+DAUNORUBICIN HYDROCHLORIDE,B-cell acute lymphoblastic leukemia,3.0,21,1,35,670
+DAUNORUBICIN HYDROCHLORIDE,chronic myelomonocytic leukemia,3.0,21,1,29,203
+DEMECLOCYCLINE,brucellosis,3.0,17,1,6,16
+CEPHRADINE,streptococcal pneumonia,3.0,7,6,38,0
+TOPOTECAN HYDROCHLORIDE,ovarian carcinoma,3.0,64,1,61,1062
+DEXRAZOXANE,sarcoma,3.0,20,2,121,2499
+TOBRAMYCIN,infection,3.0,27,0,272,1529
+CAPECITABINE,metastatic melanoma,3.0,77,6,80,146
+BELIMUMAB,neuromyelitis optica,3.0,16,1,27,60
+IBRUTINIB,chronic lymphocytic leukemia,3.0,45,7,123,1441
+ICATIBANT ACETATE,hereditary angioedema,3.0,3,1,13,29
+CABOZANTINIB S-MALATE,thyroid carcinoma,3.0,21,2,27,1974
+VORTIOXETINE,major depressive disorder,3.0,6,15,146,1192
+AMPHOTERICIN B,brucellosis,3.0,44,1,6,16
+TACROLIMUS ANHYDROUS,Thalassemia,3.0,112,8,19,884
+PRAMIPEXOLE,Parkinson disease,3.0,13,8,127,1884
+BORTEZOMIB,Burkitts lymphoma,3.0,99,45,42,420
+METHOTREXATE,anaplastic large cell lymphoma,3.0,142,35,47,178
+DOXORUBICIN HYDROCHLORIDE,Mantle cell lymphoma,3.0,94,1,91,474
+DEXAMETHASONE,knee injury,3.0,255,27,1,20
+DEXAMETHASONE,blepharitis,3.0,255,27,12,16
+HYDROCORTISONE,infection,3.0,111,22,272,1529
+SODIUM STIBOGLUCONATE,trypanosomiasis,3.0,6,0,9,18
+TAZOBACTAM,cellulitis,3.0,25,2,16,147
+SIROLIMUS,neurofibromatosis,3.0,124,9,1,72
+OXALIPLATIN,cancer,3.0,90,0,335,14570
+TISLELIZUMAB,head and neck malignant neoplasia,3.0,53,1,115,4752
+SULFAMETHOXAZOLE,osteomyelitis,3.0,29,6,156,67
+ETOPOSIDE,MALT lymphoma,3.0,109,18,23,76
+ETOPOSIDE,T-cell acute lymphoblastic leukemia,3.0,109,18,39,577
+ETOPOSIDE,Central Nervous System Neoplasm,3.0,109,18,94,5901
+LANSOPRAZOLE,Zollinger-Ellison Syndrome,3.0,24,17,12,3
+DOXORUBICIN,diffuse large B-cell lymphoma,3.0,134,31,120,1258
+ENALAPRIL,congestive heart failure,3.0,26,8,67,213
+MITOXANTRONE,Granulocytic Sarcoma,3.0,37,7,1,22
+PIOGLITAZONE,Parkinson disease,3.0,58,8,127,1884
+ACETYLCYSTEINE,neuropathic pain,3.0,102,12,59,77
+PREDNISONE,membranous glomerulonephritis,3.0,181,16,12,77
+PIPERACILLIN,abscess,3.0,22,2,18,218
+QUETIAPINE,bipolar disorder,3.0,29,32,72,595
+CARVEDILOL,pulmonary arterial hypertension,3.0,23,31,49,474
+KETAMINE,rib fracture,3.0,57,34,7,34
+TEMOZOLOMIDE,digestive system neuroendocrine neoplasm,3.0,69,0,17,788
+LENALIDOMIDE,chronic myelomonocytic leukemia,3.0,71,8,29,203
+DOCETAXEL ANHYDROUS,ovarian carcinoma,3.0,99,31,61,1062
+ZOLEDRONIC ACID ANHYDROUS,breast neoplasm,3.0,45,3,123,7792
+GABAPENTIN,delirium,3.0,47,31,28,57
+VORINOSTAT,sarcoma,3.0,81,5,121,2499
+AMIFOSTINE,myelodysplastic syndrome,2.0,32,2,143,856
+BEXAROTENE,Cutaneous T-cell lymphoma,2.0,22,5,26,188
+SIMVASTATIN,rheumatoid arthritis,2.0,89,20,167,1127
+BUPIVACAINE,parathyroid adenoma,2.0,46,6,3,26
+DULOXETINE,fibromyalgia,2.0,25,10,40,136
+CELECOXIB,rheumatoid arthritis,2.0,92,12,167,1127
+SODIUM CHLORIDE,congestive heart failure,2.0,266,0,67,213
+SODIUM CHLORIDE,severe cutaneous adverse reaction,2.0,266,0,9,23
+SODIUM CHLORIDE,Aortic Coarctation,2.0,266,0,4,81
+SODIUM CHLORIDE,prostate cancer,2.0,266,0,277,3461
+TEMSIROLIMUS,anaplastic oligodendroglioma,2.0,66,7,30,341
+LEUPROLIDE,infertility,2.0,23,1,66,1911
+FONDAPARINUX,venous thromboembolism,2.0,9,2,19,308
+THYROTROPIN ALFA,papillary thyroid carcinoma,2.0,6,1,29,852
+FILGRASTIM,germ cell tumor,2.0,148,1,26,729
+RITUXIMAB,lymphoma,2.0,116,1,246,3348
+BEVACIZUMAB,colorectal adenocarcinoma,2.0,183,1,63,975
+FESOTERODINE FUMARATE,urgency urinary incontinence,2.0,1,2,16,5
+SAPROPTERIN,Hyperphenylalaninemia,2.0,21,5,1,21
+THIOSULFURIC ACID,rhabdomyosarcoma,2.0,12,1,28,436
+OXYGEN,pulmonary arterial hypertension,2.0,64,5,49,474
+DENOSUMAB,breast carcinoma,2.0,37,1,84,5720
+FORMOTEROL,allergic asthma,2.0,11,17,5,89
+PREDNISOLONE,congenital adrenal hyperplasia,2.0,153,6,9,154
+SORAFENIB,papillary thyroid carcinoma,2.0,92,27,29,852
+CARBOPLATIN,medulloblastoma,2.0,158,0,36,585
+CARBOPLATIN,verrucous carcinoma,2.0,158,0,9,40
+MITOXANTRONE HYDROCHLORIDE,acute monocytic leukemia,2.0,35,1,18,43
+DASATINIB,angioimmunoblastic T-cell lymphoma,2.0,71,34,20,168
+DASATINIB,gastrointestinal stromal tumor,2.0,71,34,47,628
+DOXYCYCLINE ANHYDROUS,amyloidosis,2.0,85,7,18,215
+DEMECLOCYCLINE,lymphogranuloma venereum,2.0,17,1,5,0
+CORTISONE ACETATE,epicondylitis,2.0,80,3,9,18
+OCTREOTIDE,neuroendocrine neoplasm,2.0,29,10,48,1544
+SILDENAFIL CITRATE,pulmonary arterial hypertension,2.0,28,1,49,474
+IPILIMUMAB,malignant glioma,2.0,92,1,46,4105
+FLUOROURACIL,stomach neoplasm,2.0,95,20,33,4063
+FLUOROURACIL,rectal carcinoma,2.0,95,20,16,755
+SILDENAFIL,cerebral small vessel disease,2.0,55,15,2,8
+DEXAMETHASONE SODIUM PHOSPHATE,contact dermatitis,2.0,59,1,22,56
+TEGAFUR,gastric adenocarcinoma,2.0,39,7,39,1850
+CABOZANTINIB,urothelial carcinoma,2.0,56,6,57,977
+INTERFERON ALFA,breast cancer,2.0,40,0,350,7703
+DORZOLAMIDE,ocular hypertension,2.0,2,6,20,45
+PEMETREXED,rectum cancer,2.0,64,7,91,937
+VANDETANIB,anaplastic oligodendroglioma,2.0,43,35,30,341
+AMPHOTERICIN B,coccidioidomycosis,2.0,44,1,5,2
+TACROLIMUS ANHYDROUS,graft versus host disease,2.0,112,8,85,189
+PEMBROLIZUMAB,endometrial neoplasm,2.0,165,1,12,141
+PEMBROLIZUMAB,pancreatic ductal adenocarcinoma,2.0,165,1,64,830
+COPANLISIB,triple-negative breast cancer,2.0,19,10,82,1542
+BORTEZOMIB,follicular lymphoma,2.0,99,45,86,158
+LEVOFLOXACIN ANHYDROUS,chronic bronchitis,2.0,39,11,45,29
+PAROMOMYCIN,cutaneous Leishmaniasis,2.0,4,0,9,136
+FUSIDIC ACID,yaws,2.0,53,7,9,0
+DEXAMETHASONE,sensorineural hearing loss,2.0,255,27,7,238
+TRANYLCYPROMINE,depressive disorder,2.0,6,2,141,1449
+OFLOXACIN,dysentery,2.0,36,8,3,12
+SULBACTAM,Escherichia coli Infections,2.0,9,0,19,13
+OXALIPLATIN,colorectal neoplasm,2.0,90,0,69,4491
+ZOLEDRONIC ACID,breast cancer,2.0,48,1,350,7703
+ETOPOSIDE,Ovarian Embryonal Carcinoma,2.0,109,18,3,4
+SELPERCATINIB,follicular thyroid carcinoma,2.0,6,3,19,258
+KETOROLAC,renal colic,2.0,30,5,13,25
+VINCRISTINE SULFATE,neuroblastoma,2.0,52,15,78,816
+DOXORUBICIN,rhabdomyosarcoma,2.0,134,31,28,436
+SUNITINIB,renal cell carcinoma,2.0,65,16,101,3000
+AMITRIPTYLINE,insomnia,2.0,16,46,44,830
+PREDNISONE,polymyositis,2.0,181,16,2,98
+PREDNISONE,adrenocortical insufficiency,2.0,181,16,10,264
+VENLAFAXINE,major depressive disorder,2.0,21,7,146,1192
+APRACLONIDINE,open-angle glaucoma,2.0,2,4,36,647
+MIDAZOLAM,HIV infection,2.0,90,20,233,560
+THIOTEPA,lymphoma,2.0,44,3,246,3348
+ZIPRASIDONE,depressive disorder,2.0,12,35,141,1449
+LIDOCAINE,non-allergic rhinitis,2.0,93,24,4,14
+CARTEOLOL,open-angle glaucoma,2.0,3,4,36,647
+TOPOTECAN,acute myeloid leukemia,2.0,63,7,184,2568
+TOPOTECAN,kidney Wilms tumor,2.0,63,7,10,256
+LENALIDOMIDE,prostate cancer,2.0,71,8,277,3461
+MELPHALAN,Stiff-Person syndrome,2.0,92,2,12,27
+ALENDRONIC ACID,osteitis deformans,2.0,17,5,11,226
+NORFLOXACIN,Pseudomonas aeruginosa infectious disease,2.0,28,6,10,0
+VINCRISTINE,kidney Wilms tumor,2.0,75,15,10,256
+CETIRIZINE,allergic rhinitis,1.0,16,2,97,474
+DICLOFENAC SODIUM,osteoarthritis,1.0,14,2,95,1410
+FLUCONAZOLE,Candidemia,1.0,30,5,9,4
+VALPROIC ACID,status epilepticus,1.0,66,46,15,57
+FLUDARABINE PHOSPHATE,T-cell acute lymphoblastic leukemia,1.0,114,14,39,577
+FLUDARABINE PHOSPHATE,Langerhans Cell Histiocytosis,1.0,114,14,23,77
+FLUDARABINE PHOSPHATE,follicular lymphoma,1.0,114,14,86,158
+IDARUBICIN,acute myelomonocytic leukemia,1.0,23,4,15,44
+CISPLATIN,germ cell tumor,1.0,159,0,26,729
+CISPLATIN,oropharynx cancer,1.0,159,0,13,134
+CISPLATIN,seminoma,1.0,159,0,4,218
+PRAVASTATIN,atherosclerosis,1.0,41,15,49,897
+PRAVASTATIN,coronary atherosclerosis,1.0,41,15,8,285
+RAMIPRIL,type 2 diabetes mellitus,1.0,21,5,174,2895
+PALONOSETRON,cancer,1.0,9,4,335,14570
+BECLOMETHASONE DIPROPIONATE,"Rhinitis, Allergic, Perennial",1.0,20,8,31,14
+SODIUM CHLORIDE,sudden cardiac arrest,1.0,266,0,22,77
+SODIUM CHLORIDE,cardiac arrest,1.0,266,0,23,155
+SODIUM CHLORIDE,pleural effusion,1.0,266,0,17,43
+SODIUM CHLORIDE,bronchopulmonary dysplasia,1.0,266,0,15,75
+CABERGOLINE,hyperprolactinemia,1.0,11,22,5,129
+LEUCOVORIN CALCIUM,Sandhoff disease,1.0,95,0,5,10
+DEXAMETHASONE PHOSPHORIC ACID,subacute thyroiditis,1.0,62,1,4,6
+ESOMEPRAZOLE,eosinophilic esophagitis,1.0,30,7,22,103
+ANAKINRA,COVID-19,1.0,49,1,276,1841
+RITUXIMAB,MALT lymphoma,1.0,116,1,23,76
+RITUXIMAB,neuromyelitis optica,1.0,116,1,27,60
+RITUXIMAB,acute graft vs. host disease,1.0,116,1,44,36
+BEVACIZUMAB,nasopharyngeal neoplasm,1.0,183,1,52,1081
+BEVACIZUMAB,Thymoma,1.0,183,1,19,161
+TRASTUZUMAB,male breast carcinoma,1.0,67,1,48,84
+HEPARIN SODIUM,COVID-19,1.0,44,1,276,1841
+PANITUMUMAB,colorectal neoplasm,1.0,28,1,69,4491
+DEXTROSE,diabetes mellitus,1.0,45,0,117,4894
+DENOSUMAB,osteogenesis imperfecta,1.0,37,1,15,400
+TRAMADOL,substance withdrawal syndrome,1.0,17,1,7,26
+FORMOTEROL,emphysema,1.0,11,17,32,136
+REPAGLINIDE,type 2 diabetes mellitus,1.0,12,8,174,2895
+PREDNISOLONE,Stevens-Johnson syndrome,1.0,153,6,9,14
+PREDNISOLONE,subacute thyroiditis,1.0,153,6,4,6
+PREDNISOLONE,sympathetic ophthalmia,1.0,153,6,6,1
+CARBOPLATIN,laryngeal squamous cell carcinoma,1.0,158,0,17,434
+CARBOPLATIN,lung cancer,1.0,158,0,156,5924
+SITAGLIPTIN,type 2 diabetes mellitus,1.0,20,5,174,2895
+DOXYCYCLINE ANHYDROUS,aneurysm,1.0,85,7,1,194
+DOXYCYCLINE ANHYDROUS,Graves ophthalmopathy,1.0,85,7,21,23
+DOXYCYCLINE ANHYDROUS,spotted fever,1.0,85,7,4,6
+TRIAMCINOLONE,eye disease,1.0,71,8,28,6371
+TRIAMCINOLONE,epicondylitis,1.0,71,8,9,18
+ROSUVASTATIN,atherosclerosis,1.0,67,15,49,897
+ERGOCALCIFEROL,bone giant cell tumor,1.0,71,34,2,5
+TENOFOVIR DISOPROXIL,hepatitis C virus infection,1.0,15,15,77,167
+SUNITINIB MALATE,oropharyngeal carcinoma,1.0,49,9,17,118
+DIPHENHYDRAMINE HYDROCHLORIDE,allergic rhinitis,1.0,16,1,97,474
+CLEMASTINE,urticaria,1.0,12,2,50,146
+FEXINIDAZOLE,Leishmaniasis,1.0,6,0,19,188
+IMATINIB MESYLATE,pulmonary venoocclusive disease,1.0,68,4,2,4
+CORTISONE ACETATE,allergic rhinitis,1.0,80,3,97,474
+CORTISONE ACETATE,chronic primary adrenal insufficiency,1.0,80,3,8,261
+LEUCOVORIN,medulloblastoma,1.0,105,1,36,585
+LEUCOVORIN,cerebral toxoplasmosis,1.0,105,1,6,1
+LEUCOVORIN,digestive system neoplasm,1.0,105,1,6,9378
+BILASTINE,allergic conjunctivitis,1.0,7,4,76,62
+RAMUCIRUMAB,gastric adenocarcinoma,1.0,33,1,39,1850
+CLOPIDOGREL,peripheral arterial disease,1.0,41,12,29,191
+IPILIMUMAB,meningioma,1.0,92,1,20,345
+REGORAFENIB,colorectal neoplasm,1.0,30,26,69,4491
+MAGNESIUM SULFATE ANHYDROUS,premature birth,1.0,56,9,41,208
+CABOZANTINIB,glioblastoma multiforme,1.0,56,6,152,3879
+EPTACOG ALFA (ACTIVATED),hemophilia A,1.0,8,1,20,101
+NIVOLUMAB,pituitary adenocarcinoma,1.0,136,1,1,17
+ASPARAGINASE,acute basophilic leukemia,1.0,20,0,8,25
+RADIUM DICHLORIDE,prostate carcinoma,1.0,10,0,69,2492
+DORZOLAMIDE,glaucoma,1.0,2,6,56,1101
+TOFACITINIB,polymyalgia rheumatica,1.0,34,7,11,55
+PEMETREXED,mesothelioma,1.0,64,7,71,584
+VANDETANIB,anaplastic astrocytoma,1.0,43,35,52,354
+ASPIRIN,brain infarction,1.0,130,35,3,34
+AMPHOTERICIN B,aspergillosis,1.0,44,1,17,19
+BENZYLPENICILLIN,scarlet fever,1.0,41,12,2,1
+LEVOKETOCONAZOLE,pituitary-dependent Cushing's disease,1.0,4,5,7,35
+BINIMETINIB,ovarian carcinoma,1.0,31,9,61,1062
+BINIMETINIB,endometrial carcinoma,1.0,31,9,38,883
+MOXIFLOXACIN,endophthalmitis,1.0,77,2,3,47
+MOXIFLOXACIN,tuberculosis,1.0,77,2,71,252
+LEVOFLOXACIN ANHYDROUS,maxillary sinusitis,1.0,39,11,5,0
+DURVALUMAB,colorectal adenocarcinoma,1.0,82,1,63,975
+DURVALUMAB,germ cell tumor,1.0,82,1,26,729
+DURVALUMAB,squamous cell lung carcinoma,1.0,82,1,32,1700
+DURVALUMAB,urogenital neoplasm,1.0,82,1,29,944
+OSIMERTINIB,lung adenocarcinoma,1.0,9,5,37,3788
+"LIPOIC ACID, ALPHA",secondary progressive multiple sclerosis,1.0,20,0,20,120
+SELINEXOR,neoplasm,1.0,38,3,453,15916
+DOCETAXEL,pancreatic neoplasm,1.0,103,15,27,2174
+DOXORUBICIN HYDROCHLORIDE,alveolar rhabdomyosarcoma,1.0,94,1,14,228
+FUSIDIC ACID,inclusion conjunctivitis,1.0,53,7,11,0
+FUSIDIC ACID,Escherichia coli Infections,1.0,53,7,19,13
+DEXAMETHASONE,contact dermatitis,1.0,255,27,22,56
+DEXAMETHASONE,brain edema,1.0,255,27,11,3
+DEXAMETHASONE,posterior uveitis,1.0,255,27,8,65
+DEXAMETHASONE,tenosynovitis,1.0,255,27,12,16
+DEXAMETHASONE,bursitis,1.0,255,27,16,25
+DEXAMETHASONE,osteoarthritis,1.0,255,27,95,1410
+DEXAMETHASONE,prostate cancer,1.0,255,27,277,3461
+DEXAMETHASONE,anaphylaxis,1.0,255,27,2,18
+HYDROCORTISONE,acute megakaryoblastic leukaemia,1.0,111,22,12,47
+HYDROCORTISONE,hemorrhoid,1.0,111,22,31,167
+HYDROCORTISONE,classic congenital adrenal hyperplasia due to 21-hydroxylase deficiency,1.0,111,22,7,14
+IRINOTECAN HYDROCHLORIDE,grade III meningioma,1.0,93,1,10,27
+VITAMIN E,type 2 diabetes mellitus,1.0,63,0,174,2895
+MAGNESIUM SULFATE,persistent fetal circulation syndrome,1.0,48,0,9,13
+REZAFUNGIN ACETATE,Candidemia,1.0,2,0,9,4
+OFLOXACIN,Mycoplasma pneumoniae pneumonia,1.0,36,8,13,0
+OFLOXACIN,acute gonococcal cervicitis,1.0,36,8,21,0
+OXALIPLATIN,gallbladder neoplasm,1.0,90,0,7,680
+ZOLEDRONIC ACID,osteosarcoma,1.0,48,1,63,1589
+HYDROCHLOROTHIAZIDE,hypertension,1.0,17,7,195,2975
+ETOPOSIDE,primitive neuroectodermal tumor,1.0,109,18,11,1261
+ETOPOSIDE,myeloid sarcoma,1.0,109,18,7,409
+ETOPOSIDE,"Lymphoma, AIDS-Related",1.0,109,18,28,31
+ETOPOSIDE,Opsoclonus-Myoclonus Syndrome,1.0,109,18,4,18
+NINTEDANIB,ovarian cancer,1.0,44,22,160,3231
+PYRILAMINE,vasomotor rhinitis,1.0,6,4,26,9
+CARMUSTINE,prostate cancer,1.0,43,1,277,3461
+IBUPROFEN,toothache,1.0,59,27,17,15
+IBUPROFEN,pharyngitis,1.0,59,27,49,32
+OLAPARIB,prostate cancer,1.0,66,8,277,3461
+LEVOFLOXACIN,bacterial conjunctivitis,1.0,33,0,16,3
+LEVOFLOXACIN,endophthalmitis,1.0,33,0,3,47
+SUNITINIB,hypopharyngeal carcinoma,1.0,65,16,17,40
+ISOTRETINOIN,gliosarcoma,1.0,46,5,74,113
+MITOXANTRONE,acute promyelocytic leukemia,1.0,37,7,23,113
+ACETYLCYSTEINE,post-traumatic stress disorder,1.0,102,12,60,208
+PENTOXIFYLLINE,acute coronary syndrome,1.0,40,28,42,122
+BETAMETHASONE,synovitis,1.0,68,14,11,14
+PREDNISONE,angioimmunoblastic T-cell lymphoma,1.0,181,16,20,168
+PREDNISONE,trichinosis,1.0,181,16,4,1
+PREDNISONE,microscopic polyangiitis,1.0,181,16,9,14
+PROMETHAZINE,migraine with aura,1.0,16,32,15,37
+METHYLPREDNISOLONE,eye disease,1.0,159,14,28,6371
+METHYLPREDNISOLONE,chronic primary adrenal insufficiency,1.0,159,14,8,261
+MIRTAZAPINE,drug dependence,1.0,13,14,58,315
+THIOTEPA,ganglioneuroblastoma,1.0,44,3,25,35
+THIOTEPA,leukemia,1.0,44,3,188,3607
+CILASTATIN,endocarditis,1.0,16,3,10,5
+CYTARABINE,acute myelomonocytic leukemia,1.0,71,20,15,44
+CYTARABINE,acute megakaryoblastic leukaemia,1.0,71,20,12,47
+BROMPHENIRAMINE,vasomotor rhinitis,1.0,7,6,26,9
+PYRIDOSTIGMINE BROMIDE,"spinal muscular atrophy, type III",1.0,8,1,1,53
+TOPOTECAN,glioblastoma multiforme,1.0,63,7,152,3879
+TOPOTECAN,myxoid liposarcoma,1.0,63,7,6,5
+CYCLOPHOSPHAMIDE ANHYDROUS,histiocytoma,1.0,227,9,6,509
+CYCLOPHOSPHAMIDE ANHYDROUS,GM1 gangliosidosis,1.0,227,9,2,3
+BUPROPION,cocaine dependence,1.0,32,10,82,101
+IMATINIB,synovial sarcoma,1.0,100,25,18,231
+BOSENTAN,pulmonary hypertension,1.0,22,5,31,503
+GUAIFENESIN,rhinitis,1.0,6,7,20,489

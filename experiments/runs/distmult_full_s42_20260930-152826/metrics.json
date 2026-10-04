@@ -1,0 +1,20 @@
+{
+    "run_name": "distmult_full_s42_20260930-152826",
+    "model": "distmult",
+    "variant": "full",
+    "seed": 42,
+    "split": "validation",
+    "best_epoch": 10,
+    "epochs_run": 25,
+    "training_seconds": 1405.0181303024292,
+    "parameters": 9055200,
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.12530936586549704,
+        "Hits@1": 0.05663265306122449,
+        "Hits@3": 0.13163265306122449,
+        "Hits@10": 0.25612244897959185,
+        "MeanRank": 261.3908163265306,
+        "MedianRank": 47.0
+    }
+}

@@ -6,3 +6,9 @@ __pycache__/
 
 data/raw/
 data/processed/
+
+# Phase 3 experiments: keep configs/metrics, ignore large artefacts
+experiments/runs/*/model.pt
+experiments/runs/*/*_ranks.parquet
+
+.DS_Store

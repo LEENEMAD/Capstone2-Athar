@@ -1,0 +1,62 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   distmult
+Variant: score_001
+Device:  mps
+
+GRAPH VARIANT: score_001
+------------------------
+Entities:  40,606
+Relations: 37
+Triples:   2,369,197
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/distmult_score_001_s42_20260930-151428
+Parameters: 8,128,600
+Positive triples per epoch: 2,686,681
+Epoch   1 | loss 0.6527 | 35.4s
+Epoch   2 | loss 0.6128 | 34.4s
+Epoch   3 | loss 0.6019 | 34.5s
+Epoch   4 | loss 0.5963 | 34.2s
+Epoch   5 | loss 0.5934 | 33.4s
+          validation MRR 0.1288 | Hits@1 0.0617 | Hits@10 0.2582 | median rank 45.0
+Epoch   6 | loss 0.5919 | 33.9s
+Epoch   7 | loss 0.5910 | 35.0s
+Epoch   8 | loss 0.5907 | 33.5s
+Epoch   9 | loss 0.5904 | 35.5s
+Epoch  10 | loss 0.5905 | 33.2s
+          validation MRR 0.1357 | Hits@1 0.0648 | Hits@10 0.2755 | median rank 43.0
+Epoch  11 | loss 0.5907 | 33.7s
+Epoch  12 | loss 0.5910 | 33.2s
+Epoch  13 | loss 0.5911 | 32.2s
+Epoch  14 | loss 0.5915 | 33.0s
+Epoch  15 | loss 0.5915 | 33.0s
+          validation MRR 0.1309 | Hits@1 0.0617 | Hits@10 0.2760 | median rank 45.0
+Epoch  16 | loss 0.5918 | 32.5s
+Epoch  17 | loss 0.5922 | 32.2s
+Epoch  18 | loss 0.5923 | 33.7s
+Epoch  19 | loss 0.5925 | 32.2s
+Epoch  20 | loss 0.5926 | 32.4s
+          validation MRR 0.1293 | Hits@1 0.0612 | Hits@10 0.2607 | median rank 48.0
+Epoch  21 | loss 0.5927 | 32.3s
+Epoch  22 | loss 0.5928 | 32.4s
+Epoch  23 | loss 0.5930 | 33.9s
+Epoch  24 | loss 0.5929 | 32.2s
+Epoch  25 | loss 0.5933 | 32.5s
+          validation MRR 0.1267 | Hits@1 0.0561 | Hits@10 0.2689 | median rank 47.0
+
+Early stopping: no improvement for 3 evaluations.
+
+BEST VALIDATION RESULT
+----------------------
+Best epoch: 10
+queries: 1960
+MRR: 0.1357
+Hits@1: 0.0648
+Hits@3: 0.1393
+Hits@10: 0.2755
+MeanRank: 241.6617
+MedianRank: 43.0000
+
+Training time: 13.9 min
+Saved to: /Users/leenemad/Desktop/ATHAR/experiments/runs/distmult_score_001_s42_20260930-151428

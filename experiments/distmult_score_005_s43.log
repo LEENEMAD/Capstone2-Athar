@@ -1,0 +1,68 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   distmult
+Variant: score_005
+Device:  mps
+
+GRAPH VARIANT: score_005
+------------------------
+Entities:  35,581
+Relations: 37
+Triples:   1,326,590
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/distmult_score_005_s43_20260930-155154
+Parameters: 7,123,600
+Positive triples per epoch: 1,644,074
+Epoch   1 | loss 0.6584 | 20.0s
+Epoch   2 | loss 0.6032 | 19.2s
+Epoch   3 | loss 0.5742 | 19.2s
+Epoch   4 | loss 0.5621 | 19.2s
+Epoch   5 | loss 0.5571 | 19.2s
+          validation MRR 0.1260 | Hits@1 0.0617 | Hits@10 0.2582 | median rank 45.0
+Epoch   6 | loss 0.5543 | 19.2s
+Epoch   7 | loss 0.5531 | 19.2s
+Epoch   8 | loss 0.5528 | 19.2s
+Epoch   9 | loss 0.5520 | 19.3s
+Epoch  10 | loss 0.5520 | 20.6s
+          validation MRR 0.1386 | Hits@1 0.0663 | Hits@10 0.2878 | median rank 41.0
+Epoch  11 | loss 0.5520 | 19.2s
+Epoch  12 | loss 0.5523 | 19.2s
+Epoch  13 | loss 0.5522 | 19.2s
+Epoch  14 | loss 0.5523 | 19.2s
+Epoch  15 | loss 0.5529 | 19.2s
+          validation MRR 0.1407 | Hits@1 0.0719 | Hits@10 0.2852 | median rank 40.0
+Epoch  16 | loss 0.5529 | 19.2s
+Epoch  17 | loss 0.5528 | 19.2s
+Epoch  18 | loss 0.5526 | 19.2s
+Epoch  19 | loss 0.5532 | 19.2s
+Epoch  20 | loss 0.5527 | 19.2s
+          validation MRR 0.1392 | Hits@1 0.0653 | Hits@10 0.2872 | median rank 40.0
+Epoch  21 | loss 0.5530 | 19.2s
+Epoch  22 | loss 0.5531 | 19.2s
+Epoch  23 | loss 0.5531 | 19.2s
+Epoch  24 | loss 0.5534 | 19.2s
+Epoch  25 | loss 0.5531 | 19.2s
+          validation MRR 0.1399 | Hits@1 0.0673 | Hits@10 0.2857 | median rank 40.0
+Epoch  26 | loss 0.5531 | 19.2s
+Epoch  27 | loss 0.5534 | 19.2s
+Epoch  28 | loss 0.5531 | 19.2s
+Epoch  29 | loss 0.5533 | 19.2s
+Epoch  30 | loss 0.5529 | 19.2s
+          validation MRR 0.1388 | Hits@1 0.0699 | Hits@10 0.2699 | median rank 43.0
+
+Early stopping: no improvement for 3 evaluations.
+
+BEST VALIDATION RESULT
+----------------------
+Best epoch: 15
+queries: 1960
+MRR: 0.1407
+Hits@1: 0.0719
+Hits@3: 0.1485
+Hits@10: 0.2852
+MeanRank: 234.8286
+MedianRank: 40.0000
+
+Training time: 9.6 min
+Saved to: /Users/leenemad/Desktop/ATHAR/experiments/runs/distmult_score_005_s43_20260930-155154
