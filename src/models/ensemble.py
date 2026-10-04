@@ -11,6 +11,9 @@ diseases: weights are picked on one half of the diseases and scored on
 the other, then the halves swap. The test set is never read.
 
     python -m src.models.ensemble --runs <rgcn-run> <distmult-run> [<complex-run>]
+
+A member written as runA+runB+runC is the average of those runs'
+standardised scores, e.g. the three seeds of one model.
 """
 
 import argparse
@@ -85,8 +88,13 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     device = pick_device(args.device)
-    run_dirs = [resolve_run_dir(run, args.experiment_dir) for run in args.runs]
-    variants = {read_json(d / "config.json")["variant"] for d in run_dirs}
+    members = [
+        [resolve_run_dir(run, args.experiment_dir) for run in member.split("+")]
+        for member in args.runs
+    ]
+    variants = {
+        read_json(d / "config.json")["variant"] for member in members for d in member
+    }
 
     if len(variants) != 1:
         raise SystemExit(f"All runs must use the same graph variant, got {sorted(variants)}.")
@@ -97,18 +105,23 @@ def main(argv=None):
     print("ATHAR - Score ensemble (validation only)")
     print("----------------------------------------")
 
-    # Score validation once per model.
+    # Score validation once per run; a member averages its runs.
     names, blocks = [], []
 
-    for run_dir in run_dirs:
-        model, config = load_trained_model(run_dir, graph, device)
-        scores = score_queries(
-            model, graph, validation, device, full_message_graph(model, graph, device)
-        )
-        ranks = query_ranks(scores, validation)
-        names.append(run_dir.name)
-        blocks.append(standardise(scores))
-        print(f"{config['model']:<9} alone: MRR {np.mean(1.0 / ranks):.4f}  ({run_dir.name})")
+    for member in members:
+        member_scores = []
+
+        for run_dir in member:
+            model, config = load_trained_model(run_dir, graph, device)
+            scores = score_queries(
+                model, graph, validation, device, full_message_graph(model, graph, device)
+            )
+            ranks = query_ranks(scores, validation)
+            member_scores.append(standardise(scores))
+            print(f"{config['model']:<9} alone: MRR {np.mean(1.0 / ranks):.4f}  ({run_dir.name})")
+
+        names.append("+".join(d.name for d in member))
+        blocks.append(standardise(sum(member_scores)))
 
     popularity = np.log1p(
         training_positive_counts(graph, validation.candidate_index).astype(float)
@@ -155,12 +168,18 @@ def main(argv=None):
     cv = metrics_from_ranks(cv_ranks)
     fitted = metrics_from_ranks(all_ranks[best])
 
+    # 95% bootstrap interval of the cross-validated MRR (resampling queries).
+    boot = np.random.default_rng(FOLD_SEED).integers(0, cv_ranks.size, (2000, cv_ranks.size))
+    boot_mrr = (1.0 / cv_ranks[boot]).mean(axis=1)
+    cv["MRR_95CI"] = [float(np.percentile(boot_mrr, 2.5)), float(np.percentile(boot_mrr, 97.5))]
+
     print("\nRESULT (validation)")
     print("-------------------")
     for name, ranks in zip(names, single):
         print(f"{name:<48} MRR {np.mean(1.0 / ranks):.4f}")
     print(f"{'ensemble, cross-validated (honest)':<48} MRR {cv['MRR']:.4f}  "
-          f"Hits@1 {cv['Hits@1']:.4f}  Hits@10 {cv['Hits@10']:.4f}  median {cv['MedianRank']:.1f}")
+          f"Hits@1 {cv['Hits@1']:.4f}  Hits@10 {cv['Hits@10']:.4f}  median {cv['MedianRank']:.1f}  "
+          f"95% CI {cv['MRR_95CI'][0]:.4f}-{cv['MRR_95CI'][1]:.4f}")
     print(f"{'ensemble, weights fitted on all validation':<48} MRR {fitted['MRR']:.4f}  (optimistic)")
     print(f"\nWeights picked per fold: {picks}")
     print(f"Final weights: models {dict(zip(names, best_weights))}, popularity {best_pop}")
@@ -175,9 +194,13 @@ def main(argv=None):
         "fold_seed": FOLD_SEED,
     }
 
-    output_dir = resolve_run_dir(args.runs[0], args.experiment_dir).parent.parent / "ensembles"
+    output_dir = members[0][0].parent.parent / "ensembles"
     output_dir.mkdir(exist_ok=True)
-    output_path = output_dir / ("ensemble_" + "__".join(names) + ".json")
+    label = "__".join(
+        member[0].name if len(member) == 1 else f"{member[0].name}_x{len(member)}"
+        for member in members
+    )
+    output_path = output_dir / f"ensemble_{label}.json"
     write_json(output_path, output)
     print(f"\nSaved: {output_path}")
 
