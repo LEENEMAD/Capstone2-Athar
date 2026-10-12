@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0003047,hepatitis C virus infection,C,1,53,CHEMBL2107825,TENOFOVIR ALAFENAMIDE,0.8922858,1
+EFO_0003047,hepatitis C virus infection,C,2,54,CHEMBL64391,ITRACONAZOLE,0.8472969,0
+EFO_0003047,hepatitis C virus infection,C,3,58,CHEMBL2109092,EPOETIN BETA,0.6222565,1
+EFO_0003047,hepatitis C virus infection,C,4,62,CHEMBL374478,RIFAMPIN,0.538396,4
+EFO_0003047,hepatitis C virus infection,C,5,70,CHEMBL556,DEFEROXAMINE,0.39874125,0
+EFO_0003047,hepatitis C virus infection,C,6,73,CHEMBL1200699,DOXYCYCLINE,0.3628747,2
+EFO_0003047,hepatitis C virus infection,C,7,74,CHEMBL1138,EZETIMIBE,0.30924892,2
+EFO_0003047,hepatitis C virus infection,C,8,78,CHEMBL129,ZIDOVUDINE,0.26982427,1
+EFO_0003047,hepatitis C virus infection,C,9,81,CHEMBL1349,VALACYCLOVIR,0.1754638,0
+EFO_0003047,hepatitis C virus infection,C,10,82,CHEMBL1433,DOXYCYCLINE ANHYDROUS,0.1665852,3

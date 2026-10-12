@@ -1,0 +1,91 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: BUPROPION
+Drug ID: CHEMBL894
+Disease: Parkinson disease
+Disease ID: MONDO_0005180
+
+Prediction information:
+Prediction rank: 3
+R-GCN model score: 0.301017
+Validation confidence tier: A
+Training indications: 32
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The R-GCN score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 5
+
+Supporting biological connections:
+
+Path 1:
+Gene: CYP2D6
+Gene ID: ENSG00000100197
+Gene name: cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.101495
+Disease-gene evidence count: 88
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 2:
+Gene: SLC6A2
+Gene ID: ENSG00000103546
+Gene name: solute carrier family 6 member 2
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.499819
+Disease-gene evidence count: 31
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Norepinephrine transporter inh…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: CYP2E1
+Gene ID: ENSG00000130649
+Gene name: cytochrome P450 family 2 subfamily E member 1
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.087793
+Disease-gene evidence count: 35
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 4:
+Gene: SLC6A3
+Gene ID: ENSG00000142319
+Gene name: solute carrier family 6 member 3
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.330400
+Disease-gene evidence count: 1195
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Dopamine transporter inhibitor\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 5:
+Gene: CYP2B6
+Gene ID: ENSG00000197408
+Gene name: cytochrome P450 family 2 subfamily B member 6
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.098904
+Disease-gene evidence count: 17
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the R-GCN prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

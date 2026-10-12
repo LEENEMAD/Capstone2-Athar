@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0004265,peripheral arterial disease,C,1,22,CHEMBL1496,ROSUVASTATIN,0.4488938,2
+EFO_0004265,peripheral arterial disease,C,2,23,CHEMBL1201202,FONDAPARINUX,0.4090848,1
+EFO_0004265,peripheral arterial disease,C,3,24,CHEMBL107,COLCHICINE,0.40318668,9
+EFO_0004265,peripheral arterial disease,C,4,27,CHEMBL393220,ATORVASTATIN CALCIUM,0.23284888,1
+EFO_0004265,peripheral arterial disease,C,5,30,CHEMBL573,NIACIN,-0.068107486,0
+EFO_0004265,peripheral arterial disease,C,6,31,CHEMBL1393,SPIRONOLACTONE,-0.07949448,2
+EFO_0004265,peripheral arterial disease,C,7,34,CHEMBL477,ADENOSINE,-0.13715935,0
+EFO_0004265,peripheral arterial disease,C,8,35,CHEMBL1487,ATORVASTATIN,-0.1833992,2
+EFO_0004265,peripheral arterial disease,C,9,38,CHEMBL1744447,ROSUVASTATIN CALCIUM,-0.30213594,1
+EFO_0004265,peripheral arterial disease,C,10,39,CHEMBL628,PENTOXIFYLLINE,-0.3569461,2

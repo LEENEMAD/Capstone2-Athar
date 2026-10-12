@@ -1,0 +1,188 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: TRETINOIN
+Drug ID: CHEMBL38
+Disease: prostate cancer
+Disease ID: MONDO_0008315
+
+Prediction information:
+Prediction rank: 7
+R-GCN model score: 0.415494
+Validation confidence tier: B
+Training indications: 37
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The R-GCN score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 13
+
+Supporting biological connections:
+
+Path 1:
+Gene: PDK4
+Gene ID: ENSG00000004799
+Gene name: pyruvate dehydrogenase kinase 4
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.158635
+Disease-gene evidence count: 18
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: RARB
+Gene ID: ENSG00000077092
+Gene name: retinoic acid receptor beta
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.114587
+Disease-gene evidence count: 59
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Retinoic acid receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: CYP3A5
+Gene ID: ENSG00000106258
+Gene name: cytochrome P450 family 3 subfamily A member 5
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.057693
+Disease-gene evidence count: 32
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 4:
+Gene: ALDH1A2
+Gene ID: ENSG00000128918
+Gene name: aldehyde dehydrogenase 1 family member A2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.082205
+Disease-gene evidence count: 19
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 5:
+Gene: RARA
+Gene ID: ENSG00000131759
+Gene name: retinoic acid receptor alpha
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.376125
+Disease-gene evidence count: 41
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Retinoic acid receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: CYP2C8
+Gene ID: ENSG00000138115
+Gene name: cytochrome P450 family 2 subfamily C member 8
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.235882
+Disease-gene evidence count: 8
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: RBP4
+Gene ID: ENSG00000138207
+Gene name: retinol binding protein 4
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.088489
+Disease-gene evidence count: 41
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 8:
+Gene: CYP1A1
+Gene ID: ENSG00000140465
+Gene name: cytochrome P450 family 1 subfamily A member 1
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.086519
+Disease-gene evidence count: 68
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 9:
+Gene: RXRG
+Gene ID: ENSG00000143171
+Gene name: retinoid X receptor gamma
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.074840
+Disease-gene evidence count: 2
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 10:
+Gene: CYP3A4
+Gene ID: ENSG00000160868
+Gene name: cytochrome P450 family 3 subfamily A member 4
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.055613
+Disease-gene evidence count: 85
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 11:
+Gene: RARG
+Gene ID: ENSG00000172819
+Gene name: retinoic acid receptor gamma
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.117586
+Disease-gene evidence count: 29
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Retinoic acid receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 12:
+Gene: RXRA
+Gene ID: ENSG00000186350
+Gene name: retinoid X receptor alpha
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.081556
+Disease-gene evidence count: 26
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 13:
+Gene: RXRB
+Gene ID: ENSG00000204231
+Gene name: retinoid X receptor beta
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.075523
+Disease-gene evidence count: 7
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the R-GCN prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

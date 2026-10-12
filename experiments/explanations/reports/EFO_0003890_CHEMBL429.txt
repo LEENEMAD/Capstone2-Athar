@@ -1,0 +1,146 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: LABETALOL
+Drug ID: CHEMBL429
+Disease: drug dependence
+Disease ID: EFO_0003890
+
+Prediction information:
+Prediction rank: 2
+R-GCN model score: 0.828063
+Validation confidence tier: A
+Training indications: 9
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The R-GCN score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 9
+
+Supporting biological connections:
+
+Path 1:
+Gene: ADRB1
+Gene ID: ENSG00000043591
+Gene name: adrenoceptor beta 1
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.115754
+Disease-gene evidence count: 13
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: ADRA1A
+Gene ID: ENSG00000120907
+Gene name: adrenoceptor alpha 1A
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.302932
+Disease-gene evidence count: 36
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: ADRA2A
+Gene ID: ENSG00000150594
+Gene name: adrenoceptor alpha 2A
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.515422
+Disease-gene evidence count: 60
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: ADRB2
+Gene ID: ENSG00000169252
+Gene name: adrenoceptor beta 2
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352607
+Disease-gene evidence count: 18
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: ADRA1B
+Gene ID: ENSG00000170214
+Gene name: adrenoceptor alpha 1B
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.302724
+Disease-gene evidence count: 23
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: ADRA1D
+Gene ID: ENSG00000171873
+Gene name: adrenoceptor alpha 1D
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.303694
+Disease-gene evidence count: 23
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: ADRA2C
+Gene ID: ENSG00000184160
+Gene name: adrenoceptor alpha 2C
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.514652
+Disease-gene evidence count: 54
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 8:
+Gene: ADRB3
+Gene ID: ENSG00000188778
+Gene name: adrenoceptor beta 3
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.105228
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 9:
+Gene: ADRA2B
+Gene ID: ENSG00000274286
+Gene name: adrenoceptor alpha 2B
+Drug-gene relationship: ANTAGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.514112
+Disease-gene evidence count: 67
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor antagonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the R-GCN prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

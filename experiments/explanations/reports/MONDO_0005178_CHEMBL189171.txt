@@ -1,0 +1,58 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: ACEMETACIN
+Drug ID: CHEMBL189171
+Disease: osteoarthritis
+Disease ID: MONDO_0005178
+
+Prediction information:
+Prediction rank: 6
+R-GCN model score: 0.281460
+Validation confidence tier: B
+Training indications: 2
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The R-GCN score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Training indication warning:
+This drug has only 1-2 known indications in the training graph. Phase 3 validation showed that drugs with few training indications generally ranked less reliably. Interpret this candidate with additional caution.
+
+Biological evidence:
+Shared-gene paths: 2
+
+Supporting biological connections:
+
+Path 1:
+Gene: PTGS2
+Gene ID: ENSG00000073756
+Gene name: prostaglandin-endoperoxide synthase 2
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.620202
+Disease-gene evidence count: 1736
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Cyclooxygenase inhibitor\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: PTGS1
+Gene ID: ENSG00000095303
+Gene name: prostaglandin-endoperoxide synthase 1
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.612471
+Disease-gene evidence count: 963
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Cyclooxygenase inhibitor\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the R-GCN prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

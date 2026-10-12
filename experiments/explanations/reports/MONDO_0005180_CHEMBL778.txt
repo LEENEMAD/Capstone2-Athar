@@ -1,0 +1,104 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: DEXMEDETOMIDINE
+Drug ID: CHEMBL778
+Disease: Parkinson disease
+Disease ID: MONDO_0005180
+
+Prediction information:
+Prediction rank: 10
+R-GCN model score: -0.125611
+Validation confidence tier: A
+Training indications: 53
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The R-GCN score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 6
+
+Supporting biological connections:
+
+Path 1:
+Gene: CYP2D6
+Gene ID: ENSG00000100197
+Gene name: cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.101495
+Disease-gene evidence count: 88
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 2:
+Gene: CYP2E1
+Gene ID: ENSG00000130649
+Gene name: cytochrome P450 family 2 subfamily E member 1
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.087793
+Disease-gene evidence count: 35
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 3:
+Gene: CYP1A2
+Gene ID: ENSG00000140505
+Gene name: cytochrome P450 family 1 subfamily A member 2
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.069902
+Disease-gene evidence count: 15
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: ADRA2A
+Gene ID: ENSG00000150594
+Gene name: adrenoceptor alpha 2A
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.100608
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor alpha-2 ag…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: ADRA2C
+Gene ID: ENSG00000184160
+Gene name: adrenoceptor alpha 2C
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.101532
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor alpha-2 ag…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: ADRA2B
+Gene ID: ENSG00000274286
+Gene name: adrenoceptor alpha 2B
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.348095
+Disease-gene evidence count: 56
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Adrenergic receptor alpha-2 ag…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the R-GCN prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

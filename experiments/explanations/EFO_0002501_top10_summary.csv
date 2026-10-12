@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0002501,anaplastic oligodendroglioma,A,1,23,CHEMBL1567,SUNITINIB MALATE,0.6700914,9
+EFO_0002501,anaplastic oligodendroglioma,A,2,34,CHEMBL1201577,CETUXIMAB,-0.035730958,1
+EFO_0002501,anaplastic oligodendroglioma,A,3,35,CHEMBL830,EFLORNITHINE,-0.103096485,0
+EFO_0002501,anaplastic oligodendroglioma,A,4,36,CHEMBL941,IMATINIB,-0.20987475,5
+EFO_0002501,anaplastic oligodendroglioma,A,5,37,CHEMBL11359,CISPLATIN,-0.3288188,0
+EFO_0002501,anaplastic oligodendroglioma,A,6,39,CHEMBL1282,IMIQUIMOD,-0.40050983,0
+EFO_0002501,anaplastic oligodendroglioma,A,7,40,CHEMBL1200796,CYCLOPHOSPHAMIDE,-0.40569532,0
+EFO_0002501,anaplastic oligodendroglioma,A,8,41,CHEMBL88,CYCLOPHOSPHAMIDE ANHYDROUS,-0.42458215,0
+EFO_0002501,anaplastic oligodendroglioma,A,9,42,CHEMBL1908360,EVEROLIMUS,-0.4398209,2
+EFO_0002501,anaplastic oligodendroglioma,A,10,43,CHEMBL90555,VINCRISTINE,-0.47775048,0

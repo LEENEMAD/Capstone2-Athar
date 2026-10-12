@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0001358,post-traumatic stress disorder,C,1,55,CHEMBL778,DEXMEDETOMIDINE,0.09489238,3
+EFO_0001358,post-traumatic stress disorder,C,2,56,CHEMBL708,ZIPRASIDONE,0.077563286,11
+EFO_0001358,post-traumatic stress disorder,C,3,58,CHEMBL715,OLANZAPINE,0.055249453,18
+EFO_0001358,post-traumatic stress disorder,C,4,60,CHEMBL637,VENLAFAXINE,0.026353836,3
+EFO_0001358,post-traumatic stress disorder,C,5,61,CHEMBL1508,ESCITALOPRAM,-0.04347372,15
+EFO_0001358,post-traumatic stress disorder,C,6,63,CHEMBL1201066,VENLAFAXINE HYDROCHLORIDE,-0.07680488,2
+EFO_0001358,post-traumatic stress disorder,C,7,66,CHEMBL70,MORPHINE,-0.14475358,3
+EFO_0001358,post-traumatic stress disorder,C,8,67,CHEMBL580,LORAZEPAM,-0.15648007,16
+EFO_0001358,post-traumatic stress disorder,C,9,68,CHEMBL243712,AMISULPRIDE,-0.1937586,5
+EFO_0001358,post-traumatic stress disorder,C,10,69,CHEMBL118,CELECOXIB,-0.2276429,2

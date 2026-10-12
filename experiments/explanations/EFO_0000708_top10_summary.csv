@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0000708,squamous cell lung carcinoma,B,1,28,CHEMBL4535757,SOTORASIB,0.43402147,1
+EFO_0000708,squamous cell lung carcinoma,B,2,29,CHEMBL1201748,CABAZITAXEL,0.40179396,12
+EFO_0000708,squamous cell lung carcinoma,B,3,30,CHEMBL3989514,IRINOTECAN HYDROCHLORIDE,0.35855824,1
+EFO_0000708,squamous cell lung carcinoma,B,4,33,CHEMBL53463,DOXORUBICIN,0.32534707,7
+EFO_0000708,squamous cell lung carcinoma,B,5,35,CHEMBL2103875,TRAMETINIB,0.23798299,3
+EFO_0000708,squamous cell lung carcinoma,B,6,36,CHEMBL601719,CRIZOTINIB,0.23766756,5
+EFO_0000708,squamous cell lung carcinoma,B,7,37,CHEMBL877,TRANEXAMIC ACID,0.23022604,0
+EFO_0000708,squamous cell lung carcinoma,B,8,38,CHEMBL1908360,EVEROLIMUS,0.15210885,2
+EFO_0000708,squamous cell lung carcinoma,B,9,39,CHEMBL1201451,ALBUMIN HUMAN,0.0621655,0
+EFO_0000708,squamous cell lung carcinoma,B,10,41,CHEMBL481,IRINOTECAN,0.00831306,6

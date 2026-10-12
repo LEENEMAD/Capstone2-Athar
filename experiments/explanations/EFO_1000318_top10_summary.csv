@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_1000318,Langerhans Cell Histiocytosis,A,1,22,CHEMBL848,LENALIDOMIDE,0.31807017,6
+EFO_1000318,Langerhans Cell Histiocytosis,A,2,25,CHEMBL1542,AZATHIOPRINE,-0.12814045,3
+EFO_1000318,Langerhans Cell Histiocytosis,A,3,27,CHEMBL178,DAUNORUBICIN,-0.18687654,0
+EFO_1000318,Langerhans Cell Histiocytosis,A,4,28,CHEMBL44657,ETOPOSIDE,-0.19858658,2
+EFO_1000318,Langerhans Cell Histiocytosis,A,5,29,CHEMBL131,PREDNISOLONE,-0.2519089,1
+EFO_1000318,Langerhans Cell Histiocytosis,A,6,31,CHEMBL941,IMATINIB,-0.4374559,1
+EFO_1000318,Langerhans Cell Histiocytosis,A,7,32,CHEMBL325041,BORTEZOMIB,-0.54398096,0
+EFO_1000318,Langerhans Cell Histiocytosis,A,8,33,CHEMBL2108989,ASPARAGINASE,-0.63608766,0
+EFO_1000318,Langerhans Cell Histiocytosis,A,9,34,CHEMBL1201587,ALEMTUZUMAB,-0.6930022,0
+EFO_1000318,Langerhans Cell Histiocytosis,A,10,36,CHEMBL160,CYCLOSPORINE,-0.73407656,0

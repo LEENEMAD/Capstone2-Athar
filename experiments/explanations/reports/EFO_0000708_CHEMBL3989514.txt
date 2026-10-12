@@ -1,0 +1,45 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: IRINOTECAN HYDROCHLORIDE
+Drug ID: CHEMBL3989514
+Disease: squamous cell lung carcinoma
+Disease ID: EFO_0000708
+
+Prediction information:
+Prediction rank: 3
+R-GCN model score: 0.358558
+Validation confidence tier: B
+Training indications: 93
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The R-GCN score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Possible duplicate drug-form warning:
+This candidate may represent a different form of another drug in the same disease ranking. The match is based on drug-name normalization only and requires chemical identity review.
+
+Biological evidence:
+Shared-gene paths: 1
+
+Supporting biological connections:
+
+Path 1:
+Gene: TOP1
+Gene ID: ENSG00000198900
+Gene name: DNA topoisomerase I
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.207889
+Disease-gene evidence count: 2
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DNA topoisomerase I inhibitor\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the R-GCN prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

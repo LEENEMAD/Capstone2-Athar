@@ -1,0 +1,7 @@
+target_raw_id,gene_symbol,gene_name,drug_gene_relation,disease_gene_relation,disease_id,disease_name,drug_id,drug_name,rank
+ENSG00000131747,TOP2A,DNA topoisomerase II alpha,DRUG_GENE::INHIBITOR,DISEASE_GENE::ASSOCIATED_WITH,EFO_0000224,acute promyelocytic leukemia,CHEMBL44657,ETOPOSIDE,2
+ENSG00000113721,PDGFRB,platelet derived growth factor receptor beta,DRUG_GENE::INHIBITOR,DISEASE_GENE::ASSOCIATED_WITH,EFO_0000224,acute promyelocytic leukemia,CHEMBL941,IMATINIB,6
+ENSG00000157404,KIT,"KIT proto-oncogene, receptor tyrosine kinase",DRUG_GENE::INHIBITOR,DISEASE_GENE::ASSOCIATED_WITH,EFO_0000224,acute promyelocytic leukemia,CHEMBL941,IMATINIB,6
+ENSG00000048052,HDAC9,histone deacetylase 9,DRUG_GENE::TARGET,DISEASE_GENE::ASSOCIATED_WITH,EFO_0000224,acute promyelocytic leukemia,CHEMBL109,VALPROIC ACID,9
+ENSG00000132170,PPARG,peroxisome proliferator activated receptor gamma,DRUG_GENE::TARGET,DISEASE_GENE::ASSOCIATED_WITH,EFO_0000224,acute promyelocytic leukemia,CHEMBL109,VALPROIC ACID,9
+ENSG00000196591,HDAC2,histone deacetylase 2,DRUG_GENE::TARGET,DISEASE_GENE::ASSOCIATED_WITH,EFO_0000224,acute promyelocytic leukemia,CHEMBL109,VALPROIC ACID,9

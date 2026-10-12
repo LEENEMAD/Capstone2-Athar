@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0000403,diffuse large B-cell lymphoma,A,1,37,CHEMBL44657,ETOPOSIDE,1.1867931,6
+EFO_0000403,diffuse large B-cell lymphoma,A,2,38,CHEMBL2141296,IXAZOMIB,1.1845367,2
+EFO_0000403,diffuse large B-cell lymphoma,A,3,99,CHEMBL3349607,PASIREOTIDE,0.43968993,0
+EFO_0000403,diffuse large B-cell lymphoma,A,4,105,CHEMBL852,MELPHALAN,0.36997956,0
+EFO_0000403,diffuse large B-cell lymphoma,A,5,106,CHEMBL3545432,IXAZOMIB CITRATE,0.35034108,1
+EFO_0000403,diffuse large B-cell lymphoma,A,6,108,CHEMBL1200645,ETOPOSIDE PHOSPHATE,0.29451978,1
+EFO_0000403,diffuse large B-cell lymphoma,A,7,112,CHEMBL1201265,METHYLPREDNISOLONE HEMISUCCINATE,0.2507441,1
+EFO_0000403,diffuse large B-cell lymphoma,A,8,123,CHEMBL189963,PALBOCICLIB,0.1975615,4
+EFO_0000403,diffuse large B-cell lymphoma,A,9,128,CHEMBL1789843,BELIMUMAB,0.08743942,1
+EFO_0000403,diffuse large B-cell lymphoma,A,10,132,CHEMBL4297723,CEMIPLIMAB,0.00877136,1

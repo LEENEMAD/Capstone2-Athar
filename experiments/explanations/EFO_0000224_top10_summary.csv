@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0000224,acute promyelocytic leukemia,C,1,23,CHEMBL848,LENALIDOMIDE,0.21084368,0
+EFO_0000224,acute promyelocytic leukemia,C,2,26,CHEMBL44657,ETOPOSIDE,-0.15469646,1
+EFO_0000224,acute promyelocytic leukemia,C,3,27,CHEMBL2108989,ASPARAGINASE,-0.18681097,0
+EFO_0000224,acute promyelocytic leukemia,C,4,28,CHEMBL1200796,CYCLOPHOSPHAMIDE,-0.36023584,0
+EFO_0000224,acute promyelocytic leukemia,C,5,29,CHEMBL1489,AZACITIDINE,-0.48525614,0
+EFO_0000224,acute promyelocytic leukemia,C,6,30,CHEMBL941,IMATINIB,-0.52221775,2
+EFO_0000224,acute promyelocytic leukemia,C,7,31,CHEMBL1201583,BEVACIZUMAB,-0.64485335,0
+EFO_0000224,acute promyelocytic leukemia,C,8,32,CHEMBL90555,VINCRISTINE,-0.6887003,0
+EFO_0000224,acute promyelocytic leukemia,C,9,33,CHEMBL109,VALPROIC ACID,-0.8331568,3
+EFO_0000224,acute promyelocytic leukemia,C,10,34,CHEMBL88,CYCLOPHOSPHAMIDE ANHYDROUS,-0.8488191,0
