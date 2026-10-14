@@ -1,51 +1,101 @@
 disease_id,disease_name,validation_queries,validation_MRR,median_rank,in_top10,disease_genes,confidence_tier
-EFO_0000514,germ cell tumor,4,0.627,1.5,3,729,A
-EFO_0000209,T-cell acute lymphoblastic leukemia,3,0.528,3.0,3,577,A
-EFO_0000503,gastric adenocarcinoma,3,0.505,2.0,2,1850,A
-EFO_0004142,colorectal neoplasm,6,0.432,8.0,3,4491,A
-EFO_0000637,osteosarcoma,3,0.419,4.0,2,1589,A
-EFO_0001075,ovarian carcinoma,5,0.417,3.0,5,1062,A
-EFO_0004252,nasopharyngeal neoplasm,3,0.404,9.0,3,1081,A
-EFO_0005854,allergic rhinitis,8,0.402,15.0,4,474,A
-EFO_0000641,papillary thyroid carcinoma,3,0.389,2.0,3,852,A
-MONDO_0005041,glaucoma,4,0.383,6.5,4,1101,A
-EFO_1000318,Langerhans Cell Histiocytosis,3,0.378,10.0,2,77,A
-MONDO_0019004,kidney Wilms tumor,3,0.375,2.0,3,256,A
-EFO_1001512,endometrial carcinoma,4,0.359,6.5,4,883,A
-EFO_1001465,gliosarcoma,4,0.344,5.5,3,113,A
-MONDO_0008903,lung cancer,4,0.338,6.0,3,5924,A
-EFO_0003914,atherosclerosis,8,0.336,7.5,5,897,A
-EFO_0007141,allergic conjunctivitis,4,0.318,7.5,3,62,A
-EFO_0003890,drug dependence,4,0.309,10.5,2,315,A
-EFO_0002501,anaplastic oligodendroglioma,4,0.279,8.0,2,341,A
-EFO_0002918,rhabdomyosarcoma,4,0.277,8.5,2,436,A
-EFO_0000501,follicular thyroid carcinoma,4,0.264,4.0,3,258,A
-EFO_0008528,urothelial carcinoma,4,0.21,9.0,2,977,A
-EFO_0005687,fibromyalgia,3,0.205,9.0,2,136,A
-EFO_1001901,neuroendocrine neoplasm,4,0.203,6.5,3,1544,A
-MONDO_0005180,Parkinson disease,4,0.175,16.0,2,1884,A
-EFO_0000403,diffuse large B-cell lymphoma,9,0.171,9.0,6,1258,A
-EFO_0003869,breast neoplasm,3,0.171,6.0,2,7792,A
-EFO_0003032,anaplastic large cell lymphoma,4,0.156,10.0,3,178,A
-EFO_0003917,premature birth,3,0.343,47.0,1,208,B
-EFO_0000708,squamous cell lung carcinoma,4,0.288,16.0,1,1700,B
-MONDO_0008315,prostate cancer,17,0.269,31.0,6,3461,B
-MONDO_0005178,osteoarthritis,9,0.252,58.0,3,1410,B
-EFO_0006861,male breast carcinoma,6,0.21,31.0,2,84,B
-MONDO_0018906,follicular lymphoma,9,0.21,12.0,3,158,B
-EFO_0000588,mesothelioma,8,0.197,13.0,3,584,B
-EFO_0004698,insomnia,3,0.196,21.0,1,830,B
-EFO_0000464,emphysema,6,0.184,41.0,1,136,B
-MONDO_0018076,tuberculosis,7,0.176,39.0,2,252,B
-EFO_0001361,pulmonary arterial hypertension,8,0.173,56.5,3,474,B
-EFO_0000565,leukemia,8,0.173,33.5,2,3607,B
-EFO_0000224,acute promyelocytic leukemia,3,0.343,65.0,1,113,C
-MONDO_0005148,type 2 diabetes mellitus,12,0.337,164.0,4,2895,C
-EFO_0004265,peripheral arterial disease,3,0.337,155.0,1,191,C
-EFO_0003860,pancreatic neoplasm,3,0.336,210.0,1,2174,C
-EFO_0003863,urogenital neoplasm,4,0.254,168.5,1,944,C
-EFO_0003047,hepatitis C virus infection,5,0.213,218.0,1,167,C
-EFO_0002610,cocaine dependence,6,0.212,75.0,2,101,C
-EFO_0000519,glioblastoma multiforme,12,0.195,88.5,3,3879,C
-EFO_0001358,post-traumatic stress disorder,6,0.178,120.5,1,208,C
-EFO_0000621,neuroblastoma,3,0.171,88.0,1,816,C
+EFO_0000209,T-cell acute lymphoblastic leukemia,3,1.0,1.0,3,577,A
+MONDO_0005041,glaucoma,4,0.875,1.0,4,1101,A
+MONDO_0019004,kidney Wilms tumor,3,0.833,1.0,3,256,A
+EFO_0002916,esophageal carcinoma,4,0.812,1.0,4,2177,A
+EFO_0001075,ovarian carcinoma,5,0.8,1.0,5,1062,A
+EFO_0000641,papillary thyroid carcinoma,3,0.778,1.0,3,852,A
+MONDO_0008903,lung cancer,4,0.753,1.0,3,5924,A
+MONDO_0004986,urinary bladder carcinoma,3,0.672,1.0,2,1544,A
+EFO_0003777,heart disease,3,0.669,1.0,2,5984,A
+EFO_0000708,squamous cell lung carcinoma,4,0.524,11.0,2,1700,A
+EFO_0007141,allergic conjunctivitis,4,0.523,7.0,2,62,A
+EFO_0000771,bacterial disease,7,0.522,2.0,5,1205,A
+EFO_0008528,urothelial carcinoma,4,0.509,2.0,3,977,A
+EFO_0003032,anaplastic large cell lymphoma,4,0.506,2.0,3,178,A
+EFO_0000514,germ cell tumor,4,0.504,2.0,3,729,A
+EFO_0002609,juvenile idiopathic arthritis,3,0.503,2.0,2,196,A
+EFO_0004252,nasopharyngeal neoplasm,3,0.5,4.0,3,1081,A
+EFO_0000403,diffuse large B-cell lymphoma,9,0.456,4.0,7,1258,A
+EFO_0000701,skin disease,3,0.454,3.0,2,7309,A
+EFO_1000318,Langerhans Cell Histiocytosis,3,0.449,3.0,2,77,A
+EFO_0005854,allergic rhinitis,8,0.442,6.5,5,474,A
+EFO_0000501,follicular thyroid carcinoma,4,0.438,4.0,4,258,A
+EFO_0004992,Otitis media,3,0.426,4.0,2,64,A
+EFO_0004142,colorectal neoplasm,6,0.419,2.0,4,4491,A
+EFO_0000274,atopic eczema,6,0.416,5.5,4,387,A
+EFO_0000681,renal cell carcinoma,8,0.414,11.0,4,3000,A
+EFO_0003914,atherosclerosis,8,0.414,11.5,4,897,A
+EFO_1000158,Central Nervous System Neoplasm,4,0.398,6.5,2,5901,A
+EFO_1000637,acute respiratory distress syndrome,3,0.394,9.0,2,293,A
+EFO_0002918,rhabdomyosarcoma,4,0.388,4.0,3,436,A
+MONDO_0018906,follicular lymphoma,9,0.387,9.0,5,158,A
+MONDO_0005180,Parkinson disease,4,0.375,2.0,3,1884,A
+EFO_0000621,neuroblastoma,3,0.371,9.0,2,816,A
+EFO_0005687,fibromyalgia,3,0.37,10.0,2,136,A
+MONDO_0021063,malignant colon neoplasm,3,0.367,10.0,2,1082,A
+EFO_0000691,sarcoma,7,0.366,4.0,4,2499,A
+EFO_0000220,acute lymphoblastic leukemia,8,0.35,11.5,4,1982,A
+MONDO_0000873,lymphoblastic lymphoma,4,0.342,8.5,2,69,A
+EFO_0000588,mesothelioma,8,0.333,11.0,4,584,A
+EFO_0005681,Staphylococcus aureus infection,5,0.314,2.0,3,57,A
+EFO_0002501,anaplastic oligodendroglioma,4,0.313,9.5,2,341,A
+EFO_1001465,gliosarcoma,4,0.311,13.5,2,113,A
+EFO_0000384,Crohn's disease,4,0.305,20.0,2,783,A
+MONDO_0001187,urinary bladder cancer,7,0.282,8.0,4,2083,A
+MONDO_0018076,tuberculosis,7,0.24,7.0,4,252,A
+EFO_0000309,Burkitts lymphoma,4,0.238,8.0,2,420,A
+EFO_0000503,gastric adenocarcinoma,3,0.232,3.0,2,1850,A
+EFO_0000182,hepatocellular carcinoma,8,0.222,5.0,6,5073,A
+EFO_0000224,acute promyelocytic leukemia,3,0.216,8.0,2,113,A
+EFO_0000637,osteosarcoma,3,0.169,6.0,2,1589,A
+EFO_1001512,endometrial carcinoma,4,0.167,9.5,2,883,A
+EFO_1001901,neuroendocrine neoplasm,4,0.155,5.5,3,1544,A
+MONDO_0005178,osteoarthritis,9,0.452,35.0,4,1410,B
+EFO_0000464,emphysema,6,0.355,24.0,2,136,B
+EFO_0004264,vascular disease,3,0.347,49.0,1,7029,B
+EFO_0002610,cocaine dependence,6,0.346,32.5,2,101,B
+MONDO_0005090,schizophrenia,12,0.334,11.0,5,1638,B
+EFO_1000984,inflammatory breast carcinoma,4,0.284,21.5,1,95,B
+EFO_0003756,autism spectrum disorder,5,0.282,16.0,2,1095,B
+MONDO_0010679,Duchenne muscular dystrophy,4,0.28,22.0,1,165,B
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,4,0.276,31.5,1,4848,B
+EFO_0007486,sinusitis,5,0.256,57.0,2,201,B
+EFO_0000544,infection,11,0.231,23.0,4,1529,B
+EFO_0006861,male breast carcinoma,6,0.23,21.0,2,84,B
+EFO_0000095,chronic lymphocytic leukemia,10,0.228,27.0,4,1441,B
+EFO_0000183,Hodgkins lymphoma,5,0.224,28.0,1,860,B
+MONDO_0008315,prostate cancer,17,0.223,26.0,6,3461,B
+MONDO_0002158,fallopian tube cancer,6,0.219,16.5,2,228,B
+EFO_0003106,pneumonia,6,0.208,37.5,3,296,B
+MONDO_0002009,major depressive disorder,12,0.199,51.0,5,1192,B
+EFO_0003833,brain neoplasm,8,0.185,35.5,3,1482,B
+MONDO_0002367,kidney cancer,3,0.184,29.0,1,3119,B
+EFO_0002617,metastatic melanoma,8,0.177,17.5,3,146,B
+EFO_0000574,lymphoma,16,0.175,26.0,5,3348,B
+EFO_0003917,premature birth,3,0.175,45.0,1,208,B
+EFO_0000673,prostate adenocarcinoma,7,0.171,42.0,1,1309,B
+EFO_0000565,leukemia,8,0.17,33.5,2,3607,B
+MONDO_0001056,gastric cancer,7,0.167,33.0,1,4050,B
+EFO_0000373,congestive heart failure,9,0.166,21.0,4,213,B
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",4,0.152,23.5,1,106,B
+EFO_0004265,peripheral arterial disease,3,0.34,94.0,1,191,C
+EFO_0003860,pancreatic neoplasm,3,0.336,221.0,1,2174,C
+MONDO_0007915,systemic lupus erythematosus,7,0.293,149.0,2,878,C
+EFO_0003047,hepatitis C virus infection,5,0.272,67.0,2,167,C
+MONDO_0005148,type 2 diabetes mellitus,12,0.269,90.0,4,2895,C
+EFO_0000519,glioblastoma multiforme,12,0.259,75.5,3,3879,C
+EFO_0003863,urogenital neoplasm,4,0.258,90.5,1,944,C
+MONDO_0013730,graft versus host disease,4,0.251,395.5,1,189,C
+EFO_0000546,injury,9,0.247,86.0,3,1982,C
+EFO_0000616,neoplasm,20,0.233,113.5,7,15916,C
+EFO_1001951,colorectal carcinoma,5,0.211,98.0,1,4000,C
+EFO_0000537,hypertension,10,0.207,313.0,2,2975,C
+EFO_0001358,post-traumatic stress disorder,6,0.2,77.5,2,208,C
+EFO_0000319,cardiovascular disease,6,0.179,71.0,1,9234,C
+MONDO_0007254,breast cancer,11,0.178,66.0,3,7703,C
+EFO_0000094,B-cell acute lymphoblastic leukemia,3,0.174,72.0,1,670,C
+EFO_0001073,obesity,6,0.169,288.0,1,1096,C
+EFO_0003931,bone fracture,3,0.168,210.0,1,574,C
+MONDO_0100096,COVID-19,15,0.151,162.0,3,1841,C
+EFO_0000764,HIV infection,16,0.15,108.5,4,560,C

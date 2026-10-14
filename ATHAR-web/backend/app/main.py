@@ -10,7 +10,7 @@ from .schemas import CandidateDetail, Disease, PredictionRequest, PredictionResp
 app = FastAPI(
     title="ATHAR Research API",
     version="0.2.0",
-    description="Serves ATHAR's locked R-GCN rankings and Phase 4 gene-level explanations.",
+    description="Serves ATHAR's locked final-blend rankings and Phase 4 gene-level explanations.",
 )
 
 app.add_middleware(
@@ -47,7 +47,7 @@ def create_prediction(request: PredictionRequest):
     repo = get_repository()
     disease = repo.get_disease(request.disease_id)
     if not disease:
-        raise HTTPException(status_code=404, detail="This disease is not in ATHAR's 50 explained diseases.")
+        raise HTTPException(status_code=404, detail="This disease is not in ATHAR's 100 explained diseases.")
     return {
         "request_id": str(uuid4()),
         "disease": disease,

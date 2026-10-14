@@ -38,7 +38,7 @@ class CandidateSummary(BaseModel):
     drug_name: str
     rank: int
     rank_all: int
-    # Raw R-GCN score: can be negative, only comparable inside one disease list.
+    # Raw final-blend score: can be negative, only comparable inside one disease list.
     model_score: float
     relative_score: float = Field(ge=0, le=1)
     confidence_tier: str

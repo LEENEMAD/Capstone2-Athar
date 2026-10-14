@@ -2,7 +2,7 @@
 
 Nothing here runs the model. By default it reads copies kept in backend/data/:
   athar_explanations.json   <- ATHAR repo: experiments/explanations/
-  selected_diseases.csv     <- ATHAR repo: experiments/runs/<locked run>/rankings/
+  selected_diseases.csv     <- ATHAR repo: experiments/blends/rankings/
 
 To read straight from the team repository instead, set ATHAR_ROOT to its path.
 """
@@ -16,8 +16,8 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
-LOCKED_RUN = "rgcn_score_005_s42_20260930-161436"
-MODEL_VERSION = "R-GCN · score_005 graph · seed 42 (locked)"
+RANKINGS_DIR = "experiments/blends/rankings"
+MODEL_VERSION = "Final blend · R-GCN + DistMult + similar-diseases rule · score_005 graph (locked)"
 
 RESEARCH_WARNING = (
     "ATHAR results are research hypotheses only. They do not establish clinical "
@@ -44,7 +44,7 @@ def data_paths() -> tuple[Path, Path]:
         root = Path(env).resolve()
         return (
             root / "experiments/explanations/athar_explanations.json",
-            root / "experiments/runs" / LOCKED_RUN / "rankings/selected_diseases.csv",
+            root / RANKINGS_DIR / "selected_diseases.csv",
         )
     return DATA_DIR / "athar_explanations.json", DATA_DIR / "selected_diseases.csv"
 

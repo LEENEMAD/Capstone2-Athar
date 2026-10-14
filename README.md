@@ -465,15 +465,15 @@ This work should be kept as part of the project history and dataset-selection ju
 
 Built by Rama Al-Shomali. Lives in `ATHAR-web/`.
 
-A React + FastAPI application that lets a researcher choose one of the 50
-explained diseases, review the top 10 ranked candidates from the locked R-GCN
+A React + FastAPI application that lets a researcher choose one of the 100
+explained diseases, review the top 10 ranked candidates from the locked final-blend
 model, and inspect the shared-gene evidence for each drug.
 
 ## What it uses
 
 | Source | File |
 | --- | --- |
-| Phase 3 | `experiments/runs/rgcn_score_005_s42_20260930-161436/rankings/selected_diseases.csv` |
+| Phase 3 | `experiments/blends/rankings/selected_diseases.csv` |
 | Phase 4 | `experiments/explanations/athar_explanations.json` |
 
 Copies of both are kept in `ATHAR-web/backend/data/` so the app runs on its own.
@@ -483,7 +483,7 @@ runs or retrains the model.
 
 ## Screens
 
-1. **Disease selection**: the 50 diseases grouped by confidence tier (A/B/C), with search.
+1. **Disease selection**: the 100 diseases grouped by confidence tier (A/B/C), with search.
 2. **Ranked candidates**: top 10 drugs with model score, known uses, shared genes and review flags.
 3. **Candidate details**: each shared gene shown as Drug → Gene ← Disease, with
    evidence score, supporting records, mechanism of action, sources and limitations.

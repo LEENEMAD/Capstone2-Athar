@@ -147,7 +147,7 @@ function Home() {
         <article>
           <span className="step">1</span>
           <h3>Rank</h3>
-          <p>A locked R-GCN model scores 3,700 approved drugs and removes ones already known to treat the disease.</p>
+          <p>A locked model (a blend of R-GCN, DistMult and a similar-diseases rule) scores 3,700 approved drugs and removes ones already known to treat the disease.</p>
         </article>
         <article>
           <span className="step">2</span>
@@ -229,7 +229,7 @@ function Results() {
             ))}
           </div>
           <p className="note">
-            Scores are R-GCN ranking scores, not probabilities, and only compare drugs inside this list.
+            Scores are model ranking scores, not probabilities, and only compare drugs inside this list.
             Known uses is how many diseases the drug already treats in the graph; drugs with very few are ranked less reliably.
             Model: {data.model_version}.
           </p>
