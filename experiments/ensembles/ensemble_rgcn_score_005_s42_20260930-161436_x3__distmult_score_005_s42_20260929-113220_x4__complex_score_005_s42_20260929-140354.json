@@ -1,0 +1,61 @@
+{
+    "runs": [
+        "rgcn_score_005_s42_20260930-161436+rgcn_score_005_s43_20261001-140756+rgcn_score_005_s44_20261002-005249",
+        "distmult_score_005_s42_20260929-113220+distmult_score_005_s42_20261004-102543+distmult_score_005_s43_20260930-155154+distmult_score_005_s44_20260930-160135",
+        "complex_score_005_s42_20260929-140354"
+    ],
+    "single_model_MRR": {
+        "rgcn_score_005_s42_20260930-161436+rgcn_score_005_s43_20261001-140756+rgcn_score_005_s44_20261002-005249": 0.18401773184364167,
+        "distmult_score_005_s42_20260929-113220+distmult_score_005_s42_20261004-102543+distmult_score_005_s43_20260930-155154+distmult_score_005_s44_20260930-160135": 0.17837765530104888,
+        "complex_score_005_s42_20260929-140354": 0.13974222188870244
+    },
+    "cross_validated": {
+        "queries": 1960,
+        "MRR": 0.20909227373137043,
+        "Hits@1": 0.1239795918367347,
+        "Hits@3": 0.23316326530612244,
+        "Hits@10": 0.3678571428571429,
+        "MeanRank": 164.79285714285714,
+        "MedianRank": 26.0,
+        "MRR_95CI": [
+            0.19381965939178908,
+            0.22335633870477448
+        ]
+    },
+    "fitted_on_all_validation": {
+        "queries": 1960,
+        "MRR": 0.2115539831483725,
+        "Hits@1": 0.12806122448979593,
+        "Hits@3": 0.23214285714285715,
+        "Hits@10": 0.3719387755102041,
+        "MeanRank": 162.24948979591838,
+        "MedianRank": 25.0
+    },
+    "fold_picks": [
+        {
+            "model_weights": [
+                0.7,
+                0.3,
+                0.0
+            ],
+            "popularity": 0.05
+        },
+        {
+            "model_weights": [
+                0.7,
+                0.2,
+                0.1
+            ],
+            "popularity": 0.0
+        }
+    ],
+    "final_weights": {
+        "model_weights": {
+            "rgcn_score_005_s42_20260930-161436+rgcn_score_005_s43_20261001-140756+rgcn_score_005_s44_20261002-005249": 0.7,
+            "distmult_score_005_s42_20260929-113220+distmult_score_005_s42_20261004-102543+distmult_score_005_s43_20260930-155154+distmult_score_005_s44_20260930-160135": 0.2,
+            "complex_score_005_s42_20260929-140354": 0.1
+        },
+        "popularity": 0.0
+    },
+    "fold_seed": 0
+}

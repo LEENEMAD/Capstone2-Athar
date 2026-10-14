@@ -15,6 +15,7 @@ Tiers (from the disease's own validation queries):
 """
 
 import argparse
+from pathlib import Path
 
 import polars as pl
 
@@ -43,16 +44,29 @@ NEAR_DUPLICATES = {
 def main(argv=None):
 
     parser = argparse.ArgumentParser(description="ATHAR Phase 4 disease selection")
-    parser.add_argument("--run", required=True)
+    parser.add_argument("--run", help="A training run; uses its validation ranks.")
+    parser.add_argument("--ranks-file", help="Validation ranks of another model (e.g. the blend).")
+    parser.add_argument("--output-dir", help="Where rankings/selected_diseases.csv goes "
+                                             "(default: the run's rankings folder).")
+    parser.add_argument("--variant", default="score_005")
     parser.add_argument("--processed-dir", default=str(DEFAULT_PROCESSED_DIR))
     parser.add_argument("--experiment-dir", default=str(DEFAULT_EXPERIMENT_DIR))
     args = parser.parse_args(argv)
 
-    run_dir = resolve_run_dir(args.run, args.experiment_dir)
-    config = read_json(run_dir / "config.json")
+    if args.run:
+        run_dir = resolve_run_dir(args.run, args.experiment_dir)
+        variant = read_json(run_dir / "config.json")["variant"]
+        ranks_file = run_dir / "validation_ranks.parquet"
+        output_dir = run_dir / "rankings"
+    elif args.ranks_file and args.output_dir:
+        variant = args.variant
+        ranks_file = Path(args.ranks_file)
+        output_dir = Path(args.output_dir)
+    else:
+        raise SystemExit("Pass --run, or --ranks-file with --output-dir.")
 
-    ranks = pl.read_parquet(run_dir / "validation_ranks.parquet")
-    edges = pl.read_parquet(graph_dir(args.processed_dir, config["variant"]) / "edges.parquet")
+    ranks = pl.read_parquet(ranks_file)
+    edges = pl.read_parquet(graph_dir(args.processed_dir, variant) / "edges.parquet")
 
     disease_genes = (
         edges.filter((pl.col("source_type") == "DISEASE") & (pl.col("target_type") == "GENE"))
@@ -90,10 +104,13 @@ def main(argv=None):
             .otherwise(pl.lit("C"))
             .alias("confidence_tier")
         )
-        .sort("confidence_tier", "validation_MRR", descending=[False, True])
+        .sort(
+            "confidence_tier", "validation_MRR", "disease_id",
+            descending=[False, True, False],
+        )
     )
 
-    output_path = run_dir / "rankings" / "selected_diseases.csv"
+    output_path = output_dir / "selected_diseases.csv"
     output_path.parent.mkdir(exist_ok=True)
     selected.write_csv(output_path)
 

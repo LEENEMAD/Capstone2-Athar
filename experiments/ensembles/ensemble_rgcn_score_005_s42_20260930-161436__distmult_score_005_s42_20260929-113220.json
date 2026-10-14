@@ -1,0 +1,52 @@
+{
+    "runs": [
+        "rgcn_score_005_s42_20260930-161436",
+        "distmult_score_005_s42_20260929-113220"
+    ],
+    "single_model_MRR": {
+        "rgcn_score_005_s42_20260930-161436": 0.15166570965062137,
+        "distmult_score_005_s42_20260929-113220": 0.14026662824078454
+    },
+    "cross_validated": {
+        "queries": 1960,
+        "MRR": 0.19951121641030417,
+        "Hits@1": 0.12346938775510204,
+        "Hits@3": 0.21428571428571427,
+        "Hits@10": 0.35,
+        "MeanRank": 180.29030612244898,
+        "MedianRank": 29.0
+    },
+    "fitted_on_all_validation": {
+        "queries": 1960,
+        "MRR": 0.19951121641030417,
+        "Hits@1": 0.12346938775510204,
+        "Hits@3": 0.21428571428571427,
+        "Hits@10": 0.35,
+        "MeanRank": 180.29030612244898,
+        "MedianRank": 29.0
+    },
+    "fold_picks": [
+        {
+            "model_weights": [
+                0.7,
+                0.3
+            ],
+            "popularity": 0.05
+        },
+        {
+            "model_weights": [
+                0.7,
+                0.3
+            ],
+            "popularity": 0.05
+        }
+    ],
+    "final_weights": {
+        "model_weights": {
+            "rgcn_score_005_s42_20260930-161436": 0.7,
+            "distmult_score_005_s42_20260929-113220": 0.3
+        },
+        "popularity": 0.05
+    },
+    "fold_seed": 0
+}

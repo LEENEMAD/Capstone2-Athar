@@ -65,6 +65,12 @@ def parse_args(argv=None):
                              "without oversampling the model barely sees it.")
     parser.add_argument("--steps-per-epoch", type=int, default=None,
                         help="Cap optimiser steps per epoch (useful for R-GCN).")
+    parser.add_argument("--target-loss", choices=["sampled", "1toN"], default="sampled",
+                        help="1toN adds a cross-entropy loss that ranks every "
+                             "candidate drug for each training INDICATION, "
+                             "matching how the model is evaluated.")
+    parser.add_argument("--target-loss-weight", type=float, default=1.0,
+                        help="Weight of the 1toN loss next to the sampled loss.")
 
     parser.add_argument("--rgcn-layers", type=int, default=2)
     parser.add_argument("--rgcn-bases", type=int, default=4)
@@ -127,6 +133,54 @@ def loss_function(positive_scores, negative_scores, temperature):
     return ((positive_loss + negative_loss) / 2).mean()
 
 
+def build_target_tensors(graph, candidate_index, device):
+    """
+    Lookups for the 1toN loss, from TRAINING indications only:
+    candidate position of each entity (-1 if not a candidate), and for each
+    disease the candidate drugs it is already known to be treated by.
+    """
+
+    candidate_position = torch.full((graph.num_entities,), -1, dtype=torch.long)
+    candidate_position[candidate_index] = torch.arange(candidate_index.numel())
+
+    target = graph.triples[graph.triples[:, 1] == graph.target_relation_index]
+    diseases = target[:, 2].unique()
+
+    disease_row = torch.full((graph.num_entities,), -1, dtype=torch.long)
+    disease_row[diseases] = torch.arange(diseases.numel())
+
+    known = torch.zeros(diseases.numel(), candidate_index.numel(), dtype=torch.bool)
+    drug_position = candidate_position[target[:, 0]]
+    keep = drug_position >= 0
+    known[disease_row[target[keep, 2]], drug_position[keep]] = True
+
+    return candidate_position.to(device), disease_row.to(device), known.to(device)
+
+
+def one_to_n_loss(model, entities, relation_vector, positives, candidates, lookups):
+    """Cross-entropy of the true drug against every other candidate drug."""
+
+    candidate_position, disease_row, known = lookups
+
+    position = candidate_position[positives[:, 0]]
+    valid = position >= 0
+
+    if not valid.any():
+        return None
+
+    position = position[valid]
+    diseases = positives[valid, 2]
+
+    logits = model.score_heads(entities, relation_vector, diseases, candidates)
+
+    # Other drugs known to treat this disease are not wrong answers.
+    mask = known[disease_row[diseases]].clone()
+    mask[torch.arange(position.numel(), device=mask.device), position] = False
+    logits = logits.masked_fill(mask, float("-inf"))
+
+    return F.cross_entropy(logits, position)
+
+
 def main(argv=None):
 
     args = parse_args(argv)
@@ -174,6 +228,14 @@ def main(argv=None):
     )
 
     print(f"Positive triples per epoch: {epoch_triple_ids.numel():,}")
+
+    target_lookups = None
+    candidates = validation.candidate_index.to(device)
+
+    if args.target_loss == "1toN":
+        target_lookups = build_target_tensors(graph, validation.candidate_index, device)
+        print(f"Target loss: 1toN over {candidates.numel():,} candidate drugs "
+              f"(weight {args.target_loss_weight})")
 
     inference_graph = None
     in_batch = None
@@ -236,6 +298,16 @@ def main(argv=None):
             loss = loss_function(
                 positive_scores, negative_scores, args.adversarial_temperature
             )
+
+            if target_lookups is not None:
+                is_target = positives[:, 1] == graph.target_relation_index
+                if is_target.any():
+                    target_loss = one_to_n_loss(
+                        model, entities, relations[graph.target_relation_index],
+                        positives[is_target], candidates, target_lookups,
+                    )
+                    if target_loss is not None:
+                        loss = loss + args.target_loss_weight * target_loss
 
             if args.reg_weight > 0:
                 loss = loss + args.reg_weight * model.regularization(h, r, t)

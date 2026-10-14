@@ -1,0 +1,52 @@
+{
+    "runs": [
+        "rgcn_score_005_s44_20261002-005249",
+        "distmult_score_005_s44_20260930-160135"
+    ],
+    "single_model_MRR": {
+        "rgcn_score_005_s44_20261002-005249": 0.15077380154433212,
+        "distmult_score_005_s44_20260930-160135": 0.1423425455287229
+    },
+    "cross_validated": {
+        "queries": 1960,
+        "MRR": 0.1822273085909587,
+        "Hits@1": 0.10510204081632653,
+        "Hits@3": 0.19591836734693877,
+        "Hits@10": 0.3352040816326531,
+        "MeanRank": 184.48826530612246,
+        "MedianRank": 30.0
+    },
+    "fitted_on_all_validation": {
+        "queries": 1960,
+        "MRR": 0.18505978235663073,
+        "Hits@1": 0.10918367346938776,
+        "Hits@3": 0.20357142857142857,
+        "Hits@10": 0.33877551020408164,
+        "MeanRank": 184.4158163265306,
+        "MedianRank": 31.0
+    },
+    "fold_picks": [
+        {
+            "model_weights": [
+                0.6,
+                0.4
+            ],
+            "popularity": 0.05
+        },
+        {
+            "model_weights": [
+                0.7,
+                0.3
+            ],
+            "popularity": 0.0
+        }
+    ],
+    "final_weights": {
+        "model_weights": {
+            "rgcn_score_005_s44_20261002-005249": 0.6,
+            "distmult_score_005_s44_20260930-160135": 0.4
+        },
+        "popularity": 0.05
+    },
+    "fold_seed": 0
+}

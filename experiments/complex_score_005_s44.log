@@ -1,0 +1,62 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   complex
+Variant: score_005
+Device:  mps
+
+GRAPH VARIANT: score_005
+------------------------
+Entities:  35,581
+Relations: 37
+Triples:   1,326,590
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/complex_score_005_s44_20261004-121041
+Parameters: 7,123,600
+Positive triples per epoch: 1,644,074
+Epoch   1 | loss 0.6535 | 29.7s
+Epoch   2 | loss 0.5893 | 29.1s
+Epoch   3 | loss 0.5697 | 29.2s
+Epoch   4 | loss 0.5621 | 29.3s
+Epoch   5 | loss 0.5584 | 29.3s
+          validation MRR 0.1339 | Hits@1 0.0648 | Hits@10 0.2832 | median rank 43.0
+Epoch   6 | loss 0.5564 | 29.3s
+Epoch   7 | loss 0.5554 | 29.2s
+Epoch   8 | loss 0.5547 | 29.4s
+Epoch   9 | loss 0.5544 | 29.2s
+Epoch  10 | loss 0.5539 | 29.1s
+          validation MRR 0.1408 | Hits@1 0.0709 | Hits@10 0.2811 | median rank 42.0
+Epoch  11 | loss 0.5539 | 29.4s
+Epoch  12 | loss 0.5540 | 29.1s
+Epoch  13 | loss 0.5538 | 29.1s
+Epoch  14 | loss 0.5541 | 29.1s
+Epoch  15 | loss 0.5540 | 29.1s
+          validation MRR 0.1393 | Hits@1 0.0699 | Hits@10 0.2796 | median rank 43.5
+Epoch  16 | loss 0.5540 | 29.1s
+Epoch  17 | loss 0.5541 | 29.1s
+Epoch  18 | loss 0.5538 | 29.1s
+Epoch  19 | loss 0.5540 | 29.1s
+Epoch  20 | loss 0.5542 | 29.1s
+          validation MRR 0.1345 | Hits@1 0.0638 | Hits@10 0.2699 | median rank 42.0
+Epoch  21 | loss 0.5539 | 29.1s
+Epoch  22 | loss 0.5541 | 29.2s
+Epoch  23 | loss 0.5537 | 29.1s
+Epoch  24 | loss 0.5542 | 29.1s
+Epoch  25 | loss 0.5538 | 29.2s
+          validation MRR 0.1406 | Hits@1 0.0735 | Hits@10 0.2694 | median rank 44.0
+
+Early stopping: no improvement for 3 evaluations.
+
+BEST VALIDATION RESULT
+----------------------
+Best epoch: 10
+queries: 1960
+MRR: 0.1408
+Hits@1: 0.0709
+Hits@3: 0.1480
+Hits@10: 0.2811
+MeanRank: 220.4755
+MedianRank: 42.0000
+
+Training time: 12.2 min
+Saved to: /Users/leenemad/Desktop/ATHAR/experiments/runs/complex_score_005_s44_20261004-121041

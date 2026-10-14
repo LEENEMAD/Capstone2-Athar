@@ -1,0 +1,13 @@
+10-04 11:32 START distmult_score_005_s45
+10-04 11:42 END distmult_score_005_s45 (exit 0)
+10-04 11:42 START distmult_score_005_s46
+10-04 11:53 END distmult_score_005_s46 (exit 0)
+10-04 11:53 START complex_score_005_s43
+10-04 12:10 END complex_score_005_s43 (exit 0)
+10-04 12:10 START complex_score_005_s44
+10-04 12:22 END complex_score_005_s44 (exit 0)
+10-04 12:22 START rgcn_edges150k_s42
+10-04 17:17 START rgcn_score_005_e100_s45
+10-05 01:18 END rgcn_score_005_e100_s45 (exit 0)
+10-05 01:18 START rgcn_score_005_e100_s46
+10-05 04:53 END rgcn_score_005_e100_s46 (exit 0)
