@@ -1,0 +1,55 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   distmult
+Variant: score_005
+Device:  mps
+
+GRAPH VARIANT: score_005
+------------------------
+Entities:  35,581
+Relations: 37
+Triples:   1,326,590
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/distmult_1toN_reg0.01_s42
+Parameters: 7,123,600
+Positive triples per epoch: 1,644,074
+Target loss: 1toN over 3,700 candidate drugs (weight 1.0)
+Epoch   1 | loss 7.9297 | 28.9s
+Epoch   2 | loss 6.0899 | 25.6s
+Epoch   3 | loss 3.5162 | 25.5s
+Epoch   4 | loss 1.6411 | 25.0s
+Epoch   5 | loss 1.0667 | 24.9s
+          validation MRR 0.0983 | Hits@1 0.0500 | Hits@10 0.1867 | median rank 76.5
+Epoch   6 | loss 0.8389 | 24.7s
+Epoch   7 | loss 0.6967 | 24.9s
+Epoch   8 | loss 0.6209 | 24.5s
+Epoch   9 | loss 0.5849 | 24.6s
+Epoch  10 | loss 0.5700 | 25.3s
+          validation MRR 0.1006 | Hits@1 0.0556 | Hits@10 0.1816 | median rank 97.0
+Epoch  11 | loss 0.5631 | 25.0s
+Epoch  12 | loss 0.5598 | 24.9s
+Epoch  13 | loss 0.5581 | 24.8s
+Epoch  14 | loss 0.5571 | 25.8s
+Epoch  15 | loss 0.5564 | 25.4s
+          validation MRR 0.1091 | Hits@1 0.0612 | Hits@10 0.1949 | median rank 89.5
+Epoch  16 | loss 0.5562 | 25.5s
+Epoch  17 | loss 0.5561 | 25.3s
+Epoch  18 | loss 0.5562 | 25.3s
+Epoch  19 | loss 0.5560 | 25.0s
+Epoch  20 | loss 0.5556 | 24.9s
+          validation MRR 0.1146 | Hits@1 0.0638 | Hits@10 0.2077 | median rank 83.0
+
+BEST VALIDATION RESULT
+----------------------
+Best epoch: 20
+queries: 1960
+MRR: 0.1146
+Hits@1: 0.0638
+Hits@3: 0.1168
+Hits@10: 0.2077
+MeanRank: 315.8255
+MedianRank: 83.0000
+
+Training time: 8.4 min
+Saved to: /Users/leenemad/Desktop/ATHAR/experiments/runs/distmult_1toN_reg0.01_s42

@@ -7,7 +7,9 @@ averaged, and the members are mixed with weights chosen on VALIDATION only.
 
     python -m src.models.blend fit                      # choose weights, lock config
     python -m src.models.blend test --confirm-locked    # test set, ONCE
+    python -m src.models.blend validation-ranks         # per-query validation ranks
     python -m src.models.blend rank --disease "glaucoma" --top-k 25
+    python -m src.models.blend rank --diseases-file experiments/blends/rankings/selected_diseases.csv
 
 The locked configuration lives in experiments/blends/final_blend.json.
 """
@@ -169,58 +171,107 @@ def test(args, graph, device):
     print(f"Saved: {output}")
 
 
-def rank(args, graph, device):
+def validation_ranks(args, graph, device):
+    """Per-query validation ranks of the LOCKED blend (weights are not refitted)."""
     folder = blend_dir(args.experiment_dir)
     config = read_json(folder / "final_blend.json")
-    disease = find_disease(args.disease, args.processed_dir)
 
     validation = load_evaluation(graph, "validation", args.processed_dir)
-    query = pl.DataFrame({
-        "disease_id": [disease["disease_id"]],
-        "disease_name": [disease["disease_name"]],
-    })
-    one = EvaluationData(
+    members = all_member_scores(graph, validation, config, device)
+    metrics, results = evaluate_scores(blend(members, config["weights"]), validation)
+
+    path = folder / "final_blend_validation_ranks.parquet"
+    results.write_parquet(path)
+    print(f"Validation MRR {metrics['MRR']:.4f} (locked weights {config['weights']})")
+    print(f"Saved: {path}")
+
+
+def disease_queries(graph, validation, diseases):
+    """An EvaluationData whose queries are the given diseases (one row each)."""
+    return EvaluationData(
         candidate_drugs=validation.candidate_drugs,
         candidate_index=validation.candidate_index,
         known_indications=validation.known_indications,
-        queries=query,
-        query_disease_index=torch.tensor([graph.entity_to_index[f"DISEASE::{disease['disease_id']}"]]),
+        queries=diseases.select("disease_id", "disease_name"),
+        query_disease_index=torch.tensor(
+            [graph.entity_to_index[f"DISEASE::{d}"] for d in diseases["disease_id"]]
+        ),
         split="rank",
     )
 
-    scores = blend(all_member_scores(graph, one, config, device), config["weights"])[0]
-    known = set(
-        validation.known_indications.filter(pl.col("disease_id") == disease["disease_id"])["drug_id"]
-    )
 
-    ranking = (
-        validation.candidate_drugs.select("drug_id", "drug_name")
-        .with_columns(
-            pl.Series("score", scores),
-            pl.Series("training_indications",
-                      training_positive_counts(graph, validation.candidate_index)),
-        )
-        .filter(~pl.col("drug_id").is_in(list(known)))
-        .sort("score", descending=True)
-        .head(args.top_k)
-        .with_row_index("rank", offset=1)
-    )
+def rank(args, graph, device):
+    """
+    Ranked candidate lists from the locked blend, in the same CSV format as
+    rank_candidates.py (rank, rank_all, drug_id, drug_name, score,
+    training_indications, known_indication, in_training_graph).
+    """
+    folder = blend_dir(args.experiment_dir)
+    config = read_json(folder / "final_blend.json")
+
+    if args.diseases_file:
+        diseases = pl.read_csv(args.diseases_file).select("disease_id", "disease_name")
+    elif args.disease:
+        found = find_disease(args.disease, args.processed_dir)
+        diseases = pl.DataFrame({"disease_id": [found["disease_id"]],
+                                 "disease_name": [found["disease_name"]]})
+    else:
+        raise SystemExit("Pass --disease or --diseases-file.")
+
+    validation = load_evaluation(graph, "validation", args.processed_dir)
+    queries = disease_queries(graph, validation, diseases)
+    scores = blend(all_member_scores(graph, queries, config, device), config["weights"])
+
+    drug_counts = training_positive_counts(graph, validation.candidate_index)
+    target = graph.triples[graph.triples[:, 1] == graph.target_relation_index]
 
     output_dir = folder / "rankings"
     output_dir.mkdir(exist_ok=True)
-    safe_id = disease["disease_id"].replace(":", "_")
-    ranking.write_csv(output_dir / f"{safe_id}.csv")
 
-    print(f"Final blend - {disease['disease_name']} ({disease['disease_id']}), "
-          f"{len(known)} known drugs excluded")
-    print(ranking)
-    print(f"Saved: {output_dir / f'{safe_id}.csv'}")
+    for row, disease in enumerate(diseases.iter_rows(named=True)):
+        disease_id = disease["disease_id"]
+        disease_index = graph.entity_to_index[f"DISEASE::{disease_id}"]
+
+        known = set(
+            validation.known_indications.filter(pl.col("disease_id") == disease_id)["drug_id"]
+        )
+        train_known = {
+            graph.entity_ids[h][len("DRUG::"):]
+            for h in target[target[:, 2] == disease_index][:, 0].tolist()
+        }
+
+        ranking = (
+            validation.candidate_drugs.select("drug_id", "drug_name")
+            .with_columns(
+                pl.Series("score", scores[row]),
+                pl.Series("training_indications", drug_counts),
+                pl.col("drug_id").is_in(list(known)).alias("known_indication"),
+                pl.col("drug_id").is_in(list(train_known)).alias("in_training_graph"),
+            )
+            .sort("score", descending=True)
+            .with_row_index("rank_all", offset=1)
+            .filter(~pl.col("known_indication"))
+            .head(args.top_k)
+            .with_row_index("rank", offset=1)
+        )
+
+        safe_id = disease_id.replace(":", "_")
+        ranking.write_csv(output_dir / f"{safe_id}.csv")
+
+        if diseases.height == 1:
+            print(f"Final blend - {disease['disease_name']} ({disease_id}), "
+                  f"{len(known)} known drugs excluded")
+            print(ranking.select("rank", "drug_name", "drug_id", "score", "training_indications"))
+
+    print(f"Saved {diseases.height} ranking(s) to: {output_dir}")
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description="ATHAR final blended model")
-    parser.add_argument("command", choices=["fit", "test", "rank"])
+    parser.add_argument("command", choices=["fit", "test", "validation-ranks", "rank"])
     parser.add_argument("--disease")
+    parser.add_argument("--diseases-file",
+                        help="CSV with disease_id and disease_name; ranks every row.")
     parser.add_argument("--top-k", type=int, default=25)
     parser.add_argument("--confirm-locked", action="store_true")
     parser.add_argument("--force", action="store_true")
@@ -235,7 +286,8 @@ def main(argv=None):
     device = pick_device(args.device)
     graph = load_graph(VARIANT, args.processed_dir, verbose=False)
 
-    {"fit": fit, "test": test, "rank": rank}[args.command](args, graph, device)
+    commands = {"fit": fit, "test": test, "validation-ranks": validation_ranks, "rank": rank}
+    commands[args.command](args, graph, device)
 
 
 if __name__ == "__main__":

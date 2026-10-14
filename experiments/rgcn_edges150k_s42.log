@@ -1,0 +1,47 @@
+ATHAR - Phase 3 Model Training
+------------------------------
+Model:   rgcn
+Variant: score_005
+Device:  mps
+
+GRAPH VARIANT: score_005
+------------------------
+Entities:  35,581
+Relations: 37
+Triples:   1,326,590
+Training INDICATION triples: 35,276
+
+Run folder: /Users/leenemad/Desktop/ATHAR/experiments/runs/rgcn_score_005_s42_20261004-122254
+Parameters: 7,524,592
+Positive triples per epoch: 1,644,074
+Epoch   1 | loss 0.6511 | 683.0s
+Epoch   2 | loss 0.6412 | 683.1s
+Epoch   3 | loss 0.6362 | 682.3s
+Epoch   4 | loss 0.6321 | 682.5s
+Epoch   5 | loss 0.6281 | 683.1s
+          validation MRR 0.0805 | Hits@1 0.0301 | Hits@10 0.1832 | median rank 68.5
+Epoch   6 | loss 0.6245 | 684.1s
+Epoch   7 | loss 0.6214 | 684.0s
+Epoch   8 | loss 0.6187 | 683.6s
+Epoch   9 | loss 0.6166 | 682.6s
+Epoch  10 | loss 0.6143 | 682.7s
+          validation MRR 0.0983 | Hits@1 0.0383 | Hits@10 0.2199 | median rank 56.5
+Epoch  11 | loss 0.6125 | 684.3s
+Epoch  12 | loss 0.6109 | 683.1s
+Epoch  13 | loss 0.6094 | 683.1s
+Epoch  14 | loss 0.6084 | 683.3s
+Epoch  15 | loss 0.6072 | 681.2s
+          validation MRR 0.1108 | Hits@1 0.0490 | Hits@10 0.2439 | median rank 50.0
+Epoch  16 | loss 0.6059 | 680.4s
+Epoch  17 | loss 0.6050 | 680.4s
+Epoch  18 | loss 0.6040 | 690.7s
+Epoch  19 | loss 0.6030 | 681.2s
+Epoch  20 | loss 0.6020 | 666.0s
+          validation MRR 0.1112 | Hits@1 0.0439 | Hits@10 0.2485 | median rank 49.0
+Epoch  21 | loss 0.6012 | 657.4s
+Epoch  22 | loss 0.6006 | 663.1s
+Epoch  23 | loss 0.5999 | 672.3s
+Epoch  24 | loss 0.5992 | 661.0s
+Epoch  25 | loss 0.5985 | 652.6s
+          validation MRR 0.1252 | Hits@1 0.0607 | Hits@10 0.2628 | median rank 46.0
+Epoch  26 | loss 0.5979 | 650.3s
