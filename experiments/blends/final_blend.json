@@ -1,0 +1,32 @@
+{
+    "variant": "score_005",
+    "rgcn_runs": [
+        "rgcn_score_005_s42_20260930-161436",
+        "rgcn_score_005_s43_20261001-140756",
+        "rgcn_score_005_s44_20261002-005249"
+    ],
+    "distmult_runs": [
+        "distmult_score_005_s42_20260929-113220",
+        "distmult_score_005_s43_20260930-155154",
+        "distmult_score_005_s44_20260930-160135",
+        "distmult_score_005_s45_20261004-113224",
+        "distmult_score_005_s46_20261004-114249"
+    ],
+    "rule": "disease_by_drugs",
+    "weights": {
+        "rgcn": 0.5,
+        "distmult": 0.3,
+        "rule": 0.05
+    },
+    "validation": {
+        "queries": 1960,
+        "MRR": 0.24091014472993655,
+        "Hits@1": 0.16377551020408163,
+        "Hits@3": 0.2576530612244898,
+        "Hits@10": 0.39183673469387753,
+        "MeanRank": 157.940306122449,
+        "MedianRank": 21.0
+    },
+    "validation_note": "Weights chosen on all of validation, so this MRR is slightly optimistic; the 2-fold cross-validated estimate was 0.239.",
+    "locked_at": "2026-10-14T22:53:20"
+}
