@@ -1,0 +1,65 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: CYCLOPHOSPHAMIDE ANHYDROUS
+Drug ID: CHEMBL88
+Disease: COVID-19
+Disease ID: MONDO_0100096
+
+Prediction information:
+Prediction rank: 7
+Model score (final blend): 1.332952
+Validation confidence tier: C
+Training indications: 227
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 3
+
+Supporting biological connections:
+
+Path 1:
+Gene: CYP3A5
+Gene ID: ENSG00000106258
+Gene name: cytochrome P450 family 3 subfamily A member 5
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.409778
+Disease-gene evidence count: 43
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: CYP2C9
+Gene ID: ENSG00000138109
+Gene name: cytochrome P450 family 2 subfamily C member 9
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.051992
+Disease-gene evidence count: 9
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: CYP3A4
+Gene ID: ENSG00000160868
+Gene name: cytochrome P450 family 3 subfamily A member 4
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.414837
+Disease-gene evidence count: 119
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

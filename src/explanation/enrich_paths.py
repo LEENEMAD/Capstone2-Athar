@@ -9,7 +9,7 @@ EXPLANATIONS = ROOT / "experiments/explanations"
 
 # Load the validated Phase 4 paths
 paths = pl.read_csv(
-    EXPLANATIONS / "all_50_diseases_paths.csv"
+    EXPLANATIONS / "all_diseases_paths.csv"
 )
 
 # Load original evidence
@@ -118,7 +118,7 @@ if enriched.height != paths.height:
     )
 
 # Save a separate enriched dataset
-output = EXPLANATIONS / "all_50_diseases_enriched_paths.csv"
+output = EXPLANATIONS / "all_diseases_enriched_paths.csv"
 
 
 # Convert nested evidence fields into JSON strings for CSV

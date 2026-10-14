@@ -9,16 +9,16 @@ OUTPUT_DIR = ROOT / "experiments/explanations"
 
 RANKINGS_DIR = (
     ROOT
-    / "experiments/runs/rgcn_score_005_s42_20260930-161436"
+    / "experiments/blends"
     / "rankings"
 )
 
 summary = pl.read_csv(
-    OUTPUT_DIR / "all_50_diseases_summary.csv"
+    OUTPUT_DIR / "all_diseases_summary.csv"
 )
 
 paths = pl.read_csv(
-    OUTPUT_DIR / "all_50_diseases_enriched_paths.csv"
+    OUTPUT_DIR / "all_diseases_enriched_paths.csv"
 )
 
 duplicate_file = (
@@ -162,7 +162,7 @@ for candidate in summary.iter_rows(named=True):
         "limitation": (
             "Shared-gene paths provide supporting graph "
             "context, not proof of clinical effectiveness "
-            "or direct attribution of the R-GCN prediction. "
+            "or direct attribution of the model prediction. "
             "Model scores are not calibrated probabilities "
             "and should only be compared within the same "
             "disease ranking. Confidence tiers describe "

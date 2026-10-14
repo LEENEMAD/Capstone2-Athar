@@ -1,0 +1,81 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: CATUMAXOMAB
+Drug ID: CHEMBL2108581
+Disease: gastric cancer
+Disease ID: MONDO_0001056
+
+Prediction information:
+Prediction rank: 9
+Model score (final blend): 2.009454
+Validation confidence tier: B
+Training indications: 9
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 4
+
+Supporting biological connections:
+
+Path 1:
+Gene: EPCAM
+Gene ID: ENSG00000119888
+Gene name: epithelial cell adhesion molecule
+Drug-gene relationship: CROSS_LINKING_AGENT
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.562497
+Disease-gene evidence count: 177
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Epithelial cell adhesion molec…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: CD3G
+Gene ID: ENSG00000160654
+Gene name: CD3 gamma subunit of T-cell receptor complex
+Drug-gene relationship: CROSS_LINKING_AGENT
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.103695
+Disease-gene evidence count: 7
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"T cell surface glycoprotein CD…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: CD3D
+Gene ID: ENSG00000167286
+Gene name: CD3 delta subunit of T-cell receptor complex
+Drug-gene relationship: CROSS_LINKING_AGENT
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.119481
+Disease-gene evidence count: 13
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"T cell surface glycoprotein CD…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: CD3E
+Gene ID: ENSG00000198851
+Gene name: CD3 epsilon subunit of T-cell receptor complex
+Drug-gene relationship: CROSS_LINKING_AGENT
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.103720
+Disease-gene evidence count: 9
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"T cell surface glycoprotein CD…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

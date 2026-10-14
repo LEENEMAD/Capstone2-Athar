@@ -1,0 +1,54 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: TEMSIROLIMUS
+Drug ID: CHEMBL1201182
+Disease: chronic lymphocytic leukemia
+Disease ID: EFO_0000095
+
+Prediction information:
+Prediction rank: 7
+Model score (final blend): 1.692659
+Validation confidence tier: B
+Training indications: 66
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 2
+
+Supporting biological connections:
+
+Path 1:
+Gene: FKBP1A
+Gene ID: ENSG00000088832
+Gene name: FKBP prolyl isomerase 1A
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.116567
+Disease-gene evidence count: 15
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"FK506-binding protein 1A inhib…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: MTOR
+Gene ID: ENSG00000198793
+Gene name: mechanistic target of rapamycin kinase
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352425
+Disease-gene evidence count: 107
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

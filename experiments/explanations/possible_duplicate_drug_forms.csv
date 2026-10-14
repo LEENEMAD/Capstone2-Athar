@@ -1,19 +1,33 @@
 disease_id,disease_name,rank,drug_id,drug_name,normalized_name,review_status
-EFO_0000209,T-cell acute lymphoblastic leukemia,1,CHEMBL1417019,MITOXANTRONE HYDROCHLORIDE,MITOXANTRONE,Possible duplicate form - manual review required
-EFO_0000209,T-cell acute lymphoblastic leukemia,3,CHEMBL58,MITOXANTRONE,MITOXANTRONE,Possible duplicate form - manual review required
+EFO_0000209,T-cell acute lymphoblastic leukemia,3,CHEMBL1417019,MITOXANTRONE HYDROCHLORIDE,MITOXANTRONE,Possible duplicate form - manual review required
+EFO_0000209,T-cell acute lymphoblastic leukemia,8,CHEMBL58,MITOXANTRONE,MITOXANTRONE,Possible duplicate form - manual review required
 EFO_0000403,diffuse large B-cell lymphoma,1,CHEMBL44657,ETOPOSIDE,ETOPOSIDE,Possible duplicate form - manual review required
 EFO_0000403,diffuse large B-cell lymphoma,6,CHEMBL1200645,ETOPOSIDE PHOSPHATE,ETOPOSIDE,Possible duplicate form - manual review required
-EFO_0000514,germ cell tumor,1,CHEMBL2103868,CABOZANTINIB S-MALATE,CABOZANTINIB,Possible duplicate form - manual review required
-EFO_0000514,germ cell tumor,5,CHEMBL2105717,CABOZANTINIB,CABOZANTINIB,Possible duplicate form - manual review required
-EFO_0000708,squamous cell lung carcinoma,3,CHEMBL3989514,IRINOTECAN HYDROCHLORIDE,IRINOTECAN,Possible duplicate form - manual review required
-EFO_0000708,squamous cell lung carcinoma,10,CHEMBL481,IRINOTECAN,IRINOTECAN,Possible duplicate form - manual review required
+EFO_0000514,germ cell tumor,3,CHEMBL359744,DOXORUBICIN HYDROCHLORIDE,DOXORUBICIN,Possible duplicate form - manual review required
+EFO_0000514,germ cell tumor,8,CHEMBL53463,DOXORUBICIN,DOXORUBICIN,Possible duplicate form - manual review required
+EFO_0000681,renal cell carcinoma,2,CHEMBL941,IMATINIB,IMATINIB,Possible duplicate form - manual review required
+EFO_0000681,renal cell carcinoma,8,CHEMBL1642,IMATINIB MESYLATE,IMATINIB,Possible duplicate form - manual review required
+EFO_0001358,post-traumatic stress disorder,2,CHEMBL1201066,VENLAFAXINE HYDROCHLORIDE,VENLAFAXINE,Possible duplicate form - manual review required
 EFO_0001358,post-traumatic stress disorder,4,CHEMBL637,VENLAFAXINE,VENLAFAXINE,Possible duplicate form - manual review required
-EFO_0001358,post-traumatic stress disorder,6,CHEMBL1201066,VENLAFAXINE HYDROCHLORIDE,VENLAFAXINE,Possible duplicate form - manual review required
-EFO_0005854,allergic rhinitis,8,CHEMBL643,PROMETHAZINE,PROMETHAZINE,Possible duplicate form - manual review required
-EFO_0005854,allergic rhinitis,10,CHEMBL1200750,PROMETHAZINE HYDROCHLORIDE,PROMETHAZINE,Possible duplicate form - manual review required
+EFO_0005854,allergic rhinitis,3,CHEMBL1200750,PROMETHAZINE HYDROCHLORIDE,PROMETHAZINE,Possible duplicate form - manual review required
+EFO_0005854,allergic rhinitis,7,CHEMBL643,PROMETHAZINE,PROMETHAZINE,Possible duplicate form - manual review required
 EFO_0006861,male breast carcinoma,1,CHEMBL553,ERLOTINIB,ERLOTINIB,Possible duplicate form - manual review required
-EFO_0006861,male breast carcinoma,8,CHEMBL1079742,ERLOTINIB HYDROCHLORIDE,ERLOTINIB,Possible duplicate form - manual review required
-EFO_0008528,urothelial carcinoma,7,CHEMBL3989514,IRINOTECAN HYDROCHLORIDE,IRINOTECAN,Possible duplicate form - manual review required
-EFO_0008528,urothelial carcinoma,8,CHEMBL481,IRINOTECAN,IRINOTECAN,Possible duplicate form - manual review required
-EFO_1001512,endometrial carcinoma,4,CHEMBL553,ERLOTINIB,ERLOTINIB,Possible duplicate form - manual review required
-EFO_1001512,endometrial carcinoma,5,CHEMBL1079742,ERLOTINIB HYDROCHLORIDE,ERLOTINIB,Possible duplicate form - manual review required
+EFO_0006861,male breast carcinoma,5,CHEMBL1079742,ERLOTINIB HYDROCHLORIDE,ERLOTINIB,Possible duplicate form - manual review required
+EFO_0006861,male breast carcinoma,6,CHEMBL3989514,IRINOTECAN HYDROCHLORIDE,IRINOTECAN,Possible duplicate form - manual review required
+EFO_0006861,male breast carcinoma,7,CHEMBL481,IRINOTECAN,IRINOTECAN,Possible duplicate form - manual review required
+EFO_1000318,Langerhans Cell Histiocytosis,1,CHEMBL178,DAUNORUBICIN,DAUNORUBICIN,Possible duplicate form - manual review required
+EFO_1000318,Langerhans Cell Histiocytosis,7,CHEMBL1563,DAUNORUBICIN HYDROCHLORIDE,DAUNORUBICIN,Possible duplicate form - manual review required
+EFO_1000984,inflammatory breast carcinoma,7,CHEMBL888,GEMCITABINE,GEMCITABINE,Possible duplicate form - manual review required
+EFO_1000984,inflammatory breast carcinoma,9,CHEMBL1637,GEMCITABINE HYDROCHLORIDE,GEMCITABINE,Possible duplicate form - manual review required
+EFO_1001512,endometrial carcinoma,6,CHEMBL359744,DOXORUBICIN HYDROCHLORIDE,DOXORUBICIN,Possible duplicate form - manual review required
+EFO_1001512,endometrial carcinoma,10,CHEMBL53463,DOXORUBICIN,DOXORUBICIN,Possible duplicate form - manual review required
+EFO_1001951,colorectal carcinoma,9,CHEMBL1607,TOPOTECAN HYDROCHLORIDE,TOPOTECAN,Possible duplicate form - manual review required
+EFO_1001951,colorectal carcinoma,10,CHEMBL84,TOPOTECAN,TOPOTECAN,Possible duplicate form - manual review required
+MONDO_0004986,urinary bladder carcinoma,6,CHEMBL1683544,ERIBULIN MESYLATE,ERIBULIN,Possible duplicate form - manual review required
+MONDO_0004986,urinary bladder carcinoma,10,CHEMBL1683590,ERIBULIN,ERIBULIN,Possible duplicate form - manual review required
+MONDO_0004986,urinary bladder carcinoma,3,CHEMBL481,IRINOTECAN,IRINOTECAN,Possible duplicate form - manual review required
+MONDO_0004986,urinary bladder carcinoma,5,CHEMBL3989514,IRINOTECAN HYDROCHLORIDE,IRINOTECAN,Possible duplicate form - manual review required
+MONDO_0005148,type 2 diabetes mellitus,4,CHEMBL1144,PRAVASTATIN,PRAVASTATIN,Possible duplicate form - manual review required
+MONDO_0005148,type 2 diabetes mellitus,8,CHEMBL690,PRAVASTATIN SODIUM,PRAVASTATIN,Possible duplicate form - manual review required
+MONDO_0005178,osteoarthritis,8,CHEMBL398707,HYDROMORPHONE,HYDROMORPHONE,Possible duplicate form - manual review required
+MONDO_0005178,osteoarthritis,10,CHEMBL1237055,HYDROMORPHONE HYDROCHLORIDE,HYDROMORPHONE,Possible duplicate form - manual review required

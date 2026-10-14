@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,1,32,CHEMBL727,THIOGUANINE,2.5365787364032357,0
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,2,39,CHEMBL1024,IFOSFAMIDE,2.3782119304712204,1
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,3,41,CHEMBL1421,DASATINIB,2.2327877456174465,11
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,4,43,CHEMBL98,VORINOSTAT,2.2119416674305916,0
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,5,44,CHEMBL650,METHYLPREDNISOLONE,2.1990282538452046,2
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,6,45,CHEMBL131,PREDNISOLONE,2.1078852945302895,1
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,7,46,CHEMBL1117,IDARUBICIN,2.0976721221754566,1
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,8,47,CHEMBL1201836,OFATUMUMAB,2.090246229856094,0
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,9,48,CHEMBL2108728,CALASPARGASE PEGOL,2.0771922497140696,0
+EFO_0000094,B-cell acute lymphoblastic leukemia,C,10,49,CHEMBL1201112,NELARABINE,2.056497566079733,1

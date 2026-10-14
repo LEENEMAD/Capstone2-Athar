@@ -1,0 +1,58 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: NETARSUDIL DIMESYLATE
+Drug ID: CHEMBL4594251
+Disease: glaucoma
+Disease ID: MONDO_0005041
+
+Prediction information:
+Prediction rank: 6
+Model score (final blend): 1.978292
+Validation confidence tier: A
+Training indications: 1
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Training indication warning:
+This drug has only 1-2 known indications in the training graph. Phase 3 validation showed that drugs with few training indications generally ranked less reliably. Interpret this candidate with additional caution.
+
+Biological evidence:
+Shared-gene paths: 2
+
+Supporting biological connections:
+
+Path 1:
+Gene: ROCK1
+Gene ID: ENSG00000067900
+Gene name: Rho associated coiled-coil containing protein kinase 1
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.542452
+Disease-gene evidence count: 50
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Rho-associated protein kinase …\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: ROCK2
+Gene ID: ENSG00000134318
+Gene name: Rho associated coiled-coil containing protein kinase 2
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.552234
+Disease-gene evidence count: 38
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Rho-associated protein kinase …\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

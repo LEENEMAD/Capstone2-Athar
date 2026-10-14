@@ -7,8 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPLANATIONS_DIR = ROOT / "experiments/explanations"
 
 JSON_FILE = EXPLANATIONS_DIR / "athar_explanations.json"
-SUMMARY_FILE = EXPLANATIONS_DIR / "all_50_diseases_summary.csv"
-PATHS_FILE = EXPLANATIONS_DIR / "all_50_diseases_enriched_paths.csv"
+SUMMARY_FILE = EXPLANATIONS_DIR / "all_diseases_summary.csv"
+PATHS_FILE = EXPLANATIONS_DIR / "all_diseases_enriched_paths.csv"
 
 
 class TestPhase4(unittest.TestCase):
@@ -19,7 +19,7 @@ class TestPhase4(unittest.TestCase):
             cls.data = json.load(file)
 
     def test_total_candidates(self):
-        self.assertEqual(len(self.data), 500)
+        self.assertEqual(len(self.data), 1000)
 
     def test_unique_pairs(self):
         pairs = [
@@ -33,7 +33,7 @@ class TestPhase4(unittest.TestCase):
             item["disease_id"]
             for item in self.data
         }
-        self.assertEqual(len(diseases), 50)
+        self.assertEqual(len(diseases), 100)
 
     def test_path_counts(self):
         for item in self.data:
@@ -47,21 +47,21 @@ class TestPhase4(unittest.TestCase):
             len(item["evidence"])
             for item in self.data
         )
-        self.assertEqual(total, 1804)
+        self.assertEqual(total, 4338)
 
     def test_candidates_with_paths(self):
         count = sum(
             bool(item["evidence"])
             for item in self.data
         )
-        self.assertEqual(count, 364)
+        self.assertEqual(count, 753)
 
     def test_no_path_candidates(self):
         no_path = [
             item for item in self.data
             if item["shared_gene_paths"] == 0
         ]
-        self.assertEqual(len(no_path), 136)
+        self.assertEqual(len(no_path), 247)
 
         for item in no_path:
             self.assertEqual(item["evidence"], [])
@@ -101,7 +101,7 @@ class TestPhase4(unittest.TestCase):
             if item["indication_history_warning"] is not None
         ]
 
-        self.assertEqual(len(warnings), 1)
+        self.assertEqual(len(warnings), 3)
 
         for item in self.data:
             if item["training_indications"] <= 2:
@@ -132,7 +132,7 @@ class TestPhase4(unittest.TestCase):
             if item["possible_duplicate_form"]
         ]
 
-        self.assertEqual(len(flagged), 18)
+        self.assertEqual(len(flagged), 32)
 
         for item in self.data:
             if item["possible_duplicate_form"]:
@@ -160,7 +160,7 @@ class TestPhase4(unittest.TestCase):
 
         self.assertEqual(
             len(list(report_dir.glob("*.txt"))),
-            500
+            1000
         )
 
     def test_report_warning_consistency(self):

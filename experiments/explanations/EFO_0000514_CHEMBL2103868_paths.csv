@@ -1,3 +1,0 @@
-target_raw_id,gene_symbol,gene_name,drug_gene_relation,disease_gene_relation
-ENSG00000105976,MET,"MET proto-oncogene, receptor tyrosine kinase",DRUG_GENE::INHIBITOR,DISEASE_GENE::ASSOCIATED_WITH
-ENSG00000128052,KDR,kinase insert domain receptor,DRUG_GENE::INHIBITOR,DISEASE_GENE::ASSOCIATED_WITH

@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,1,27,CHEMBL44657,ETOPOSIDE,2.6812382091071445,1
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,2,33,CHEMBL1456,MYCOPHENOLATE MOFETIL,2.36663007777381,0
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,3,35,CHEMBL325041,BORTEZOMIB,2.344554980700431,0
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,4,36,CHEMBL1489,AZACITIDINE,2.2819543335223518,2
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,5,37,CHEMBL727,THIOGUANINE,2.2712576483471896,0
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,6,38,CHEMBL2108989,ASPARAGINASE,2.2613546710317087,0
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,7,39,CHEMBL1563,DAUNORUBICIN HYDROCHLORIDE,2.251862227226187,1
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,8,40,CHEMBL1642,IMATINIB MESYLATE,2.1689960293965584,4
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,9,41,CHEMBL389621,HYDROCORTISONE,2.14462189885928,1
+EFO_1000131,"Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",B,10,42,CHEMBL238071,VINDESINE,2.1411291947033027,1

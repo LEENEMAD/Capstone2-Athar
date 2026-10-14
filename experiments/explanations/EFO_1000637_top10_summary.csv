@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+EFO_1000637,acute respiratory distress syndrome,A,1,42,CHEMBL107,COLCHICINE,2.1644298719715076,0
+EFO_1000637,acute respiratory distress syndrome,A,2,43,CHEMBL635,PREDNISONE,2.104703121987225,2
+EFO_1000637,acute respiratory distress syndrome,A,3,44,CHEMBL1042,CHOLECALCIFEROL,2.0259829731899486,0
+EFO_1000637,acute respiratory distress syndrome,A,4,45,CHEMBL778,DEXMEDETOMIDINE,1.9618705492446056,3
+EFO_1000637,acute respiratory distress syndrome,A,5,46,CHEMBL389621,HYDROCORTISONE,1.9610890249467032,1
+EFO_1000637,acute respiratory distress syndrome,A,6,47,CHEMBL655,MIDAZOLAM,1.9445659532265356,16
+EFO_1000637,acute respiratory distress syndrome,A,7,48,CHEMBL160,CYCLOSPORINE,1.9199348103451426,0
+EFO_1000637,acute respiratory distress syndrome,A,8,49,CHEMBL1201583,BEVACIZUMAB,1.906168604252111,1
+EFO_1000637,acute respiratory distress syndrome,A,9,51,CHEMBL1256,ISOFLURANE,1.8830353579529482,23
+EFO_1000637,acute respiratory distress syndrome,A,10,52,CHEMBL787,MONTELUKAST,1.8753594297842682,1

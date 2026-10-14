@@ -7,14 +7,14 @@ Disease: anaplastic large cell lymphoma
 Disease ID: EFO_0003032
 
 Prediction information:
-Prediction rank: 2
-R-GCN model score: 0.336567
+Prediction rank: 8
+Model score (final blend): 1.966274
 Validation confidence tier: A
 Training indications: 46
 
 Prediction interpretation:
 The prediction rank shows the drug's position among the candidate drugs for this disease.
-The R-GCN score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
 The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
 
 Biological evidence:
@@ -24,7 +24,7 @@ Supporting biological connections:
 No shared-gene paths were found in the selected knowledge graph. This does not establish that the candidate has no biological relationship with the disease.
 
 Scientific limitations:
-Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the R-GCN prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
 
 Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
 These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.
