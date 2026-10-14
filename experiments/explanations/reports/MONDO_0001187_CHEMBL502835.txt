@@ -1,0 +1,230 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: NINTEDANIB
+Drug ID: CHEMBL502835
+Disease: urinary bladder cancer
+Disease ID: MONDO_0001187
+
+Prediction information:
+Prediction rank: 9
+Model score (final blend): 1.904410
+Validation confidence tier: A
+Training indications: 44
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 16
+
+Supporting biological connections:
+
+Path 1:
+Gene: FLT4
+Gene ID: ENSG00000037280
+Gene name: fms related receptor tyrosine kinase 4
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.437395
+Disease-gene evidence count: 71
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Vascular endothelial growth fa…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: FGFR2
+Gene ID: ENSG00000066468
+Gene name: fibroblast growth factor receptor 2
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.444887
+Disease-gene evidence count: 78
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Fibroblast growth factor recep…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: FGFR3
+Gene ID: ENSG00000068078
+Gene name: fibroblast growth factor receptor 3
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.832012
+Disease-gene evidence count: 794
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Fibroblast growth factor recep…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 4:
+Gene: FGFR1
+Gene ID: ENSG00000077782
+Gene name: fibroblast growth factor receptor 1
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.477697
+Disease-gene evidence count: 99
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Fibroblast growth factor recep…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: FLT1
+Gene ID: ENSG00000102755
+Gene name: fms related receptor tyrosine kinase 1
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.129241
+Disease-gene evidence count: 60
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Vascular endothelial growth fa…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: PDGFRB
+Gene ID: ENSG00000113721
+Gene name: platelet derived growth factor receptor beta
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.382129
+Disease-gene evidence count: 60
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Platelet-derived growth factor…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: FLT3
+Gene ID: ENSG00000122025
+Gene name: fms related receptor tyrosine kinase 3
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.398001
+Disease-gene evidence count: 42
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 8:
+Gene: KDR
+Gene ID: ENSG00000128052
+Gene name: kinase insert domain receptor
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.419124
+Disease-gene evidence count: 126
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Vascular endothelial growth fa…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 9:
+Gene: PDGFRA
+Gene ID: ENSG00000134853
+Gene name: platelet derived growth factor receptor alpha
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.423856
+Disease-gene evidence count: 65
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Platelet-derived growth factor…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 10:
+Gene: FGFR4
+Gene ID: ENSG00000160867
+Gene name: fibroblast growth factor receptor 4
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.464267
+Disease-gene evidence count: 20
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Fibroblast growth factor recep…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 11:
+Gene: CYP3A4
+Gene ID: ENSG00000160868
+Gene name: cytochrome P450 family 3 subfamily A member 4
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.134614
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 12:
+Gene: LCK
+Gene ID: ENSG00000182866
+Gene name: LCK proto-oncogene, Src family tyrosine kinase
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.397240
+Disease-gene evidence count: 18
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 13:
+Gene: SRC
+Gene ID: ENSG00000197122
+Gene name: SRC proto-oncogene, non-receptor tyrosine kinase
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.382134
+Disease-gene evidence count: 76
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 14:
+Gene: UGT1A8
+Gene ID: ENSG00000242366
+Gene name: UDP glucuronosyltransferase family 1 member A8
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.356849
+Disease-gene evidence count: 19
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 15:
+Gene: UGT1A10
+Gene ID: ENSG00000242515
+Gene name: UDP glucuronosyltransferase family 1 member A10
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.090422
+Disease-gene evidence count: 19
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 16:
+Gene: LYN
+Gene ID: ENSG00000254087
+Gene name: LYN proto-oncogene, Src family tyrosine kinase
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.240679
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

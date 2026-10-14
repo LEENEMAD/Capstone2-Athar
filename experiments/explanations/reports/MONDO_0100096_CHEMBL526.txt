@@ -1,0 +1,297 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: PROPOFOL
+Drug ID: CHEMBL526
+Disease: COVID-19
+Disease ID: MONDO_0100096
+
+Prediction information:
+Prediction rank: 1
+Model score (final blend): 1.458848
+Validation confidence tier: C
+Training indications: 42
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 21
+
+Supporting biological connections:
+
+Path 1:
+Gene: SCN4A
+Gene ID: ENSG00000007314
+Gene name: sodium voltage-gated channel alpha subunit 4
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.092335
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: GABRA3
+Gene ID: ENSG00000011677
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha3
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.356942
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: GABRA1
+Gene ID: ENSG00000022355
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha1
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.356942
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: GABRP
+Gene ID: ENSG00000094755
+Gene name: gamma-aminobutyric acid type A receptor subunit pi
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.356785
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: GABRE
+Gene ID: ENSG00000102287
+Gene name: gamma-aminobutyric acid type A receptor subunit epsilon
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352682
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: GABRA4
+Gene ID: ENSG00000109158
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha4
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352127
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: GABRG2
+Gene ID: ENSG00000113327
+Gene name: gamma-aminobutyric acid type A receptor subunit gamma2
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.358883
+Disease-gene evidence count: 8
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 8:
+Gene: FAAH
+Gene ID: ENSG00000117480
+Gene name: fatty acid amide hydrolase
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.360730
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 9:
+Gene: SCN2A
+Gene ID: ENSG00000136531
+Gene name: sodium voltage-gated channel alpha subunit 2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.092416
+Disease-gene evidence count: 9
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 10:
+Gene: CYP2C9
+Gene ID: ENSG00000138109
+Gene name: cytochrome P450 family 2 subfamily C member 9
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.051992
+Disease-gene evidence count: 9
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 11:
+Gene: GABRA6
+Gene ID: ENSG00000145863
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha6
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352127
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 12:
+Gene: GABRB2
+Gene ID: ENSG00000145864
+Gene name: gamma-aminobutyric acid type A receptor subunit beta2
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352127
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 13:
+Gene: GABRA2
+Gene ID: ENSG00000151834
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha2
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.357807
+Disease-gene evidence count: 7
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 14:
+Gene: GABRG1
+Gene ID: ENSG00000163285
+Gene name: gamma-aminobutyric acid type A receptor subunit gamma1
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.356942
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 15:
+Gene: GABRB1
+Gene ID: ENSG00000163288
+Gene name: gamma-aminobutyric acid type A receptor subunit beta1
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352127
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 16:
+Gene: ALB
+Gene ID: ENSG00000163631
+Gene name: albumin
+Drug-gene relationship: CARRIER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.111078
+Disease-gene evidence count: 1231
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 17:
+Gene: GABRB3
+Gene ID: ENSG00000166206
+Gene name: gamma-aminobutyric acid type A receptor subunit beta3
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352127
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 18:
+Gene: GABRG3
+Gene ID: ENSG00000182256
+Gene name: gamma-aminobutyric acid type A receptor subunit gamma3
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.356942
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 19:
+Gene: GABRA5
+Gene ID: ENSG00000186297
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha5
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.356942
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 20:
+Gene: GABRD
+Gene ID: ENSG00000187730
+Gene name: gamma-aminobutyric acid type A receptor subunit delta
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.354899
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 21:
+Gene: GABRQ
+Gene ID: ENSG00000268089
+Gene name: gamma-aminobutyric acid type A receptor subunit theta
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.352127
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA-A receptor; anion channel…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

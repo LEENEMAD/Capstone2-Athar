@@ -1,0 +1,101 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: CIPROFLOXACIN
+Drug ID: CHEMBL8
+Disease: skin disease
+Disease ID: EFO_0000701
+
+Prediction information:
+Prediction rank: 8
+Model score (final blend): 1.609084
+Validation confidence tier: A
+Training indications: 60
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 6
+
+Supporting biological connections:
+
+Path 1:
+Gene: KCNH2
+Gene ID: ENSG00000055118
+Gene name: potassium voltage-gated channel subfamily H member 2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.113953
+Disease-gene evidence count: 18
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: ABCB1
+Gene ID: ENSG00000085563
+Gene name: ATP binding cassette subfamily B member 1
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.215641
+Disease-gene evidence count: 137
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: TOP2A
+Gene ID: ENSG00000131747
+Gene name: DNA topoisomerase II alpha
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.122644
+Disease-gene evidence count: 52
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: CYP1A2
+Gene ID: ENSG00000140505
+Gene name: cytochrome P450 family 1 subfamily A member 2
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.237004
+Disease-gene evidence count: 43
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: ALB
+Gene ID: ENSG00000163631
+Gene name: albumin
+Drug-gene relationship: CARRIER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.287865
+Disease-gene evidence count: 1038
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: SLC47A2
+Gene ID: ENSG00000180638
+Gene name: solute carrier family 47 member 2
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.327627
+Disease-gene evidence count: 1
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

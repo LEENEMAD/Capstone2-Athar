@@ -1,0 +1,93 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: VORINOSTAT
+Drug ID: CHEMBL98
+Disease: urinary bladder cancer
+Disease ID: MONDO_0001187
+
+Prediction information:
+Prediction rank: 10
+Model score (final blend): 1.870789
+Validation confidence tier: A
+Training indications: 81
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 5
+
+Supporting biological connections:
+
+Path 1:
+Gene: HDAC6
+Gene ID: ENSG00000094631
+Gene name: histone deacetylase 6
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.105806
+Disease-gene evidence count: 17
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Histone deacetylase 6 inhibito…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: HDAC1
+Gene ID: ENSG00000116478
+Gene name: histone deacetylase 1
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.194764
+Disease-gene evidence count: 36
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Histone deacetylase 1 inhibito…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: HDAC8
+Gene ID: ENSG00000147099
+Gene name: histone deacetylase 8
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.094659
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: HDAC3
+Gene ID: ENSG00000171720
+Gene name: histone deacetylase 3
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.098737
+Disease-gene evidence count: 7
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Histone deacetylase 3 inhibito…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: HDAC2
+Gene ID: ENSG00000196591
+Gene name: histone deacetylase 2
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.192006
+Disease-gene evidence count: 19
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Histone deacetylase 2 inhibito…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

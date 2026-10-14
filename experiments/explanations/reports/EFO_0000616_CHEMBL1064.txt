@@ -1,0 +1,270 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: SIMVASTATIN
+Drug ID: CHEMBL1064
+Disease: neoplasm
+Disease ID: EFO_0000616
+
+Prediction information:
+Prediction rank: 6
+Model score (final blend): 1.227333
+Validation confidence tier: C
+Training indications: 89
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 20
+
+Supporting biological connections:
+
+Path 1:
+Gene: ITGAL
+Gene ID: ENSG00000005844
+Gene name: integrin subunit alpha L
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.306831
+Disease-gene evidence count: 1223
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: ABCC2
+Gene ID: ENSG00000023839
+Gene name: ATP binding cassette subfamily C member 2
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.124466
+Disease-gene evidence count: 1121
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: ABCB11
+Gene ID: ENSG00000073734
+Gene name: ATP binding cassette subfamily B member 11
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.194418
+Disease-gene evidence count: 217
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: SLCO1A2
+Gene ID: ENSG00000084453
+Gene name: solute carrier organic anion transporter family member 1A2
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.263480
+Disease-gene evidence count: 378
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: ABCB1
+Gene ID: ENSG00000085563
+Gene name: ATP binding cassette subfamily B member 1
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.491986
+Disease-gene evidence count: 15378
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: CYP2D6
+Gene ID: ENSG00000100197
+Gene name: cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.309263
+Disease-gene evidence count: 1051
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: CYP3A5
+Gene ID: ENSG00000106258
+Gene name: cytochrome P450 family 3 subfamily A member 5
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.216624
+Disease-gene evidence count: 656
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 8:
+Gene: SLCO1B3
+Gene ID: ENSG00000111700
+Gene name: solute carrier organic anion transporter family member 1B3
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.287344
+Disease-gene evidence count: 569
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 9:
+Gene: HMGCR
+Gene ID: ENSG00000113161
+Gene name: 3-hydroxy-3-methylglutaryl-CoA reductase
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.509781
+Disease-gene evidence count: 2036
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"HMG-CoA reductase inhibitor\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 10:
+Gene: SLCO1B1
+Gene ID: ENSG00000134538
+Gene name: solute carrier organic anion transporter family member 1B1
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.253584
+Disease-gene evidence count: 325
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 11:
+Gene: SLCO2B1
+Gene ID: ENSG00000137491
+Gene name: solute carrier organic anion transporter family member 2B1
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.308269
+Disease-gene evidence count: 115
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 12:
+Gene: CYP2C9
+Gene ID: ENSG00000138109
+Gene name: cytochrome P450 family 2 subfamily C member 9
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.294808
+Disease-gene evidence count: 440
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 13:
+Gene: CYP2C8
+Gene ID: ENSG00000138115
+Gene name: cytochrome P450 family 2 subfamily C member 8
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.399419
+Disease-gene evidence count: 352
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 14:
+Gene: CYP3A4
+Gene ID: ENSG00000160868
+Gene name: cytochrome P450 family 3 subfamily A member 4
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.224097
+Disease-gene evidence count: 1627
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 15:
+Gene: CYP2C19
+Gene ID: ENSG00000165841
+Gene name: cytochrome P450 family 2 subfamily C member 19
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.397547
+Disease-gene evidence count: 410
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 16:
+Gene: UGT2B7
+Gene ID: ENSG00000171234
+Gene name: UDP glucuronosyltransferase family 2 member B7
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.275207
+Disease-gene evidence count: 169
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 17:
+Gene: HDAC2
+Gene ID: ENSG00000196591
+Gene name: histone deacetylase 2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.707684
+Disease-gene evidence count: 2768
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 18:
+Gene: CYP2B6
+Gene ID: ENSG00000197408
+Gene name: cytochrome P450 family 2 subfamily B member 6
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.517942
+Disease-gene evidence count: 762
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 19:
+Gene: UGT1A1
+Gene ID: ENSG00000241635
+Gene name: UDP glucuronosyltransferase family 1 member A1
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.346800
+Disease-gene evidence count: 946
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 20:
+Gene: UGT1A3
+Gene ID: ENSG00000288702
+Gene name: UDP glucuronosyltransferase family 1 member A3
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.249539
+Disease-gene evidence count: 86
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

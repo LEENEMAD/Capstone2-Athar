@@ -1,0 +1,260 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: LENVATINIB
+Drug ID: CHEMBL1289601
+Disease: glioblastoma multiforme
+Disease ID: EFO_0000519
+
+Prediction information:
+Prediction rank: 7
+Model score (final blend): 1.757967
+Validation confidence tier: C
+Training indications: 51
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 19
+
+Supporting biological connections:
+
+Path 1:
+Gene: FLT4
+Gene ID: ENSG00000037280
+Gene name: fms related receptor tyrosine kinase 4
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.376195
+Disease-gene evidence count: 99
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Vascular endothelial growth fa…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: FGFR2
+Gene ID: ENSG00000066468
+Gene name: fibroblast growth factor receptor 2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.385462
+Disease-gene evidence count: 70
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: FGFR3
+Gene ID: ENSG00000068078
+Gene name: fibroblast growth factor receptor 3
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.414298
+Disease-gene evidence count: 134
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: FGFR1
+Gene ID: ENSG00000077782
+Gene name: fibroblast growth factor receptor 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.596676
+Disease-gene evidence count: 128
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: ABCB1
+Gene ID: ENSG00000085563
+Gene name: ATP binding cassette subfamily B member 1
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.122404
+Disease-gene evidence count: 61
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: CYP2D6
+Gene ID: ENSG00000100197
+Gene name: cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.228495
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: FLT1
+Gene ID: ENSG00000102755
+Gene name: fms related receptor tyrosine kinase 1
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.328222
+Disease-gene evidence count: 117
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Vascular endothelial growth fa…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 8:
+Gene: SLC22A2
+Gene ID: ENSG00000112499
+Gene name: solute carrier family 22 member 2
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.106911
+Disease-gene evidence count: 2
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 9:
+Gene: ABCG2
+Gene ID: ENSG00000118777
+Gene name: ATP binding cassette subfamily G member 2 (JR blood group)
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.127421
+Disease-gene evidence count: 82
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 10:
+Gene: KDR
+Gene ID: ENSG00000128052
+Gene name: kinase insert domain receptor
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.447894
+Disease-gene evidence count: 335
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Vascular endothelial growth fa…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 11:
+Gene: PDGFRA
+Gene ID: ENSG00000134853
+Gene name: platelet derived growth factor receptor alpha
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.565245
+Disease-gene evidence count: 388
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 12:
+Gene: CYP2C8
+Gene ID: ENSG00000138115
+Gene name: cytochrome P450 family 2 subfamily C member 8
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.229220
+Disease-gene evidence count: 7
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 13:
+Gene: CYP1A2
+Gene ID: ENSG00000140505
+Gene name: cytochrome P450 family 1 subfamily A member 2
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.180059
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 14:
+Gene: KIT
+Gene ID: ENSG00000157404
+Gene name: KIT proto-oncogene, receptor tyrosine kinase
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.495766
+Disease-gene evidence count: 189
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 15:
+Gene: FGFR4
+Gene ID: ENSG00000160867
+Gene name: fibroblast growth factor receptor 4
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.404906
+Disease-gene evidence count: 57
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 16:
+Gene: CYP3A4
+Gene ID: ENSG00000160868
+Gene name: cytochrome P450 family 3 subfamily A member 4
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.186016
+Disease-gene evidence count: 12
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 17:
+Gene: RET
+Gene ID: ENSG00000165731
+Gene name: ret proto-oncogene
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.379374
+Disease-gene evidence count: 96
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 18:
+Gene: CYP2C19
+Gene ID: ENSG00000165841
+Gene name: cytochrome P450 family 2 subfamily C member 19
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.176613
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 19:
+Gene: CYP2B6
+Gene ID: ENSG00000197408
+Gene name: cytochrome P450 family 2 subfamily B member 6
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.226845
+Disease-gene evidence count: 15
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

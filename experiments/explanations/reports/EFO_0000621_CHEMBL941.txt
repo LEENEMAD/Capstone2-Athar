@@ -1,0 +1,117 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: IMATINIB
+Drug ID: CHEMBL941
+Disease: neuroblastoma
+Disease ID: EFO_0000621
+
+Prediction information:
+Prediction rank: 10
+Model score (final blend): 1.855996
+Validation confidence tier: A
+Training indications: 100
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 7
+
+Supporting biological connections:
+
+Path 1:
+Gene: ABCB1
+Gene ID: ENSG00000085563
+Gene name: ATP binding cassette subfamily B member 1
+Drug-gene relationship: TRANSPORTER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.056576
+Disease-gene evidence count: 102
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 2:
+Gene: ABL1
+Gene ID: ENSG00000097007
+Gene name: ABL proto-oncogene 1, non-receptor tyrosine kinase
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.099211
+Disease-gene evidence count: 12
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (2,)\nSeries: '' [str]\n[\n\t\"Bcr/Abl fusion protein\"\n\t\"Tyrosine-protein kinase ABL in…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: PDGFRB
+Gene ID: ENSG00000113721
+Gene name: platelet derived growth factor receptor beta
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.111919
+Disease-gene evidence count: 34
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Platelet-derived growth factor…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: PDGFRA
+Gene ID: ENSG00000134853
+Gene name: platelet derived growth factor receptor alpha
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.325743
+Disease-gene evidence count: 17
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: KIT
+Gene ID: ENSG00000157404
+Gene name: KIT proto-oncogene, receptor tyrosine kinase
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.217112
+Disease-gene evidence count: 50
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Stem cell growth factor recept…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: BCR
+Gene ID: ENSG00000186716
+Gene name: BCR activator of RhoGEF and GTPase
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.094905
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Bcr/Abl fusion protein\"\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: NTRK1
+Gene ID: ENSG00000198400
+Gene name: neurotrophic receptor tyrosine kinase 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.113292
+Disease-gene evidence count: 377
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

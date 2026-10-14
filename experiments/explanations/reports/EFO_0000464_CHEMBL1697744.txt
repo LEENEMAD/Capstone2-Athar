@@ -1,0 +1,33 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: ERDOSTEINE
+Drug ID: CHEMBL1697744
+Disease: emphysema
+Disease ID: EFO_0000464
+
+Prediction information:
+Prediction rank: 1
+Model score (final blend): 2.415372
+Validation confidence tier: B
+Training indications: 2
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Training indication warning:
+This drug has only 1-2 known indications in the training graph. Phase 3 validation showed that drugs with few training indications generally ranked less reliably. Interpret this candidate with additional caution.
+
+Biological evidence:
+Shared-gene paths: 0
+
+Supporting biological connections:
+No shared-gene paths were found in the selected knowledge graph. This does not establish that the candidate has no biological relationship with the disease.
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

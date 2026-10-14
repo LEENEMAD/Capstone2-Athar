@@ -1,0 +1,94 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: OCTREOTIDE ACETATE
+Drug ID: CHEMBL1200480
+Disease: hepatocellular carcinoma
+Disease ID: EFO_0000182
+
+Prediction information:
+Prediction rank: 5
+Model score (final blend): 1.821284
+Validation confidence tier: A
+Training indications: 16
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 5
+
+Supporting biological connections:
+
+Path 1:
+Gene: SSTR4
+Gene ID: ENSG00000132671
+Gene name: somatostatin receptor 4
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.361143
+Disease-gene evidence count: 41
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Somatostatin receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: SSTR1
+Gene ID: ENSG00000139874
+Gene name: somatostatin receptor 1
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.372080
+Disease-gene evidence count: 16
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Somatostatin receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: SSTR5
+Gene ID: ENSG00000162009
+Gene name: somatostatin receptor 5
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.372720
+Disease-gene evidence count: 22
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Somatostatin receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: SSTR2
+Gene ID: ENSG00000180616
+Gene name: somatostatin receptor 2
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.389125
+Disease-gene evidence count: 47
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Somatostatin receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: SSTR3
+Gene ID: ENSG00000278195
+Gene name: somatostatin receptor 3
+Drug-gene relationship: AGONIST
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.366225
+Disease-gene evidence count: 11
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Somatostatin receptor agonist\"\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

@@ -4,7 +4,7 @@
 ## 1. Overview
 
 Phase 4 provides biological context for drug-repurposing
-candidates predicted by ATHAR's locked R-GCN model.
+candidates predicted by ATHAR's final Phase 3 model (the blend).
 
 The system identifies shared genes connecting predicted
 drugs and diseases in the OptimusKG knowledge graph,
@@ -19,16 +19,18 @@ This module does not implement the user interface.
 ## 2. Phase 3 Inputs
 
 Locked model:
-R-GCN, score_005 graph, seed 42, 100 training epochs.
+Final blend (v2): R-GCN x3 seeds (0.5) + DistMult x5 seeds (0.3)
++ "similar diseases" rule (0.05), score_005 graph.
+Test MRR 0.231. See README_PHASE4.md for details.
 
 Run:
-experiments/runs/rgcn_score_005_s42_20260930-161436/
+experiments/blends/  (rankings in experiments/blends/rankings/)
 
 Prediction inputs:
 - rankings/selected_diseases.csv
 - rankings/<disease_id>.csv
 
-The 50 diseases were selected using validation results,
+The 100 diseases were selected using validation results,
 not test results.
 
 Phase 4 processes the top 10 ranked candidates for
@@ -83,7 +85,7 @@ Each candidate explanation contains:
 
 - Drug and disease identifiers and names
 - Candidate prediction rank
-- R-GCN model score
+- Model score (final blend)
 - Disease-level validation confidence tier
 - Number of training indications
 - Shared-gene evidence paths
@@ -116,21 +118,21 @@ No candidates are automatically removed or merged.
 
 | Metric | Result |
 | --- | ---: |
-| Selected diseases | 50 |
-| Candidates explained | 500 |
-| Candidates with shared-gene paths | 364 |
-| Candidates without shared-gene paths | 136 |
-| Total biological evidence paths | 1,804 |
+| Selected diseases | 100 |
+| Candidates explained | 1,000 |
+| Candidates with shared-gene paths | 753 |
+| Candidates without shared-gene paths | 247 |
+| Total biological evidence paths | 4,338 |
 | Duplicate evidence paths found | 0 |
 | Missing gene IDs or symbols | 0 |
 | Missing disease-gene evidence scores | 0 |
-| Candidates with 1-2 training indications | 1 |
-| Possible duplicate-form groups | 9 |
-| Candidate records flagged as possible duplicates | 18 |
-| Matches in the initial diagnostic-agent name screen | 0 |
+| Candidates with 1-2 training indications | 3 |
+| Possible duplicate-form groups | 16 |
+| Candidate records flagged as possible duplicates | 32 |
+| Matches in the initial diagnostic-agent name screen | 0 (v1; not re-run in v2, the screen is not part of the scripts) |
 | Automated Phase 4 tests passed | 15 |
 
-These results describe the selected 500 candidates,
+These results describe the selected 1,000 candidates,
 not the performance of the model on all diseases.
 
 ## 5. Python Modules
@@ -161,9 +163,9 @@ experiments/explanations/
 
 Important files:
 
-- all_50_diseases_summary.csv
-- all_50_diseases_paths.csv
-- all_50_diseases_enriched_paths.csv
+- all_diseases_summary.csv
+- all_diseases_paths.csv
+- all_diseases_enriched_paths.csv
 - possible_duplicate_drug_forms.csv
 - athar_explanations.json
 
@@ -174,7 +176,7 @@ Additional outputs:
 - reports/<disease_id>_<drug_id>.txt
 
 The JSON file contains the structured explanations
-for all 500 candidates.
+for all 1,000 candidates.
 
 The text reports are generated from this JSON.
 
@@ -229,7 +231,7 @@ Example:
 
     explanation = loader.get_explanation(
         "EFO_0000514",
-        "CHEMBL2103868"
+        "CHEMBL3137343"
     )
 
 The returned explanation is a Python dictionary.
@@ -244,7 +246,7 @@ other application components.
 
 ### Prediction scores
 
-R-GCN scores are ranking scores, not calibrated
+Model (blend) scores are ranking scores, not calibrated
 probabilities of treatment success.
 
 Scores should only be compared within the same
@@ -261,7 +263,7 @@ prediction is clinically reliable.
 ### Path explanations
 
 Shared-gene paths provide biological context,
-but they do not prove that the R-GCN used those
+but they do not prove that the model used those
 specific paths internally.
 
 A shared gene does not establish that a drug

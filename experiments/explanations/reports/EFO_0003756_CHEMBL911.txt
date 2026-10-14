@@ -1,0 +1,104 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: ZOLPIDEM
+Drug ID: CHEMBL911
+Disease: autism spectrum disorder
+Disease ID: EFO_0003756
+
+Prediction information:
+Prediction rank: 10
+Model score (final blend): 2.094439
+Validation confidence tier: B
+Training indications: 11
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 6
+
+Supporting biological connections:
+
+Path 1:
+Gene: GABRA3
+Gene ID: ENSG00000011677
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha3
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.107700
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: GABRA1
+Gene ID: ENSG00000022355
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha1
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.084079
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA A receptor alpha-1/beta-1…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: CYP2D6
+Gene ID: ENSG00000100197
+Gene name: cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.157176
+Disease-gene evidence count: 14
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: GABRG2
+Gene ID: ENSG00000113327
+Gene name: gamma-aminobutyric acid type A receptor subunit gamma2
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.112083
+Disease-gene evidence count: 7
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA A receptor alpha-1/beta-1…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 5:
+Gene: GABRA2
+Gene ID: ENSG00000151834
+Gene name: gamma-aminobutyric acid type A receptor subunit alpha2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.096871
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 6:
+Gene: GABRB1
+Gene ID: ENSG00000163288
+Gene name: gamma-aminobutyric acid type A receptor subunit beta1
+Drug-gene relationship: POSITIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.096501
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"GABA A receptor alpha-1/beta-1…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

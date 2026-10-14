@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUTPUT_DIR = ROOT / "experiments/explanations"
 
 summary = pl.read_csv(
-    OUTPUT_DIR / "all_50_diseases_summary.csv"
+    OUTPUT_DIR / "all_diseases_summary.csv"
 )
 
 # Name-based screening only.

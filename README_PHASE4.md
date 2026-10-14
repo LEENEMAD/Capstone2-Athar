@@ -1,5 +1,23 @@
 # ATHAR — Phase 3 → Phase 4 hand-off
 
+> **Update (October 2026): the final model is now a blend.** It replaces the single R-GCN for Phase 4 and the web app.
+>
+> | | Single R-GCN (v1) | **Final blend (v2)** |
+> | --- | --- | --- |
+> | Model | R-GCN, seed 42 | R-GCN ×3 seeds (0.5) + DistMult ×5 seeds (0.3) + "similar diseases" rule (0.05) |
+> | Test MRR / Hits@10 | 0.144 / 28.6% | **0.231 / 39.3%** |
+> | Phase 4 inputs | `experiments/runs/rgcn_score_005_s42_20260930-161436/rankings/` | **`experiments/blends/rankings/`** |
+> | Selected diseases | 50 (A 28, B 12, C 10) | **100** (A 52, B 28, C 20), same selection rules |
+>
+> - The ranking CSVs keep exactly the same columns (`rank, rank_all, drug_id, drug_name, score, training_indications, known_indication, in_training_graph`), and `selected_diseases.csv` keeps the same columns.
+> - `score` is now a blend score: a weighted sum of standardised scores. It can be negative and is only comparable within one disease.
+> - Germ cell tumor (EFO_0000514) top 3 is now pembrolizumab, docetaxel anhydrous, doxorubicin hydrochloride.
+> - Rank any disease: `python -m src.models.blend rank --disease "<name or id>"`.
+> - The test set was used twice (v1, then v2), both disclosed; do not run `blend test` again.
+> - The v1 files stay in place unchanged, so nothing that reads them breaks.
+>
+> The rest of this document describes v1.
+
 Everything Phase 4 (Explainability & Validation, Gantt tasks 17–20) needs from Phase 3: what was built, how to get in sync, which files to use, and the rules that keep the results valid.
 
 **Phase 3 in one line:** the locked prediction model is **R-GCN** (graph neural network, 100 epochs, `score_005` graph, seed 42). It scores validation MRR **0.151 ± 0.001** over 3 seeds and test MRR **0.144** (test set used once). Phase 4 starts from its ranked candidate drugs for **50 diseases**.

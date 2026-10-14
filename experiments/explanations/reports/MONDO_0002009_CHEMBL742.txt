@@ -1,0 +1,360 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: KETAMINE
+Drug ID: CHEMBL742
+Disease: major depressive disorder
+Disease ID: MONDO_0002009
+
+Prediction information:
+Prediction rank: 1
+Model score (final blend): 1.891910
+Validation confidence tier: B
+Training indications: 57
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 27
+
+Supporting biological connections:
+
+Path 1:
+Gene: OPRK1
+Gene ID: ENSG00000082556
+Gene name: opioid receptor kappa 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.554588
+Disease-gene evidence count: 55
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: NOS1
+Gene ID: ENSG00000089250
+Gene name: nitric oxide synthase 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.148786
+Disease-gene evidence count: 39
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: PTGS1
+Gene ID: ENSG00000095303
+Gene name: prostaglandin-endoperoxide synthase 1
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.105563
+Disease-gene evidence count: 10
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 4:
+Gene: HTR2A
+Gene ID: ENSG00000102468
+Gene name: 5-hydroxytryptamine receptor 2A
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.635998
+Disease-gene evidence count: 404
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 5:
+Gene: SLC6A2
+Gene ID: ENSG00000103546
+Gene name: solute carrier family 6 member 2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.621095
+Disease-gene evidence count: 1077
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 6:
+Gene: GRIN2D
+Gene ID: ENSG00000105464
+Gene name: glutamate ionotropic receptor NMDA type subunit 2D
+Drug-gene relationship: NEGATIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.581343
+Disease-gene evidence count: 92
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Glutamate [NMDA] receptor nega…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 7:
+Gene: OPRM1
+Gene ID: ENSG00000112038
+Gene name: opioid receptor mu 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.540142
+Disease-gene evidence count: 44
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 8:
+Gene: TACR1
+Gene ID: ENSG00000115353
+Gene name: tachykinin receptor 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.404683
+Disease-gene evidence count: 24
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 9:
+Gene: GRIN3B
+Gene ID: ENSG00000116032
+Gene name: glutamate ionotropic receptor NMDA type subunit 3B
+Drug-gene relationship: NEGATIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.579250
+Disease-gene evidence count: 84
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Glutamate [NMDA] receptor nega…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 10:
+Gene: OPRD1
+Gene ID: ENSG00000116329
+Gene name: opioid receptor delta 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.527645
+Disease-gene evidence count: 15
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 11:
+Gene: HTR1B
+Gene ID: ENSG00000135312
+Gene name: 5-hydroxytryptamine receptor 1B
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.408206
+Disease-gene evidence count: 31
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 12:
+Gene: HTR2B
+Gene ID: ENSG00000135914
+Gene name: 5-hydroxytryptamine receptor 2B
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.470239
+Disease-gene evidence count: 6
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 13:
+Gene: HTR2C
+Gene ID: ENSG00000147246
+Gene name: 5-hydroxytryptamine receptor 2C
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.608456
+Disease-gene evidence count: 219
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 14:
+Gene: DRD2
+Gene ID: ENSG00000149295
+Gene name: dopamine receptor D2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.746810
+Disease-gene evidence count: 251
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 15:
+Gene: GRIN2C
+Gene ID: ENSG00000161509
+Gene name: glutamate ionotropic receptor NMDA type subunit 2C
+Drug-gene relationship: NEGATIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.579937
+Disease-gene evidence count: 87
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Glutamate [NMDA] receptor nega…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 16:
+Gene: HTR3A
+Gene ID: ENSG00000166736
+Gene name: 5-hydroxytryptamine receptor 3A
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.570429
+Disease-gene evidence count: 51
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 17:
+Gene: CHRM1
+Gene ID: ENSG00000168539
+Gene name: cholinergic receptor muscarinic 1
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.393043
+Disease-gene evidence count: 5
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 18:
+Gene: HTR1E
+Gene ID: ENSG00000168830
+Gene name: 5-hydroxytryptamine receptor 1E
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.385236
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 19:
+Gene: GRIN1
+Gene ID: ENSG00000176884
+Gene name: glutamate ionotropic receptor NMDA type subunit 1
+Drug-gene relationship: NEGATIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.581839
+Disease-gene evidence count: 100
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Glutamate [NMDA] receptor nega…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 20:
+Gene: HTR1A
+Gene ID: ENSG00000178394
+Gene name: 5-hydroxytryptamine receptor 1A
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.635655
+Disease-gene evidence count: 424
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n\t\"DISGENET\"\n]"
+
+Path 21:
+Gene: HTR1F
+Gene ID: ENSG00000179097
+Gene name: 5-hydroxytryptamine receptor 1F
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.385236
+Disease-gene evidence count: 4
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 22:
+Gene: HTR1D
+Gene ID: ENSG00000179546
+Gene name: 5-hydroxytryptamine receptor 1D
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.397627
+Disease-gene evidence count: 8
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 23:
+Gene: CHRM4
+Gene ID: ENSG00000180720
+Gene name: cholinergic receptor muscarinic 4
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.135989
+Disease-gene evidence count: 3
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 24:
+Gene: CHRM2
+Gene ID: ENSG00000181072
+Gene name: cholinergic receptor muscarinic 2
+Drug-gene relationship: TARGET
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.375460
+Disease-gene evidence count: 16
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 25:
+Gene: GRIN2A
+Gene ID: ENSG00000183454
+Gene name: glutamate ionotropic receptor NMDA type subunit 2A
+Drug-gene relationship: NEGATIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.655836
+Disease-gene evidence count: 121
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Glutamate [NMDA] receptor nega…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 26:
+Gene: GRIN3A
+Gene ID: ENSG00000198785
+Gene name: glutamate ionotropic receptor NMDA type subunit 3A
+Drug-gene relationship: NEGATIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.580653
+Disease-gene evidence count: 88
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Glutamate [NMDA] receptor nega…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 27:
+Gene: GRIN2B
+Gene ID: ENSG00000273079
+Gene name: glutamate ionotropic receptor NMDA type subunit 2B
+Drug-gene relationship: NEGATIVE_ALLOSTERIC_MODULATOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.587907
+Disease-gene evidence count: 141
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Glutamate [NMDA] receptor nega…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

@@ -1,0 +1,15 @@
+{
+    "blend": "final_blend.json",
+    "split": "test",
+    "evaluated_at": "2026-10-14T22:53:50",
+    "note": "Second use of the test set; the first was the single R-GCN (MRR 0.1436).",
+    "test": {
+        "queries": 1960,
+        "MRR": 0.2313649152474523,
+        "Hits@1": 0.1520408163265306,
+        "Hits@3": 0.2479591836734694,
+        "Hits@10": 0.3933673469387755,
+        "MeanRank": 168.14897959183673,
+        "MedianRank": 22.0
+    }
+}

@@ -26,7 +26,7 @@ def generate_explanation(candidate):
         "",
         "Prediction information:",
         f"Prediction rank: {candidate['prediction_rank']}",
-        f"R-GCN model score: {candidate['model_score']:.6f}",
+        f"Model score (final blend): {candidate['model_score']:.6f}",
         f"Validation confidence tier: {candidate['confidence_tier']}",
         f"Training indications: {candidate['training_indications']}",
         "",
@@ -36,7 +36,7 @@ def generate_explanation(candidate):
             "among the candidate drugs for this disease."
         ),
         (
-            "The R-GCN score is a ranking score, not a "
+            "The model score is a ranking score, not a "
             "probability of clinical effectiveness. "
             "Scores should only be compared within "
             "the same disease ranking."

@@ -1,0 +1,55 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: AZACITIDINE
+Drug ID: CHEMBL1489
+Disease: Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive
+Disease ID: EFO_1000131
+
+Prediction information:
+Prediction rank: 4
+Model score (final blend): 2.281954
+Validation confidence tier: B
+Training indications: 54
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 2
+
+Supporting biological connections:
+
+Path 1:
+Gene: DNMT3A
+Gene ID: ENSG00000119772
+Gene name: DNA methyltransferase 3 alpha
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.092395
+Disease-gene evidence count: 2
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DNA (cytosine-5)-methyltransfe…\n]"
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: DNMT1
+Gene ID: ENSG00000130816
+Gene name: DNA methyltransferase 1
+Drug-gene relationship: INHIBITOR
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.092395
+Disease-gene evidence count: 2
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DNA (cytosine-5)-methyltransfe…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

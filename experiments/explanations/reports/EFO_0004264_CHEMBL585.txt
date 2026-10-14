@@ -1,0 +1,67 @@
+ATHAR - Drug Repurposing Explanation
+==================================
+
+Drug: TRIAMTERENE
+Drug ID: CHEMBL585
+Disease: vascular disease
+Disease ID: EFO_0004264
+
+Prediction information:
+Prediction rank: 10
+Model score (final blend): 1.999035
+Validation confidence tier: B
+Training indications: 8
+
+Prediction interpretation:
+The prediction rank shows the drug's position among the candidate drugs for this disease.
+The model score is a ranking score, not a probability of clinical effectiveness. Scores should only be compared within the same disease ranking.
+The confidence tier reflects the model's validation performance for this disease, not the clinical reliability of this drug.
+
+Biological evidence:
+Shared-gene paths: 3
+
+Supporting biological connections:
+
+Path 1:
+Gene: SCNN1A
+Gene ID: ENSG00000111319
+Gene name: sodium channel epithelial 1 subunit alpha
+Drug-gene relationship: BLOCKER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.620240
+Disease-gene evidence count: 103
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Amiloride-sensitive sodium cha…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 2:
+Gene: CYP1A2
+Gene ID: ENSG00000140505
+Gene name: cytochrome P450 family 1 subfamily A member 2
+Drug-gene relationship: ENZYME
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.350245
+Disease-gene evidence count: 36
+Recorded relationship conflict: False
+Drug-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Path 3:
+Gene: SCNN1B
+Gene ID: ENSG00000168447
+Gene name: sodium channel epithelial 1 subunit beta
+Drug-gene relationship: BLOCKER
+Disease-gene relationship: ASSOCIATED_WITH
+Disease-gene evidence score: 0.050413
+Disease-gene evidence count: 17
+Recorded relationship conflict: False
+Mechanism-of-action metadata: "shape: (1,)\nSeries: '' [str]\n[\n\t\"Amiloride-sensitive sodium cha…\n]"
+Drug-gene direct sources: "shape: (2,)\nSeries: '' [str]\n[\n\t\"DRUG_BANK\"\n\t\"OPEN_TARGETS\"\n]"
+Disease-gene direct sources: "shape: (1,)\nSeries: '' [str]\n[\n\t\"OPEN_TARGETS\"\n]"
+
+Scientific limitations:
+Shared-gene paths provide supporting graph context, not proof of clinical effectiveness or direct attribution of the model prediction. Model scores are not calibrated probabilities and should only be compared within the same disease ranking. Confidence tiers describe disease-level validation performance, not individual drug reliability.
+
+Disease-gene evidence scores and counts describe source evidence, not the probability that the predicted treatment will work.
+These predictions are research hypotheses that require further biological and literature-based validation. They are not clinical treatment recommendations.

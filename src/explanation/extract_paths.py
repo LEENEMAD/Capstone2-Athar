@@ -61,14 +61,14 @@ def extract_shared_gene_paths(drug_id, disease_id):
     )
 
 
-# Phase 3 locked model ranking directory
+# Phase 3 final blend ranking directory
 RANKINGS_DIR = (
     ROOT
-    / "experiments/runs/rgcn_score_005_s42_20260930-161436/rankings"
+    / "experiments/blends/rankings"
 )
 
 
-# Load the 50 selected diseases
+# Load the selected diseases
 selected_diseases = pl.read_csv(
     RANKINGS_DIR / "selected_diseases.csv"
 )
@@ -157,14 +157,14 @@ for disease in selected_diseases.iter_rows(named=True):
 combined_summary = pl.concat(all_summaries)
 
 combined_summary.write_csv(
-    OUTPUT_DIR / "all_50_diseases_summary.csv"
+    OUTPUT_DIR / "all_diseases_summary.csv"
 )
 
 if all_paths:
     combined_paths = pl.concat(all_paths)
 
     combined_paths.write_csv(
-        OUTPUT_DIR / "all_50_diseases_paths.csv"
+        OUTPUT_DIR / "all_diseases_paths.csv"
     )
 
     print(f"\nTotal shared-gene paths: {combined_paths.height}")

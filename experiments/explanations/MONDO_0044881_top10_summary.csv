@@ -1,0 +1,11 @@
+disease_id,disease_name,confidence_tier,rank,rank_all,drug_id,drug_name,model_score,shared_gene_paths
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,1,61,CHEMBL1201129,DECITABINE,2.1609498167205707,7
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,2,68,CHEMBL1117,IDARUBICIN,2.0207066185490894,2
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,3,70,CHEMBL1619,CLADRIBINE,1.9908658392040104,10
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,4,72,CHEMBL1201568,PEGFILGRASTIM,1.9746393207545248,1
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,5,74,CHEMBL671,THIOTEPA,1.9371992177127715,2
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,6,75,CHEMBL501867,VINCRISTINE SULFATE,1.8929484607892881,15
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,7,76,CHEMBL1421,DASATINIB,1.8898212041682276,30
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,8,77,CHEMBL3137320,TALAZOPARIB,1.8844789729873095,4
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,9,78,CHEMBL451887,CARFILZOMIB,1.876764921653757,39
+MONDO_0044881,hematopoietic and lymphoid cell neoplasm,B,10,79,CHEMBL1750,CLOFARABINE,1.8693947764237953,16
