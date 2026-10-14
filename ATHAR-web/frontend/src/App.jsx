@@ -1,0 +1,366 @@
+import { useEffect, useMemo, useState } from 'react'
+import { Link, Route, Routes, useNavigate, useParams } from 'react-router-dom'
+import { createPrediction, getCandidate, getDiseases } from './api'
+
+const TIER_LABEL = { A: 'Tier A', B: 'Tier B', C: 'Tier C' }
+const WARNING_LABEL = {
+  few_known_uses: 'Few known uses',
+  possible_duplicate_form: 'Possible duplicate form',
+  no_shared_genes: 'No shared genes',
+}
+
+function Brand() {
+  return (
+    <Link className="brand" to="/" aria-label="ATHAR home">
+      <img src="/athar-mark.png" alt="" width="58" height="20" />
+      <span className="brand-name">
+        <strong lang="ar" dir="rtl">أثر</strong>
+        <small>ATHAR</small>
+      </span>
+    </Link>
+  )
+}
+
+function Layout({ children }) {
+  return (
+    <div className="app-shell">
+      <header className="topbar">
+        <Brand />
+        <nav>
+          <Link to="/">New analysis</Link>
+          <span className="mode"><i aria-hidden="true" />Research mode</span>
+        </nav>
+      </header>
+      <main>{children}</main>
+      <footer>
+        <span lang="ar" dir="rtl">أثر</span>
+        <span>ATHAR, an explainable drug-repurposing research platform. Capstone project, Al Hussein Technical University.</span>
+      </footer>
+    </div>
+  )
+}
+
+function Warning({ children }) {
+  return (
+    <div className="warning" role="note">
+      <strong>Research use only</strong>
+      <span>{children}</span>
+    </div>
+  )
+}
+
+function Tier({ value }) {
+  return <span className={`tier tier-${value?.toLowerCase()}`}>{TIER_LABEL[value] || value}</span>
+}
+
+function ErrorPanel({ message }) {
+  return <div className="error-panel" role="alert">{message}</div>
+}
+
+/* ---------------------------------------------------------------- Home */
+
+function Home() {
+  const navigate = useNavigate()
+  const [diseases, setDiseases] = useState([])
+  const [query, setQuery] = useState('')
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState('')
+
+  useEffect(() => {
+    getDiseases()
+      .then(setDiseases)
+      .catch((err) => setError(err.message))
+      .finally(() => setLoading(false))
+  }, [])
+
+  const filtered = useMemo(() => {
+    const text = query.trim().toLowerCase()
+    if (!text) return diseases
+    return diseases.filter((d) => `${d.name} ${d.id}`.toLowerCase().includes(text))
+  }, [diseases, query])
+
+  const tiers = ['A', 'B', 'C'].map((t) => ({
+    tier: t,
+    items: filtered.filter((d) => d.confidence_tier === t),
+  }))
+
+  return (
+    <Layout>
+      <section className="hero">
+        <img className="hero-logo" src="/athar-logo-full.png" alt="ATHAR logo" width="110" height="152" />
+        <div>
+          <h1>Which approved drugs could treat this disease?</h1>
+          <p>
+            Pick a disease. ATHAR ranks approved, non-withdrawn drugs with a graph neural network
+            trained on the OptimusKG knowledge graph, then shows the shared genes that link each
+            drug to the disease.
+          </p>
+        </div>
+      </section>
+
+      <section className="picker" aria-labelledby="picker-title">
+        <div className="picker-head">
+          <div>
+            <h2 id="picker-title">Choose a disease</h2>
+            <p>
+              {loading ? 'Loading diseases…' : `${diseases.length} diseases with explained candidates, grouped by how well the model performed on them during validation.`}
+            </p>
+          </div>
+          <label className="search">
+            <span className="sr-only">Search by disease name or ID</span>
+            <input
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search diseases"
+              type="search"
+            />
+          </label>
+        </div>
+
+        {error && <ErrorPanel message={error} />}
+
+        {!loading && !error && filtered.length === 0 && (
+          <p className="empty">No disease matches “{query}”. Try a shorter name or an EFO / MONDO ID.</p>
+        )}
+
+        {tiers.map(({ tier, items }) => items.length > 0 && (
+          <div className="tier-group" key={tier}>
+            <div className="tier-group-head">
+              <Tier value={tier} />
+              <span>{items[0].tier_meaning}</span>
+            </div>
+            <ul className="disease-grid">
+              {items.map((d) => (
+                <li key={d.id}>
+                  <button type="button" className="disease" onClick={() => navigate(`/results/${d.id}`)}>
+                    <strong>{d.name}</strong>
+                    <small>{d.id}</small>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+
+      <section className="process" aria-label="How ATHAR works">
+        <article>
+          <span className="step">1</span>
+          <h3>Rank</h3>
+          <p>A locked R-GCN model scores 3,700 approved drugs and removes ones already known to treat the disease.</p>
+        </article>
+        <article>
+          <span className="step">2</span>
+          <h3>Explain</h3>
+          <p>For the top 10, ATHAR finds genes the drug acts on that are also linked to the disease.</p>
+        </article>
+        <article className="pending">
+          <span className="step">3</span>
+          <h3>Validate</h3>
+          <p>Checking each claim against scientific literature. Coming in Phase 5.</p>
+        </article>
+      </section>
+
+      <Warning>Results are hypotheses for researcher review, not clinical recommendations or proof of effectiveness.</Warning>
+    </Layout>
+  )
+}
+
+/* ------------------------------------------------------------- Results */
+
+function Results() {
+  const { diseaseId } = useParams()
+  const [data, setData] = useState(null)
+  const [error, setError] = useState('')
+
+  useEffect(() => {
+    setData(null)
+    setError('')
+    createPrediction(diseaseId, 10).then(setData).catch((err) => setError(err.message))
+  }, [diseaseId])
+
+  return (
+    <Layout>
+      <section className="page-head">
+        <Link className="back" to="/">Back to diseases</Link>
+        <h1>{data ? data.disease.name : error ? 'Could not load candidates' : 'Ranking candidates…'}</h1>
+        {data && (
+          <div className="disease-facts">
+            <Tier value={data.disease.confidence_tier} />
+            <span>{data.disease.tier_meaning}</span>
+            <dl>
+              <div><dt>Validation MRR</dt><dd>{data.disease.validation_mrr.toFixed(3)}</dd></div>
+              <div><dt>Hidden drugs tested</dt><dd>{data.disease.validation_queries}</dd></div>
+              <div><dt>Disease genes in graph</dt><dd>{data.disease.disease_genes.toLocaleString()}</dd></div>
+            </dl>
+          </div>
+        )}
+      </section>
+
+      {error && <ErrorPanel message={error} />}
+
+      {data && (
+        <>
+          <div className="results-card">
+            <div className="table-head" aria-hidden="true">
+              <span>Candidate</span>
+              <span>Model score</span>
+              <span>Known uses</span>
+              <span>Shared genes</span>
+              <span>Flags</span>
+            </div>
+            {data.candidates.map((c) => (
+              <Link className="candidate-row" key={c.id} to={`/candidate/${c.id}`}>
+                <div className="candidate-name">
+                  <b>{c.rank}</b>
+                  <span><strong>{c.drug_name}</strong><small>{c.drug_id}</small></span>
+                </div>
+                <div className="score">
+                  <span>{c.model_score.toFixed(3)}</span>
+                  <div className="score-track" aria-hidden="true"><i style={{ width: `${Math.max(4, c.relative_score * 100)}%` }} /></div>
+                </div>
+                <div><span className="cell-label">Known uses </span>{c.training_indications}</div>
+                <div><span className="cell-label">Shared genes </span>{c.shared_gene_paths}</div>
+                <div className="flags">
+                  {c.warnings.length === 0 ? <span className="muted">None</span> :
+                    c.warnings.map((w) => <span key={w.code} className={`flag flag-${w.code}`}>{WARNING_LABEL[w.code] || w.code}</span>)}
+                </div>
+              </Link>
+            ))}
+          </div>
+          <p className="note">
+            Scores are R-GCN ranking scores, not probabilities, and only compare drugs inside this list.
+            Known uses is how many diseases the drug already treats in the graph; drugs with very few are ranked less reliably.
+            Model: {data.model_version}.
+          </p>
+          <Warning>{data.research_warning}</Warning>
+        </>
+      )}
+    </Layout>
+  )
+}
+
+/* ----------------------------------------------------------- Candidate */
+
+function GenePath({ gene, drugName, diseaseName }) {
+  const score = gene.disease_gene_evidence_score
+  return (
+    <article className="gene">
+      <div className="gene-path" role="img" aria-label={`${drugName} ${gene.drug_gene_relation.toLowerCase()} ${gene.gene_symbol}, which is ${gene.disease_gene_relation.toLowerCase()} ${diseaseName}`}>
+        <span className="node node-drug">{drugName}</span>
+        <span className="edge">{gene.drug_gene_relation}</span>
+        <span className="node node-gene">{gene.gene_symbol}</span>
+        <span className="edge edge-back">{gene.disease_gene_relation}</span>
+        <span className="node node-disease">{diseaseName}</span>
+      </div>
+      <div className="gene-body">
+        <p className="gene-name">{gene.gene_name} <small>{gene.gene_id}</small></p>
+        <dl className="gene-facts">
+          <div>
+            <dt>Disease–gene evidence</dt>
+            <dd>
+              {score == null ? 'Not recorded' : score.toFixed(3)}
+              {score != null && <span className="mini-track" aria-hidden="true"><i style={{ width: `${Math.min(100, score * 100)}%` }} /></span>}
+            </dd>
+          </div>
+          <div><dt>Supporting records</dt><dd>{gene.disease_gene_evidence_count ?? 'Not recorded'}</dd></div>
+          <div>
+            <dt>Mechanism of action</dt>
+            <dd>
+              {gene.mechanisms_of_action.length ? gene.mechanisms_of_action.join('; ') : 'Not recorded'}
+              {gene.mechanism_truncated && <span className="cut" title="This text is cut off in the Phase 4 output file.">…</span>}
+            </dd>
+          </div>
+          <div><dt>Sources</dt><dd>{[...new Set([...gene.drug_sources, ...gene.disease_sources])].join(', ') || 'Not recorded'}</dd></div>
+        </dl>
+        {gene.relation_conflict && <p className="flag flag-possible_duplicate_form">The source data records a conflict for this relationship.</p>}
+      </div>
+    </article>
+  )
+}
+
+function Candidate() {
+  const { candidateId } = useParams()
+  const [data, setData] = useState(null)
+  const [error, setError] = useState('')
+
+  useEffect(() => {
+    setData(null)
+    setError('')
+    getCandidate(candidateId).then(setData).catch((err) => setError(err.message))
+  }, [candidateId])
+
+  if (error) return <Layout><ErrorPanel message={error} /></Layout>
+  if (!data) return <Layout><section className="page-head"><h1>Loading evidence…</h1></section></Layout>
+
+  return (
+    <Layout>
+      <section className="detail-head">
+        <Link className="back" to={`/results/${data.disease.id}`}>Back to {data.disease.name}</Link>
+        <p className="detail-kicker">Candidate {data.rank} of {data.disease.candidate_count} for {data.disease.name}</p>
+        <h1>{data.drug_name}</h1>
+        <dl className="metric-strip">
+          <div><dt>Model score</dt><dd>{data.model_score.toFixed(3)}</dd></div>
+          <div><dt>Rank before removing known treatments</dt><dd>{data.rank_all}</dd></div>
+          <div><dt>Known uses in graph</dt><dd>{data.training_indications}</dd></div>
+          <div><dt>Shared genes</dt><dd>{data.shared_gene_paths}</dd></div>
+          <div><dt>Disease confidence</dt><dd><Tier value={data.confidence_tier} /></dd></div>
+        </dl>
+        {data.warnings.length > 0 && (
+          <ul className="warning-list">
+            {data.warnings.map((w) => (
+              <li key={w.code}><strong>{WARNING_LABEL[w.code] || w.code}.</strong> {w.message}</li>
+            ))}
+          </ul>
+        )}
+      </section>
+
+      <section className="detail-section">
+        <h2>Shared genes</h2>
+        <p className="section-sub">
+          Genes the drug acts on that are also linked to {data.disease.name} in the graph the model was trained on, strongest disease evidence first.
+        </p>
+        {data.evidence.length === 0 ? (
+          <p className="empty">No shared gene was found for this pair. That is a limit of the graph and method, not proof that no biological link exists.</p>
+        ) : (
+          <div className="gene-list">
+            {data.evidence.map((g) => <GenePath key={g.gene_id} gene={g} drugName={data.drug_name} diseaseName={data.disease.name} />)}
+          </div>
+        )}
+      </section>
+
+      <section className="detail-grid">
+        <article className="detail-section pending">
+          <h2>Written explanation</h2>
+          <p>{data.explanation || 'A plain-language explanation generated from these genes will appear here once the language-model step is connected in Phase 5.'}</p>
+        </article>
+        <article className="detail-section pending">
+          <h2>Claim validation and literature</h2>
+          <p>
+            {data.claims.length || data.literature.length
+              ? `${data.claims.length} claims, ${data.literature.length} sources`
+              : 'Each claim will be marked supported, partially supported or unsupported against published studies in Phase 5.'}
+          </p>
+        </article>
+      </section>
+
+      <section className="detail-section limits">
+        <h2>Limitations</h2>
+        <p>{data.limitation}</p>
+      </section>
+
+      <Warning>{data.research_warning}</Warning>
+    </Layout>
+  )
+}
+
+export default function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/results/:diseaseId" element={<Results />} />
+      <Route path="/candidate/:candidateId" element={<Candidate />} />
+      <Route path="*" element={<Layout><ErrorPanel message="This page doesn't exist. Go back to the disease list." /><p><Link className="back" to="/">Back to diseases</Link></p></Layout>} />
+    </Routes>
+  )
+}

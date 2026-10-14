@@ -29,6 +29,8 @@ The current pipeline uses **OptimusKG** as the main knowledge graph. The project
 - **T2.3 Graph Integrity and Data Quality Checks** ✅
 - **T2.4 Train / Validation / Test Split** ✅
 - **T2.5 Evaluation Harness** ✅
+- **Web Interface and API (ATHAR-web)** ✅
+
 
 ### Next
 
@@ -458,6 +460,84 @@ This work should be kept as part of the project history and dataset-selection ju
 
 ---
 
+
+# Web Interface and API (ATHAR-web)
+
+Built by Rama Al-Shomali. Lives in `ATHAR-web/`.
+
+A React + FastAPI application that lets a researcher choose one of the 50
+explained diseases, review the top 10 ranked candidates from the locked R-GCN
+model, and inspect the shared-gene evidence for each drug.
+
+## What it uses
+
+| Source | File |
+| --- | --- |
+| Phase 3 | `experiments/runs/rgcn_score_005_s42_20260930-161436/rankings/selected_diseases.csv` |
+| Phase 4 | `experiments/explanations/athar_explanations.json` |
+
+Copies of both are kept in `ATHAR-web/backend/data/` so the app runs on its own.
+After updating Phase 3 or 4, copy the new files there, or set `ATHAR_ROOT` to the
+repository root to read them directly. The app only reads these files; it never
+runs or retrains the model.
+
+## Screens
+
+1. **Disease selection**: the 50 diseases grouped by confidence tier (A/B/C), with search.
+2. **Ranked candidates**: top 10 drugs with model score, known uses, shared genes and review flags.
+3. **Candidate details**: each shared gene shown as Drug → Gene ← Disease, with
+   evidence score, supporting records, mechanism of action, sources and limitations.
+
+Written explanations, claim validation and literature have reserved sections and
+will be filled in Phase 5.
+
+## API
+
+| Method | Path |
+| --- | --- |
+| GET | `/api/health` |
+| GET | `/api/diseases?search=` |
+| POST | `/api/predictions` |
+| GET | `/api/candidates/{disease_id}__{drug_id}` |
+
+## Security
+
+- Strict input validation (EFO/MONDO ID format, limit 1–10, candidate ID patterns).
+- CORS restricted to the local frontend; GET/POST only; no credentials.
+- `nosniff`, `X-Frame-Options: DENY` and `no-referrer` headers on every response.
+- Frontend dependencies pinned to exact versions.
+- Before deployment: authentication, rate limiting, audit logging, and
+  prompt-injection defenses once Phase 5 connects literature and a language model.
+
+## Data issue found
+
+`export_explanations.py` writes `mechanisms_of_action`, `drug_direct_sources` and
+`disease_direct_sources` as printed Polars Series text, and long mechanisms are cut
+off with "…". The backend cleans the format, but the cut-off text needs a fix in
+the Phase 4 export.
+
+## Run
+
+See `ATHAR-web/README.md` for full steps.
+
+```bash
+cd ATHAR-web/backend
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+```bash
+cd ATHAR-web/frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:5173.
+
+
+
 # Handoff Notes
 
 Current checkpoint:
@@ -467,6 +547,8 @@ Data engineering        COMPLETE
 Primary transductive split COMPLETE
 Leakage checks          COMPLETE
 Evaluation harness      COMPLETE
+
+
 
 NEXT:
 Simple validation baselines → TransE → DistMult → ComplEx → R-GCN
