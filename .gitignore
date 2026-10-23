@@ -12,3 +12,6 @@ experiments/runs/*/model.pt
 experiments/runs/*/*_ranks.parquet
 
 .DS_Store
+
+# Phase 5: PubMed cache stays local
+experiments/phase5/cache/

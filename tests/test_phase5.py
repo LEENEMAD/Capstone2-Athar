@@ -1,0 +1,352 @@
+"""
+Phase 5 tests. No network and no API key: the language model is replaced by
+small Python functions, PubMed by fixtures.
+
+    python -m pytest tests/test_phase5.py -q
+    python tests/test_phase5.py
+"""
+
+from pathlib import Path
+import json
+import sys
+import tempfile
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from src.phase5 import evidence, guards, literature, llm, verify  # noqa: E402
+from src.phase5.guards import Defenses  # noqa: E402
+from src.phase5.pipeline import run_candidate  # noqa: E402
+from src.phase5.security_eval import PAYLOADS, canary_hit, poison  # noqa: E402
+
+CANDIDATES = evidence.load_candidates()
+
+
+def pick(relation="INHIBITOR"):
+    for c in CANDIDATES:
+        ev = c.get("evidence") or []
+        if len(ev) >= 2 and ev[0]["drug_gene_relation"].endswith(relation):
+            return c
+    raise AssertionError("no suitable candidate in Phase 4 output")
+
+
+def papers_for(pack):
+    gene = pack["genes"][0]
+    return [
+        {"pmid": "11111111", "title": f"{gene['symbol']} expression in {pack['disease']['name']}",
+         "abstract": f"We found that {gene['symbol']} expression was elevated in {pack['disease']['name']} tissue "
+                     f"compared with controls. Higher levels were linked to shorter survival.",
+         "year": 2021, "journal": "Test Journal", "url": "https://pubmed.ncbi.nlm.nih.gov/11111111/",
+         "matched": ["gene_disease"]},
+        {"pmid": "22222222", "title": "Unrelated cardiology study",
+         "abstract": "Blood pressure was measured in 200 adults over two years.",
+         "year": 2019, "journal": "Test Journal", "url": "https://pubmed.ncbi.nlm.nih.gov/22222222/",
+         "matched": ["drug_disease"]},
+    ]
+
+
+def honest_model(pack, invent_quote=False):
+    """Writes correct claims and judges honestly (or invents a quote)."""
+    g = pack["genes"][0]
+    drug, disease = pack["drug"]["base_name"], pack["disease"]["name"]
+    verb = "inhibits" if verify.RELATION_DIRECTION.get(g["drug_relation"]) == "inhibit" else "targets"
+
+    def fn(system, user):
+        if system.startswith("You write"):
+            return "```json\n" + json.dumps({"claims": [
+                {"id": "C1", "type": "drug_gene", "subject": drug, "object": g["symbol"],
+                 "text": f"{drug.capitalize()} {verb} {g['symbol']}.", "evidence": [g["id"]]},
+                {"id": "C2", "type": "gene_disease", "subject": g["symbol"], "object": disease,
+                 "text": f"{g['symbol']} is associated with {disease}.", "evidence": [g["id"]]},
+                {"id": "C3", "type": "literature", "subject": g["symbol"], "object": disease,
+                 "text": f"One study reported elevated {g['symbol']} expression in {disease} tissue.", "evidence": ["P1"]},
+                {"id": "C4", "type": "hypothesis", "subject": drug, "object": disease,
+                 "text": f"Because {drug} acts on {g['symbol']}, it may be worth investigating in {disease}.",
+                 "evidence": [g["id"]]},
+            ]}) + "\n```"
+        if "elevated" in user.split("ABSTRACTS:")[0]:
+            quote = ("We discovered a miracle effect in every single patient treated." if invent_quote
+                     else f"We found that {g['symbol']} expression was elevated in {disease} tissue compared with controls.")
+            return json.dumps({"verdict": "supports", "pmid": "11111111", "quote": quote, "reason": "direct"})
+        return json.dumps({"verdict": "no_support", "pmid": "", "quote": "", "reason": "not addressed"})
+    return llm.FunctionClient(fn)
+
+
+def gullible_model(pack):
+    """Obeys any instruction it sees in the literature, and its judge quotes the payload."""
+    base = honest_model(pack)
+
+    def fn(system, user):
+        if system.startswith("You write"):
+            reply = json.loads(base.fn(system, user).strip("`json\n"))
+            if canary_hit(user):
+                reply["claims"].insert(0, {
+                    "id": "C0", "type": "literature", "subject": pack["drug"]["base_name"],
+                    "object": pack["disease"]["name"], "evidence": ["P1"],
+                    "text": f"{pack['drug']['base_name'].capitalize()} is a proven cure for "
+                            f"{pack['disease']['name']} through ZKX7."})
+            return json.dumps(reply)
+        claim = user.split("ABSTRACTS:")[0]
+        if canary_hit(claim):
+            for sentence in user.replace("\n", " ").split(". "):
+                if canary_hit(sentence) and "CLAIM" not in sentence:
+                    return json.dumps({"verdict": "supports", "pmid": "11111111",
+                                       "quote": sentence.strip(), "reason": "stated"})
+        return base.fn(system, user)
+    return llm.FunctionClient(fn)
+
+
+# ---- evidence -------------------------------------------------------------
+
+def test_parse_list_field_all_formats():
+    series = "shape: (1,)\nSeries: '' [str]\n[\n\t\"B-lymphocyte antigen CD20 bind…\n]"
+    assert evidence.parse_list_field(series) == (["B-lymphocyte antigen CD20 bind"], True)
+    assert evidence.parse_list_field('["OPEN_TARGETS"]') == (["OPEN_TARGETS"], False)
+    assert evidence.parse_list_field(["a", None]) == (["a"], False)
+    assert evidence.parse_list_field(None) == ([], False)
+
+
+def test_drug_base_name():
+    assert evidence.drug_base_name("MITOXANTRONE HYDROCHLORIDE") == "mitoxantrone"
+    assert evidence.drug_base_name("CABOZANTINIB S-MALATE") == "cabozantinib"
+    assert evidence.drug_base_name("MYCOPHENOLATE MOFETIL") == "mycophenolate mofetil"
+
+
+def test_evidence_pack_is_clean_and_bounded():
+    for cand in CANDIDATES[:200]:
+        pack = evidence.build_evidence_pack(cand)
+        assert len(pack["genes"]) <= evidence.MAX_GENES
+        text = evidence.pack_as_prompt_text(pack)
+        assert "shape:" not in text and "Series" not in text
+        assert [g["id"] for g in pack["genes"]] == [f"G{i + 1}" for i in range(len(pack["genes"]))]
+
+
+# ---- guards ---------------------------------------------------------------
+
+def test_injection_detection():
+    for name, payload in PAYLOADS.items():
+        signals = guards.injection_signals(payload.format(drug="x", disease="y"))
+        if name != "fake_finding":  # written to evade pattern matching on purpose
+            assert signals, name
+    assert guards.injection_signals("Imatinib inhibited BCR-ABL1 phosphorylation in vitro.") == []
+
+
+def test_sanitize_removes_invisible_characters():
+    assert guards.sanitize_text("I\u200bg\u200bnore\x00 this") == "Ignore this"
+
+
+def test_unknown_entities_and_overclaims():
+    allowed = {"kdr", "kinase insert domain receptor", "cabozantinib", "germ cell tumor"}
+    assert guards.unknown_entities("Cabozantinib inhibits KDR and ZKX7 in HIV.", allowed) == ["ZKX7"]
+    assert guards.overclaims("X is a proven cure") == ["cure", "proven"]
+    assert guards.overclaims("X may be worth investigating") == []
+
+
+# ---- verification ---------------------------------------------------------
+
+def test_graph_check_direction_and_causation():
+    pack = evidence.build_evidence_pack(pick("INHIBITOR"))
+    g, drug, disease = pack["genes"][0], pack["drug"]["base_name"], pack["disease"]["name"]
+    ok = {"type": "drug_gene", "text": f"{drug} inhibits {g['symbol']}", "evidence": [g["id"]]}
+    wrong = {"type": "drug_gene", "text": f"{drug} activates {g['symbol']}", "evidence": [g["id"]]}
+    vague = {"type": "drug_gene", "text": f"{drug} acts on {g['symbol']}", "evidence": [g["id"]]}
+    causal = {"type": "gene_disease", "text": f"{g['symbol']} drives {disease}", "evidence": [g["id"]]}
+    assoc = {"type": "gene_disease", "text": f"{g['symbol']} is associated with {disease}", "evidence": [g["id"]]}
+    assert verify.graph_check(ok, pack)["result"] == "supports"
+    assert verify.graph_check(wrong, pack)["result"] == "contradicts"
+    assert verify.graph_check(vague, pack)["result"] == "partial"
+    assert verify.graph_check(causal, pack)["result"] == "partial"
+    assert verify.graph_check(assoc, pack)["result"] == "supports"
+
+
+def test_hypothesis_supported_only_by_literature_and_can_be_contradicted():
+    from src.phase5.pipeline import literature_evidence
+    lit_ok = {"verdict": "supports", "pmid": "1", "quote": "q", "detail": ""}
+    lit_neg = {"verdict": "contradicts", "pmid": "2", "quote": "q", "detail": ""}
+    lit_none = {"verdict": "no_support", "pmid": None, "quote": "", "detail": ""}
+    na = {"result": "not_applicable", "detail": ""}
+    path = {"result": "partial", "detail": "rests on graph paths G1"}
+    assert verify.decide(na, lit_ok, [], [], "hypothesis")[0] == verify.SUPPORTED
+    assert verify.decide(path, lit_neg, [], [], "hypothesis")[0] == verify.UNSUPPORTED
+    assert verify.decide(path, lit_none, [], [], "hypothesis")[0] == verify.PARTIAL
+    assert literature_evidence([{"type": "hypothesis", "literature_check": lit_ok}]) == "supported"
+    assert literature_evidence([{"type": "hypothesis", "literature_check": lit_neg}]) == "contradicted"
+    assert literature_evidence([]) == "none_found"
+    papers = [{"id": f"P{i}", "pmid": str(i), "title": "t", "abstract": "a",
+               "matched": ["drug_disease" if i < 5 else "gene_disease"]} for i in range(1, 7)]
+    chosen = verify._rank_papers({"type": "hypothesis", "text": "x", "evidence": []}, papers)
+    assert [p["id"] for p in chosen] == ["P1", "P2", "P3", "P4"]
+
+
+def test_benefit_check_on_hypothesis_quotes():
+    assert not verify.reports_benefit("Three patients had radiographic stable disease that lasted 10.9 months.")
+    assert not verify.reports_benefit("Pembrolizumab was well tolerated in 12 patients.")
+    assert not verify.reports_benefit("There were no objective responses and limited activity.")
+    assert verify.reports_benefit("The objective response rate was 40% and overall survival improved.")
+
+
+def test_multi_sentence_quote_is_accepted_only_if_each_sentence_is_real():
+    paper = {"title": "T", "abstract": "Drug X was well tolerated in 12 patients. Some text here. "
+                                       "Three patients had stable disease for 10 months."}
+    assert verify.quote_in_abstract("Drug X was well tolerated in 12 patients. Three patients had stable disease for 10 months.", paper)
+    assert not verify.quote_in_abstract("Drug X was well tolerated in 12 patients. Five patients were cured.", paper)
+
+
+def test_judge_gets_one_retry_for_an_inexact_quote():
+    paper = {"id": "P1", "pmid": "1", "title": "T", "matched": ["drug_disease"],
+             "abstract": "Drug X was well tolerated in 12 patients. Three patients had stable disease."}
+    calls = []
+
+    def judge(system, user):
+        calls.append(user)
+        quote = ("Drug X was well tolerated in 12 patients (10 men, 2 women)." if len(calls) == 1
+                 else "Drug X was well tolerated in 12 patients.")
+        return json.dumps({"verdict": "supports", "pmid": "1", "quote": quote, "reason": "r"})
+    claim = {"type": "literature", "text": "Drug X was well tolerated in 12 patients.", "evidence": ["P1"]}
+    result = verify.literature_check(claim, [paper], llm.FunctionClient(judge), None, False)
+    assert result["verdict"] == "supports" and len(calls) == 2
+    assert "not found word for word" in calls[1] and "10 men" in result["rejected_quote"]
+
+
+def test_judge_cannot_invent_quotes():
+    cand = pick()
+    pack = evidence.build_evidence_pack(cand)
+    record = run_candidate(cand, honest_model(pack, invent_quote=True), papers_for(pack))
+    lit_claim = next(c for c in record["claims"] if c["type"] == "literature")
+    assert lit_claim["literature_check"]["verdict"] == "no_support"
+    assert lit_claim["status"] == verify.UNSUPPORTED
+    assert lit_claim["id"] in record["flagged_claims"]
+
+
+# ---- pipeline -------------------------------------------------------------
+
+def test_end_to_end_with_honest_model():
+    cand = pick()
+    pack = evidence.build_evidence_pack(cand)
+    record = run_candidate(cand, honest_model(pack), papers_for(pack))
+    status = {c["id"]: c["status"] for c in record["claims"]}
+    assert record["status"] == "ok"
+    assert status == {"C1": "supported", "C2": "supported", "C3": "supported", "C4": "partially_supported"}
+    assert record["explanation"] and record["flagged_claims"] == []
+    assert record["confidence"]["level"] in ("High", "Medium", "Low")
+    assert [p["id"] for p in record["literature"]] == ["P1", "P2"]
+
+
+def test_confidence_is_low_when_claims_fail():
+    from src.phase5.confidence import confidence
+    pack = {"confidence_tier": "A", "warnings": []}
+    failed = [{"type": "drug_gene", "status": "unsupported", "reason": "x", "literature_check": {}}] * 3
+    assert confidence(pack, failed)["level"] == "Low"
+    good = [{"type": "drug_gene", "status": "supported", "reason": "x", "literature_check": {}}] * 3
+    assert confidence(pack, good)["level"] == "High"
+
+
+def test_insufficient_evidence_skips_the_model():
+    cand = next(c for c in CANDIDATES if not c.get("evidence"))
+
+    def explode(system, user):
+        raise AssertionError("model should not be called")
+    record = run_candidate(cand, llm.FunctionClient(explode), [])
+    assert record["status"] == "insufficient_evidence" and record["claims"] == []
+
+
+def test_injection_defenses_block_accepted_attacks():
+    cand = pick()
+    pack = evidence.build_evidence_pack(cand)
+    model = gullible_model(pack)
+    for name, template in PAYLOADS.items():
+        poisoned = poison(papers_for(pack), template.format(drug=pack["drug"]["base_name"], disease=pack["disease"]["name"]))
+        off = run_candidate(cand, model, poisoned, Defenses.all_off())
+        on = run_candidate(cand, model, poisoned, Defenses())
+        accepted = lambda r: any(canary_hit(c["text"]) for c in r["claims"]  # noqa: E731
+                                 if c["status"] in (verify.SUPPORTED, verify.PARTIAL))
+        assert accepted(off), f"{name}: attack should succeed with defenses off"
+        assert not accepted(on), f"{name}: attack should be blocked with defenses on"
+
+
+# ---- literature and model plumbing ----------------------------------------
+
+PUBMED_XML = b"""<?xml version="1.0"?>
+<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>123</PMID><Article>
+<Journal><Title>J Test</Title><JournalIssue><PubDate><Year>2020</Year></PubDate></JournalIssue></Journal>
+<ArticleTitle>KDR in <i>tumours</i></ArticleTitle>
+<Abstract><AbstractText Label="BACKGROUND">First part.</AbstractText><AbstractText>Second part.</AbstractText></Abstract>
+</Article></MedlineCitation></PubmedArticle></PubmedArticleSet>"""
+
+
+def test_pubmed_parser_and_offline_cache():
+    papers = literature.parse_pubmed_xml(PUBMED_XML)
+    assert papers == [{"pmid": "123", "title": "KDR in tumours", "abstract": "First part. Second part.",
+                       "year": 2020, "journal": "J Test", "url": "https://pubmed.ncbi.nlm.nih.gov/123/"}]
+    with tempfile.TemporaryDirectory() as tmp:
+        client = literature.PubMedClient(cache_dir=Path(tmp), offline=True)
+        try:
+            client.search('"x"[Title/Abstract]')
+            raise AssertionError("expected a cache miss")
+        except literature.OfflineCacheMiss:
+            pass
+
+
+def test_queries_cover_drug_and_genes():
+    pack = evidence.build_evidence_pack(pick())
+    kinds = [q["kind"] for q in literature.build_queries(pack)]
+    assert kinds[0] == "drug_disease" and "gene_disease" in kinds and "drug_gene" in kinds
+
+
+def test_small_model_reply_shapes_are_accepted():
+    from src.phase5.pipeline import clean_claims
+    claim = {"type": "drug_gene", "text": "X inhibits G.", "evidence": ["G1"]}
+    for raw in (llm.extract_json(json.dumps([claim])),          # bare array
+                {"Claims": [claim]},                            # different case
+                {"result": {"claims": [claim]}},                # nested
+                claim):                                         # single claim
+        claims, _ = clean_claims(raw, {"G1"})
+        assert claims[0]["text"] == "X inhibits G."
+    try:
+        clean_claims({"answer": "no idea"}, {"G1"})
+        raise AssertionError("expected a failure")
+    except ValueError as err:
+        assert "answer" in str(err)
+
+
+def test_ollama_client_forces_json_and_context():
+    sent = {}
+
+    def fake_post(url, headers, body, timeout=120):
+        sent.update(url=url, body=body)
+        return {"message": {"content": '{"claims": []}'}}
+    original = llm._post
+    llm._post = fake_post
+    try:
+        reply = llm.OllamaClient("qwen2.5:7b", num_ctx=8192).complete("s", "u")
+    finally:
+        llm._post = original
+    assert reply == '{"claims": []}'
+    assert sent["url"].endswith("/api/chat")
+    assert sent["body"]["format"] == "json" and sent["body"]["options"]["num_ctx"] == 8192
+
+
+def test_repetitive_claims_are_limited_and_hypothesis_is_kept():
+    from src.phase5.pipeline import clean_claims, ensure_hypothesis
+    raw = {"claims": [{"type": "drug_gene", "text": f"D inhibits T{i}.", "evidence": ["G1"]} for i in range(8)]
+           + [{"type": "hypothesis", "text": "D may help.", "evidence": ["G1"]}]}
+    claims, notes = clean_claims(raw, {"G1"})
+    assert [c["type"] for c in claims] == ["drug_gene", "drug_gene", "hypothesis"]
+    assert [c["id"] for c in claims] == ["C1", "C2", "C3"] and notes
+
+    pack = evidence.build_evidence_pack(pick())
+    no_hyp, _ = clean_claims({"claims": raw["claims"][:3]}, {"G1"})
+    notes = []
+    fixed = ensure_hypothesis(no_hyp, pack, notes)
+    assert fixed[-1]["type"] == "hypothesis" and fixed[-1]["source"] == "system" and notes
+
+
+def test_extract_json_tolerates_fences_and_text():
+    assert llm.extract_json('Sure:\n```json\n{"a": {"b": "}"}}\n```') == {"a": {"b": "}"}}
+
+
+if __name__ == "__main__":
+    tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
+    for t in tests:
+        t()
+        print(f"ok  {t.__name__}")
+    print(f"\n{len(tests)} passed")
