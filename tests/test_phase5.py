@@ -343,6 +343,31 @@ def test_repetitive_claims_are_limited_and_hypothesis_is_kept():
 def test_extract_json_tolerates_fences_and_text():
     assert llm.extract_json('Sure:\n```json\n{"a": {"b": "}"}}\n```') == {"a": {"b": "}"}}
 
+def test_hypothesis_includes_all_direct_disease_papers():
+    from src.phase5.verify import _rank_papers
+
+    papers = [
+        {
+            "id": f"P{i}",
+            "pmid": str(i),
+            "matched": ["drug_disease"],
+            "title": f"Study {i}",
+            "abstract": "Clinical trial findings.",
+        }
+        for i in range(1, 6)
+    ]
+
+    claim = {
+        "type": "hypothesis",
+        "text": "The drug may benefit this disease.",
+        "evidence": [],
+    }
+
+    selected = _rank_papers(claim, papers)
+
+    assert [paper["id"] for paper in selected] == [
+        "P1", "P2", "P3", "P4", "P5"
+    ]
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
@@ -350,3 +375,5 @@ if __name__ == "__main__":
         t()
         print(f"ok  {t.__name__}")
     print(f"\n{len(tests)} passed")
+
+

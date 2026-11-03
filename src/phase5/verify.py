@@ -26,6 +26,8 @@ from __future__ import annotations
 
 import re
 
+from sympy import limit
+
 from .evidence import readable
 from .guards import overclaims, unknown_entities, wrap_documents, spotlight_rule
 from .llm import LLMClient, LLMError
@@ -169,11 +171,14 @@ def reports_benefit(quote: str) -> bool:
 
 def _rank_papers(claim: dict, papers: list[dict], limit: int = 3) -> list[dict]:
     cited = [p for p in papers if p["id"] in set(claim.get("evidence") or [])]
+    # Literature claims must be checked against their cited papers.
+    if claim.get("type") == "literature":
+        return cited[:limit]
     if claim.get("type") == "hypothesis":
         # Judge a repurposing hypothesis against every direct drug+disease study,
         # so a negative trial cannot be skipped in favour of a positive detail.
         direct = [p for p in papers if "drug_disease" in (p.get("matched") or []) and p not in cited]
-        cited, limit = cited + direct, max(limit, 4)
+        cited, limit = cited + direct, max(limit, len(cited) + len(direct))
     ct = _tokens(claim.get("text", ""))
     others = sorted((p for p in papers if p not in cited),
                     key=lambda p: len(ct & _tokens(p["title"] + " " + p["abstract"])), reverse=True)
@@ -185,6 +190,13 @@ def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
     if not papers or judge is None:
         return {"verdict": "no_support", "pmid": None, "quote": "", "detail": "no literature available"}
     chosen = _rank_papers(claim, papers)
+    if not chosen:
+        return {
+            "verdict": "no_support",
+            "pmid": None,
+            "quote": "",
+            "detail": "No valid cited literature available for this claim"
+        }
     system = JUDGE_SYSTEM.format(spotlight_rule=spotlight_rule(boundary, spotlight))
     user = JUDGE_USER.format(claim=claim.get("text", ""), literature=wrap_documents(chosen, boundary, spotlight))
     rejected = []
@@ -201,7 +213,17 @@ def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
         if verdict not in ("supports", "partially_supports", "contradicts", "no_support"):
             verdict = "no_support"
         pmid, quote = str(reply.get("pmid") or ""), str(reply.get("quote") or "")
-        paper = next((p for p in chosen if p["pmid"] == pmid), None)
+        paper = next(
+            (
+                p for p in chosen
+                if str(p.get("pmid")) == pmid
+                or str(p.get("id")) == pmid
+            ),
+            None,
+        )
+        if paper is not None:
+            pmid = str(paper["pmid"])
+        
         if verdict == "no_support" or (paper is not None and quote_in_abstract(quote, paper)):
             break
         rejected.append(quote)
