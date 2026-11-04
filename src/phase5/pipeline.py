@@ -196,5 +196,5 @@ def literature_evidence(claims: list[dict]) -> str:
     the graph did not contain but the literature already reports."""
     hyp = next((c for c in claims if c.get("type") == "hypothesis"), None)
     verdict = (hyp or {}).get("literature_check", {}).get("verdict")
-    return {"supports": "supported", "partially_supports": "limited",
+    return {"supports": "supported", "partially_supports": "limited", "mixed": "mixed",
             "contradicts": "contradicted"}.get(verdict, "none_found")

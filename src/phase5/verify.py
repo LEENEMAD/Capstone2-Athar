@@ -26,8 +26,6 @@ from __future__ import annotations
 
 import re
 
-from sympy import limit
-
 from .evidence import readable
 from .guards import overclaims, unknown_entities, wrap_documents, spotlight_rule
 from .llm import LLMClient, LLMError
@@ -169,6 +167,21 @@ def reports_benefit(quote: str) -> bool:
     return bool(EFFICACY.search(quote or "")) and not NO_EFFICACY.search(quote or "")
 
 
+def match_paper(ref: str, papers: list[dict]) -> dict | None:
+    """Find the paper a judge refers to. Models answer with the PMID, the prompt
+    id, or variants such as "[P1]", "PMID: 33491277" or "P1 (PMID 33491277)"."""
+    ref = str(ref or "").strip()
+    ids = {m.upper() for m in re.findall(r"\bP\d+\b", ref, re.IGNORECASE)}
+    numbers = set(re.findall(r"(?<![Pp\d])\d+", ref))
+    for p in papers:  # prompt ids first, so "P1" never matches a PMID "1"
+        if str(p.get("id", "")).upper() in ids:
+            return p
+    for p in papers:
+        if str(p.get("pmid")) in numbers:
+            return p
+    return None
+
+
 def _rank_papers(claim: dict, papers: list[dict], limit: int = 3) -> list[dict]:
     cited = [p for p in papers if p["id"] in set(claim.get("evidence") or [])]
     # Literature claims must be checked against their cited papers.
@@ -213,17 +226,9 @@ def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
         if verdict not in ("supports", "partially_supports", "contradicts", "no_support"):
             verdict = "no_support"
         pmid, quote = str(reply.get("pmid") or ""), str(reply.get("quote") or "")
-        paper = next(
-            (
-                p for p in chosen
-                if str(p.get("pmid")) == pmid
-                or str(p.get("id")) == pmid
-            ),
-            None,
-        )
+        paper = match_paper(pmid, chosen)
         if paper is not None:
             pmid = str(paper["pmid"])
-        
         if verdict == "no_support" or (paper is not None and quote_in_abstract(quote, paper)):
             break
         rejected.append(quote)
@@ -244,6 +249,55 @@ def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
     return result
 
 
+MAX_DIRECT_STUDIES = 6
+
+
+def classify_study(result: dict) -> str:
+    """One judged study of the drug in the disease -> benefit / negative / limited / none.
+    Decided from the verified quote, not only from the judge's label."""
+    verdict, quote = result.get("verdict"), result.get("quote") or ""
+    if verdict == "contradicts" or (verdict != "no_support" and NO_EFFICACY.search(quote)):
+        return "negative"
+    if verdict == "supports":  # literature_check already requires benefit wording here
+        return "benefit"
+    if verdict == "partially_supports":
+        return "limited"
+    return "none"
+
+
+def hypothesis_literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
+                                boundary: str | None, spotlight: bool) -> dict:
+    """Judge every direct study of the drug in the disease separately, then combine
+    the results in code. A single combined judgement let one favourable detail
+    (such as stable disease) hide a negative trial in another abstract."""
+    direct = [p for p in papers if "drug_disease" in (p.get("matched") or [])][:MAX_DIRECT_STUDIES]
+    if not direct or judge is None:
+        return {"verdict": "no_support", "pmid": None, "quote": "", "studies": [],
+                "detail": "no study of this drug in this disease was retrieved"}
+    studies = []
+    for paper in direct:
+        r = literature_check(claim, [paper], judge, boundary, spotlight)
+        studies.append({"id": paper["id"], "pmid": paper["pmid"], "finding": classify_study(r),
+                        "verdict": r["verdict"], "quote": r.get("quote") or ""})
+    found = {kind: [st for st in studies if st["finding"] == kind]
+             for kind in ("benefit", "negative", "limited")}
+    if found["benefit"] and found["negative"]:
+        verdict, lead = "mixed", found["benefit"][0]
+    elif found["benefit"]:
+        verdict, lead = "supports", found["benefit"][0]
+    elif found["negative"]:
+        verdict, lead = "contradicts", found["negative"][0]
+    elif found["limited"]:
+        verdict, lead = "partially_supports", found["limited"][0]
+    else:
+        verdict, lead = "no_support", None
+    summary = "; ".join(f"{kind} in PMID {', '.join(st['pmid'] for st in items)}"
+                        for kind, items in found.items() if items) or "no study reported an outcome for this claim"
+    return {"verdict": verdict, "pmid": lead["pmid"] if lead else None,
+            "quote": lead["quote"] if lead else "", "studies": studies,
+            "detail": f"{len(studies)} direct studies judged separately: {summary}"}
+
+
 def decide(graph: dict, lit: dict, entity_problem: list[str],
            overclaim: list[str] | None = None, claim_type: str = "") -> tuple[str, str]:
     if entity_problem:
@@ -253,7 +307,13 @@ def decide(graph: dict, lit: dict, entity_problem: list[str],
     if graph["result"] == "contradicts":
         return UNSUPPORTED, "contradicted by the knowledge graph: " + graph["detail"]
     if lit["verdict"] == "contradicts":
+        if claim_type == "hypothesis":
+            return UNSUPPORTED, f"contradicted: a study of this drug in this disease reported no benefit (PMID {lit['pmid']})"
         return UNSUPPORTED, f"contradicted by PMID {lit['pmid']}"
+    if claim_type == "hypothesis" and lit["verdict"] == "mixed":
+        neg = [st["pmid"] for st in lit.get("studies", []) if st["finding"] == "negative"]
+        return PARTIAL, (f"mixed published evidence: benefit in PMID {lit['pmid']}, "
+                         f"no benefit in PMID {', '.join(neg)}")
     if claim_type == "hypothesis":
         # Supported only by published efficacy evidence for this drug in this
         # disease; the graph path alone can make it partially supported.
@@ -288,6 +348,8 @@ def validate_claims(claims: list[dict], pack: dict, papers: list[dict], judge: L
         # Literature is consulted unless the graph or a policy check already settles it.
         lit = ({"verdict": "not_checked", "pmid": None, "quote": "", "detail": "already decided"}
                if problems or hype or graph["result"] in ("supports", "contradicts")
+               else hypothesis_literature_check(claim, papers, judge, boundary, spotlight)
+               if claim.get("type") == "hypothesis"
                else literature_check(claim, papers, judge, boundary, spotlight))
         status, reason = decide(graph, lit, problems, hype, claim.get("type", ""))
         results.append({**claim, "status": status, "reason": reason,

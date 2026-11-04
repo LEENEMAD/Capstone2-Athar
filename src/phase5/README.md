@@ -117,23 +117,28 @@ otherwise **unsupported**. Unsupported claims are kept in the record and shown i
 interface, but left out of the explanation.
 
 The final `hypothesis` claim ("the drug may be worth investigating in this
-disease") is judged against every retrieved study of that drug in that disease.
-It is *supported* only when an abstract reports benefit in that disease
-(responses, survival, a positive endpoint); tolerability or stable disease alone
-is at most *partially supported*, and a study concluding no meaningful benefit
-makes it *unsupported*. The graph path alone gives *partial* support. Because small local models do
-not always follow these rules, the code double-checks the judge: a quote offered
-as evidence for a hypothesis must contain benefit wording (response, remission,
-improved survival, efficacy, ...) and no negative wording (no response, did not,
-limited activity, ...), otherwise *supports* is downgraded. Quotes made of
-several sentences are accepted when each sentence is in the abstract. The judge
-is also told that a claim citing favourable details while omitting a negative
-main finding is only partially supported.
+disease") is checked against every retrieved study of that drug in that disease,
+**one study at a time**. Each study gets its own judge call and verified quote,
+and the code (not the model) classifies it:
+
+| Study finding | Rule |
+| --- | --- |
+| benefit | judge says supports and the quote has benefit wording (response, remission, survival, efficacy...) |
+| negative | judge says contradicts, or the quote has no-benefit wording (no response, did not, futility, limited activity...) |
+| limited | partial evidence only, such as stable disease or tolerability |
+
+The code then combines the studies: benefit only → *supported*; negative only (or
+negative plus limited) → *unsupported*; benefit and negative → *partially
+supported* with the label `mixed`; limited only → *partially supported*. With no
+study of the drug in the disease, the graph path alone gives *partial* support.
+Judging studies separately stops one favourable detail in one abstract (stable
+disease) from hiding a negative trial in another, even when a small model labels
+the negative trial generously.
 
 Each record also gets `literature_evidence`: `supported` (ATHAR predicted a use
 the graph did not contain, and published studies already report benefit, which
-is direct evidence that the model finds real signals), `limited`, `contradicted`,
-or `none_found` (a genuinely new hypothesis). `run_manifest.json` counts them,
+is direct evidence that the model finds real signals), `mixed`, `limited`,
+`contradicted`, or `none_found` (a genuinely new hypothesis). `run_manifest.json` counts them,
 which gives the literature-validation rate of the top predictions for the report.
 
 Candidates with no shared gene and no literature get `insufficient_evidence`
@@ -182,7 +187,7 @@ not part of this package.
 python -m pytest tests/test_phase5.py -q
 ```
 
-22 tests, no network or API key needed: the model is replaced by small functions
+27 tests, no network or API key needed: the model is replaced by small functions
 (an honest one, one that invents quotes, and a "gullible" one that obeys injected
 instructions). They cover parsing, guards, every validation rule, the
 insufficient-evidence path, and that all five injection payloads succeed with

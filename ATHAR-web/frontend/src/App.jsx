@@ -222,7 +222,9 @@ function Results() {
                 <div><span className="cell-label">Known uses </span>{c.training_indications}</div>
                 <div><span className="cell-label">Shared genes </span>{c.shared_gene_paths}</div>
                 <div className="flags">
-                  {c.warnings.length === 0 ? <span className="muted">None</span> :
+                  {c.confidence_level && <ConfidenceBadge level={c.confidence_level} />}
+                  <LiteratureBadge value={c.literature_evidence} />
+                  {c.warnings.length === 0 ? (!c.confidence_level && <span className="muted">None</span>) :
                     c.warnings.map((w) => <span key={w.code} className={`flag flag-${w.code}`}>{WARNING_LABEL[w.code] || w.code}</span>)}
                 </div>
               </Link>
@@ -237,6 +239,140 @@ function Results() {
         </>
       )}
     </Layout>
+  )
+}
+
+/* ------------------------------------------------------------- Phase 5 */
+
+const STATUS_LABEL = {
+  supported: 'Supported',
+  partially_supported: 'Partially supported',
+  unsupported: 'Unsupported',
+}
+const CLAIM_TYPE = {
+  drug_gene: 'Drug and gene',
+  gene_disease: 'Gene and disease',
+  mechanism: 'Mechanism',
+  literature: 'Literature',
+  hypothesis: 'Hypothesis',
+}
+const COMPONENT_LABEL = {
+  tier: 'disease tier',
+  claim_support: 'claim support',
+  direct_literature: 'direct literature',
+  warnings: 'review warnings',
+  contradiction: 'contradictions',
+}
+
+const LITERATURE_LABEL = {
+  supported: 'Published evidence',
+  mixed: 'Mixed evidence',
+  limited: 'Limited evidence',
+  contradicted: 'Contradicted',
+}
+
+function LiteratureBadge({ value }) {
+  if (!LITERATURE_LABEL[value]) return null
+  return <span className={`lit lit-${value}`}>{LITERATURE_LABEL[value]}</span>
+}
+
+function ConfidenceBadge({ level }) {
+  return <span className={`confidence confidence-${level?.toLowerCase()}`}>{level} confidence</span>
+}
+
+function Phase5({ data }) {
+  if (!data.phase5_status) {
+    return (
+      <section className="detail-grid">
+        <article className="detail-section pending">
+          <h2>Written explanation</h2>
+          <p>Not generated for this candidate yet. Run Phase 5 to add a validated explanation.</p>
+        </article>
+        <article className="detail-section pending">
+          <h2>Claim validation and literature</h2>
+          <p>Each claim will be marked supported, partially supported or unsupported against the graph and published studies.</p>
+        </article>
+      </section>
+    )
+  }
+
+  if (data.phase5_status !== 'ok') {
+    return (
+      <section className="detail-section pending">
+        <h2>Written explanation</h2>
+        {data.phase5_notes.map((note) => <p key={note}>{note}</p>)}
+      </section>
+    )
+  }
+
+  const counts = data.claims.reduce((acc, c) => ({ ...acc, [c.status]: (acc[c.status] || 0) + 1 }), {})
+  const paperUrl = Object.fromEntries(data.literature.map((p) => [p.pmid, p.url]))
+  const components = Object.entries(data.confidence?.components || {})
+    .filter(([, v]) => v !== 0)
+    .map(([k, v]) => `${COMPONENT_LABEL[k] || k} ${v > 0 ? '+' : ''}${v}`)
+    .join(', ')
+
+  return (
+    <>
+      <section className="detail-section">
+        <div className="section-title-row">
+          <h2>Written explanation</h2>
+          {data.confidence && <ConfidenceBadge level={data.confidence.level} />}
+        </div>
+        <p className="section-sub">
+          Written by a language model from the shared genes and retrieved abstracts. Only claims that passed validation are included.
+        </p>
+        <p className="explanation">{data.explanation || 'No claim passed validation, so no explanation is shown.'}</p>
+        <p className="note">
+          {data.claims.length} claims: {counts.supported || 0} supported, {counts.partially_supported || 0} partially supported, {counts.unsupported || 0} unsupported.
+          {data.confidence && <> Confidence {data.confidence.points} points ({components || 'no adjustments'}).</>}
+          {data.generated_by && <> Model: {data.generated_by}.</>}
+        </p>
+      </section>
+
+      <section className="detail-section">
+        <h2>Claim validation</h2>
+        <p className="section-sub">Every statement is checked against the knowledge graph and the retrieved abstracts. Unsupported claims are kept here for transparency and left out of the explanation.</p>
+        <ol className="claims">
+          {data.claims.map((c) => (
+            <li key={c.id} className={`claim claim-${c.status}`}>
+              <div className="claim-head">
+                <span className={`status status-${c.status}`}>{STATUS_LABEL[c.status] || c.status}</span>
+                <span className="claim-type">{CLAIM_TYPE[c.type] || c.type}</span>
+                {c.evidence_ids.length > 0 && <span className="claim-ids">{c.evidence_ids.join(', ')}</span>}
+              </div>
+              <p className="claim-text">{c.text}</p>
+              <p className="claim-reason">{c.reason}</p>
+              {c.quote && (
+                <blockquote>
+                  “{c.quote}”
+                  {c.quote_pmid && <> <a href={paperUrl[c.quote_pmid] || `https://pubmed.ncbi.nlm.nih.gov/${c.quote_pmid}/`} target="_blank" rel="noopener noreferrer">PMID {c.quote_pmid}</a></>}
+                </blockquote>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="detail-section">
+        <h2>Literature</h2>
+        {data.literature.length === 0 ? (
+          <p className="empty">No relevant abstracts were found on PubMed for this drug, disease and its shared genes.</p>
+        ) : (
+          <ul className="papers">
+            {data.literature.map((p) => (
+              <li key={p.pmid}>
+                <span className="paper-id">{p.id}</span>
+                <span>
+                  <a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a>
+                  <small>{p.source}{p.year ? `, ${p.year}` : ''} · PMID {p.pmid}</small>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    </>
   )
 }
 
@@ -305,6 +441,11 @@ function Candidate() {
           <div><dt>Known uses in graph</dt><dd>{data.training_indications}</dd></div>
           <div><dt>Shared genes</dt><dd>{data.shared_gene_paths}</dd></div>
           <div><dt>Disease confidence</dt><dd><Tier value={data.confidence_tier} /></dd></div>
+          {data.confidence && <div><dt>Overall confidence</dt><dd><ConfidenceBadge level={data.confidence.level} /></dd></div>}
+          {data.literature_evidence && (
+            <div><dt>Published studies in this disease</dt><dd>{LITERATURE_LABEL[data.literature_evidence]
+              ? <LiteratureBadge value={data.literature_evidence} /> : <span className="muted">None found</span>}</dd></div>
+          )}
         </dl>
         {data.warnings.length > 0 && (
           <ul className="warning-list">
@@ -314,6 +455,8 @@ function Candidate() {
           </ul>
         )}
       </section>
+
+      <Phase5 data={data} />
 
       <section className="detail-section">
         <h2>Shared genes</h2>
@@ -327,21 +470,6 @@ function Candidate() {
             {data.evidence.map((g) => <GenePath key={g.gene_id} gene={g} drugName={data.drug_name} diseaseName={data.disease.name} />)}
           </div>
         )}
-      </section>
-
-      <section className="detail-grid">
-        <article className="detail-section pending">
-          <h2>Written explanation</h2>
-          <p>{data.explanation || 'A plain-language explanation generated from these genes will appear here once the language-model step is connected in Phase 5.'}</p>
-        </article>
-        <article className="detail-section pending">
-          <h2>Claim validation and literature</h2>
-          <p>
-            {data.claims.length || data.literature.length
-              ? `${data.claims.length} claims, ${data.literature.length} sources`
-              : 'Each claim will be marked supported, partially supported or unsupported against published studies in Phase 5.'}
-          </p>
-        </article>
       </section>
 
       <section className="detail-section limits">

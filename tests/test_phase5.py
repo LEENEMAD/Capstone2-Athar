@@ -8,6 +8,7 @@ small Python functions, PubMed by fixtures.
 
 from pathlib import Path
 import json
+import re
 import sys
 import tempfile
 
@@ -343,31 +344,81 @@ def test_repetitive_claims_are_limited_and_hypothesis_is_kept():
 def test_extract_json_tolerates_fences_and_text():
     assert llm.extract_json('Sure:\n```json\n{"a": {"b": "}"}}\n```') == {"a": {"b": "}"}}
 
+
 def test_hypothesis_includes_all_direct_disease_papers():
-    from src.phase5.verify import _rank_papers
+    papers = [{"id": f"P{i}", "pmid": str(i), "matched": ["drug_disease"],
+               "title": f"Study {i}", "abstract": "Clinical trial findings."} for i in range(1, 6)]
+    claim = {"type": "hypothesis", "text": "The drug may benefit this disease.", "evidence": []}
+    assert [p["id"] for p in verify._rank_papers(claim, papers)] == ["P1", "P2", "P3", "P4", "P5"]
 
-    papers = [
-        {
-            "id": f"P{i}",
-            "pmid": str(i),
-            "matched": ["drug_disease"],
-            "title": f"Study {i}",
-            "abstract": "Clinical trial findings.",
-        }
-        for i in range(1, 6)
-    ]
 
-    claim = {
-        "type": "hypothesis",
-        "text": "The drug may benefit this disease.",
-        "evidence": [],
-    }
+def test_literature_claim_is_judged_only_on_its_cited_papers():
+    papers = [{"id": f"P{i}", "pmid": str(10000 + i), "matched": ["gene_disease"],
+               "title": "t", "abstract": "a b c"} for i in range(1, 4)]
+    claim = {"type": "literature", "text": "a b c", "evidence": ["P2"]}
+    assert [p["id"] for p in verify._rank_papers(claim, papers)] == ["P2"]
+    uncited = {"type": "literature", "text": "x", "evidence": []}
+    result = verify.literature_check(uncited, papers, llm.FunctionClient(lambda s, u: "{}"), None, False)
+    assert result["verdict"] == "no_support"
 
-    selected = _rank_papers(claim, papers)
 
-    assert [paper["id"] for paper in selected] == [
-        "P1", "P2", "P3", "P4", "P5"
-    ]
+def test_judge_paper_reference_formats():
+    papers = [{"id": "P1", "pmid": "33491277"}, {"id": "P2", "pmid": "29045540"}]
+    for ref in ("33491277", "P1", "[P1]", "PMID: 33491277", "P1 (PMID 33491277)", "p1"):
+        assert verify.match_paper(ref, papers)["pmid"] == "33491277", ref
+    assert verify.match_paper("P9", papers) is None and verify.match_paper("", papers) is None
+
+
+STABLE = "Three patients had radiographic stable disease that lasted for 10.9 months."
+NEGATIVE = "There were no objective responses and the trial was closed for futility."
+BENEFIT = "Ten of the 11 patients achieved favorable responses, including one complete response."
+
+
+def _direct(pid, pmid, sentence):
+    return {"id": pid, "pmid": pmid, "matched": ["drug_disease"], "title": "Trial",
+            "abstract": f"Patients were treated. {sentence} Further work is planned."}
+
+
+def _study_judge(label_for):
+    """Fake judge that answers about the single abstract it is shown."""
+    def fn(system, user):
+        shown = re.search(r"\[(P\d+)\]", user).group(1)
+        for sentence, verdict in label_for.items():
+            if sentence in user:
+                return json.dumps({"verdict": verdict, "pmid": shown, "quote": sentence, "reason": "r"})
+        return json.dumps({"verdict": "no_support", "pmid": "", "quote": ""})
+    return llm.FunctionClient(fn)
+
+
+def test_hypothesis_with_stable_disease_and_negative_trial_is_contradicted():
+    # The pembrolizumab case: a small model calls stable disease "supports" and
+    # even calls the negative trial "partially_supports".
+    papers = [_direct("P1", "33491277", STABLE), _direct("P2", "29045540", NEGATIVE)]
+    judge = _study_judge({STABLE: "supports", NEGATIVE: "partially_supports"})
+    claim = {"type": "hypothesis", "text": "Drug may help.", "evidence": []}
+    lit = verify.hypothesis_literature_check(claim, papers, judge, None, False)
+    assert [st["finding"] for st in lit["studies"]] == ["limited", "negative"]
+    assert lit["verdict"] == "contradicts" and lit["pmid"] == "29045540"
+    status, reason = verify.decide({"result": "partial", "detail": ""}, lit, [], [], "hypothesis")
+    assert status == verify.UNSUPPORTED and "no benefit" in reason
+
+
+def test_hypothesis_mixed_and_benefit_and_limited():
+    claim = {"type": "hypothesis", "text": "Drug may help.", "evidence": []}
+    judge = _study_judge({BENEFIT: "supports", NEGATIVE: "contradicts", STABLE: "supports"})
+    na = {"result": "not_applicable", "detail": ""}
+    mixed = verify.hypothesis_literature_check(
+        claim, [_direct("P1", "1", BENEFIT), _direct("P2", "2", NEGATIVE)], judge, None, False)
+    assert mixed["verdict"] == "mixed" and verify.decide(na, mixed, [], [], "hypothesis")[0] == verify.PARTIAL
+    good = verify.hypothesis_literature_check(claim, [_direct("P1", "1", BENEFIT)], judge, None, False)
+    assert good["verdict"] == "supports" and verify.decide(na, good, [], [], "hypothesis")[0] == verify.SUPPORTED
+    weak = verify.hypothesis_literature_check(claim, [_direct("P1", "1", STABLE)], judge, None, False)
+    assert weak["verdict"] == "partially_supports"
+    none = verify.hypothesis_literature_check(claim, [], judge, None, False)
+    assert none["verdict"] == "no_support"
+    from src.phase5.pipeline import literature_evidence
+    assert literature_evidence([{"type": "hypothesis", "literature_check": mixed}]) == "mixed"
+
 
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
@@ -375,5 +426,3 @@ if __name__ == "__main__":
         t()
         print(f"ok  {t.__name__}")
     print(f"\n{len(tests)} passed")
-
-
