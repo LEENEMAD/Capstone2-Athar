@@ -1,0 +1,314 @@
+{
+ "candidate_id": "MONDO_0002009__CHEMBL1201293",
+ "disease_id": "MONDO_0002009",
+ "disease_name": "major depressive disorder",
+ "drug_id": "CHEMBL1201293",
+ "drug_name": "acamprosate",
+ "explanation": "Acamprosate is a positive modulator of GABRA1. GABRA1 is associated with major depressive disorder. Acamprosate is an antagonist of GRIN2A. GRIN2A is associated with major depressive disorder. Acamprosate is used in the treatment of major depressive disorder, particularly in the context of substance use disorders.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "acamprosate",
+   "object": "GABRA1",
+   "text": "Acamprosate is a positive modulator of GABRA1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "direction not stated; graph records positive modulator",
+   "graph_check": {
+    "result": "partial",
+    "detail": "direction not stated; graph records positive modulator"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "26455758",
+    "quote": "",
+    "detail": "No mention of acamprosate being a positive modulator of GABRA1."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "GABRA1",
+   "object": "major depressive disorder",
+   "text": "GABRA1 is associated with major depressive disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: GABRA1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: GABRA1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "acamprosate",
+   "object": "GRIN2A",
+   "text": "Acamprosate is an antagonist of GRIN2A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "partially_supported",
+   "reason": "direction not stated; graph records antagonist",
+   "graph_check": {
+    "result": "partial",
+    "detail": "direction not stated; graph records antagonist"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40652744",
+    "quote": "",
+    "detail": "No mention of acamprosate being an antagonist of GRIN2A."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "GRIN2A",
+   "object": "major depressive disorder",
+   "text": "GRIN2A is associated with major depressive disorder.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: GRIN2A associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: GRIN2A associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "acamprosate",
+   "object": "treatment for major depressive disorder",
+   "text": "Acamprosate is used in the treatment of major depressive disorder, particularly in the context of substance use disorders.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26455758",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26455758",
+    "quote": "Furthermore, it presents pharmacogenetics findings associated with these medications in an attempt to further the field of personalized medicine.",
+    "detail": "abstract mentions acamprosate in the context of treatment for alcohol use disorders and comorbid conditions"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "acamprosate",
+   "object": "major depressive disorder",
+   "text": "Given its modulation of GABAergic and glutamatergic pathways, acamprosate may be effective in treating major depressive disorder, especially in individuals with comorbid substance use disorders.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40652744",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "26455758",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "22676261",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "33510640",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40652744",
+   "title": "Navigating the challenges of substance use and psychopathology in depression, bipolar disorder, and schizophrenia.",
+   "journal": "Comprehensive psychiatry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40652744/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26455758",
+   "title": "Pharmacogenetics of alcohol use disorders and comorbid psychiatric disorders.",
+   "journal": "Psychiatry research",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26455758/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "22676261",
+   "title": "Pharmacotherapy for adolescent alcohol use disorder.",
+   "journal": "CNS drugs",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22676261/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33510640",
+   "title": "Selective Serotonin Reuptake Inhibitor Pharmaco-Omics: Mechanisms and Prediction.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33510640/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37924773",
+   "title": "Cross-disorder GWAS meta-analysis of endocannabinoid DNA variations in major depressive disorder, bipolar disorder, attention deficit hyperactivity disorder, autism spectrum disorder, and schizophrenia.",
+   "journal": "Psychiatry research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37924773/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "10512150",
+   "title": "Dopamine receptor D2 and D4 genes, GABA(A) alpha-1 subunit genes and response to lithium prophylaxis in mood disorders.",
+   "journal": "Psychiatry research",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10512150/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41465113",
+   "title": "Role of Genetic and Epigenetic Biomarkers in Treatment-Resistant Depression: A Literature Review.",
+   "journal": "Genes",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41465113/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40036489",
+   "title": "Restoring the Redox and Norepinephrine Homeostasis in Mouse Brains Promotes an Antidepressant Response.",
+   "journal": "Journal of the American Chemical Society",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40036489/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40320231",
+   "title": "Neuroimaging pattern interactions for suicide risk in depression captured by ensemble learning over transcriptome-defined parcellation.",
+   "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40320231/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38326723",
+   "title": "Risk Factors of Depression Screened by Two-Sample Mendelian Randomization Analysis: A Systematic Review.",
+   "journal": "Biomedical and environmental sciences : BES",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38326723/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:21:39+00:00"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "candidate_id": "EFO_0004264__CHEMBL460291",
+ "disease_id": "EFO_0004264",
+ "disease_name": "vascular disease",
+ "drug_id": "CHEMBL460291",
+ "drug_name": "lacidipine",
+ "explanation": "Lacidipine targets CACNA1A, a calcium voltage-gated channel subunit alpha1 A. CACNA1A is associated with vascular disease with an evidence score of 0.84. Lacidipine blocks CACNA1D, a calcium voltage-gated channel subunit alpha1 D. CACNA1D is associated with vascular disease with an evidence score of 0.79.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lacidipine",
+   "object": "CACNA1A",
+   "text": "Lacidipine targets CACNA1A, a calcium voltage-gated channel subunit alpha1 A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target CACNA1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target CACNA1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CACNA1A",
+   "object": "vascular disease",
+   "text": "CACNA1A is associated with vascular disease with an evidence score of 0.84.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "lacidipine",
+   "object": "CACNA1D",
+   "text": "Lacidipine blocks CACNA1D, a calcium voltage-gated channel subunit alpha1 D.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1D [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1D [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CACNA1D",
+   "object": "vascular disease",
+   "text": "CACNA1D is associated with vascular disease with an evidence score of 0.79.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA1D associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1D associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "lacidipine",
+   "object": "vascular disease",
+   "text": "Lacidipine's mechanism of action includes blocking CACNA1A, CACNA1D, CACNA1C, CACNA1F, and CACNA1S, which are associated with vascular disease.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "lacidipine",
+   "object": "vascular disease",
+   "text": "Given lacidipine's interaction with CACNA1A and CACNA1D, which are associated with vascular disease, it may be worth investigating lacidipine for treating or preventing vascular disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37366229",
+   "title": "Migraine with prolonged aphasic aura associated with a CACNA1A mutation: A case report and narrative review.",
+   "journal": "Headache",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37366229/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:39:44+00:00"
+ }
+}

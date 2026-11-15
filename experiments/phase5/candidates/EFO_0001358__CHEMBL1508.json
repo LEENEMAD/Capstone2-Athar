@@ -1,0 +1,293 @@
+{
+ "candidate_id": "EFO_0001358__CHEMBL1508",
+ "disease_id": "EFO_0001358",
+ "disease_name": "post-traumatic stress disorder",
+ "drug_id": "CHEMBL1508",
+ "drug_name": "escitalopram",
+ "explanation": "Escitalopram inhibits the solute carrier family 6 member 4 (SLC6A4) protein. The solute carrier family 6 member 4 (SLC6A4) gene is associated with post-traumatic stress disorder.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "escitalopram",
+   "object": "SLC6A4",
+   "text": "Escitalopram inhibits the solute carrier family 6 member 4 (SLC6A4) protein.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC6A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC6A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "SLC6A4",
+   "object": "post-traumatic stress disorder",
+   "text": "The solute carrier family 6 member 4 (SLC6A4) gene is associated with post-traumatic stress disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: SLC6A4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC6A4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "escitalopram",
+   "object": "post-traumatic stress disorder",
+   "text": "Escitalopram blocks post-traumatic stress disorder-like memory while promoting normal fear memory in mice.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "32814812",
+    "quote": "",
+    "detail": "Abstract does not mention escitalopram or its effects on PTSD-like memory in mice."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "escitalopram",
+   "object": "post-traumatic stress disorder",
+   "text": "Escitalopram may be effective in treating post-traumatic stress disorder by modulating serotonin transporter activity and associated gene expression.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32814812",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "38767196",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25001071",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "42360214",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32814812",
+   "title": "Brexpiprazole blocks post-traumatic stress disorder-like memory while promoting normal fear memory.",
+   "journal": "Molecular psychiatry",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32814812/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38767196",
+   "title": "Early pharmacological interventions for prevention of post-traumatic stress disorder (PTSD) in individuals experiencing acute traumatic stress symptoms.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38767196/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25001071",
+   "title": "Pharmacological interventions for preventing post-traumatic stress disorder (PTSD).",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25001071/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42360214",
+   "title": "[Clinical application of antidepressants: Advantages and opportunities for individual drugs].",
+   "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42360214/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41070359",
+   "title": "Epigenetic modifications and transgenerational inheritance in women victims of violence (EWVV).",
+   "journal": "Environmental epigenetics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41070359/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25057194",
+   "title": "Additive gene-environment effects on hippocampal structure in healthy humans.",
+   "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25057194/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37032427",
+   "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37032427/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32857933",
+   "title": "Escitalopram in Adolescents With Generalized Anxiety Disorder: A Double-Blind, Randomized, Placebo-Controlled Study.",
+   "journal": "The Journal of clinical psychiatry",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32857933/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41001472",
+   "title": "The genetic architecture of fibromyalgia across 2.5 million individuals.",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41001472/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "42521817",
+   "title": "The genetic architecture of fibromyalgia across 2.5 million individuals.",
+   "journal": "Nature medicine",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42521817/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "42092831",
+   "title": "Risk factors for drug-related gestational diabetes mellitus: a real-world pharmacovigilance study based on the FAERS database.",
+   "journal": "BMC pregnancy and childbirth",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42092831/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "25740916",
+   "title": "Dopamine Receptor D2 and Associated microRNAs Are Involved in Stress Susceptibility and Resistance to Escitalopram Treatment.",
+   "journal": "The international journal of neuropsychopharmacology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25740916/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T18:44:07+00:00"
+ }
+}

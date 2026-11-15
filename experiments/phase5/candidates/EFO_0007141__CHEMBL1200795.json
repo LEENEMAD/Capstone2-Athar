@@ -1,0 +1,212 @@
+{
+ "candidate_id": "EFO_0007141__CHEMBL1200795",
+ "disease_id": "EFO_0007141",
+ "disease_name": "allergic conjunctivitis",
+ "drug_id": "CHEMBL1200795",
+ "drug_name": "clemastine",
+ "explanation": "Clemastine acts as an antagonist to HRH1. HRH1 is associated with allergic conjunctivitis. Emedastine, a potent and selective histamine H1 antagonist, has been shown to be effective in treating allergic conjunctivitis. Astemizole, a histamine H1 antagonist, is superior to clemastine in treating allergic conjunctivitis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "clemastine",
+   "object": "HRH1",
+   "text": "Clemastine acts as an antagonist to HRH1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "direction not stated; graph records antagonist",
+   "graph_check": {
+    "result": "partial",
+    "detail": "direction not stated; graph records antagonist"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "30483062",
+    "quote": "",
+    "detail": "The abstract does not mention HRH1 or any direct evidence that clemastine acts as an antagonist to HRH1."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HRH1",
+   "object": "allergic conjunctivitis",
+   "text": "HRH1 is associated with allergic conjunctivitis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HRH1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HRH1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "clemastine",
+   "object": "emedastine",
+   "text": "Emedastine, a potent and selective histamine H1 antagonist, has been shown to be effective in treating allergic conjunctivitis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 7714410",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "7714410",
+    "quote": "These data clearly indicate that emedastine has potential as a topical ocular anti-histamine for treating allergic conjunctivitis.",
+    "detail": "Directly states the drug's effectiveness in treating allergic conjunctivitis."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "clemastine",
+   "object": "astemizole",
+   "text": "Astemizole, a histamine H1 antagonist, is superior to clemastine in treating allergic conjunctivitis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 2859711",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2859711",
+    "quote": "Astemizole was superior to placebo and the classical antihistamines like Clemastine, Terfenadine, Ketotifen, Mequitazine, pheniramine and Chlorphenamine.",
+    "detail": "Directly states that Astemizole is superior to Clemastine in treating allergic conjunctivitis."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "clemastine",
+   "object": "allergic conjunctivitis",
+   "text": "Clemastine may be effective in treating allergic conjunctivitis due to its antagonistic effect on HRH1.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "7714410",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "2859711",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "7714410",
+   "title": "Preclinical efficacy of emedastine, a potent, selective histamine H1 antagonist for topical ocular use.",
+   "journal": "Journal of ocular pharmacology",
+   "year": 1994,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7714410/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "2859711",
+   "title": "[Total review of all results collected worldwide with astemizole (Hismanal)].",
+   "journal": "Zeitschrift fur Hautkrankheiten",
+   "year": 1985,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2859711/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30483062",
+   "title": "Clemastine Alleviates Depressive-Like Behavior Through Reversing the Imbalance of Microglia-Related Pro-inflammatory State in Mouse Hippocampus.",
+   "journal": "Frontiers in cellular neuroscience",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30483062/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33437198",
+   "title": "Clemastine promotes recovery of neural function and suppresses neuronal apoptosis by restoring balance of pro-inflammatory mediators in an experimental model of intracerebral hemorrhage.",
+   "journal": "International journal of medical sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33437198/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T04:12:16+00:00"
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "candidate_id": "EFO_0005854__CHEMBL1200339",
+ "disease_id": "EFO_0005854",
+ "disease_name": "allergic rhinitis",
+ "drug_id": "CHEMBL1200339",
+ "drug_name": "phenylephrine",
+ "explanation": "Phenylephrine acts as an agonist on ADRA1A. Phenylephrine acts as an agonist on ADRA1D. ADRA1A is associated with allergic rhinitis. ADRA1D is associated with allergic rhinitis. Phenylephrine is a decongestant used for nasal congestion, often in combination with antihistamines. Phenylephrine may be effective in treating allergic rhinitis due to its agonistic action on adrenergic receptors associated with the condition.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "phenylephrine",
+   "object": "ADRA1A",
+   "text": "Phenylephrine acts as an agonist on ADRA1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "phenylephrine",
+   "object": "ADRA1D",
+   "text": "Phenylephrine acts as an agonist on ADRA1D.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA1D [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA1D [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "ADRA1A",
+   "object": "allergic rhinitis",
+   "text": "ADRA1A is associated with allergic rhinitis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRA1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRA1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "ADRA1D",
+   "object": "allergic rhinitis",
+   "text": "ADRA1D is associated with allergic rhinitis.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRA1D associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRA1D associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "phenylephrine",
+   "object": "decongestant",
+   "text": "Phenylephrine is a decongestant used for nasal congestion, often in combination with antihistamines.",
+   "evidence": [
+    "P1",
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 7507590",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "7507590",
+    "quote": "Nasal congestion, on the other hand, regardless of its cause, responds quite well to decongestants.",
+    "detail": "abstract states the claim's content directly"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "phenylephrine",
+   "object": "allergic rhinitis",
+   "text": "Phenylephrine may be effective in treating allergic rhinitis due to its agonistic action on adrenergic receptors associated with the condition.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 7507590",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "7507590",
+    "quote": "Nasal congestion, on the other hand, regardless of its cause, responds quite well to decongestants.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "7507590",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Nasal congestion, on the other hand, regardless of its cause, responds quite well to decongestants."
+     },
+     {
+      "id": "P2",
+      "pmid": "6166444",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In more chronic cases, such as allergic or vasomotor rhinitis, or when decongestion of mucosa away from the nose (Eustachian tube) is required, oral treatment is best. A sympathomimetic administered orally (pseudoephedrine or phenylephrine) may be sufficient, or an antihistamine alone may be helpful in allergic rhinitis."
+     }
+    ],
+    "detail": "2 direct studies judged separately: limited in PMID 7507590, 6166444"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "7507590",
+   "title": "Selecting a decongestant.",
+   "journal": "Pharmacotherapy",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7507590/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "6166444",
+   "title": "Nasal decongestants.",
+   "journal": "Drugs",
+   "year": 1981,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6166444/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25418732",
+   "title": "Aberrant \u03b1-adrenergic hypertrophic response in cardiomyocytes from human induced pluripotent cells.",
+   "journal": "Stem cell reports",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25418732/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34980215",
+   "title": "Stress-induced antinociception to noxious heat requires \u03b11A-adrenaline receptors of spinal inhibitory neurons in mice.",
+   "journal": "Molecular brain",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34980215/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39625782",
+   "title": "Vascular smooth muscle cell PRDM16 regulates circadian variation in blood pressure.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39625782/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37394637",
+   "title": "L-DOPA Receptor GPR143 Functionally Couples with Adrenergic \u03b11B Receptor at the Second Transmembrane Interface.",
+   "journal": "Biological & pharmaceutical bulletin",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37394637/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.917,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 6 of 8 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T03:35:20+00:00"
+ }
+}

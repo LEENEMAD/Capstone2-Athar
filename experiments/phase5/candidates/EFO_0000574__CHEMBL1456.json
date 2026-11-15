@@ -1,0 +1,319 @@
+{
+ "candidate_id": "EFO_0000574__CHEMBL1456",
+ "disease_id": "EFO_0000574",
+ "disease_name": "lymphoma",
+ "drug_id": "CHEMBL1456",
+ "drug_name": "mycophenolate mofetil",
+ "explanation": "Mycophenolate mofetil inhibits IMPDH2. Mycophenolate mofetil inhibits IMPDH1. IMPDH2 is associated with lymphoma. Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer. Mycophenolate mofetil may be effective in treating lymphoma due to its inhibition of IMPDH2 and IMPDH1, which are associated with lymphoma development.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "mycophenolate mofetil",
+   "object": "IMPDH2",
+   "text": "Mycophenolate mofetil inhibits IMPDH2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor IMPDH2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor IMPDH2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "mycophenolate mofetil",
+   "object": "IMPDH1",
+   "text": "Mycophenolate mofetil inhibits IMPDH1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor IMPDH1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor IMPDH1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "IMPDH2",
+   "object": "lymphoma",
+   "text": "IMPDH2 is associated with lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: IMPDH2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: IMPDH2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "mycophenolate mofetil",
+   "object": "lymphoma",
+   "text": "Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18089965",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18089965",
+    "quote": "Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "mycophenolate mofetil",
+   "object": "lymphoma",
+   "text": "Mycophenolate mofetil may be effective in treating lymphoma due to its inhibition of IMPDH2 and IMPDH1, which are associated with lymphoma development.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 18089965",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "18089965",
+    "quote": "Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37147122",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "18089965",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer."
+     },
+     {
+      "id": "P3",
+      "pmid": "35606043",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40322101",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "38495280",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 18089965"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37147122",
+   "title": "Post-transplant lymphoproliferative disorder myeloradiculopathy.",
+   "journal": "Practical neurology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37147122/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18089965",
+   "title": "Cancer after renal transplantation.",
+   "journal": "Current opinion in nephrology and hypertension",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18089965/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35606043",
+   "title": "Tongue graft-versus-host disease: remission with ruxolitinib.",
+   "journal": "BMJ case reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35606043/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40322101",
+   "title": "[MEP-46] A Case of Cyclosporine-Associated Early Hyperpigmentation.",
+   "journal": "Turk gogus kalp damar cerrahisi dergisi",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40322101/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38495280",
+   "title": "Advancements in autoimmune hepatitis management: Perspectives for future guidelines.",
+   "journal": "World journal of hepatology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38495280/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39574729",
+   "title": "Epstein-Barr Virus Latent Membrane Protein 1 Subverts IMPDH pathways to drive B-cell oncometabolism.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39574729/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40367275",
+   "title": "Epstein-Barr virus latent membrane protein 1 subverts IMPDH pathways to drive B-cell oncometabolism.",
+   "journal": "PLoS pathogens",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40367275/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32949604",
+   "title": "Therapeutic potential and molecular mechanisms of mycophenolic acid as an anticancer agent.",
+   "journal": "European journal of pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32949604/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41445454",
+   "title": "Glucose Induces DNMT1/IMPDH2-Dependent Metabolic Memory in Endothelial Cells Upon Reprograming Nucleotide Metabolism.",
+   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41445454/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "18628958",
+   "title": "Global regulation of nucleotide biosynthetic genes by c-Myc.",
+   "journal": "PloS one",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18628958/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "41154443",
+   "title": "A Novel Allosteric Inhibitor Targeting IMPDH at Y233 Overcomes Resistance to Tyrosine Kinase Inhibitors in Lymphoma.",
+   "journal": "Cancers",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41154443/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "20649757",
+   "title": "Inosine 5'-monophosphate dehydrogenase 1 haplotypes and association with mycophenolate mofetil gastrointestinal intolerance in pediatric heart transplant patients.",
+   "journal": "Pediatric transplantation",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20649757/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:51:10+00:00"
+ }
+}

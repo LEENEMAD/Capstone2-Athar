@@ -1,0 +1,348 @@
+{
+ "candidate_id": "EFO_0000681__CHEMBL24828",
+ "disease_id": "EFO_0000681",
+ "disease_name": "renal cell carcinoma",
+ "drug_id": "CHEMBL24828",
+ "drug_name": "vandetanib",
+ "explanation": "Vandetanib inhibits KDR. Vandetanib inhibits FLT4. KDR is associated with renal cell carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "vandetanib",
+   "object": "KDR",
+   "text": "Vandetanib inhibits KDR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "vandetanib",
+   "object": "FLT4",
+   "text": "Vandetanib inhibits FLT4.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FLT4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FLT4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "renal cell carcinoma",
+   "text": "KDR is associated with renal cell carcinoma.",
+   "evidence": [
+    "G1",
+    "P10"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "vandetanib",
+   "object": "renal cell carcinoma",
+   "text": "Vandetanib has shown promising clinical efficacy in treating advanced renal cell carcinoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40779213",
+    "quote": "",
+    "detail": "No mention of vandetanib's efficacy in advanced renal cell carcinoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "vandetanib",
+   "object": "renal cell carcinoma",
+   "text": "Vandetanib is used as approved monotherapy for advanced renal cell carcinoma.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "24451769",
+    "quote": "",
+    "detail": "The abstract does not mention vandetanib's use for advanced renal cell carcinoma."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "vandetanib",
+   "object": "renal cell carcinoma",
+   "text": "Given vandetanib's inhibition of KDR, FLT4, and RET, and its clinical efficacy in treating advanced renal cell carcinoma, vandetanib may be a valuable therapeutic option for patients with renal cell carcinoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30519172",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "40779213",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "26677336",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24451769",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "31043488",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30519172",
+   "title": "Phototoxic Reaction Induced by Pazopanib.",
+   "journal": "Case reports in dermatology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30519172/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40779213",
+   "title": "Targeting metabolic and epigenetic reprogramming in metastatic fumarate hydratase-deficient renal cell carcinoma.",
+   "journal": "Clinical & experimental metastasis",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40779213/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26677336",
+   "title": "Profile of nintedanib in the treatment of solid tumors: the evidence to date.",
+   "journal": "OncoTargets and therapy",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26677336/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24451769",
+   "title": "Systemic therapeutic approaches to advanced thyroid cancers.",
+   "journal": "American Society of Clinical Oncology educational book. American Society of Clinical Oncology. Annual Meeting",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24451769/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31043488",
+   "title": "TFE3 Xp11.2 Translocation Renal Cell Carcinoma Mouse Model Reveals Novel Therapeutic Targets and Identifies GPNMB as a Diagnostic Marker for Human Disease.",
+   "journal": "Molecular cancer research : MCR",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31043488/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39477683",
+   "title": "Atractylenolide I inhibits angiogenesis and reverses sunitinib resistance in clear cell renal cell carcinoma through ATP6V0D2-mediated autophagic degradation of EPAS1/HIF2\u03b1.",
+   "journal": "Autophagy",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39477683/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39248552",
+   "title": "Molecular Analysis of Renal/Adrenal Angiosarcomas Reveals High Frequency of Recurrent Genetic Alterations.",
+   "journal": "Genes, chromosomes & cancer",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39248552/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "26874741",
+   "title": "The discovery of 2-substituted phenol quinazolines as potent RET kinase inhibitors with improved KDR selectivity.",
+   "journal": "European journal of medicinal chemistry",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26874741/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "17136225",
+   "title": "Vandetanib, a novel multitargeted kinase inhibitor, in cancer therapy.",
+   "journal": "Drugs of today (Barcelona, Spain : 1998)",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17136225/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "22723081",
+   "title": "The role of pharmacogenomics in metastatic renal cell carcinoma.",
+   "journal": "Cancer metastasis reviews",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22723081/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "35973929",
+   "title": "Hypoxia-inducible factor pathway genes predict survival in metastatic clear cell renal cell carcinoma.",
+   "journal": "Urologic oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35973929/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "27283290",
+   "title": "Prognostic markers and response to vandetanib therapy in sporadic medullary thyroid cancer patients.",
+   "journal": "European journal of endocrinology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27283290/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 6 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:39:52+00:00"
+ }
+}

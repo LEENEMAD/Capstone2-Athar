@@ -1,0 +1,176 @@
+{
+ "candidate_id": "EFO_0007486__CHEMBL1541",
+ "disease_id": "EFO_0007486",
+ "disease_name": "sinusitis",
+ "drug_id": "CHEMBL1541",
+ "drug_name": "cefixime",
+ "explanation": "Cefixime interacts with the transporter SLC22A5.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cefixime",
+   "object": "SLC22A5",
+   "text": "Cefixime interacts with the transporter SLC22A5.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter SLC22A5 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter SLC22A5 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cefixime",
+   "object": "treatment of sinusitis",
+   "text": "Cefixime has been shown to be effective in treating acute sinusitis, with 94% of patients cured in a study comparing it to amoxicillin.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: cured",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "cefixime",
+   "object": "treatment of sinusitis",
+   "text": "Cefixime has also been effective in treating acute sinusitis in adults, with 82% of patients cured in a non-comparative trial.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: cured",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "cefixime",
+   "object": "treatment of sinusitis",
+   "text": "Given cefixime's proven efficacy in treating bacterial infections, including those of the respiratory tract, it may be worth investigating its use in treating sinusitis, particularly in cases where bacterial infection is suspected.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: proven",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "14726904",
+   "title": "Antimicrobial treatment guidelines for acute bacterial rhinosinusitis.",
+   "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14726904/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9797422",
+   "title": "Cefixime in the treatment of respiratory and urinary tract infections.",
+   "journal": "Chemotherapy",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9797422/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "8421417",
+   "title": "Once-a-day therapy for sinusitis: a comparison study of cefixime and amoxicillin.",
+   "journal": "The Laryngoscope",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8421417/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "1725150",
+   "title": "Clinical efficacy and tolerability of cefixime in the treatment of acute sinusitis.",
+   "journal": "Drugs",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1725150/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T04:23:28+00:00"
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL269732",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL269732",
+ "drug_name": "tacrolimus",
+ "explanation": "Tacrolimus inhibits FKBP1A. FKBP1A is associated with T-cell acute lymphoblastic leukemia. T-cell acute lymphoblastic leukemia developed in a patient after liver transplant, where tacrolimus was part of the immunosuppressive regimen.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tacrolimus",
+   "object": "FKBP1A",
+   "text": "Tacrolimus inhibits FKBP1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "FKBP1A",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "FKBP1A is associated with T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: FKBP1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FKBP1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "tacrolimus",
+   "object": "FKBP1A",
+   "text": "The mechanism of action of tacrolimus involves FK506-binding protein 1A inhibition.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FK506",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "tacrolimus",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "T-cell acute lymphoblastic leukemia developed in a patient after liver transplant, where tacrolimus was part of the immunosuppressive regimen.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 24635812",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "24635812",
+    "quote": "A 3-year-old boy had liver transplant from his grandfather because of hepatoblastoma. The immunosuppressive regimen was based on tacrolimus and prednisolone.",
+    "detail": "Describes a case of T-cell acute lymphoblastic leukemia in a patient after liver transplant where tacrolimus was part of the immunosuppressive regimen."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "tacrolimus",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "T-cell acute lymphoblastic leukemia may be associated with dysregulation of FKBP1A due to tacrolimus exposure, warranting further investigation of tacrolimus's role in this disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "24635812",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30542527",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "12665848",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25472557",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24635812",
+   "title": "T-cell acute lymphoblastic leukemia after liver transplant.",
+   "journal": "Experimental and clinical transplantation : official journal of the Middle East Society for Organ Transplantation",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24635812/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30542527",
+   "title": "Immunosuppression-associated posterior reversible encephalopathy syndrome in an acute leukemia case.",
+   "journal": "Hematology reports",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30542527/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12665848",
+   "title": "Successful treatment of refractory T-cell acute lymphoblastic leukemia by unmanipulated stem cell transplantation from an HLA 3-loci mismatched (haploidentical) sibling.",
+   "journal": "Bone marrow transplantation",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12665848/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25472557",
+   "title": "Case report: Inability to achieve a therapeutic dose of tacrolimus in a pediatric allogeneic stem cell transplant patient after generic substitution.",
+   "journal": "BMC pharmacology & toxicology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25472557/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39222637",
+   "title": "Immunosuppressant therapy averts rejection of allogeneic FKBP1A-disrupted CAR-T cells.",
+   "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39222637/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30215102",
+   "title": "FKBP1A rs6041749 polymorphism is associated with allograft function in renal transplant patients.",
+   "journal": "European journal of clinical pharmacology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30215102/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:49:25+00:00"
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "candidate_id": "EFO_0000319__CHEMBL2356097",
+ "disease_id": "EFO_0000319",
+ "disease_name": "cardiovascular disease",
+ "drug_id": "CHEMBL2356097",
+ "drug_name": "metoprolol",
+ "explanation": "Metoprolol acts as an antagonist to ADRB1. ADRB1 is associated with cardiovascular disease. The mechanism of metoprolol is Beta-1 adrenergic receptor antagonism. Low-dose metoprolol and aspirin reduce physiological and psychological surrogate measures of cardiovascular risk in early bereavement. Metoprolol may be worth investigating for its potential to reduce cardiovascular risk in early bereavement scenarios.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "metoprolol",
+   "object": "ADRB1",
+   "text": "Metoprolol acts as an antagonist to ADRB1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "direction not stated; graph records antagonist",
+   "graph_check": {
+    "result": "partial",
+    "detail": "direction not stated; graph records antagonist"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38951961",
+    "quote": "",
+    "detail": "The abstract does not mention ADRB1 or metoprolol acting as an antagonist to ADRB1."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRB1",
+   "object": "cardiovascular disease",
+   "text": "ADRB1 is associated with cardiovascular disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "metoprolol",
+   "object": "ADRB1",
+   "text": "The mechanism of metoprolol is Beta-1 adrenergic receptor antagonism.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 38951961",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38951961",
+    "quote": "Evidence indicates that CYP2D6 poor metabolizers experience clinically significant greater exposure and lower heart rate in response to metoprolol compared with those who are not poor metabolizers.",
+    "detail": "The abstract directly supports the claim by stating that metoprolol's response is associated with CYP2D6 genetic variation, indicating beta-1 adrenergic receptor antagonism."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "metoprolol",
+   "object": "cardiovascular risk reduction",
+   "text": "Low-dose metoprolol and aspirin reduce physiological and psychological surrogate measures of cardiovascular risk in early bereavement.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 31923768",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31923768",
+    "quote": "In early bereavement, low dose metoprolol and aspirin for 6 weeks reduces physiological and psychological surrogate measures of cardiovascular risk.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "metoprolol",
+   "object": "cardiovascular disease",
+   "text": "Metoprolol may be worth investigating for its potential to reduce cardiovascular risk in early bereavement scenarios.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 31923768",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31923768",
+    "quote": "In early bereavement, low dose metoprolol and aspirin for 6 weeks reduces physiological and psychological surrogate measures of cardiovascular risk.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32692391",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "29781321",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Metoprolol still appears to be a suitable pharmacological option in different cardiovascular conditions."
+     },
+     {
+      "id": "P3",
+      "pmid": "30973827",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "31923768",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "In early bereavement, low dose metoprolol and aspirin for 6 weeks reduces physiological and psychological surrogate measures of cardiovascular risk."
+     },
+     {
+      "id": "P5",
+      "pmid": "27593227",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 31923768; limited in PMID 29781321"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32692391",
+   "title": "Perioperative Cardiovascular Risk Assessment and Management for Noncardiac Surgery: A Review.",
+   "journal": "JAMA",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32692391/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29781321",
+   "title": "Metoprolol in the treatment of cardiovascular disease: a critical reappraisal.",
+   "journal": "Current medical research and opinion",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29781321/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30973827",
+   "title": "Contractile and hemodynamic forces coordinate Notch1b-mediated outflow tract valve formation.",
+   "journal": "JCI insight",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30973827/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "31923768",
+   "title": "The effect of metoprolol and aspirin on cardiovascular risk in bereavement: A randomized controlled trial.",
+   "journal": "American heart journal",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31923768/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "27593227",
+   "title": "Beta-Blockers and Fetal Growth Restriction in Pregnant Women With Cardiovascular Disease.",
+   "journal": "Circulation journal : official journal of the Japanese Circulation Society",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27593227/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38138160",
+   "title": "Associations between Selected ADRB1 and CYP2D6 Gene Polymorphisms in Children with Ventricular and Supraventricular Arrhythmias.",
+   "journal": "Medicina (Kaunas, Lithuania)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38138160/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38951961",
+   "title": "Clinical Pharmacogenetics Implementation Consortium Guideline (CPIC) for CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 Genotypes and Beta-Blocker Therapy.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38951961/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34270905",
+   "title": "Bucindolol Decreases Atrial Fibrillation Burden in Patients With Heart Failure and the ADRB1 Arg389Arg Genotype.",
+   "journal": "Circulation. Arrhythmia and electrophysiology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34270905/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:46:12+00:00"
+ }
+}

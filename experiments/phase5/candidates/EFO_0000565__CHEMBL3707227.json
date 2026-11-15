@@ -1,0 +1,260 @@
+{
+ "candidate_id": "EFO_0000565__CHEMBL3707227",
+ "disease_id": "EFO_0000565",
+ "disease_name": "leukemia",
+ "drug_id": "CHEMBL3707227",
+ "drug_name": "atezolizumab",
+ "explanation": "Atezolizumab inhibits CD274. CD274 is associated with leukemia. Atezolizumab was recommended as a highly or moderately preferred treatment option in Japanese guidelines for leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atezolizumab",
+   "object": "CD274",
+   "text": "Atezolizumab inhibits CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "leukemia",
+   "text": "CD274 is associated with leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "atezolizumab",
+   "object": "leukemia",
+   "text": "Atezolizumab was recommended as a highly or moderately preferred treatment option in Japanese guidelines for leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 40178688",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40178688",
+    "quote": "atezolizumab with nab-paclitaxel for PD-L1-positive triple-negative breast cancer.",
+    "detail": "The abstract directly states the recommendation for atezolizumab in Japanese guidelines."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "atezolizumab",
+   "object": "leukemia",
+   "text": "Atezolizumab in combination with venetoclax and obinutuzumab showed overall response in patients with Richter transformation diffuse large B-cell lymphoma, a subtype of leukemia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39270702",
+    "quote": "",
+    "detail": "The abstract does not report an overall response rate in the intention-to-treat population."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "atezolizumab",
+   "object": "leukemia",
+   "text": "Atezolizumab may be effective in treating leukemia by inhibiting CD274, a molecule associated with the disease, and showing clinical responses in related lymphomas.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40178688",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "39270702",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37337950",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38568260",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40178688",
+   "title": "US FDA-accelerated approvals and subsequent withdrawals: influence on Japanese clinical oncology practice guidelines.",
+   "journal": "Investigational new drugs",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40178688/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39270702",
+   "title": "Atezolizumab, venetoclax, and obinutuzumab combination in Richter transformation diffuse large B-cell lymphoma (MOLTO): a multicentre, single-arm, phase 2 trial.",
+   "journal": "The Lancet. Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39270702/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37337950",
+   "title": "Acute myeloid leukemia and myelodysplastic syndrome associated with a combination of immune checkpoint inhibitor and platinum-based chemotherapy.",
+   "journal": "Thoracic cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37337950/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38568260",
+   "title": "Hepatotoxicity as dose-limiting toxicity of the combination of bosutinib and atezolizumab in patients with chronic myeloid leukemia. Results of the ZEROLMC study.",
+   "journal": "Annals of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38568260/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35764886",
+   "title": "Mutations in the miR-142 gene are not common in myeloproliferative neoplasms.",
+   "journal": "Scientific reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35764886/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32470632",
+   "title": "The roles of programmed death ligand 1 in virus-associated cancers.",
+   "journal": "Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32470632/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "27412122",
+   "title": "Atezolizumab: First Global Approval.",
+   "journal": "Drugs",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27412122/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:33:35+00:00"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "candidate_id": "EFO_1000158__CHEMBL3137343",
+ "disease_id": "EFO_1000158",
+ "disease_name": "Central Nervous System Neoplasm",
+ "drug_id": "CHEMBL3137343",
+ "drug_name": "pembrolizumab",
+ "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.44. Given the association of PDCD1 with Central Nervous System Neoplasm and the efficacy of pembrolizumab in immunotherapy for colorectal cancer, pembrolizumab may be worth investigating for Central Nervous System Neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pembrolizumab",
+   "object": "PDCD1",
+   "text": "Pembrolizumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "Central Nervous System Neoplasm",
+   "text": "PDCD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.44.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "immunotherapy",
+   "text": "Pembrolizumab is an immunotherapy that has shown efficacy in patients with metastatic colorectal cancer that is mismatch-repair-deficient and microsatellite instability-high (dMMR-MSI-H).",
+   "evidence": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: MSI-H",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "pembrolizumab",
+   "object": "Central Nervous System Neoplasm",
+   "text": "Given the association of PDCD1 with Central Nervous System Neoplasm and the efficacy of pembrolizumab in immunotherapy for colorectal cancer, pembrolizumab may be worth investigating for Central Nervous System Neoplasm.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 40787520",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "40787520",
+    "quote": "Emerging options include mTOR inhibitors (everolimus), anti-angiogenic agents (bevacizumab), PD-1/PD-L1 inhibitors (pembrolizumab), and peptide receptor radionuclide therapy (PRRT).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40787520",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Emerging options include mTOR inhibitors (everolimus), anti-angiogenic agents (bevacizumab), PD-1/PD-L1 inhibitors (pembrolizumab), and peptide receptor radionuclide therapy (PRRT)."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 40787520"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40787520",
+   "title": "Evolving treatment strategies in meningioma: from traditional approaches to emerging therapies.",
+   "journal": "Annals of medicine and surgery (2012)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40787520/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34671202",
+   "title": "Immunotherapy in colorectal cancer: current achievements and future perspective.",
+   "journal": "International journal of biological sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34671202/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.625,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:24:53+00:00"
+ }
+}

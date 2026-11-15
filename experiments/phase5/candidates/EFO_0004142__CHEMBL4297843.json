@@ -1,0 +1,188 @@
+{
+ "candidate_id": "EFO_0004142__CHEMBL4297843",
+ "disease_id": "EFO_0004142",
+ "disease_name": "colorectal neoplasm",
+ "drug_id": "CHEMBL4297843",
+ "drug_name": "toripalimab",
+ "explanation": "Toripalimab antagonizes PDCD1. PDCD1 is associated with colorectal neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "toripalimab",
+   "object": "PDCD1",
+   "text": "Toripalimab antagonizes PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "colorectal neoplasm",
+   "text": "PDCD1 is associated with colorectal neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "toripalimab",
+   "object": "PD-1 inhibitor",
+   "text": "Toripalimab is a PD-1 inhibitor.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "Fusobacterium nucleatum",
+   "object": "tumor CD274 expression",
+   "text": "Tumor CD274 expression is inversely associated with the amount of Fusobacterium nucleatum in colorectal cancer tissue.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CD274",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "toripalimab",
+   "object": "colorectal neoplasm",
+   "text": "Toripalimab may be effective in treating colorectal neoplasm by modulating the PDCD1 immune checkpoint and potentially targeting Fusobacterium nucleatum.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37538192",
+   "title": "Inverse relationship between Fusobacterium nucleatum amount and tumor CD274 (PD-L1) expression in colorectal carcinoma.",
+   "journal": "Clinical & translational immunology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37538192/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38167937",
+   "title": "Perioperative toripalimab and chemotherapy in locally advanced gastric or gastro-esophageal junction cancer: a randomized phase 2 trial.",
+   "journal": "Nature medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38167937/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35043976",
+   "title": "Monocarboxylate transporter 4 inhibition potentiates hepatocellular carcinoma immunotherapy through enhancing T cell infiltration and immune attack.",
+   "journal": "Hepatology (Baltimore, Md.)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35043976/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:22:26+00:00"
+ }
+}

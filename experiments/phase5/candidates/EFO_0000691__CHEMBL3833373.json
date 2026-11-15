@@ -1,0 +1,242 @@
+{
+ "candidate_id": "EFO_0000691__CHEMBL3833373",
+ "disease_id": "EFO_0000691",
+ "disease_name": "sarcoma",
+ "drug_id": "CHEMBL3833373",
+ "drug_name": "avelumab",
+ "explanation": "CD274 is associated with sarcoma. Avelumab has been used in clinical trials for treating sarcoma, including a phase II trial combining it with regorafenib.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "avelumab",
+   "object": "CD274",
+   "text": "Avelumab binds to CD274 (PDL1) on the cell surface.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PDL1",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug other CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "sarcoma",
+   "text": "CD274 is associated with sarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "avelumab",
+   "object": "CD274",
+   "text": "Avelumab's mechanism of action involves blocking the CD274 (PDL1) molecule.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PDL1",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "avelumab",
+   "object": "sarcoma",
+   "text": "Avelumab has been used in clinical trials for treating sarcoma, including a phase II trial combining it with regorafenib.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 40579407",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40579407",
+    "quote": "The REGOMUNE study, a phase II clinical trial, assessed the therapeutic combination of regorafenib, a multityrosine kinase inhibitor that targets VEGFR2 and the PD-L1 blocker avelumab, in individuals with advanced \"cold\" STS characterized by a lack of mature tertiary lymphoid structures (mTLS).",
+    "detail": "The abstract directly mentions a phase II trial of avelumab in sarcoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "avelumab",
+   "object": "sarcoma",
+   "text": "Avelumab may be effective in treating sarcoma by inhibiting the PD-L1 pathway, which is associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-L1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32461079",
+   "title": "Immune checkpoint inhibitors to treat cutaneous malignancies.",
+   "journal": "Journal of the American Academy of Dermatology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32461079/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40579407",
+   "title": "Reshaping the tumor microenvironment of cold soft-tissue sarcomas with anti-angiogenics: a phase 2 trial of regorafenib combined with avelumab.",
+   "journal": "Signal transduction and targeted therapy",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40579407/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38378555",
+   "title": "Reshaping the tumor microenvironment of cold soft-tissue sarcomas with oncolytic viral therapy: a phase 2 trial of intratumoral JX-594 combined with avelumab and low-dose cyclophosphamide.",
+   "journal": "Molecular cancer",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38378555/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40714516",
+   "title": "A phase I study of the CSF1R inhibitor vimseltinib in combination with the PD-L1 inhibitor avelumab in patients with advanced sarcoma.",
+   "journal": "ESMO open",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40714516/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30730549",
+   "title": "Safety and Efficacy of Immune Checkpoint Inhibitor Therapy in Patients With HIV Infection and Advanced-Stage Cancer: A Systematic Review.",
+   "journal": "JAMA oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30730549/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36411531",
+   "title": "Kaposi's sarcoma-associated herpesvirus replication and transcription activator protein activates CD274/PD-L1 gene promoter.",
+   "journal": "Cancer science",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36411531/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41043437",
+   "title": "Distinct T cell functions enable efficient immunoediting and prevent tumor emergence of developing sarcomas.",
+   "journal": "Cancer cell",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41043437/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29048660",
+   "title": "Canonical and non-canonical WNT signaling in cancer stem cells and their niches: Cellular heterogeneity, omics reprogramming, targeted therapy and tumor plasticity (Review).",
+   "journal": "International journal of oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29048660/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:22:50+00:00"
+ }
+}

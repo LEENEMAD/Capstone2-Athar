@@ -1,0 +1,300 @@
+{
+ "candidate_id": "EFO_0000764__CHEMBL384467",
+ "disease_id": "EFO_0000764",
+ "disease_name": "HIV infection",
+ "drug_id": "CHEMBL384467",
+ "drug_name": "dexamethasone",
+ "explanation": "Dexamethasone is an enzyme of CYP3A4. Dexamethasone is an enzyme of CYP3A5. Dexamethasone was associated with a reduced risk of death in patients with tuberculous meningitis, a condition often associated with HIV infection. Dexamethasone may be beneficial in managing HIV-related complications, such as tuberculous meningitis, due to its anti-inflammatory and immunomodulatory effects.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dexamethasone",
+   "object": "CYP3A4",
+   "text": "Dexamethasone is an enzyme of CYP3A4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "dexamethasone",
+   "object": "CYP3A5",
+   "text": "Dexamethasone is an enzyme of CYP3A5.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A5 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A5 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "dexamethasone",
+   "object": "HIV infection",
+   "text": "Dexamethasone was associated with a reduced risk of death in patients with tuberculous meningitis, a condition often associated with HIV infection.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15496623",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15496623",
+    "quote": "Tuberculous meningitis kills or disables more than half of those affected with the disease.",
+    "detail": "first quote was not exact; accepted on retry. abstract states the claim's content directly",
+    "rejected_quote": "Treatment with dexamethasone was associated with a reduced risk of death (relative risk, 0.69; 95 percent confidence interval, 0.52 to 0.92; P=0.01)."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "dexamethasone",
+   "object": "HIV infection",
+   "text": "Dexamethasone may be beneficial in managing HIV-related complications, such as tuberculous meningitis, due to its anti-inflammatory and immunomodulatory effects.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 38621246",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38621246",
+    "quote": "the efficacy of dexamethasone for the treatment of tuberculous meningitis in persons with HIV.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15496623",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "19643501",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "8225166",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38621246",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "the efficacy of dexamethasone for the treatment of tuberculous meningitis in persons with HIV."
+     },
+     {
+      "id": "P5",
+      "pmid": "12003678",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 38621246"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15496623",
+   "title": "Dexamethasone for the treatment of tuberculous meningitis in adolescents and adults.",
+   "journal": "The New England journal of medicine",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15496623/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19643501",
+   "title": "British Infection Society guidelines for the diagnosis and treatment of tuberculosis of the central nervous system in adults and children.",
+   "journal": "The Journal of infection",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19643501/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "8225166",
+   "title": "[AIDS-related malignancy].",
+   "journal": "[Hokkaido igaku zasshi] The Hokkaido journal of medical science",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8225166/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38621246",
+   "title": "Infectious Diseases: What You May Have Missed in 2023.",
+   "journal": "Annals of internal medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38621246/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "12003678",
+   "title": "Corticosteroids, immune suppression, and psychosis.",
+   "journal": "Current psychiatry reports",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12003678/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24252529",
+   "title": "[Pharmacokinetic interactions].",
+   "journal": "Enfermedades infecciosas y microbiologia clinica",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24252529/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "14727985",
+   "title": "Management of protease inhibitor-associated hyperlipidemia.",
+   "journal": "American journal of cardiovascular drugs : drugs, devices, and other interventions",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14727985/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31652475",
+   "title": "Factors Affecting Dexamethasone Suppression Test Results.",
+   "journal": "Experimental and clinical endocrinology & diabetes : official journal, German Society of Endocrinology [and] German Diabetes Association",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31652475/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "19757141",
+   "title": "Paralytic ileus possibly associated with interaction between ritonavir/lopinavir and vincristine.",
+   "journal": "Pharmacy world & science : PWS",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19757141/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "33839311",
+   "title": "Pharmacogenetic predictors of nevirapine pharmacokinetics in Ghanaian children living with HIV with or without TB coinfection.",
+   "journal": "Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33839311/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "36608685",
+   "title": "Leveraging drug perturbation to reveal genetic regulators of hepatic gene expression in African Americans.",
+   "journal": "American journal of human genetics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36608685/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38727603",
+   "title": "Quercetin ameliorates lipid deposition in primary hepatocytes of the chicken embryo.",
+   "journal": "British poultry science",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38727603/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 4 of 8 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:29:58+00:00"
+ }
+}

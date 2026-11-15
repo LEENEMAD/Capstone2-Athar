@@ -1,0 +1,176 @@
+{
+ "candidate_id": "MONDO_0021063__CHEMBL3990044",
+ "disease_id": "MONDO_0021063",
+ "disease_name": "malignant colon neoplasm",
+ "drug_id": "CHEMBL3990044",
+ "drug_name": "relatlimab",
+ "explanation": "Relatlimab inhibits LAG3. LAG3 is associated with malignant colon neoplasm. The combination of relatlimab and nivolumab increased progression-free survival compared to nivolumab alone in patients with previously untreated metastatic or unresectable melanoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "relatlimab",
+   "object": "LAG3",
+   "text": "Relatlimab inhibits LAG3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor LAG3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor LAG3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "LAG3",
+   "object": "malignant colon neoplasm",
+   "text": "LAG3 is associated with malignant colon neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: LAG3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: LAG3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "relatlimab",
+   "object": "combination therapy",
+   "text": "Relatlimab in combination with nivolumab has shown antitumor activity in patients with previously treated melanoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "34986285",
+    "quote": "",
+    "detail": "The abstract discusses the combination of relatlimab and nivolumab in patients with previously untreated melanoma, not previously treated melanoma as claimed."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "relatlimab",
+   "object": "progression-free survival",
+   "text": "The combination of relatlimab and nivolumab increased progression-free survival compared to nivolumab alone in patients with previously untreated metastatic or unresectable melanoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34986285",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34986285",
+    "quote": "The median progression-free survival was 10.1 months (95% confidence interval [CI], 6.4 to 15.7) with relatlimab-nivolumab as compared with 4.6 months (95% CI, 3.4 to 5.6) with nivolumab (hazard ratio for progression or death, 0.75 [95% CI, 0.62 to 0.92]; P = 0.006 by the log-rank test).",
+    "detail": "The abstract directly states the progression-free survival benefit of the combination over nivolumab alone."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "relatlimab",
+   "object": "malignant colon neoplasm",
+   "text": "Given the association of LAG3 with malignant colon neoplasm and the antitumor activity of relatlimab in combination with nivolumab, relatlimab may be worth investigating for the treatment of malignant colon neoplasm.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39447408",
+   "title": "A comprehensive review of immune checkpoint inhibitors for cancer treatment.",
+   "journal": "International immunopharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39447408/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34986285",
+   "title": "Relatlimab and Nivolumab versus Nivolumab in Untreated Advanced Melanoma.",
+   "journal": "The New England journal of medicine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34986285/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:41:16+00:00"
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "candidate_id": "EFO_0000537__CHEMBL1751",
+ "disease_id": "EFO_0000537",
+ "disease_name": "hypertension",
+ "drug_id": "CHEMBL1751",
+ "drug_name": "digoxin",
+ "explanation": "Digoxin is a transporter of SLCO1A2. Digoxin is an enzyme of CYP11A1. SLCO1A2 is associated with hypertension. CYP11A1 is associated with hypertension. Digoxin can interact with herbs that may oppose its effect, potentially affecting blood pressure. Digoxin can cause syncope, which may be related to cardiovascular diseases including hypertension.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "digoxin",
+   "object": "SLCO1A2",
+   "text": "Digoxin is a transporter of SLCO1A2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter SLCO1A2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter SLCO1A2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "digoxin",
+   "object": "CYP11A1",
+   "text": "Digoxin is an enzyme of CYP11A1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP11A1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP11A1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "SLCO1A2",
+   "object": "hypertension",
+   "text": "SLCO1A2 is associated with hypertension.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: SLCO1A2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLCO1A2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CYP11A1",
+   "object": "hypertension",
+   "text": "CYP11A1 is associated with hypertension.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP11A1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP11A1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "digoxin",
+   "object": "hypertension",
+   "text": "Digoxin can interact with herbs that may oppose its effect, potentially affecting blood pressure.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 10675182",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10675182",
+    "quote": "Concurrent use of herbs may mimic, magnify, or oppose the effect of drugs.",
+    "detail": "states the interaction between herbs and drugs in general"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "digoxin",
+   "object": "hypertension",
+   "text": "Digoxin can cause syncope, which may be related to cardiovascular diseases including hypertension.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 2805462",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2805462",
+    "quote": "Thirty-nine experienced syncope related to drugs administered for cardiovascular disease.",
+    "detail": "mentions syncope related to cardiovascular diseases including hypertension"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "digoxin",
+   "object": "hypertension",
+   "text": "Digoxin may be worth investigating for hypertension due to its interaction with genes associated with the disease and its potential to modulate CYP11A1 activity, which is linked to hypertension.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "10675182",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "2805462",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "41563015",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "26069818",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "3709037",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "10675182",
+   "title": "Herb-drug interactions.",
+   "journal": "Lancet (London, England)",
+   "year": 2000,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10675182/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "2805462",
+   "title": "Drug-related syncope.",
+   "journal": "Clinical cardiology",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2805462/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41563015",
+   "title": "Digoxin Attenuates Ocular Hypertension and Protects Trabecular Meshwork Cells via Ferroptosis Inhibition.",
+   "journal": "Investigative ophthalmology & visual science",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41563015/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "26069818",
+   "title": "Magnesium in disease.",
+   "journal": "Clinical kidney journal",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26069818/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "3709037",
+   "title": "Hypertension and a digoxin-like substance in the plasma of dialysis patients: possible marker for a natriuretic hormone.",
+   "journal": "Clinical physiology and biochemistry",
+   "year": 1986,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3709037/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35214086",
+   "title": "Pharmacogene Variants Associated with Liver Transplant in a Twelve-Year Clinical Follow-Up.",
+   "journal": "Pharmaceutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35214086/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31063713",
+   "title": "Diet-induced obese alters the expression and function of hepatic drug-metabolizing enzymes and transporters in rats.",
+   "journal": "Biochemical pharmacology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31063713/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "15050519",
+   "title": "Molecular cloning and functional characterization of the bovine (Bos taurus) organic anion transporting polypeptide Oatp1a2 (Slco1a2).",
+   "journal": "Comparative biochemistry and physiology. Part B, Biochemistry & molecular biology",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15050519/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41465322",
+   "title": "Gut Microbiota in the Regulation of Intestinal Drug Transporters: Molecular Mechanisms and Pharmacokinetic Implications.",
+   "journal": "International journal of molecular sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41465322/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "21051590",
+   "title": "The molecular biology, biochemistry, and physiology of human steroidogenesis and its disorders.",
+   "journal": "Endocrine reviews",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21051590/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38948468",
+   "title": "Tetrandrine inhibits aldosterone synthesis by covalently targeting CYP11A1 to attenuate hypertension.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38948468/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "41884437",
+   "title": "Subcellular localization of enzymes involved in the biosynthesis of digoxin in Digitalis lanata.",
+   "journal": "Frontiers in plant science",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41884437/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.857,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T03:41:07+00:00"
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "candidate_id": "EFO_0003756__CHEMBL715",
+ "disease_id": "EFO_0003756",
+ "disease_name": "autism spectrum disorder",
+ "drug_id": "CHEMBL715",
+ "drug_name": "olanzapine",
+ "explanation": "Olanzapine antagonizes DRD2 (dopamine receptor D2). DRD2 is associated with autism spectrum disorder. Olanzapine targets HTR1A (5-hydroxytryptamine receptor 1A). HTR1A is associated with autism spectrum disorder.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "olanzapine",
+   "object": "DRD2",
+   "text": "Olanzapine antagonizes DRD2 (dopamine receptor D2).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist DRD2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist DRD2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "DRD2",
+   "object": "autism spectrum disorder",
+   "text": "DRD2 is associated with autism spectrum disorder.",
+   "evidence": [
+    "G1",
+    "P1",
+    "P10",
+    "P11"
+   ],
+   "status": "supported",
+   "reason": "graph: DRD2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DRD2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "olanzapine",
+   "object": "HTR1A",
+   "text": "Olanzapine targets HTR1A (5-hydroxytryptamine receptor 1A).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target HTR1A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target HTR1A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "HTR1A",
+   "object": "autism spectrum disorder",
+   "text": "HTR1A is associated with autism spectrum disorder.",
+   "evidence": [
+    "G2",
+    "P1",
+    "P10",
+    "P11"
+   ],
+   "status": "supported",
+   "reason": "graph: HTR1A associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HTR1A associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "olanzapine",
+   "object": "atypical antipsychotics for autism",
+   "text": "Olanzapine is used as an atypical antipsychotic to treat irritability in autism spectrum disorder.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40396498",
+    "quote": "",
+    "detail": "The abstract does not provide evidence for olanzapine specifically or its efficacy for irritability in autism spectrum disorder."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "olanzapine",
+   "object": "autism spectrum disorder",
+   "text": "Olanzapine may be effective in treating autism spectrum disorder due to its antagonistic effects on DRD2 and HTR1A, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40396498",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35343998",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "41528288",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24932108",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30312108",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40396498",
+   "title": "Atypical antipsychotics for autism spectrum disorder: a network meta-analysis.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40396498/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35343998",
+   "title": "Association of Antipsychotic Drug Exposure in Pregnancy With Risk of Neurodevelopmental Disorders: A National Birth Cohort Study.",
+   "journal": "JAMA internal medicine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35343998/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41528288",
+   "title": "Use of Atypical Antipsychotics in Pediatric Populations.",
+   "journal": "Journal of pediatric health care : official publication of National Association of Pediatric Nurse Associates & Practitioners",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41528288/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24932108",
+   "title": "Efficacy and tolerability of pharmacotherapy options for the treatment of irritability in autistic children.",
+   "journal": "Clinical medicine insights. Pediatrics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24932108/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30312108",
+   "title": "A Focused Review on the Treatment of Pediatric Patients with Atypical Antipsychotics.",
+   "journal": "Journal of child and adolescent psychopharmacology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30312108/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39280263",
+   "title": "Hyperactive mTORC1 in striatum dysregulates dopamine receptor expression and odor preference behavior.",
+   "journal": "Frontiers in neuroscience",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39280263/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38025382",
+   "title": "CHL1 depletion affects dopamine receptor D2-dependent modulation of mouse behavior.",
+   "journal": "Frontiers in behavioral neuroscience",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38025382/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "20021339",
+   "title": "Neuroleptics and migraine.",
+   "journal": "Central nervous system agents in medicinal chemistry",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20021339/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24897292",
+   "title": "Pharmacogenetics of second-generation antipsychotics.",
+   "journal": "Pharmacogenomics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24897292/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36980856",
+   "title": "Maternal Epigenetic Dysregulation as a Possible Risk Factor for Neurodevelopmental Disorders.",
+   "journal": "Genes",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36980856/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "35081728",
+   "title": "Correlation among maternal risk factors, gene methylation and disease severity in females with autism spectrum disorder.",
+   "journal": "Epigenomics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35081728/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "26149086",
+   "title": "DNA Methylation Analysis of HTR2A Regulatory Region in Leukocytes of Autistic Subjects.",
+   "journal": "Autism research : official journal of the International Society for Autism Research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26149086/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:40:39+00:00"
+ }
+}

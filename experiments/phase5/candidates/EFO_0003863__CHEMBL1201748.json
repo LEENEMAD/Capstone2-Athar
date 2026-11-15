@@ -1,0 +1,197 @@
+{
+ "candidate_id": "EFO_0003863__CHEMBL1201748",
+ "disease_id": "EFO_0003863",
+ "disease_name": "urogenital neoplasm",
+ "drug_id": "CHEMBL1201748",
+ "drug_name": "cabazitaxel",
+ "explanation": "Cabazitaxel inhibits TUBB3. TUBB3 is associated with urogenital neoplasm. The mechanism of action of cabazitaxel is a tubulin inhibitor targeting TUBB3. TUBB3 overexpression is involved in docetaxel and cabazitaxel resistance in prostate cancer, suggesting a role in urogenital neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cabazitaxel",
+   "object": "TUBB3",
+   "text": "Cabazitaxel inhibits TUBB3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TUBB3",
+   "object": "urogenital neoplasm",
+   "text": "TUBB3 is associated with urogenital neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "cabazitaxel",
+   "object": "TUBB3",
+   "text": "The mechanism of action of cabazitaxel is a tubulin inhibitor targeting TUBB3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "TUBB3",
+   "object": "urogenital neoplasm",
+   "text": "TUBB3 overexpression is involved in docetaxel and cabazitaxel resistance in prostate cancer, suggesting a role in urogenital neoplasm.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 31412591",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31412591",
+    "quote": "TUBB3 overexpression is involved in docetaxel (DTX) resistance in prostate cancer (PCa).",
+    "detail": "abstract directly states the involvement of TUBB3 in docetaxel resistance in prostate cancer"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "cabazitaxel",
+   "object": "urogenital neoplasm",
+   "text": "Cabazitaxel may be effective in treating urogenital neoplasm by targeting TUBB3, given its role in resistance to cabazitaxel and its association with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25416788",
+   "title": "Mechanisms of resistance to cabazitaxel.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25416788/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31412591",
+   "title": "TUBB3 Reverses Resistance to Docetaxel and Cabazitaxel in Prostate Cancer.",
+   "journal": "International journal of molecular sciences",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31412591/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41291434",
+   "title": "Identification of osteoarthritis-related genes and potential drugs based on single cell RNA-seq data.",
+   "journal": "Molecular medicine (Cambridge, Mass.)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41291434/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35880554",
+   "title": "Single-nucleotide polymorphism associations with efficacy and toxicity in metastatic castration-resistant prostate cancer treated with cabazitaxel.",
+   "journal": "Pharmacogenomics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35880554/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:55:42+00:00"
+ }
+}

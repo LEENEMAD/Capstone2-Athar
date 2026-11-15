@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_1000318__CHEMBL53463",
+ "disease_id": "EFO_1000318",
+ "disease_name": "Langerhans Cell Histiocytosis",
+ "drug_id": "CHEMBL53463",
+ "drug_name": "doxorubicin",
+ "explanation": "Doxorubicin was used as a second-line therapy in a dog with cutaneous Langerhans cell histiocytosis and achieved a partial response. Doxorubicin may be effective in treating Langerhans cell histiocytosis, given its use in multiple clinical cases and studies.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Doxorubicin was used as a second-line therapy in a dog with cutaneous Langerhans cell histiocytosis and achieved a partial response.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37708474",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37708474",
+    "quote": "Partial response was noted 1 wk after initiation of doxorubicin and sustained through doxorubicin #2.",
+    "detail": "The abstract directly states a partial response to doxorubicin as a second-line therapy for cutaneous Langerhans cell histiocytosis."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Doxorubicin was used in combination with other chemotherapeutic agents in a patient with Langerhans cell histiocytosis following Hodgkin's disease.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "27330759",
+    "quote": "",
+    "rejected_quote": "A case of Langerhans' cell histiocytosis (LCH) following Hodgkin's disease (HD). | A case of Langerhans' cell histiocytosis (LCH) following Hodgkin's disease (HD).",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "doxorubicin",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Doxorubicin may be effective in treating Langerhans cell histiocytosis, given its use in multiple clinical cases and studies.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 37708474",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37708474",
+    "quote": "Partial response was noted 1 wk after initiation of doxorubicin and sustained through doxorubicin #2.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37708474",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Partial response was noted 1 wk after initiation of doxorubicin and sustained through doxorubicin #2."
+     },
+     {
+      "id": "P2",
+      "pmid": "27330759",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "8469220",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Nonresponders, sequentially received doxorubicin (ADM) and then etoposide (VP16)."
+     },
+     {
+      "id": "P4",
+      "pmid": "15218416",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "12793077",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 37708474; limited in PMID 8469220"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37708474",
+   "title": "Metastatic Cutaneous Langerhans Cell Histiocytosis in a Flat-Coated Retriever Treated with Doxorubicin and Prednisone.",
+   "journal": "Journal of the American Animal Hospital Association",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37708474/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27330759",
+   "title": "A case of Langerhans' cell histiocytosis following Hodgkin's disease.",
+   "journal": "Molecular and clinical oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27330759/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "8469220",
+   "title": "Langerhans cell histiocytosis in childhood: results from the Italian Cooperative AIEOP-CNR-H.X '83 study.",
+   "journal": "Medical and pediatric oncology",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8469220/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15218416",
+   "title": "Secondary acute promyelocytic leukemia following chemotherapy for non-Hodgkin's lymphoma in a child.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15218416/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "12793077",
+   "title": "[Pregnancy of 18 women survivors of childhood cancer].",
+   "journal": "Medicina",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12793077/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:40:13+00:00"
+ }
+}

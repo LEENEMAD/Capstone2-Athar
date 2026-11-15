@@ -1,0 +1,289 @@
+{
+ "candidate_id": "EFO_1001901__CHEMBL2108738",
+ "disease_id": "EFO_1001901",
+ "disease_name": "neuroendocrine neoplasm",
+ "drug_id": "CHEMBL2108738",
+ "drug_name": "nivolumab",
+ "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with neuroendocrine neoplasm. The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein. Nivolumab may be effective in treating neuroendocrine neoplasms, especially high-grade ones, due to its mechanism of inhibiting PDCD1.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "nivolumab",
+   "object": "PDCD1",
+   "text": "Nivolumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "neuroendocrine neoplasm",
+   "text": "PDCD1 is associated with neuroendocrine neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "nivolumab",
+   "object": "PDCD1",
+   "text": "The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "matches a mechanism whose source text is incomplete",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35107396",
+    "quote": "",
+    "detail": "The abstract does not discuss the mechanism of nivolumab or PD-1 inhibition."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "nivolumab",
+   "object": "neuroendocrine neoplasm",
+   "text": "Nivolumab showed a 44% overall response rate in patients with nonpancreatic high-grade neuroendocrine carcinoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "31969335",
+    "quote": "",
+    "rejected_quote": "The overall ORR was 25% [95% confidence interval (CI) 13-64%; CR, 3%, N = 1; PR, 22%, N = 7]. Patients with high-grade neuroendocrine carcinoma had an ORR of 44% (8/18 patients) versus 0% in low/intermediate grade tumors (0/14 patients; P = 0.004). | The overall ORR was 25% [95% confidence interval (CI) 13-64%; CR, 3%, N = 1; PR, 22%, N = 7].",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "nivolumab",
+   "object": "neuroendocrine neoplasm",
+   "text": "Nivolumab may be effective in treating neuroendocrine neoplasms, especially high-grade ones, due to its mechanism of inhibiting PDCD1.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35464591",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35464591",
+    "quote": "Despite the relapse after the initial four cycles of chemotherapy with carboplatin and etoposide, our patient responded well to nivolumab and ipilimumab and is still in remission on a six-month follow-up.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33935977",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31969335",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35464591",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Despite the relapse after the initial four cycles of chemotherapy with carboplatin and etoposide, our patient responded well to nivolumab and ipilimumab and is still in remission on a six-month follow-up."
+     },
+     {
+      "id": "P4",
+      "pmid": "40588371",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The ORR was 11% (2/19 patients); the clinical benefit rate (CBR; stable disease >6 months+partial response+complete response), 26% (5/19)."
+     },
+     {
+      "id": "P5",
+      "pmid": "33362382",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 35464591, 40588371"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33935977",
+   "title": "Immune Checkpoint Inhibitors: New Weapons Against Medullary Thyroid Cancer?",
+   "journal": "Frontiers in endocrinology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33935977/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31969335",
+   "title": "A Phase II Basket Trial of Dual Anti-CTLA-4 and Anti-PD-1 Blockade in Rare Tumors (DART SWOG 1609) in Patients with Nonpancreatic Neuroendocrine Tumors.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31969335/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35464591",
+   "title": "Sore Throat: Can It Be Primary Laryngeal Small Cell Carcinoma?",
+   "journal": "Cureus",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35464591/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40588371",
+   "title": "Phase II basket trial of Dual Anti-CTLA-4 and anti-PD-1 blockade in Rare Tumors (DART) SWOG S1609: pancreatic neuroendocrine neoplasm (PNEN) cohort.",
+   "journal": "Journal for immunotherapy of cancer",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40588371/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "33362382",
+   "title": "Tuberous sclerosis patient with neuroendocrine carcinoma of the esophagogastric junction: A case report.",
+   "journal": "World journal of gastroenterology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33362382/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33230973",
+   "title": "Favorable response to immunotherapy in a pancreatic neuroendocrine tumor with temozolomide-induced high tumor mutational burden.",
+   "journal": "Cancer communications (London, England)",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33230973/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "29742518",
+   "title": "Immune Checkpoint Inhibitors in the Treatment of Patients with Neuroendocrine Neoplasia.",
+   "journal": "Oncology research and treatment",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29742518/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35107396",
+   "title": "Adverse cutaneous toxicities by PD-1/PD-L1 immune checkpoint inhibitors: pathogenesis, treatment, and surveillance.",
+   "journal": "Cutaneous and ocular toxicology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35107396/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:25:54+00:00"
+ }
+}

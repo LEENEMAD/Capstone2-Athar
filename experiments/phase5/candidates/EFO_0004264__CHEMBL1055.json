@@ -1,0 +1,281 @@
+{
+ "candidate_id": "EFO_0004264__CHEMBL1055",
+ "disease_id": "EFO_0004264",
+ "disease_name": "vascular disease",
+ "drug_id": "CHEMBL1055",
+ "drug_name": "chlorthalidone",
+ "explanation": "Chlorthalidone inhibits SLC12A3. SLC12A3 is associated with vascular disease. Chlorthalidone does not exacerbate atherosclerotic plaque formation in rabbits.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "chlorthalidone",
+   "object": "SLC12A3",
+   "text": "Chlorthalidone inhibits SLC12A3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC12A3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC12A3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "SLC12A3",
+   "object": "vascular disease",
+   "text": "SLC12A3 is associated with vascular disease.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ],
+   "status": "supported",
+   "reason": "graph: SLC12A3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC12A3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "chlorthalidone",
+   "object": "improves",
+   "text": "Chlorthalidone improves ankle/arm pressure index and pain-free intervals in patients with peripheral vascular disease.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "3534862",
+    "quote": "",
+    "detail": "The abstract does not mention chlorthalidone and only reports benefits for captopril, not chlorthalidone."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "chlorthalidone",
+   "object": "does not exacerbate",
+   "text": "Chlorthalidone does not exacerbate atherosclerotic plaque formation in rabbits.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 836350",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "836350",
+    "quote": "No significant increase in total atherosclerotic plaque area was produced by either of the drugs tested singly or in combination.",
+    "detail": "The abstract directly states that chlorthalidone did not increase atherosclerotic plaque formation."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "chlorthalidone",
+   "object": "vascular disease",
+   "text": "Chlorthalidone may be worth investigating for vascular disease due to its potential to improve blood pressure and arterial function without exacerbating atherosclerosis.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40493546",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "3534862",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "836350",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "15811979",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "23529173",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40493546",
+   "title": "A Case of Bilateral Renal Artery Fibromuscular Dysplasia in a U.S. Soldier.",
+   "journal": "Military medicine",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40493546/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "3534862",
+   "title": "Captopril in the treatment of hypertension associated with claudication.",
+   "journal": "Postgraduate medical journal",
+   "year": 1986,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3534862/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "836350",
+   "title": "Anti-inflammatory agents in experimental atherosclerosis. Part 2. Failure of antihypertensive drugs to exacerbate atherosclerotic plaque formation.",
+   "journal": "Atherosclerosis",
+   "year": 1977,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/836350/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15811979",
+   "title": "Outcomes in hypertensive black and nonblack patients treated with chlorthalidone, amlodipine, and lisinopril.",
+   "journal": "JAMA",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15811979/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "23529173",
+   "title": "Mortality and morbidity during and after Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial: results by sex.",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23529173/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41767689",
+   "title": "Unmasking of a Heterozygous SLC12A3 Variant.",
+   "journal": "Kidney medicine",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41767689/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "29551689",
+   "title": "Acidosis mediates recurrent hypoglycemia-induced increase in ischemic brain injury in treated diabetic rats.",
+   "journal": "Neuropharmacology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29551689/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "12117357",
+   "title": "Clinical and neuropathological characteristics of hippocampal sclerosis: a community-based study.",
+   "journal": "Archives of neurology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12117357/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:46:45+00:00"
+ }
+}

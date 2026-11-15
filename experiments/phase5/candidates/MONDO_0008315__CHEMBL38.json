@@ -1,0 +1,259 @@
+{
+ "candidate_id": "MONDO_0008315__CHEMBL38",
+ "disease_id": "MONDO_0008315",
+ "disease_name": "prostate cancer",
+ "drug_id": "CHEMBL38",
+ "drug_name": "tretinoin",
+ "explanation": "Tretinoin acts as an agonist on RARA (retinoic acid receptor alpha). RARA is associated with prostate cancer. The mechanism of tretinoin's action on RARA involves retinoic acid receptor agonism.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tretinoin",
+   "object": "RARA",
+   "text": "Tretinoin acts as an agonist on RARA (retinoic acid receptor alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist RARA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist RARA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "RARA",
+   "object": "prostate cancer",
+   "text": "RARA is associated with prostate cancer.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "status": "supported",
+   "reason": "graph: RARA associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: RARA associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "tretinoin",
+   "object": "RARA",
+   "text": "The mechanism of tretinoin's action on RARA involves retinoic acid receptor agonism.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (75% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (75% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ALDH1A1",
+   "object": "prostate cancer",
+   "text": "ALDH1A1 drives prostate cancer metastases and radioresistance by interplay with AR- and RAR-dependent transcription.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ALDH1A1, AR, RAR",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "tretinoin",
+   "object": "prostate cancer",
+   "text": "Tretinoin may be effective in treating prostate cancer by targeting RARA and potentially modulating ALDH1A1 activity.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ALDH1A1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38169509",
+   "title": "ALDH1A1 drives prostate cancer metastases and radioresistance by interplay with AR- and RAR-dependent transcription.",
+   "journal": "Theranostics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38169509/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12415747",
+   "title": "Modulation of nuclear receptor dependent transcription.",
+   "journal": "Biological research",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12415747/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35811370",
+   "title": "Long-term follow-up results of cytarabine-containing chemotherapy for acute promyelocytic leukemia.",
+   "journal": "The Korean journal of internal medicine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35811370/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34800440",
+   "title": "Systems biomarkers for papillary thyroid cancer prognosis and treatment through multi-omics networks.",
+   "journal": "Archives of biochemistry and biophysics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34800440/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39682707",
+   "title": "Human Cytochrome P450 Cancer-Related Metabolic Activities and Gene Polymorphisms: A Review.",
+   "journal": "Cells",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39682707/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25929560",
+   "title": "Pharmacokinetic Drug Interaction Studies with Enzalutamide.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25929560/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "35228520",
+   "title": "miR-32 promotes MYC-driven prostate cancer.",
+   "journal": "Oncogenesis",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35228520/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35692804",
+   "title": "Heterogeneous Expression and Subcellular Localization of Pyruvate Dehydrogenase Complex in Prostate Cancer.",
+   "journal": "Frontiers in oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35692804/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41729388",
+   "title": "Multi-dimensional analysis reveals the potential of PDK4 as a tumor biomarker and target for immunotherapy.",
+   "journal": "Discover oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41729388/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:08:59+00:00"
+ }
+}

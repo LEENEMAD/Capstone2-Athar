@@ -1,0 +1,106 @@
+{
+ "candidate_id": "EFO_0000274__CHEMBL428880",
+ "disease_id": "EFO_0000274",
+ "disease_name": "atopic eczema",
+ "drug_id": "CHEMBL428880",
+ "drug_name": "cromolyn",
+ "explanation": "Cromolyn sodium may be effective for atopic eczema, but the evidence is insufficient.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cromolyn",
+   "object": "atopic eczema",
+   "text": "Cromolyn sodium may be effective for atopic eczema, but the evidence is insufficient.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26416344",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26416344",
+    "quote": "The possible effectiveness of sertraline, paroxetine, cromolyn sodium, zinc sulphate, omega-3 fatty acid, montelukast, doxepin and rifampin need to be confirmed from future large studies, because the available evidence is insufficient.",
+    "detail": "The abstract suggests the possible effectiveness of cromolyn sodium for atopic eczema, but notes the evidence is insufficient."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "cromolyn",
+   "object": "atopic eczema",
+   "text": "Cromolyn sodium warrants further investigation for its potential in treating atopic eczema.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 26416344)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "26416344",
+    "quote": "The possible effectiveness of sertraline, paroxetine, cromolyn sodium, zinc sulphate, omega-3 fatty acid, montelukast, doxepin and rifampin need to be confirmed from future large studies, because the available evidence is insufficient.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26416344",
+      "finding": "negative",
+      "verdict": "partially_supports",
+      "quote": "The possible effectiveness of sertraline, paroxetine, cromolyn sodium, zinc sulphate, omega-3 fatty acid, montelukast, doxepin and rifampin need to be confirmed from future large studies, because the available evidence is insufficient."
+     }
+    ],
+    "detail": "1 direct studies judged separately: negative in PMID 26416344"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26416344",
+   "title": "An evidence-based review of systemic treatments for itch.",
+   "journal": "European journal of pain (London, England)",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26416344/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:57:52+00:00"
+ }
+}

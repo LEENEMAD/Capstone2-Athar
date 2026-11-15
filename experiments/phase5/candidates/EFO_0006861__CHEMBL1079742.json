@@ -1,0 +1,187 @@
+{
+ "candidate_id": "EFO_0006861__CHEMBL1079742",
+ "disease_id": "EFO_0006861",
+ "disease_name": "male breast carcinoma",
+ "drug_id": "CHEMBL1079742",
+ "drug_name": "erlotinib",
+ "explanation": "Erlotinib inhibits EGFR. EGFR is associated with male breast carcinoma. 86% of male breast carcinomas were EGFR-positive. Erlotinib is used in clinical applications targeting EGFR.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "erlotinib",
+   "object": "EGFR",
+   "text": "Erlotinib inhibits EGFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor EGFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor EGFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "EGFR",
+   "object": "male breast carcinoma",
+   "text": "EGFR is associated with male breast carcinoma.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: EGFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: EGFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "EGFR",
+   "object": "male breast carcinoma",
+   "text": "86% of male breast carcinomas were EGFR-positive.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 1538271",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "1538271",
+    "quote": "86 per cent of male breast cancers were ER-positive and 76 per cent were EGFR-positive.",
+    "detail": "The abstract directly states the percentage of EGFR-positive male breast carcinomas."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "erlotinib",
+   "object": "EGFR",
+   "text": "Erlotinib is used in clinical applications targeting EGFR.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30069756",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30069756",
+    "quote": "The current review focuses in particular on the clinical data of EGFR tyrosine kinase inhibition in different tumour entities, preferably non-small cell lung cancer and pancreatic cancer with emphasis to the approved small molecule erlotinib.",
+    "detail": "Directly states that erlotinib is used in clinical applications targeting EGFR."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "erlotinib",
+   "object": "male breast carcinoma",
+   "text": "Erlotinib may be effective in treating male breast carcinoma due to the high EGFR expression in these tumors.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "1538271",
+   "title": "Oestrogen receptor and epidermal growth factor receptor expression in male breast carcinoma.",
+   "journal": "The Journal of pathology",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1538271/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36614261",
+   "title": "Tumor Microenvironment in Male Breast Carcinoma with Emphasis on Tumor Infiltrating Lymphocytes and PD-L1 Expression.",
+   "journal": "International journal of molecular sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36614261/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30069756",
+   "title": "Erlotinib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069756/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T04:04:27+00:00"
+ }
+}

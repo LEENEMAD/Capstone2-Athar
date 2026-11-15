@@ -1,0 +1,169 @@
+{
+ "candidate_id": "EFO_0003756__CHEMBL771",
+ "disease_id": "EFO_0003756",
+ "disease_name": "autism spectrum disorder",
+ "drug_id": "CHEMBL771",
+ "drug_name": "cycloserine",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "d-cycloserine",
+   "object": "autism spectrum disorder",
+   "text": "d-Cycloserine may help youth with ASD to maintain skills gained during short-term social skills training.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ASD",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "d-cycloserine",
+   "object": "autism spectrum disorder",
+   "text": "d-Cycloserine is a potential treatment option for the core features of ASD.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ASD",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "d-cycloserine",
+   "object": "autism spectrum disorder",
+   "text": "Given d-cycloserine's role in enhancing NMDA receptor activity and potentially dampening mTORC1 activity, it may be worth investigating for its potential in treating autism spectrum disorder.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NMDA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31727226",
+   "title": "The psychopharmacology of autism spectrum disorder and Rett syndrome.",
+   "journal": "Handbook of clinical neurology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31727226/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35109718",
+   "title": "D-Cycloserine-Induced Seizure Activity in the Emergency Department: A Case Report.",
+   "journal": "Journal of pharmacy practice",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35109718/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "28138381",
+   "title": "d-Cycloserine enhances durability of social skills training in autism spectrum disorder.",
+   "journal": "Molecular autism",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28138381/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33583058",
+   "title": "The effectiveness and adverse effects of D-cycloserine compared with placebo on social and communication skills in individuals with autism spectrum disorder.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33583058/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25703582",
+   "title": "NMDA receptor activation regulates sociability by its effect on mTOR signaling activity.",
+   "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25703582/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:24:08+00:00"
+ }
+}

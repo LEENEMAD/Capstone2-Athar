@@ -1,0 +1,283 @@
+{
+ "candidate_id": "MONDO_0005090__CHEMBL207538",
+ "disease_id": "MONDO_0005090",
+ "disease_name": "schizophrenia",
+ "drug_id": "CHEMBL207538",
+ "drug_name": "brexanolone",
+ "explanation": "Brexanolone is a positive allosteric modulator of GABRA2. GABRA2 is associated with schizophrenia. Brexanolone injection was assessed for the treatment of moderate to severe post-partum depression, but its efficacy for schizophrenia is not directly reported.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "brexanolone",
+   "object": "GABRA2",
+   "text": "Brexanolone is a positive allosteric modulator of GABRA2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug positive allosteric modulator GABRA2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug positive allosteric modulator GABRA2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "GABRA2",
+   "object": "schizophrenia",
+   "text": "GABRA2 is associated with schizophrenia.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "P6",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: GABRA2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: GABRA2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "brexanolone",
+   "object": "schizophrenia",
+   "text": "Brexanolone injection was assessed for the treatment of moderate to severe post-partum depression, but its efficacy for schizophrenia is not directly reported.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30177236",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30177236",
+    "quote": "We assessed brexanolone injection (formerly SAGE-547 injection), a positive allosteric modulator of \u03b3-aminobutyric-acid type A (GABAA) receptors, for the treatment of moderate to severe post-partum depression.",
+    "detail": "Abstract directly states the assessment of brexanolone for post-partum depression."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "brexanolone",
+   "object": "schizophrenia",
+   "text": "Zuranolone, a synthetic positive allosteric modulator of the GABAA receptor, was approved for postpartum mental disorders, which may include schizophrenia.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GABAA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "brexanolone",
+   "object": "schizophrenia",
+   "text": "Given the positive allosteric modulation of GABAA receptors by brexanolone and the association of GABAA receptor subunits with schizophrenia, brexanolone may be worth investigating for the treatment of schizophrenia.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GABAA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38993656",
+   "title": "The Black Book of Psychotropic Dosing and Monitoring.",
+   "journal": "Psychopharmacology bulletin",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38993656/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30177236",
+   "title": "Brexanolone injection in post-partum depression: two multicentre, double-blind, randomised, placebo-controlled, phase 3 trials.",
+   "journal": "Lancet (London, England)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30177236/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38646400",
+   "title": "A Comprehensive Review of Novel FDA-Approved Psychiatric Medications (2018-2022).",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38646400/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38116383",
+   "title": "Zuranolone - synthetic neurosteroid in treatment of mental disorders: narrative review.",
+   "journal": "Frontiers in psychiatry",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38116383/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40430486",
+   "title": "New Agents in the Treatment of Psychiatric Disorders: What Innovations and in What Areas of Psychopathology?",
+   "journal": "Pharmaceuticals (Basel, Switzerland)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40430486/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25937794",
+   "title": "Genome-wide methylation profiling of schizophrenia.",
+   "journal": "Balkan journal of medical genetics : BJMG",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25937794/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37982563",
+   "title": "Genetics of sleep medication purchases suggests causality from sleep problems to psychiatric traits.",
+   "journal": "Sleep",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37982563/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29196882",
+   "title": "The GABRB3 Polymorphism and its Association with Schizophrenia.",
+   "journal": "Journal of molecular neuroscience : MN",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29196882/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "29391390",
+   "title": "Ulk4 regulates GABAergic signaling and anxiety-related behavior.",
+   "journal": "Translational psychiatry",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29391390/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "26780210",
+   "title": "Candidate gene analysis of pharmacodynamic targets for antipsychotic dosage.",
+   "journal": "Pharmacogenomics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26780210/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39979276",
+   "title": "Genetic markers of early response to lurasidone in acute schizophrenia.",
+   "journal": "The pharmacogenomics journal",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39979276/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:13:41+00:00"
+ }
+}

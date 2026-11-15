@@ -1,0 +1,279 @@
+{
+ "candidate_id": "EFO_0007141__CHEMBL679",
+ "disease_id": "EFO_0007141",
+ "disease_name": "allergic conjunctivitis",
+ "drug_id": "CHEMBL679",
+ "drug_name": "epinephrine",
+ "explanation": "Epinephrine acts as an agonist on ADRA2A. Epinephrine acts as an agonist on ADRA2C. ADRA2A is associated with allergic conjunctivitis. Epinephrine was shown to be effective in reducing symptoms and medication use in allergic conjunctivitis, with the combination of naphazoline hydrochloride and antazoline phosphate being superior to placebo. Epinephrine may be effective in treating allergic conjunctivitis by acting on adrenoceptors associated with the condition.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "epinephrine",
+   "object": "ADRA2A",
+   "text": "Epinephrine acts as an agonist on ADRA2A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "epinephrine",
+   "object": "ADRA2C",
+   "text": "Epinephrine acts as an agonist on ADRA2C.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA2C [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA2C [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "ADRA2A",
+   "object": "allergic conjunctivitis",
+   "text": "ADRA2A is associated with allergic conjunctivitis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRA2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRA2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "epinephrine",
+   "object": "treatment of allergic conjunctivitis",
+   "text": "Epinephrine was shown to be effective in reducing symptoms and medication use in allergic conjunctivitis, with the combination of naphazoline hydrochloride and antazoline phosphate being superior to placebo.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 1096685",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "1096685",
+    "quote": "The combination product was statistically significantly superior for conjunctival inflammation and photophobia. The need for post-challenge treatment with epinephrine hydrochloride was significantly less in those eyes treated with the combination product. demonstrating prophylactic efficacy.",
+    "detail": "abstract shows the combination product's superiority and reduced need for epinephrine, supporting the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "epinephrine",
+   "object": "allergic conjunctivitis",
+   "text": "Epinephrine may be effective in treating allergic conjunctivitis by acting on adrenoceptors associated with the condition.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 1096685",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "1096685",
+    "quote": "The need for post-challenge treatment with epinephrine hydrochloride was significantly less in those eyes treated with the combination product. demonstrating prophylactic efficacy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27313458",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "1096685",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "The need for post-challenge treatment with epinephrine hydrochloride was significantly less in those eyes treated with the combination product. demonstrating prophylactic efficacy."
+     },
+     {
+      "id": "P3",
+      "pmid": "42050834",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41745075",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 1096685"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27313458",
+   "title": "How does the efficacy and safety of Oralair(\u00ae) compare to other products on the market?",
+   "journal": "Therapeutics and clinical risk management",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27313458/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "1096685",
+   "title": "Antazoline phosphate and naphazoline hydrochloride, singly and in combination for the treatment of allergic conjunctivitis-a controlled, double-blind clinical trial.",
+   "journal": "Annals of allergy",
+   "year": 1975,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1096685/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42050834",
+   "title": "Comorbidity burden in patients with anaphylaxis: A 25-year nationwide population-based matched case-control study.",
+   "journal": "Allergy and asthma proceedings",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42050834/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41745075",
+   "title": "Safety and Effectiveness of Subcutaneous Immunotherapy with a Glutaraldehyde-Polymerized Mite Allergen Extract in Adults and Children with Allergic Rhinitis with or Without Asthma Due to Dermatophagoides.",
+   "journal": "Diseases (Basel, Switzerland)",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41745075/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31218733",
+   "title": "Prognostic significance of \u03b1- and \u03b22-adrenoceptor gene expression in breast cancer patients.",
+   "journal": "British journal of clinical pharmacology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31218733/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "16854373",
+   "title": "Identification of ADRA2A polymorphisms related to shear-mediated platelet function.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16854373/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "35982177",
+   "title": "Maternal anxiety affects embryo implantation via impairing adrenergic receptor signaling in decidual cells.",
+   "journal": "Communications biology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35982177/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31520687",
+   "title": "An exaggerated epinephrine-adrenergic receptor signaling impairs uterine decidualization in mice.",
+   "journal": "Reproductive toxicology (Elmsford, N.Y.)",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31520687/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "12242714",
+   "title": "Regulated expression of alpha2B adrenoceptor during development.",
+   "journal": "Developmental dynamics : an official publication of the American Association of Anatomists",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12242714/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T04:06:46+00:00"
+ }
+}

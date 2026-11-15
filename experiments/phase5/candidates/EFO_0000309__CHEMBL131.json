@@ -1,0 +1,266 @@
+{
+ "candidate_id": "EFO_0000309__CHEMBL131",
+ "disease_id": "EFO_0000309",
+ "disease_name": "Burkitts lymphoma",
+ "drug_id": "CHEMBL131",
+ "drug_name": "prednisolone",
+ "explanation": "Prednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Burkitts lymphoma. Prednisolone was used in combination chemotherapy for a patient with primary hepatic Burkitt lymphoma, leading to complete remission. In vitro, prednisolone was found to be ineffective in one Burkitt's lymphoma cell line, suggesting potential resistance.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "prednisolone",
+   "object": "NR3C1",
+   "text": "Prednisolone acts as an agonist on the NR3C1 gene.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "Burkitts lymphoma",
+   "text": "The NR3C1 gene is associated with Burkitts lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "prednisolone",
+   "object": "Burkitts lymphoma",
+   "text": "Prednisolone was used in combination chemotherapy for a patient with primary hepatic Burkitt lymphoma, leading to complete remission.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26155044",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26155044",
+    "quote": "She is under regular follow up at our institute.",
+    "detail": "Reports complete remission after combination chemotherapy including prednisolone"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "prednisolone",
+   "object": "Burkitts lymphoma",
+   "text": "In vitro, prednisolone was found to be ineffective in one Burkitt's lymphoma cell line, suggesting potential resistance.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 175816",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "175816",
+    "quote": "One cell line derived from Burkitt's lymphoma was refractory to lethal effects even with pharmacological doses of steroid.",
+    "detail": "Directly states the in vitro ineffectiveness of prednisolone in one Burkitt's lymphoma cell line."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "prednisolone",
+   "object": "Burkitts lymphoma",
+   "text": "Given the association of NR3C1 with Burkitts lymphoma and the observed response in a patient, prednisolone may warrant further investigation for its potential in treating Burkitts lymphoma, especially considering its established use in combination therapy.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 175816)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "175816",
+    "quote": "One cell line derived from Burkitt's lymphoma was refractory to lethal effects even with pharmacological doses of steroid.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26155044",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "She is under regular follow up at our institute."
+     },
+     {
+      "id": "P2",
+      "pmid": "28251496",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "23986017",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "175816",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "One cell line derived from Burkitt's lymphoma was refractory to lethal effects even with pharmacological doses of steroid."
+     },
+     {
+      "id": "P5",
+      "pmid": "6175887",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 175816; limited in PMID 26155044"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26155044",
+   "title": "Primary Hepatic Burkitt Lymphoma: A Bizarre Site and Triumph Tale.",
+   "journal": "Journal of clinical and experimental hepatology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26155044/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28251496",
+   "title": "BRG1 regulation by miR-155 in human leukemia and lymphoma cell lines.",
+   "journal": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28251496/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23986017",
+   "title": "Burkitt's lymphoma of the jaws in the Amazon region of Brazil.",
+   "journal": "Medicina oral, patologia oral y cirugia bucal",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23986017/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "175816",
+   "title": "Cytoplasmic receptor levels and glucocorticoid response in human lymphoblastoid cell lines.",
+   "journal": "British journal of cancer",
+   "year": 1975,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/175816/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "6175887",
+   "title": "Normal infant after combination chemotherapy including teniposide for Burkitt's lymphoma in pregnancy.",
+   "journal": "Medical and pediatric oncology",
+   "year": 1982,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6175887/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38633359",
+   "title": "Spontaneous Adrenal Hemorrhage in a Pregnant Woman With Glucocorticoid Resistance Syndrome.",
+   "journal": "JCEM case reports",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38633359/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34689211",
+   "title": "An innovative targeted therapy for fluoroscopy-induced chronic radiation dermatitis.",
+   "journal": "Journal of molecular medicine (Berlin, Germany)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34689211/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:24:23+00:00"
+ }
+}

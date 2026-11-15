@@ -1,0 +1,320 @@
+{
+ "candidate_id": "MONDO_0005090__CHEMBL45",
+ "disease_id": "MONDO_0005090",
+ "disease_name": "schizophrenia",
+ "drug_id": "CHEMBL45",
+ "drug_name": "melatonin",
+ "explanation": "Melatonin acts as an agonist on MTNR1A. Melatonin acts as an agonist on MTNR1B. MTNR1A is associated with schizophrenia. Melatonin has been involved in schizophrenia since the first decades of the twentieth century. Given the association of melatonin receptors with schizophrenia and the involvement of melatonin in the disease, further investigation of melatonin's therapeutic potential for schizophrenia is warranted.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "melatonin",
+   "object": "MTNR1A",
+   "text": "Melatonin acts as an agonist on MTNR1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist MTNR1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist MTNR1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "melatonin",
+   "object": "MTNR1B",
+   "text": "Melatonin acts as an agonist on MTNR1B.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist MTNR1B [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist MTNR1B [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "MTNR1A",
+   "object": "schizophrenia",
+   "text": "MTNR1A is associated with schizophrenia.",
+   "evidence": [
+    "G1",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: MTNR1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MTNR1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "melatonin",
+   "object": "schizophrenia",
+   "text": "Melatonin has been involved in schizophrenia since the first decades of the twentieth century.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 23698762",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23698762",
+    "quote": "Schizophrenia's biological etiology is multifactorial and is still under investigation. Melatonin has been involved in schizophrenia since the first decades of the twentieth century.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "melatonin",
+   "object": "schizophrenia",
+   "text": "Given the association of melatonin receptors with schizophrenia and the involvement of melatonin in the disease, further investigation of melatonin's therapeutic potential for schizophrenia is warranted.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 23698762",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "23698762",
+    "quote": "Research into melatonin regarding schizophrenia has followed two different approaches.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37597078",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "23698762",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Research into melatonin regarding schizophrenia has followed two different approaches."
+     },
+     {
+      "id": "P3",
+      "pmid": "36077360",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40961308",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "2575517",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Many research studies have been conducted with melatonin, a pineal hormone, in psychiatry."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 23698762, 2575517"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37597078",
+   "title": "Reactive oxygen species, toxicity, oxidative stress, and antioxidants: chronic diseases and aging.",
+   "journal": "Archives of toxicology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37597078/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "23698762",
+   "title": "Role of melatonin in schizophrenia.",
+   "journal": "International journal of molecular sciences",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23698762/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36077360",
+   "title": "The Role of Tryptophan Metabolites in Neuropsychiatric Disorders.",
+   "journal": "International journal of molecular sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36077360/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40961308",
+   "title": "Autism Spectrum Disorder in Primary Care.",
+   "journal": "American family physician",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40961308/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "2575517",
+   "title": "[Melatonin and schizophrenia].",
+   "journal": "L'Encephale",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2575517/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "27469238",
+   "title": "Pharmacogenetics of tardive dyskinesia: an updated review of the literature.",
+   "journal": "Pharmacogenomics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27469238/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "21526376",
+   "title": "Association of polymorphism in the promoter of the melatonin receptor 1A gene with schizophrenia and with insomnia symptoms in schizophrenia patients.",
+   "journal": "Journal of molecular neuroscience : MN",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21526376/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34607253",
+   "title": "Melatonin in neuroskeletal biology.",
+   "journal": "Current opinion in pharmacology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34607253/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "37259752",
+   "title": "Melatonin receptor 1A (MTNR1A) gene linkage and association to type 2 diabetes in Italian families.",
+   "journal": "European review for medical and pharmacological sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37259752/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "34304635",
+   "title": "Mice lacking melatonin MT2 receptors exhibit attentional deficits, anxiety and enhanced social interaction.",
+   "journal": "Journal of psychopharmacology (Oxford, England)",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34304635/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "26991397",
+   "title": "Melatonin receptor 1B gene associated with hyperglycemia in bipolar disorder.",
+   "journal": "Psychiatric genetics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26991397/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "35467761",
+   "title": "The role of MTNR1B polymorphism on circadian rhythm-related cancer: A UK Biobank cohort study.",
+   "journal": "International journal of cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35467761/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:55:32+00:00"
+ }
+}

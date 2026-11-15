@@ -1,0 +1,252 @@
+{
+ "candidate_id": "EFO_0003833__CHEMBL554",
+ "disease_id": "EFO_0003833",
+ "disease_name": "brain neoplasm",
+ "drug_id": "CHEMBL554",
+ "drug_name": "lapatinib",
+ "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with brain neoplasm. ERBB2 is associated with brain neoplasm. Lapatinib has been used as a first-line treatment for urothelial carcinoma, where EGFR is overexpressed.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lapatinib",
+   "object": "EGFR",
+   "text": "Lapatinib inhibits EGFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor EGFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor EGFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lapatinib",
+   "object": "ERBB2",
+   "text": "Lapatinib inhibits ERBB2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor ERBB2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor ERBB2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "EGFR",
+   "object": "brain neoplasm",
+   "text": "EGFR is associated with brain neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: EGFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: EGFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "ERBB2",
+   "object": "brain neoplasm",
+   "text": "ERBB2 is associated with brain neoplasm.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: ERBB2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ERBB2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "lapatinib",
+   "object": "EGFR",
+   "text": "Lapatinib has been used as a first-line treatment for urothelial carcinoma, where EGFR is overexpressed.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35027594",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35027594",
+    "quote": "Our study suggests that lapatinib showed encouraging durable response rates, survival, and tolerability, supporting its therapeutic use for untreated advanced urothelial carcinoma in dogs.",
+    "detail": "The abstract directly states the drug's effectiveness for untreated urothelial carcinoma."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "lapatinib",
+   "object": "brain neoplasm",
+   "text": "Lapatinib may be effective in treating brain neoplasm due to its inhibition of EGFR and ERBB2, which are associated with this disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33353366",
+   "title": "Characterization of molecular pathways for targeting therapy in glioblastoma.",
+   "journal": "Chinese clinical oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33353366/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42639510",
+   "title": "Epidermal Growth Factor Receptor (EGFR) Amplification and Survival in Patients With Glioblastoma: A Systematic Review and Meta-Analysis.",
+   "journal": "Cureus",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42639510/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35027594",
+   "title": "Lapatinib as first-line treatment for muscle-invasive urothelial carcinoma in dogs.",
+   "journal": "Scientific reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35027594/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34025026",
+   "title": "[Not Available].",
+   "journal": "Journal of clinical biochemistry and nutrition",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34025026/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31548601",
+   "title": "HER2-targeted therapies - a role beyond breast cancer.",
+   "journal": "Nature reviews. Clinical oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31548601/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24269963",
+   "title": "The ErbB/HER family of protein-tyrosine kinases and cancer.",
+   "journal": "Pharmacological research",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24269963/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "24800949",
+   "title": "Phase I study of weekly paclitaxel in combination with pazopanib and lapatinib in advanced solid malignancies.",
+   "journal": "British journal of cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24800949/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:37:31+00:00"
+ }
+}

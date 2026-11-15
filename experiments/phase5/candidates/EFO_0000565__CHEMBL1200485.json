@@ -1,0 +1,323 @@
+{
+ "candidate_id": "EFO_0000565__CHEMBL1200485",
+ "disease_id": "EFO_0000565",
+ "disease_name": "leukemia",
+ "drug_id": "CHEMBL1200485",
+ "drug_name": "sorafenib",
+ "explanation": "Sorafenib inhibits FLT3. Sorafenib inhibits KIT. FLT3 is associated with leukemia. Sorafenib may be effective in treating acute myeloid leukemia by targeting FLT3 and KIT, and may reduce the risk of relapse after allogeneic hematopoietic stem cell transplantation.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "sorafenib",
+   "object": "FLT3",
+   "text": "Sorafenib inhibits FLT3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FLT3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FLT3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "sorafenib",
+   "object": "KIT",
+   "text": "Sorafenib inhibits KIT.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KIT [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KIT [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "FLT3",
+   "object": "leukemia",
+   "text": "FLT3 is associated with leukemia.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: FLT3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FLT3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "sorafenib",
+   "object": "leukemia",
+   "text": "Sorafenib maintenance therapy reduces the risk of relapse and death after allogeneic hematopoietic stem cell transplantation for FLT3-ITD-positive acute myeloid leukemia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FLT3-ITD",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "sorafenib",
+   "object": "leukemia",
+   "text": "Sorafenib may be effective in treating acute myeloid leukemia by targeting FLT3 and KIT, and may reduce the risk of relapse after allogeneic hematopoietic stem cell transplantation.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 32673171",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32673171",
+    "quote": "Sorafenib maintenance therapy reduces the risk of relapse and death after HCT for FLT3-ITD-positive AML.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40910580",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "32673171",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Sorafenib maintenance therapy reduces the risk of relapse and death after HCT for FLT3-ITD-positive AML."
+     },
+     {
+      "id": "P3",
+      "pmid": "35841458",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "39607487",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "40252783",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 32673171"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40910580",
+   "title": "Acute myeloid leukemia: a comprehensive update.",
+   "journal": "Current opinion in hematology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40910580/",
+   "matched": [
+    "drug_disease",
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32673171",
+   "title": "Sorafenib Maintenance After Allogeneic Hematopoietic Stem Cell Transplantation for Acute Myeloid Leukemia With FLT3-Internal Tandem Duplication Mutation (SORMAIN).",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32673171/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35841458",
+   "title": "Relapse after allogeneic hematopoietic stem cell transplantation in acute myeloid leukemia: an overview of prevention and treatment.",
+   "journal": "International journal of hematology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35841458/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39607487",
+   "title": "Immunosuppressive microenvironment in acute myeloid leukemia: overview, therapeutic targets and corresponding strategies.",
+   "journal": "Annals of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39607487/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40252783",
+   "title": "Properties of FDA-approved small molecule protein kinase inhibitors: A 2025 update.",
+   "journal": "Pharmacological research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40252783/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34774343",
+   "title": "A review of FLT3 inhibitors in acute myeloid leukemia.",
+   "journal": "Blood reviews",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34774343/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39538314",
+   "title": "Quizartinib: a potent and selective FLT3 inhibitor for the treatment of patients with FLT3-ITD-positive AML.",
+   "journal": "Journal of hematology & oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39538314/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "20072831",
+   "title": "Sorafenib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20072831/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34289787",
+   "title": "Avapritinib for Systemic Mastocytosis.",
+   "journal": "Expert review of hematology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34289787/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "32208985",
+   "title": "Pharmacotherapy in Mast Cell Leukemia.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32208985/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29433850",
+   "title": "Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma: a randomised phase 3 non-inferiority trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29433850/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "30069758",
+   "title": "Regorafenib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069758/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:27:19+00:00"
+ }
+}

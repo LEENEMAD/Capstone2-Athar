@@ -1,0 +1,268 @@
+{
+ "candidate_id": "EFO_0000373__CHEMBL25",
+ "disease_id": "EFO_0000373",
+ "disease_name": "congestive heart failure",
+ "drug_id": "CHEMBL25",
+ "drug_name": "aspirin",
+ "explanation": "Aspirin targets PRKAG2. Aspirin targets EDNRA. PRKAG2 is associated with congestive heart failure. Aspirin may have beneficial effects on mortality in patients with congestive heart failure of all etiologies. Aspirin may be beneficial in reducing mortality in patients with congestive heart failure, possibly through its effects on PRKAG2 and EDNRA.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "aspirin",
+   "object": "PRKAG2",
+   "text": "Aspirin targets PRKAG2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target PRKAG2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target PRKAG2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "aspirin",
+   "object": "EDNRA",
+   "text": "Aspirin targets EDNRA.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target EDNRA [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target EDNRA [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "PRKAG2",
+   "object": "congestive heart failure",
+   "text": "PRKAG2 is associated with congestive heart failure.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PRKAG2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PRKAG2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "aspirin",
+   "object": "congestive heart failure",
+   "text": "Aspirin may have beneficial effects on mortality in patients with congestive heart failure of all etiologies.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33613799",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33613799",
+    "quote": "ASA may have beneficial effects on mortality in patients with heart failure of all etiologies.",
+    "detail": "states the same benefit for mortality in CHF of all etiologies"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "aspirin",
+   "object": "congestive heart failure",
+   "text": "Aspirin may be beneficial in reducing mortality in patients with congestive heart failure, possibly through its effects on PRKAG2 and EDNRA.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 33613799",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "33613799",
+    "quote": "ASA use was demonstrated to be more beneficial against mortality in studies with a larger percentage of patients on nitrates (P = 0.008) and oral anticoagulants (P = 0.04).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30144419",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "33613799",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "ASA use was demonstrated to be more beneficial against mortality in studies with a larger percentage of patients on nitrates (P = 0.008) and oral anticoagulants (P = 0.04)."
+     },
+     {
+      "id": "P3",
+      "pmid": "1576039",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "17309423",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 33613799"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30144419",
+   "title": "Antithrombotic Therapy for Atrial Fibrillation: CHEST Guideline and Expert Panel Report.",
+   "journal": "Chest",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30144419/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33613799",
+   "title": "Survival Benefit of Aspirin in Patients With Congestive Heart Failure: A Meta-Analysis.",
+   "journal": "Journal of clinical medicine research",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33613799/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "1576039",
+   "title": "Thrombolytics.",
+   "journal": "AACN clinical issues in critical care nursing",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1576039/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "17309423",
+   "title": "Atrial fibrillation.",
+   "journal": "The Medical journal of Australia",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17309423/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39082507",
+   "title": "PRKAG2 syndrome, a rare hypertrophic cardiomyopathy: a Brazilian long-term follow-up with extracardiac disorders.",
+   "journal": "Einstein (Sao Paulo, Brazil)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39082507/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25997934",
+   "title": "Using exome sequencing to identify the cause of myocardial hypertrophy in a Chinese family.",
+   "journal": "Molecular medicine reports",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25997934/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36580726",
+   "title": "Endothelin type A receptor blockade increases renoprotection in congestive heart failure combined with chronic kidney disease: Studies in 5/6 nephrectomized rats with aorto-caval fistula.",
+   "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36580726/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31801720",
+   "title": "[Bioinformatic analysis of direct protein targets of aspirin against human breast cancer proliferation].",
+   "journal": "Nan fang yi ke da xue xue bao = Journal of Southern Medical University",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31801720/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T23:24:43+00:00"
+ }
+}

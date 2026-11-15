@@ -1,0 +1,259 @@
+{
+ "candidate_id": "EFO_0004264__CHEMBL1201657",
+ "disease_id": "EFO_0004264",
+ "disease_name": "vascular disease",
+ "drug_id": "CHEMBL1201657",
+ "drug_name": "heparin",
+ "explanation": "Heparin activates SERPINC1, which is associated with vascular disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "heparin",
+   "object": "SERPINC1",
+   "text": "Heparin activates SERPINC1, which is associated with vascular disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug activator SERPINC1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug activator SERPINC1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "heparin",
+   "object": "vascular disease",
+   "text": "Heparin is recommended for VTE prophylaxis in medical inpatients, long-term care residents, and long-distance travelers.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VTE",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "heparin",
+   "object": "vascular disease",
+   "text": "Heparin was used in a patient with hypothenar hammer syndrome, despite the presence of Factor V Leiden and decreased protein C levels.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39178401",
+    "quote": "",
+    "detail": "The abstract does not mention heparin use or the presence of Factor V Leiden and decreased protein C levels in the context of the claim."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "heparin",
+   "object": "vascular disease",
+   "text": "Heparin may be effective in treating vascular diseases due to its role in activating antithrombin III, which is associated with vascular disease and recommended for various vascular conditions.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30482763",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "39178401",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "32905019",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "786606",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "9951632",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30482763",
+   "title": "American Society of Hematology 2018 guidelines for management of venous thromboembolism: prophylaxis for hospitalized and nonhospitalized medical patients.",
+   "journal": "Blood advances",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30482763/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39178401",
+   "title": "Atypical Presentation of Hypothenar Hammer Syndrome.",
+   "journal": "The Journal of craniofacial surgery",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39178401/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32905019",
+   "title": "[COVID-19 infection-Risk of thromboembolic complications].",
+   "journal": "Gefasschirurgie : Zeitschrift fur vaskulare und endovaskulare Chirurgie : Organ der Deutschen und der Osterreichischen Gesellschaft fur Gefasschirurgie unter Mitarbeit der Schweizerischen Gesellschaft fur Gefasschirurgie",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32905019/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "786606",
+   "title": "Antithrombotic drugs: part II.",
+   "journal": "Drugs",
+   "year": 1976,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/786606/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "9951632",
+   "title": "Natural anticoagulants, aging, and thromboembolism.",
+   "journal": "Experimental gerontology",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9951632/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34052252",
+   "title": "Co-expression gene network analysis reveals novel regulatory pathways involved in porto-sinusoidal vascular disease.",
+   "journal": "Journal of hepatology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34052252/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "22078533",
+   "title": "Serpin-glycosaminoglycan interactions.",
+   "journal": "Methods in enzymology",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22078533/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35486842",
+   "title": "Two SERPINC1 variants affecting N-glycosylation of Asn224 cause severe thrombophilia not detected by functional assays.",
+   "journal": "Blood",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35486842/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 4 of 5 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:41:48+00:00"
+ }
+}

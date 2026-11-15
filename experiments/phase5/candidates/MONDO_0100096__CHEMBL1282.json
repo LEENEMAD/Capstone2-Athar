@@ -1,0 +1,330 @@
+{
+ "candidate_id": "MONDO_0100096__CHEMBL1282",
+ "disease_id": "MONDO_0100096",
+ "disease_name": "COVID-19",
+ "drug_id": "CHEMBL1282",
+ "drug_name": "imiquimod",
+ "explanation": "Imiquimod acts as an agonist on TLR7. TLR7 is associated with COVID-19. Imiquimod is an enzyme of CYP3A4. Imiquimod is associated with skin ulcers as an adverse drug reaction.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "imiquimod",
+   "object": "TLR7",
+   "text": "Imiquimod acts as an agonist on TLR7.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist TLR7 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist TLR7 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TLR7",
+   "object": "COVID-19",
+   "text": "TLR7 is associated with COVID-19.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TLR7 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TLR7 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "imiquimod",
+   "object": "CYP3A4",
+   "text": "Imiquimod is an enzyme of CYP3A4.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "imiquimod",
+   "object": "skin ulcers",
+   "text": "Imiquimod is associated with skin ulcers as an adverse drug reaction.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37832472",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37832472",
+    "quote": "The most frequently reported suspected drugs were SGLT-2, vaccines against COVID-19, methotrexate, hydroxycarbamide, trimethoprim-sulfamethoxazole, foscarnet trisodium hexahydrate, ribavirin, docetaxel, acenocumarol and imiquimod, and the combination of lidocaine Hcl-pentosan polysulfate sodium-triamcinolone acetonide.",
+    "detail": "Imiquimod is listed among the drugs associated with skin ulcers as adverse drug reactions."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "TLR7",
+   "object": "SARS-CoV-2",
+   "text": "TLR7 agonists, such as imiquimod, can induce cellular responses to SARS-CoV-2 in vitro.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "41347787",
+    "quote": "",
+    "detail": "The abstract does not mention TLR7 agonists or SARS-CoV-2 infection in vitro."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "imiquimod",
+   "object": "COVID-19",
+   "text": "Given imiquimod's interaction with TLR7 and its association with skin ulcers, further investigation is warranted to explore its potential as a therapeutic agent for managing COVID-19-related skin manifestations.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37832472",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41347787",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "33322574",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37832472",
+   "title": "[Analysis of notifications of drug-induced skin ulcers in Spain].",
+   "journal": "Semergen",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37832472/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41347787",
+   "title": "Resistance of endothelial cells to SARS-CoV-2 infection in vitro.",
+   "journal": "Journal of virology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41347787/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33322574",
+   "title": "Repurposing of Miltefosine as an Adjuvant for Influenza Vaccine.",
+   "journal": "Vaccines",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33322574/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33735607",
+   "title": "B cell-specific XIST complex enforces X-inactivation and restrains atypical B cells.",
+   "journal": "Cell",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33735607/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40568766",
+   "title": "Safety, Tolerability, Efficacy, Pharmacokinetics, and Pharmacodynamics of Afimetoran, a Toll-Like Receptor 7 and 8 Inhibitor, in Patients With Cutaneous Lupus Erythematosus: A Phase 1b Randomized, Double-Blind, Placebo-Controlled Study.",
+   "journal": "ACR open rheumatology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40568766/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "19380832",
+   "title": "Imiquimod-induced psoriasis-like skin inflammation in mice is mediated via the IL-23/IL-17 axis.",
+   "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19380832/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "12757252",
+   "title": "Imiquimod.",
+   "journal": "Dermatologic clinics",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12757252/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "36422515",
+   "title": "Optimizing the use of Paxlovid in clinical practice.",
+   "journal": "Drugs of today (Barcelona, Spain : 1998)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36422515/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32479865",
+   "title": "Lack of antiviral activity of darunavir against SARS-CoV-2.",
+   "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32479865/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36188605",
+   "title": "Toll-like receptor (TLRs) agonists and antagonists for COVID-19 treatments.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36188605/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39520513",
+   "title": "Toll-like receptors polymorphisms and COVID-19: a systematic review.",
+   "journal": "Molecular and cellular biochemistry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39520513/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "30615272",
+   "title": "IL-23- and Imiquimod-Induced Models of Experimental Psoriasis in Mice.",
+   "journal": "Current protocols in immunology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30615272/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T17:20:58+00:00"
+ }
+}

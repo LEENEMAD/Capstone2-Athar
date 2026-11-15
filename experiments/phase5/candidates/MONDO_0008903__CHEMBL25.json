@@ -1,0 +1,331 @@
+{
+ "candidate_id": "MONDO_0008903__CHEMBL25",
+ "disease_id": "MONDO_0008903",
+ "disease_name": "lung cancer",
+ "drug_id": "CHEMBL25",
+ "drug_name": "aspirin",
+ "explanation": "Aspirin targets TP53. TP53 is associated with lung cancer. Aspirin use is suggested for most patients with essential thrombocythemia to lower thrombosis risk, which is associated with lung cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "aspirin",
+   "object": "TP53",
+   "text": "Aspirin targets TP53.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target TP53 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target TP53 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TP53",
+   "object": "lung cancer",
+   "text": "TP53 is associated with lung cancer.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "P6",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: TP53 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TP53 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "aspirin",
+   "object": "PTGS2",
+   "text": "Aspirin inhibits PTGS2, which is involved in lung cancer.",
+   "evidence": [
+    "G7"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39869325",
+    "quote": "",
+    "detail": "The abstract does not mention PTGS2 or its involvement in lung cancer."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "aspirin",
+   "object": "lung cancer",
+   "text": "Aspirin use is suggested for most patients with essential thrombocythemia to lower thrombosis risk, which is associated with lung cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39869325",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39869325",
+    "quote": "Use of aspirin (81-100 mg/d) is suggested for most patients with essential thrombocythemia to lower thrombosis risk.",
+    "detail": "Directly states the use of aspirin for essential thrombocythemia to lower thrombosis risk."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "aspirin",
+   "object": "lung cancer",
+   "text": "Aspirin may reduce the risk of lung cancer by targeting TP53 and PTGS2, given its association with essential thrombocythemia and its role in cancer prevention.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39869325",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30354939",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24722719",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25738074",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "34295419",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39869325",
+   "title": "Essential Thrombocythemia: A Review.",
+   "journal": "JAMA",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39869325/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30354939",
+   "title": "Spermidine reduces cancer-related mortality in humans.",
+   "journal": "Autophagy",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30354939/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24722719",
+   "title": "Sodium valproate-related hyperammonaemic encephalopathy.",
+   "journal": "BMJ case reports",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24722719/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25738074",
+   "title": "Can Aspirin and Cancer Prevention be Ageless Companions?",
+   "journal": "Journal of clinical and diagnostic research : JCDR",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25738074/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34295419",
+   "title": "Associations of aspirin, statins and metformin with lung cancer risk and related mortality.",
+   "journal": "Breathe (Sheffield, England)",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34295419/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "21331359",
+   "title": "TP53 mutations in nonsmall cell lung cancer.",
+   "journal": "Journal of biomedicine & biotechnology",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21331359/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37774698",
+   "title": "Loss of p53 and mutational heterogeneity drives immune resistance in an autochthonous mouse lung cancer model with high tumor mutational burden.",
+   "journal": "Cancer cell",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37774698/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38269572",
+   "title": "Essential thrombocythemia: 2024 update on diagnosis, risk stratification, and management.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38269572/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24011243",
+   "title": "Gastric cancer: epidemiologic aspects.",
+   "journal": "Helicobacter",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24011243/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "31023337",
+   "title": "ACE2 inhibits breast cancer angiogenesis via suppressing the VEGFa/VEGFR2/ERK pathway.",
+   "journal": "Journal of experimental & clinical cancer research : CR",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31023337/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "33354735",
+   "title": "Clinical Pharmacokinetics and Pharmacodynamics of Selumetinib.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33354735/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "34168274",
+   "title": "The preventive effects of aspirin on preeclampsia based on network pharmacology and bioinformatics.",
+   "journal": "Journal of human hypertension",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34168274/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:24:48+00:00"
+ }
+}

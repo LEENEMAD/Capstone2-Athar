@@ -1,0 +1,184 @@
+{
+ "candidate_id": "EFO_0000274__CHEMBL3990029",
+ "disease_id": "EFO_0000274",
+ "disease_name": "atopic eczema",
+ "drug_id": "CHEMBL3990029",
+ "drug_name": "risankizumab",
+ "explanation": "Risankizumab inhibits IL12B. IL12B is associated with atopic eczema. The mechanism of action of risankizumab is as an Interleukin-23 inhibitor, which targets IL12B. Risankizumab is a biologic therapy that may be used for the treatment of atopic dermatitis in children.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "risankizumab",
+   "object": "IL12B",
+   "text": "Risankizumab inhibits IL12B.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor IL12B [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor IL12B [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "IL12B",
+   "object": "atopic eczema",
+   "text": "IL12B is associated with atopic eczema.",
+   "evidence": [
+    "G1",
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "graph: IL12B associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: IL12B associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "risankizumab",
+   "object": "IL12B",
+   "text": "The mechanism of action of risankizumab is as an Interleukin-23 inhibitor, which targets IL12B.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "risankizumab",
+   "object": "atopic eczema",
+   "text": "Risankizumab is a biologic therapy that may be used for the treatment of atopic dermatitis in children.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33078990",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33078990",
+    "quote": "With a deeper understanding of AD pathogenesis and the advent of target-specific medications, several biologics are undergoing clinical trials for future use in pediatric AD.",
+    "detail": "The abstract supports the use of biologics, including risankizumab, for the treatment of atopic dermatitis in children."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "risankizumab",
+   "object": "atopic eczema",
+   "text": "Risankizumab may be effective in treating atopic eczema due to its inhibition of IL12B, a gene associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33078990",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33078990",
+   "title": "Current and emerging biologics for the treatment of pediatric atopic dermatitis.",
+   "journal": "Expert opinion on biological therapy",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33078990/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "21749458",
+   "title": "Disparity of innate immunity-related gene effects on asthma and allergy on Karelia.",
+   "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21749458/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:00:17+00:00"
+ }
+}

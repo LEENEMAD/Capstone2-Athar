@@ -1,0 +1,200 @@
+{
+ "candidate_id": "EFO_0007486__CHEMBL1201018",
+ "disease_id": "EFO_0007486",
+ "disease_name": "sinusitis",
+ "drug_id": "CHEMBL1201018",
+ "drug_name": "cefaclor",
+ "explanation": "Cefaclor is an alternative drug for treating sinusitis, especially when it is recurrent or chronic. Given cefaclor's effectiveness against bacteria causing sinusitis and its use as an alternative treatment, cefaclor may be worth investigating further for sinusitis management.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cefaclor",
+   "object": "sinusitis",
+   "text": "Cefaclor is an alternative drug for treating sinusitis, especially when it is recurrent or chronic.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 11838568",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11838568",
+    "quote": "The alternative drugs are cefaclor or cephalexin. The latter becomes first line if sinusitis is recurrent or chronic.",
+    "detail": "Directly states that cefaclor is an alternative for recurrent or chronic sinusitis."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cefaclor",
+   "object": "sinusitis",
+   "text": "Cefaclor is effective in treating acute bacterial maxillary sinusitis.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39156307",
+    "quote": "",
+    "detail": "No mention of cefaclor or its effectiveness in treating acute bacterial maxillary sinusitis."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cefaclor",
+   "object": "sinusitis",
+   "text": "Given cefaclor's effectiveness against bacteria causing sinusitis and its use as an alternative treatment, cefaclor may be worth investigating further for sinusitis management.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 11838568",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "11838568",
+    "quote": "The alternative drugs are cefaclor or cephalexin.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11838568",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The alternative drugs are cefaclor or cephalexin."
+     },
+     {
+      "id": "P2",
+      "pmid": "14726904",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "12017394",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "6391783",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39156307",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 11838568"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11838568",
+   "title": "Upper respiratory tract infections.",
+   "journal": "Indian journal of pediatrics",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11838568/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "14726904",
+   "title": "Antimicrobial treatment guidelines for acute bacterial rhinosinusitis.",
+   "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14726904/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12017394",
+   "title": "Cefdinir: an advanced-generation, broad-spectrum oral cephalosporin.",
+   "journal": "Clinical therapeutics",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12017394/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "6391783",
+   "title": "Amoxicillin-potassium clavulanate, a beta-lactamase-resistant antibiotic combination.",
+   "journal": "Clinical pharmacy",
+   "year": 1984,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6391783/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39156307",
+   "title": "Exploring the Therapeutic Potential of High Dose Co-amoxiclav (1 gm) in Different Clinical Conditions: A Review.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39156307/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T04:35:36+00:00"
+ }
+}

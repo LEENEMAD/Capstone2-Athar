@@ -1,0 +1,273 @@
+{
+ "candidate_id": "MONDO_0007915__CHEMBL269732",
+ "disease_id": "MONDO_0007915",
+ "disease_name": "systemic lupus erythematosus",
+ "drug_id": "CHEMBL269732",
+ "drug_name": "tacrolimus",
+ "explanation": "Tacrolimus inhibits FKBP1A. FKBP1A is associated with systemic lupus erythematosus. Tacrolimus is compatible with pregnancy and lactation.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tacrolimus",
+   "object": "FKBP1A",
+   "text": "Tacrolimus inhibits FKBP1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "FKBP1A",
+   "object": "systemic lupus erythematosus",
+   "text": "FKBP1A is associated with systemic lupus erythematosus.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: FKBP1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FKBP1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "tacrolimus",
+   "object": "compatible with pregnancy",
+   "text": "Tacrolimus is compatible with pregnancy and lactation.",
+   "evidence": [
+    "P2",
+    "P3",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35210867",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35210867",
+    "quote": "The immunosuppressive azathioprine, tacrolimus and cyclosporine are compatible with pregnancy and lactation, mycophenolate mofetil (MMF)/mycophenolic acid are not.",
+    "detail": "The abstract directly states that tacrolimus is compatible with pregnancy and lactation."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "tacrolimus",
+   "object": "used in SLE",
+   "text": "Tacrolimus is recommended for the management of systemic lupus erythematosus.",
+   "evidence": [
+    "P1",
+    "P2",
+    "P3",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37827694",
+    "quote": "",
+    "rejected_quote": "Tacrolimus and cyclosporine are recommended in organ-threatening and refractory disease. | Tacrolimus and cyclosporine are recommended in organ-threatening and refractory disease.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "tacrolimus",
+   "object": "systemic lupus erythematosus",
+   "text": "Given the association of FKBP1A with systemic lupus erythematosus and the drug's inhibition of FKBP1A, tacrolimus may be worth investigating for its potential in treating systemic lupus erythematosus.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37827694",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31677989",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35210867",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "34244988",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "37975160",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37827694",
+   "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update.",
+   "journal": "Annals of the rheumatic diseases",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37827694/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31677989",
+   "title": "Pregnancy and Systemic Lupus Erythematosus.",
+   "journal": "Best practice & research. Clinical obstetrics & gynaecology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31677989/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35210867",
+   "title": "Systemic Lupus Erythematosus Management in Pregnancy.",
+   "journal": "International journal of women's health",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35210867/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34244988",
+   "title": "An Update on the Management of Childhood-Onset Systemic Lupus Erythematosus.",
+   "journal": "Paediatric drugs",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34244988/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37975160",
+   "title": "Expert Perspective on a Clinical Challenge: Lupus and Pregnancy.",
+   "journal": "Arthritis & rheumatology (Hoboken, N.J.)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37975160/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39222637",
+   "title": "Immunosuppressant therapy averts rejection of allogeneic FKBP1A-disrupted CAR-T cells.",
+   "journal": "Molecular therapy : the journal of the American Society of Gene Therapy",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39222637/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30215102",
+   "title": "FKBP1A rs6041749 polymorphism is associated with allograft function in renal transplant patients.",
+   "journal": "European journal of clinical pharmacology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30215102/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:41:21+00:00"
+ }
+}

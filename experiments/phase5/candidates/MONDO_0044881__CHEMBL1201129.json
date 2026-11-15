@@ -1,0 +1,242 @@
+{
+ "candidate_id": "MONDO_0044881__CHEMBL1201129",
+ "disease_id": "MONDO_0044881",
+ "disease_name": "hematopoietic and lymphoid cell neoplasm",
+ "drug_id": "CHEMBL1201129",
+ "drug_name": "decitabine",
+ "explanation": "Decitabine inhibits DNMT3A. Decitabine inhibits DNMT1. DNMT3A is associated with hematopoietic and lymphoid cell neoplasm. DNMT1 is associated with hematopoietic and lymphoid cell neoplasm. A once-weekly dosing regimen of venetoclax and low-dose decitabine has demonstrated activity in myeloid malignancies.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "decitabine",
+   "object": "DNMT3A",
+   "text": "Decitabine inhibits DNMT3A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT3A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT3A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "decitabine",
+   "object": "DNMT1",
+   "text": "Decitabine inhibits DNMT1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "DNMT3A",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "DNMT3A is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: DNMT3A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DNMT3A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "DNMT1",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "DNMT1 is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: DNMT1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DNMT1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "improves survival in acute myeloid leukemia",
+   "text": "GSK3685032, a potent first-in-class DNMT1-selective inhibitor, yields superior tumor regression and survival in mouse models of acute myeloid leukemia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GSK3685032",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "used in combination with venetoclax",
+   "text": "A once-weekly dosing regimen of venetoclax and low-dose decitabine has demonstrated activity in myeloid malignancies.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37341641",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37341641",
+    "quote": "In a retrospective cohort of 39 patients, the overall response rate for patients receiving LDDec/VEN for first-line AML and MDS was 88% and 64%, respectively.",
+    "detail": "The abstract reports an overall response rate in myeloid malignancies, supporting the claim."
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "decitabine",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "Decitabine, by inhibiting DNMT1 and DNMT3A, may be effective in treating hematopoietic and lymphoid cell neoplasm due to its ability to induce DNA demethylation and potentially reactivate metastasis-suppressive miRNAs.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38450850",
+   "title": "Chronic myelomonocytic leukemia: 2024 update on diagnosis, risk stratification and management.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38450850/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34790902",
+   "title": "Discovery of a first-in-class reversible DNMT1-selective inhibitor with improved tolerability and efficacy in acute myeloid leukemia.",
+   "journal": "Nature cancer",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34790902/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37341641",
+   "title": "A Metabolically Optimized, Noncytotoxic Low-Dose Weekly Decitabine/Venetoclax in MDS and AML.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37341641/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "30538122",
+   "title": "DNA Methylation Controls Metastasis-Suppressive 14q32-Encoded miRNAs.",
+   "journal": "Cancer research",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30538122/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.714,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:44:32+00:00"
+ }
+}

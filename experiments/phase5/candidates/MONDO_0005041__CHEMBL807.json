@@ -1,0 +1,315 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL807",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL807",
+ "drug_name": "memantine",
+ "explanation": "Memantine acts as a negative allosteric modulator of GRIN2B. Memantine acts as a negative allosteric modulator of GRIN2A. GRIN2B is associated with glaucoma. Memantine has been considered for the potential treatment of glaucoma, but the results of clinical trials have not been conclusive. Memantine may be worth investigating for its neuroprotective effects in glaucoma, given its modulation of NMDA receptors associated with the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "memantine",
+   "object": "GRIN2B",
+   "text": "Memantine acts as a negative allosteric modulator of GRIN2B.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug negative allosteric modulator GRIN2B [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug negative allosteric modulator GRIN2B [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "memantine",
+   "object": "GRIN2A",
+   "text": "Memantine acts as a negative allosteric modulator of GRIN2A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug negative allosteric modulator GRIN2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug negative allosteric modulator GRIN2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "GRIN2B",
+   "object": "glaucoma",
+   "text": "GRIN2B is associated with glaucoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: GRIN2B associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: GRIN2B associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "memantine",
+   "object": "glaucoma",
+   "text": "Memantine has been considered for the potential treatment of glaucoma, but the results of clinical trials have not been conclusive.",
+   "evidence": [
+    "P3",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 27413504",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27413504",
+    "quote": "A few agents (such as brimonidine or memantine) with neuroprotective effects in experimental studies have advanced to clinical trials; however the results of clinical trials for these agents have not been conclusive.",
+    "detail": "Abstract states that clinical trials for memantine have not been conclusive, supporting the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "memantine",
+   "object": "glaucoma",
+   "text": "Memantine may be worth investigating for its neuroprotective effects in glaucoma, given its modulation of NMDA receptors associated with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35647957",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35647957",
+    "quote": "While there is some evidence to support the role of Brimonidine in neuroprotection, further research is needed to clarify the role of Memantine and Neurotrophins.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35647957",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "While there is some evidence to support the role of Brimonidine in neuroprotection, further research is needed to clarify the role of Memantine and Neurotrophins."
+     },
+     {
+      "id": "P2",
+      "pmid": "12090556",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "27413504",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "A few agents (such as brimonidine or memantine) with neuroprotective effects in experimental studies have advanced to clinical trials; however the results of clinical trials for these agents have not been conclusive."
+     },
+     {
+      "id": "P4",
+      "pmid": "20191885",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 35647957, 27413504"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35647957",
+   "title": "Newer advances in medical management of glaucoma.",
+   "journal": "Indian journal of ophthalmology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35647957/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12090556",
+   "title": "Memantine. Merz.",
+   "journal": "Current opinion in investigational drugs (London, England : 2000)",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12090556/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27413504",
+   "title": "Neuroprotection in Glaucoma.",
+   "journal": "Journal of ophthalmic & vision research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27413504/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "20191885",
+   "title": "[Glaucoma--neurodegenerative disease].",
+   "journal": "Revista medico-chirurgicala a Societatii de Medici si Naturalisti din Iasi",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20191885/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25693086",
+   "title": "The relationship of TP53 and GRIN2B gene polymorphisms with risk of occurrence and progression of primary open-angle glaucoma in a Polish population.",
+   "journal": "Polish journal of pathology : official journal of the Polish Society of Pathologists",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25693086/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25893192",
+   "title": "Analysis of the expression and polymorphism of APOE, HSP, BDNF, and GRIN2B genes associated with the neurodegeneration process in the pathogenesis of primary open angle glaucoma.",
+   "journal": "BioMed research international",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25893192/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28377535",
+   "title": "GRIN2B encephalopathy: novel findings on phenotype, variant clustering, functional consequences and treatment aspects.",
+   "journal": "Journal of medical genetics",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28377535/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29606348",
+   "title": "GKAP Acts as a Genetic Modulator of NMDAR Signaling to Govern Invasive Tumor Growth.",
+   "journal": "Cancer cell",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29606348/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40128813",
+   "title": "Genetic risk factors associated with ocular perfusion pressure in primary open-angle glaucoma.",
+   "journal": "Human genomics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40128813/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "35741665",
+   "title": "CircXPO5 Plays a Neuroprotective Function in the Lateral Geniculate Nucleus of Glaucoma by Regulating GRIN2A.",
+   "journal": "Brain sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35741665/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "26022171",
+   "title": "Genetics of pediatric epilepsy.",
+   "journal": "Pediatric clinics of North America",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26022171/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38727899",
+   "title": "Spectrum of NMDA Receptor Variants in Neurodevelopmental Disorders and Epilepsy.",
+   "journal": "Methods in molecular biology (Clifton, N.J.)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38727899/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 5 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:39:09+00:00"
+ }
+}

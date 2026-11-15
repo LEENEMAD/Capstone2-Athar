@@ -1,0 +1,274 @@
+{
+ "candidate_id": "EFO_0005854__CHEMBL714",
+ "disease_id": "EFO_0005854",
+ "disease_name": "allergic rhinitis",
+ "drug_id": "CHEMBL714",
+ "drug_name": "albuterol",
+ "explanation": "Albuterol acts as an agonist on ADRB2. ADRB2 is associated with allergic rhinitis. The mechanism of action of albuterol involves increasing cAMP production through ADRB2. Albuterol is effective for preventing and treating exercise-induced asthma, which is associated with allergic rhinitis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "albuterol",
+   "object": "ADRB2",
+   "text": "Albuterol acts as an agonist on ADRB2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRB2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRB2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRB2",
+   "object": "allergic rhinitis",
+   "text": "ADRB2 is associated with allergic rhinitis.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "P5",
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRB2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRB2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "albuterol",
+   "object": "ADRB2",
+   "text": "The mechanism of action of albuterol involves increasing cAMP production through ADRB2.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37717570",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37717570",
+    "quote": "The regulation of ADRB2 with salbutamol alleviated the allergic response in vitro DC-T cell co-culture and in vivo AR animal models, suggesting that ADRB2 is a therapeutic target for AR and that ADRB2 agonists may be a promising medication for AR.",
+    "detail": "The abstract directly states that ADRB2 agonists may be a promising medication for allergic rhinitis, supporting the claim about the mechanism of action of albuterol."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "albuterol",
+   "object": "allergic rhinitis",
+   "text": "Albuterol is effective for preventing and treating exercise-induced asthma, which is associated with allergic rhinitis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 8492682",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "8492682",
+    "quote": "An inhaled beta 2-adrenergic agonist, e.g., albuterol, is usually effective for preventing/treating EIA.",
+    "detail": "Directly states the effectiveness of albuterol for preventing and treating exercise-induced asthma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "albuterol",
+   "object": "allergic rhinitis",
+   "text": "Albuterol may be effective in managing allergic rhinitis by modulating ADRB2 activity and reducing Th2 cytokine expression in nasal epithelial cells.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "41733470",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "8492682",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "30297688",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "22852124",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41733470",
+   "title": "Case 347.",
+   "journal": "Radiology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41733470/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "8492682",
+   "title": "Exercise-induced asthma.",
+   "journal": "Medicine and science in sports and exercise",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8492682/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30297688",
+   "title": "Paradoxical Bronchoconstriction with Short-Acting Beta Agonist.",
+   "journal": "The American journal of case reports",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30297688/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "22852124",
+   "title": "Rhinologic issues in pregnancy.",
+   "journal": "Allergy & rhinology (Providence, R.I.)",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22852124/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37717570",
+   "title": "Regulation of T Helper Cell Type 2 Immune Response by Controlling Beta-2 Adrenergic Receptor in Dendritic Cells of Patients with Allergic Rhinitis.",
+   "journal": "International archives of allergy and immunology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37717570/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31104300",
+   "title": "ADRB2 suppresses IL-13-induced allergic rhinitis inflammatory cytokine regulated by miR-15a-5p.",
+   "journal": "Human cell",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31104300/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "19059068",
+   "title": "Pharmacogenetic tests in asthma therapy.",
+   "journal": "Clinics in laboratory medicine",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19059068/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "19111454",
+   "title": "Genetic association analysis of COPD candidate genes with bronchodilator responsiveness.",
+   "journal": "Respiratory medicine",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19111454/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T03:48:58+00:00"
+ }
+}

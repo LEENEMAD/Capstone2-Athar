@@ -1,0 +1,206 @@
+{
+ "candidate_id": "MONDO_0001187__CHEMBL1201752",
+ "disease_id": "MONDO_0001187",
+ "disease_name": "urinary bladder cancer",
+ "drug_id": "CHEMBL1201752",
+ "drug_name": "ixabepilone",
+ "explanation": "Ixabepilone inhibits TUBB3, a gene associated with urinary bladder cancer. TUBB3 is associated with urinary bladder cancer. Ixabepilone's mechanism of action is as a tubulin inhibitor targeting TUBB3. Ixabepilone significantly improved progression-free survival in a randomized phase II trial for platinum-resistant ovarian cancer, with TUBB3 expression not predicting response.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ixabepilone",
+   "object": "TUBB3",
+   "text": "Ixabepilone inhibits TUBB3, a gene associated with urinary bladder cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TUBB3",
+   "object": "urinary bladder cancer",
+   "text": "TUBB3 is associated with urinary bladder cancer.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "P1",
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "ixabepilone",
+   "object": "TUBB3",
+   "text": "Ixabepilone's mechanism of action is as a tubulin inhibitor targeting TUBB3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ixabepilone",
+   "object": "TUBB3",
+   "text": "Ixabepilone significantly improved progression-free survival in a randomized phase II trial for platinum-resistant ovarian cancer, with TUBB3 expression not predicting response.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35149854",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35149854",
+    "quote": "This multi-center RP2 study assessed activity/safety of ixabepilone + bevacizumab compared to ixabepilone in platinum-resistant/refractory ovarian/fallopian tube/primary peritoneal cancer.",
+    "detail": "The abstract directly states the study's primary objective, which aligns with the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ixabepilone",
+   "object": "urinary bladder cancer",
+   "text": "Ixabepilone may be effective in treating urinary bladder cancer due to its tubulin-inhibiting action targeting TUBB3, a gene associated with aggressive tumor features and genetic instability in bladder cancer.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41019978",
+   "title": "Distinct adaptive strategies to cisplatin, vinblastine and gemcitabine in a panel of chemoresistant bladder cancer cell lines.",
+   "journal": "Cancer drug resistance (Alhambra, Calif.)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41019978/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28025079",
+   "title": "\u03b2III-tubulin overexpression is linked to aggressive tumor features and genetic instability in urinary bladder cancer.",
+   "journal": "Human pathology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28025079/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35149854",
+   "title": "Randomised phase II trial of weekly ixabepilone \u00b1 biweekly bevacizumab for platinum-resistant or refractory ovarian/fallopian tube/primary peritoneal cancer.",
+   "journal": "British journal of cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35149854/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "23935969",
+   "title": "Ixabepilone administered weekly or every three weeks in HER2-negative metastatic breast cancer patients; a randomized non-comparative phase II trial.",
+   "journal": "PloS one",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23935969/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:00:16+00:00"
+ }
+}

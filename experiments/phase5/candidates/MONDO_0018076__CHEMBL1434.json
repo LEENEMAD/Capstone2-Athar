@@ -1,0 +1,343 @@
+{
+ "candidate_id": "MONDO_0018076__CHEMBL1434",
+ "disease_id": "MONDO_0018076",
+ "disease_name": "tuberculosis",
+ "drug_id": "CHEMBL1434",
+ "drug_name": "minocycline",
+ "explanation": "Minocycline targets MAPK3. Minocycline targets MAPK1. MAPK3 is associated with tuberculosis. MAPK1 is associated with tuberculosis. Minocycline has been used in the treatment of tuberculosis, including in a patient with atypical mycobacterium infection.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "minocycline",
+   "object": "MAPK3",
+   "text": "Minocycline targets MAPK3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MAPK3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MAPK3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "minocycline",
+   "object": "MAPK1",
+   "text": "Minocycline targets MAPK1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MAPK1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MAPK1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "MAPK3",
+   "object": "tuberculosis",
+   "text": "MAPK3 is associated with tuberculosis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MAPK3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MAPK3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "MAPK1",
+   "object": "tuberculosis",
+   "text": "MAPK1 is associated with tuberculosis.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: MAPK1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MAPK1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "minocycline",
+   "object": "tuberculosis",
+   "text": "Minocycline has been used in the treatment of tuberculosis, including in a patient with atypical mycobacterium infection.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39624561",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39624561",
+    "quote": "Azithromycin, minocycline, rifabutin, and high-dose ethambutol were effective in clearing the skin and lung lesions.",
+    "detail": "The abstract directly states the effectiveness of minocycline in treating atypical mycobacterium infection."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "minocycline",
+   "object": "tuberculosis",
+   "text": "Minocycline may be effective in treating tuberculosis due to its targeting of MAPK3 and MAPK1, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "12879990",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "40076629",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39624561",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "30820554",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "38392903",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "12879990",
+   "title": "Hepatotoxicity of antibiotics and antifungals.",
+   "journal": "Clinics in liver disease",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12879990/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40076629",
+   "title": "Drug-Induced Liver Injury-Pharmacological Spectrum Among Children.",
+   "journal": "International journal of molecular sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40076629/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39624561",
+   "title": "Atypical Mycobacterium Skin Infection in a Heart Transplant Patient.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39624561/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "30820554",
+   "title": "Once-a-week tigecycline for the treatment of drug-resistant TB.",
+   "journal": "The Journal of antimicrobial chemotherapy",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30820554/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38392903",
+   "title": "Pseudopropionibacterium propionicum as a Cause of Empyema; A Diagnosis with Next-Generation Sequencing.",
+   "journal": "Pathogens (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38392903/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36931175",
+   "title": "Identifying autophagy-related genes as potential targets for immunotherapy in tuberculosis.",
+   "journal": "International immunopharmacology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36931175/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38075560",
+   "title": "Characteristics of Serum Autoantibody Repertoire and Immune Subgroup Variation of Tuberculosis-Associated Obstructive Pulmonary Disease.",
+   "journal": "International journal of chronic obstructive pulmonary disease",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38075560/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32954947",
+   "title": "Neutrophil autophagy during human active tuberculosis is modulated by SLAMF1.",
+   "journal": "Autophagy",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32954947/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30598663",
+   "title": "Clustering, Pathway Enrichment, and Protein-Protein Interaction Analysis of Gene Expression in Neurodevelopmental Disorders.",
+   "journal": "Advances in pharmacological sciences",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30598663/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "37008763",
+   "title": "Assessment of Tuberculosis Biomarkers in Paratuberculosis-infected Cattle.",
+   "journal": "Journal of veterinary research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37008763/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "37091883",
+   "title": "Immobilizing Interstitial Cardiac Fibrosis.",
+   "journal": "Cardiology research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37091883/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "30282353",
+   "title": "Microglia CREB-Phosphorylation Mediates Amyloid-\u03b2-Induced Neuronal Toxicity.",
+   "journal": "Journal of Alzheimer's disease : JAD",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30282353/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:48:55+00:00"
+ }
+}

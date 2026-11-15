@@ -1,0 +1,307 @@
+{
+ "candidate_id": "EFO_0000708__CHEMBL53463",
+ "disease_id": "EFO_0000708",
+ "disease_name": "squamous cell lung carcinoma",
+ "drug_id": "CHEMBL53463",
+ "drug_name": "doxorubicin",
+ "explanation": "Doxorubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with squamous cell lung carcinoma. Doxorubicin, in combination with other drugs, has shown significant response rates and improved survival in patients with squamous cell lung carcinoma. Doxorubicin, when used in a targeted delivery system, can effectively reduce tumor burden and eradicate tumors in squamous cell lung carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "doxorubicin",
+   "object": "TOP2A",
+   "text": "Doxorubicin inhibits TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "squamous cell lung carcinoma",
+   "text": "TOP2A is associated with squamous cell lung carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "squamous cell lung carcinoma",
+   "text": "Doxorubicin, in combination with other drugs, has shown significant response rates and improved survival in patients with squamous cell lung carcinoma.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 6189445",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "6189445",
+    "quote": "Objective responses were seen in 46 per cent of the patients.",
+    "detail": "The abstract reports objective responses and improved survival in patients with squamous cell lung carcinoma."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "squamous cell lung carcinoma",
+   "text": "Doxorubicin, when used in a targeted delivery system, can effectively reduce tumor burden and eradicate tumors in squamous cell lung carcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 7940982",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "7940982",
+    "quote": "sterically stabilized liposomes, containing entrapped doxorubicin, targeted to squamous cell lung carcinoma by means of specific antibodies attached at the liposome surface are capable of reducing tumour burden to a significant extent and eradicating tumour in a significant percentage of mice.",
+    "detail": "abstract directly states the claim's content"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "doxorubicin",
+   "object": "squamous cell lung carcinoma",
+   "text": "Given the association of TOP2A with squamous cell lung carcinoma and the mechanism of action of doxorubicin, doxorubicin may be effective in treating squamous cell lung carcinoma by targeting TOP2A.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "7940982",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "8687146",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "6189445",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "7940982",
+   "title": "Long-circulating (sterically stabilized) liposomes for targeted drug delivery.",
+   "journal": "Trends in pharmacological sciences",
+   "year": 1994,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7940982/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "8687146",
+   "title": "Retinoblastoma (Rb) protein expression and resistance in squamous cell lung carcinomas.",
+   "journal": "Anticancer research",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8687146/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "6189445",
+   "title": "Doxorubicin, vincristine, bleomycin, cytembena and cisplatin as combination chemotherapy for squamous cell lung cancer.",
+   "journal": "Anticancer research",
+   "year": 1983,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6189445/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29599344",
+   "title": "Racial Disparities in the Molecular Landscape of Cancer.",
+   "journal": "Anticancer research",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29599344/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24135250",
+   "title": "Association between clinical pathology and multiple genes mRNA expression in Chinese patients with NSCLC.",
+   "journal": "Journal of cancer research and therapeutics",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24135250/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40729680",
+   "title": "Inhibition of UBE2C Promotes Parkin-Mediated K63-Linked Ubiquitination of TOP2A to Induce Senescence and Increase Sensitivity of Doxorubicin in Breast Cancer.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40729680/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38853265",
+   "title": "Optimizing perioperative treatment for potentially resectable stage III squamous cell lung carcinoma: promising results of a condensed four-cycle regimen with tislelizumaband chemotherapy.",
+   "journal": "BMC medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38853265/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30739019",
+   "title": "A randomised phase II clinical trial of nab-paclitaxel and carboplatin compared with gemcitabine and carboplatin as first-line therapy in advanced squamous cell lung carcinoma (C-TONG1002).",
+   "journal": "European journal of cancer (Oxford, England : 1990)",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30739019/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "37955377",
+   "title": "A Dual-Mechanism Targeted Bioorthogonal Prodrug Therapy.",
+   "journal": "Bioconjugate chemistry",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37955377/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "34990700",
+   "title": "Hydroxyapatite-binding albumin nanoclusters for enhancing bone tumor chemotherapy.",
+   "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34990700/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "37686513",
+   "title": "Genetics of ABCB1 in Cancer.",
+   "journal": "Cancers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37686513/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:11:09+00:00"
+ }
+}

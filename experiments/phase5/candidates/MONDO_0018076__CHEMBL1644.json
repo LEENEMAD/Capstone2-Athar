@@ -1,0 +1,166 @@
+{
+ "candidate_id": "MONDO_0018076__CHEMBL1644",
+ "disease_id": "MONDO_0018076",
+ "disease_name": "tuberculosis",
+ "drug_id": "CHEMBL1644",
+ "drug_name": "cefadroxil",
+ "explanation": "Cefadroxil shows good bactericidal activity against Mycobacterium tuberculosis H37Rv and some clinical isolates. Cefadroxil, due to its bactericidal activity and synergistic interactions, may be a promising oral treatment option for tuberculosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cefadroxil",
+   "object": "tuberculosis",
+   "text": "Cefadroxil shows good bactericidal activity against Mycobacterium tuberculosis H37Rv and some clinical isolates.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 9055496",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "9055496",
+    "quote": "The bactericidal activity (BA) of cefadroxil, a semisynthetic cephalosporin antibiotic, against M. tuberculosis H37Rv was studied in Middlebrook 7H9 medium. Cefadroxil showed good BA (average fall of viable counts = log10 0.32 colony forming units/ml/day) against the log phase culture of M. tuberculosis H37Rv.",
+    "detail": "Directly states good bactericidal activity against M. tuberculosis H37Rv."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cefadroxil",
+   "object": "tuberculosis",
+   "text": "Cefadroxil has a minimal inhibitory concentration (MIC) of 10 micrograms/ml or less for M. tuberculosis H37Rv and 55.1% of 29 clinical isolates tested.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: MIC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cefadroxil",
+   "object": "tuberculosis",
+   "text": "Cefadroxil, due to its bactericidal activity and synergistic interactions, may be a promising oral treatment option for tuberculosis.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 36830246",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "36830246",
+    "quote": "Amoxicillin-clavulanate and cefadroxil are oral medications that are readily available, and well tolerated with an excellent safety and pharmacokinetic profile that could constitute a promising alternative option for Mkn therapy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36830246",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Amoxicillin-clavulanate and cefadroxil are oral medications that are readily available, and well tolerated with an excellent safety and pharmacokinetic profile that could constitute a promising alternative option for Mkn therapy."
+     },
+     {
+      "id": "P2",
+      "pmid": "39394664",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The order of activity of beta-lactams was cefadroxil > tebipenem > cephradine > cephalexin > cefdinir > penicillin V > flucloxacillin."
+     },
+     {
+      "id": "P3",
+      "pmid": "9055496",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The bactericidal activity (BA) of cefadroxil, a semisynthetic cephalosporin antibiotic, against M. tuberculosis H37Rv was studied in Middlebrook 7H9 medium."
+     }
+    ],
+    "detail": "3 direct studies judged separately: limited in PMID 36830246, 39394664, 9055496"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36830246",
+   "title": "Repurposing \u03b2-Lactams for the Treatment of Mycobacterium kansasii Infections: An In Vitro Study.",
+   "journal": "Antibiotics (Basel, Switzerland)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36830246/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39394664",
+   "title": "Synergistic oral beta-lactam combinations for treating tuberculosis.",
+   "journal": "Journal of applied microbiology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39394664/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9055496",
+   "title": "In vitro susceptibility of clinical isolates of Mycobacterium tuberculosis to cefadroxil--a cephalosporin antibiotic.",
+   "journal": "The Indian journal of medical research",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9055496/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:05:56+00:00"
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "candidate_id": "MONDO_0001056__CHEMBL1201752",
+ "disease_id": "MONDO_0001056",
+ "disease_name": "gastric cancer",
+ "drug_id": "CHEMBL1201752",
+ "drug_name": "ixabepilone",
+ "explanation": "Ixabepilone inhibits TUBB4B, a gene associated with gastric cancer. Ixabepilone inhibits TUBB2A, a gene associated with gastric cancer. Ixabepilone is active in Asian patients with advanced gastric cancer and shows a toxicity profile similar to those previously reported in other tumor types.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ixabepilone",
+   "object": "TUBB4B",
+   "text": "Ixabepilone inhibits TUBB4B, a gene associated with gastric cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB4B [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB4B [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ixabepilone",
+   "object": "TUBB2A",
+   "text": "Ixabepilone inhibits TUBB2A, a gene associated with gastric cancer.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "ixabepilone",
+   "object": "gastric cancer",
+   "text": "Silencing A7-nAChR levels increases the sensitivity of gastric cancer cells to ixabepilone treatment.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: A7",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ixabepilone",
+   "object": "gastric cancer",
+   "text": "Ixabepilone is active in Asian patients with advanced gastric cancer and shows a toxicity profile similar to those previously reported in other tumor types.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 22886073",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22886073",
+    "quote": "Ixabepilone is active in Asian patients with advanced gastric cancer and shows a toxicity profile similar to those previously reported in other tumor types.",
+    "detail": "directly states the claim's content"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ixabepilone",
+   "object": "gastric cancer",
+   "text": "Ixabepilone may be effective in treating gastric cancer by targeting tubulin beta subunits, particularly TUBB2A and TUBB4B, and potentially through modulating A7-nAChR expression.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: A7",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26790437",
+   "title": "Silencing A7-nAChR levels increases the sensitivity of gastric cancer cells to ixabepilone treatment.",
+   "journal": "Tumour biology : the journal of the International Society for Oncodevelopmental Biology and Medicine",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26790437/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "22886073",
+   "title": "A phase II trial of ixabepilone in Asian patients with advanced gastric cancer previously treated with fluoropyrimidine-based chemotherapy.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22886073/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "19101138",
+   "title": "Lessons learned from independent central review.",
+   "journal": "European journal of cancer (Oxford, England : 1990)",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19101138/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "16586011",
+   "title": "A multi-center phase II study of BMS-247550 (Ixabepilone) by two schedules in patients with metastatic gastric adenocarcinoma previously treated with a taxane.",
+   "journal": "Investigational new drugs",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16586011/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "33006960",
+   "title": "Circular RNA circ_C16orf62 Suppresses Cell Growth in Gastric Cancer by miR-421/Tubulin beta-2A Chain (TUBB2A) Axis.",
+   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33006960/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28819095",
+   "title": "Non-coding RNAs participate in the regulatory network of CLDN4 via ceRNA mediated miRNA evasion.",
+   "journal": "Nature communications",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28819095/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39706253",
+   "title": "LncRNA FIRRE drives gastric cancer progression via ZFP64-mediated TUBB3 promoter activation.",
+   "journal": "Cancer letters",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39706253/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "41129675",
+   "title": "TUBB3 (\u03b2III-tubulin) drives gastric cancer progression and poor prognosis by regulating cell cycle and invadopodia formation.",
+   "journal": "Cancer biomarkers : section A of Disease markers",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41129675/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35149854",
+   "title": "Randomised phase II trial of weekly ixabepilone \u00b1 biweekly bevacizumab for platinum-resistant or refractory ovarian/fallopian tube/primary peritoneal cancer.",
+   "journal": "British journal of cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35149854/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "23935969",
+   "title": "Ixabepilone administered weekly or every three weeks in HER2-negative metastatic breast cancer patients; a randomized non-comparative phase II trial.",
+   "journal": "PloS one",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23935969/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T15:13:35+00:00"
+ }
+}

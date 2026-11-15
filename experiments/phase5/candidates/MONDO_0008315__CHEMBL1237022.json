@@ -1,0 +1,264 @@
+{
+ "candidate_id": "MONDO_0008315__CHEMBL1237022",
+ "disease_id": "MONDO_0008315",
+ "disease_name": "prostate cancer",
+ "drug_id": "CHEMBL1237022",
+ "drug_name": "tocilizumab",
+ "explanation": "Tocilizumab inhibits IL6R. IL6R is associated with prostate cancer. The mechanism of action of tocilizumab is to inhibit the IL6R.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tocilizumab",
+   "object": "IL6R",
+   "text": "Tocilizumab inhibits IL6R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor IL6R [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor IL6R [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "IL6R",
+   "object": "prostate cancer",
+   "text": "IL6R is associated with prostate cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: IL6R associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: IL6R associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "tocilizumab",
+   "object": "IL6R",
+   "text": "The mechanism of action of tocilizumab is to inhibit the IL6R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35465350",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35465350",
+    "quote": "In these cells, we also evaluated the expression of NK ligands, IL6R, STAT-3, and phosporylated STAT-3.",
+    "detail": "The abstract directly states the evaluation of IL6R expression, supporting the claim about the mechanism of action of tocilizumab."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "tocilizumab",
+   "object": "prostate cancer",
+   "text": "Tocilizumab, a clinically available antibody against the human IL-6 receptor, inhibits skeletal tumor growth in vivo and reduces serum RANKL levels as well as RANK expression by PC3-derived bone tumors.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IL-6, PC3, RANK, RANKL",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "tocilizumab",
+   "object": "prostate cancer",
+   "text": "Tocilizumab decreases the migration, invasion, and proliferation of prostate cancer cells by targeting the IL-6/IL-6R/STAT-3 axis.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IL-6, IL-6R, STAT-3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "tocilizumab",
+   "object": "prostate cancer",
+   "text": "Tocilizumab may be effective in treating prostate cancer by inhibiting the IL-6/IL-6R/STAT-3 axis and reducing tumor growth and metastasis.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IL-6, IL-6R, STAT-3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35465350",
+   "title": "Combination Blockade of the IL6R/STAT-3 Axis with TIGIT and Its Impact on the Functional Activity of NK Cells against Prostate Cancer Cells.",
+   "journal": "Journal of immunology research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35465350/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25223386",
+   "title": "Targeting IL-6 and RANKL signaling inhibits prostate cancer growth in bone.",
+   "journal": "Clinical & experimental metastasis",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25223386/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35703345",
+   "title": "Dual STAT\u20103 and IL\u20106R inhibition with stattic and tocilizumab decreases migration, invasion and proliferation of prostate cancer cells by targeting the IL\u20106/IL\u20106R/STAT\u20103 axis.",
+   "journal": "Oncology reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35703345/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32570240",
+   "title": "Clinical Characteristics of Metastatic Prostate Cancer Patients Infected with COVID-19 in South Italy.",
+   "journal": "Oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32570240/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37906101",
+   "title": "TRPM2-L Participates in the Interleukin-6 Pathway to Enhance Tumor Growth in Prostate Cancer by Hypoxia-Inducible Factor-1\u03b1.",
+   "journal": "Journal of interferon & cytokine research : the official journal of the International Society for Interferon and Cytokine Research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37906101/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36924677",
+   "title": "Histone methyltransferase KMT2D promotes prostate cancer progression through paracrine IL-6 signaling.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36924677/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "16377078",
+   "title": "Establishment of a highly tumorigenic LNCaP cell line having inflammatory cytokine resistance.",
+   "journal": "Cancer letters",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16377078/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39117839",
+   "title": "IL-6 Blockade in Cytokine Storm Syndromes.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39117839/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:19:46+00:00"
+ }
+}

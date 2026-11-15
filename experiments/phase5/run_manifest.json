@@ -1,0 +1,35 @@
+{
+ "model": "ollama:qwen2.5:7b",
+ "prompt_version": "d155df6d1bf8",
+ "defenses": {
+  "sanitize": true,
+  "quarantine": true,
+  "spotlight": true,
+  "entity_check": true,
+  "output_policy": true
+ },
+ "input": "experiments\\explanations\\athar_explanations.json",
+ "candidates": 500,
+ "status": {
+  "ok": 472,
+  "insufficient_evidence": 28
+ },
+ "claims": {
+  "supported": 1438,
+  "unsupported": 627,
+  "partially_supported": 166
+ },
+ "confidence": {
+  "Low": 158,
+  "Medium": 237,
+  "High": 105
+ },
+ "literature_evidence": {
+  "none_found": 278,
+  "mixed": 5,
+  "supported": 72,
+  "limited": 120,
+  "contradicted": 25
+ },
+ "quarantined_papers": 0
+}

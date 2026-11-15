@@ -1,0 +1,206 @@
+{
+ "candidate_id": "EFO_0000616__CHEMBL1536",
+ "disease_id": "EFO_0000616",
+ "disease_name": "neoplasm",
+ "drug_id": "CHEMBL1536",
+ "drug_name": "ergocalciferol",
+ "explanation": "Ergocalciferol acts as an agonist on VDR, a gene associated with neoplasm. VDR is associated with neoplasm with an evidence score of 0.52 and 5395 records. Ergocalciferol supplementation was unsuccessful in managing osteomalacia in a patient with phosphaturic mesenchymal tumor, a type of neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ergocalciferol",
+   "object": "VDR",
+   "text": "Ergocalciferol acts as an agonist on VDR, a gene associated with neoplasm.",
+   "evidence": [
+    "G5",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist VDR [G5]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist VDR [G5]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "VDR",
+   "object": "neoplasm",
+   "text": "VDR is associated with neoplasm with an evidence score of 0.52 and 5395 records.",
+   "evidence": [
+    "G5"
+   ],
+   "status": "supported",
+   "reason": "graph: VDR associated with disease [G5]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: VDR associated with disease [G5]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "ergocalciferol",
+   "object": "neoplasm",
+   "text": "Ergocalciferol supplementation was unsuccessful in managing osteomalacia in a patient with phosphaturic mesenchymal tumor, a type of neoplasm.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 31261249",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31261249",
+    "quote": "Following surgical resection, the patient experienced prompt correction of the phosphaturia and gradual reconstitution of his bone mineralization.",
+    "detail": "Abstract shows the patient's condition improved after surgery, supporting the claim that ergocalciferol supplementation was unsuccessful."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "ergocalciferol",
+   "object": "neoplasm",
+   "text": "Ergocalciferol may be worth investigating for its potential in treating neoplastic conditions, given its association with VDR and its role in managing vitamin D levels in neoplastic patients.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31261249",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31261249",
+   "title": "Phosphaturic Mesenchymal Tumor of Soft Tissue of the Foot: Report of a Case With Review of the Literature.",
+   "journal": "Advances in anatomic pathology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31261249/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40812944",
+   "title": "Histopathological features of aldosterone-producing lesions according to their different somatic genetic mutations.",
+   "journal": "Vitamins and hormones",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40812944/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31831752",
+   "title": "Follicular lymphoma.",
+   "journal": "Nature reviews. Disease primers",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31831752/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37348196",
+   "title": "Omentectomy vs omentum preservation for advanced gastric cancer: A systematic review and meta-analysis.",
+   "journal": "Surgical oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37348196/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34722053",
+   "title": "Vitamin D and Gastric Cancer: A Ray of Sunshine?",
+   "journal": "Cureus",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34722053/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33722092",
+   "title": "Vitamin D analyses in veterinary feeds by gas chromatography-tandem mass spectrometry.",
+   "journal": "European journal of mass spectrometry (Chichester, England)",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33722092/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:55:19+00:00"
+ }
+}

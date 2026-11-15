@@ -1,0 +1,200 @@
+{
+ "candidate_id": "EFO_0002918__CHEMBL852",
+ "disease_id": "EFO_0002918",
+ "disease_name": "rhabdomyosarcoma",
+ "drug_id": "CHEMBL852",
+ "drug_name": "melphalan",
+ "explanation": "High-dose melphalan has yielded both high response rates and improved survival in poor-prognosis patients with rhabdomyosarcoma. Striking activity has been observed in previously untreated patients with rhabdomyosarcoma, a disease not generally considered responsive to alkylating agents. Given melphalan's high response rates and improved survival in rhabdomyosarcoma, further investigation of its use as a treatment for this disease is warranted.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "rhabdomyosarcoma",
+   "text": "High-dose melphalan has yielded both high response rates and improved survival in poor-prognosis patients with rhabdomyosarcoma.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 3054005",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "3054005",
+    "quote": "In contrast, in poor-prognosis patients with non-Hodgkin's lymphoma, Hodgkin's disease, multiple myeloma, or neuroblastoma, high-dose melphalan-containing regimens have yielded both high response rates and improved survival, despite considerable toxicity.",
+    "detail": "Abstract mentions improved survival but does not specify rhabdomyosarcoma."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "rhabdomyosarcoma",
+   "text": "Striking activity has been observed in previously untreated patients with rhabdomyosarcoma, a disease not generally considered responsive to alkylating agents.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 3054005",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "3054005",
+    "quote": "striking activity has been observed in previously untreated patients with rhabdomyosarcoma, a disease not generally considered responsive to alkylating agents.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "melphalan",
+   "object": "rhabdomyosarcoma",
+   "text": "Given melphalan's high response rates and improved survival in rhabdomyosarcoma, further investigation of its use as a treatment for this disease is warranted.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 8472431",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "8472431",
+    "quote": "Although the responsiveness of rhabdomyosarcoma to chemotherapy varies greatly among tumors with different primary sites and with different histologic features, the overall results of chemotherapy have been more impressive in rhabdomyosarcoma than in any other form of soft-tissue sarcoma.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "8472431",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Although the responsiveness of rhabdomyosarcoma to chemotherapy varies greatly among tumors with different primary sites and with different histologic features, the overall results of chemotherapy have been more impressive in rhabdomyosarcoma than in any other form of soft-tissue sarcoma."
+     },
+     {
+      "id": "P2",
+      "pmid": "2040029",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "2582434",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "10642802",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "3054005",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "When administered at high doses (greater than 140 mg/m2) requiring bone marrow reinfusion, melphalan effects a high response rate (but no improvement in survival) in a variety of nonhematologic tumor types, including resistant tumors such as melanoma and colon carcinoma."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 8472431, 3054005"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "8472431",
+   "title": "Rhabdomyosarcoma.",
+   "journal": "Clinical orthopaedics and related research",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8472431/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "2040029",
+   "title": "Melphalan-induced toxicity in nude mice following pretreatment with buthionine sulfoximine.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2040029/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "2582434",
+   "title": "Establishment of a melphalan-resistant rhabdomyosarcoma xenograft with cross-resistance to vincristine and enhanced sensitivity following buthionine sulfoximine-mediated glutathione depletion.",
+   "journal": "Cancer research",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2582434/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "10642802",
+   "title": "High-dose busulfan/melphalan as conditioning for autologous PBPC transplantation in pediatric patients with solid tumors.",
+   "journal": "Bone marrow transplantation",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10642802/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "3054005",
+   "title": "The systemic administration of intravenous melphalan.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 1988,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3054005/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:12:50+00:00"
+ }
+}

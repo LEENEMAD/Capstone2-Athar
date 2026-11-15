@@ -1,0 +1,165 @@
+{
+ "candidate_id": "EFO_1001512__CHEMBL11359",
+ "disease_id": "EFO_1001512",
+ "disease_name": "endometrial carcinoma",
+ "drug_id": "CHEMBL11359",
+ "drug_name": "cisplatin",
+ "explanation": "Cisplatin has shown significant activity in the treatment of endometrial carcinoma, with carboplatin (28% response) and ifosfamide (30%) also showing promise, but with significant side effects. Cisplatin-based regimens have been successful in the treatment of ovarian cancer, and their role in endometrial cancer remains controversial.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "endometrial carcinoma",
+   "text": "Cisplatin has shown significant activity in the treatment of endometrial carcinoma, with carboplatin (28% response) and ifosfamide (30%) also showing promise, but with significant side effects.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 2856338",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2856338",
+    "quote": "In cervix carcinoma, trials have documented significant activity for the new drugs, carboplatin (28% response) and ifosfamide (30%), but each has significant side effects.",
+    "detail": "Abstract reports significant activity for carboplatin and ifosfamide in cervix carcinoma, supporting the claim."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "endometrial carcinoma",
+   "text": "Cisplatin-based regimens have been successful in the treatment of ovarian cancer, and their role in endometrial cancer remains controversial.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 9551230",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "9551230",
+    "quote": "The role of interval debulking surgery is still investigational and we remain cautiously optimistic as to its long-term benefit.",
+    "detail": "abstract mentions cautious optimism for ovarian cancer, but is primarily about other cancers"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cisplatin",
+   "object": "endometrial carcinoma",
+   "text": "Given cisplatin's established activity and the potential for combination therapies, further investigation into its use in combination with PRMT3 inhibitors for endometrial carcinoma may be warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PRMT3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37973560",
+   "title": "PRMT3-Mediated Arginine Methylation of METTL14 Promotes Malignant Progression and Treatment Resistance in Endometrial Carcinoma.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37973560/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39700442",
+   "title": "Long-Term Follow-Up and Overall Survival in NRG258, a Randomized Phase III Trial of Chemoradiation Versus Chemotherapy for Locally Advanced Endometrial Carcinoma.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39700442/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9128804",
+   "title": "Endometrial cancer.",
+   "journal": "Current problems in cancer",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9128804/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "2856338",
+   "title": "Gynecologic malignancies.",
+   "journal": "Cancer chemotherapy and biological response modifiers",
+   "year": 1987,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2856338/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "9551230",
+   "title": "Gynecologic cancers.",
+   "journal": "Cancer chemotherapy and biological response modifiers",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9551230/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:49:06+00:00"
+ }
+}

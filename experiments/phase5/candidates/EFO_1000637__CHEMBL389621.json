@@ -1,0 +1,289 @@
+{
+ "candidate_id": "EFO_1000637__CHEMBL389621",
+ "disease_id": "EFO_1000637",
+ "disease_name": "acute respiratory distress syndrome",
+ "drug_id": "CHEMBL389621",
+ "drug_name": "hydrocortisone",
+ "explanation": "Hydrocortisone acts as an agonist on the glucocorticoid receptor NR3C1. NR3C1 is associated with acute respiratory distress syndrome. Low-dose corticosteroids, defined as less than or equal to 400 mg hydrocortisone equivalent daily, can reduce mortality of patients with severe pulmonary infections. Given the association between NR3C1 and acute respiratory distress syndrome, and the evidence that hydrocortisone, a NR3C1 agonist, improves outcomes in severe pulmonary infections and reduces mortality in severe community-acquired pneumonia, hydrocortisone may be effective in treating acute respiratory distress syndrome.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "hydrocortisone",
+   "object": "NR3C1",
+   "text": "Hydrocortisone acts as an agonist on the glucocorticoid receptor NR3C1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "acute respiratory distress syndrome",
+   "text": "NR3C1 is associated with acute respiratory distress syndrome.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "hydrocortisone",
+   "object": "improves outcomes in severe pulmonary infections",
+   "text": "Low-dose corticosteroids, defined as less than or equal to 400 mg hydrocortisone equivalent daily, can reduce mortality of patients with severe pulmonary infections.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 38865154",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38865154",
+    "quote": "Low-dose corticosteroids, defined as less than or equal to 400 mg hydrocortisone equivalent daily, can reduce mortality of patients with severe COVID-19, community-acquired pneumonia, and Pneumocystis pneumonia.",
+    "detail": "Directly states the claim."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "hydrocortisone",
+   "object": "reduces mortality in severe CAP",
+   "text": "Hydrocortisone was associated with a reduction in the rate of all-cause mortality in patients with severe community-acquired pneumonia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38262670",
+    "quote": "",
+    "rejected_quote": "hydrocortisone was associated with an approximately 50% lower mortality risk (RR, 0.48 (95% CI 0.32 to 0.72); I2=0.00%). | Corticosteroids were associated with a lower rate of all-cause mortality (risk ratio (RR), 0.70 (95% CI 0.54 to 0.90); I2=0.00%).",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "hydrocortisone",
+   "object": "may be effective in treating acute respiratory distress syndrome",
+   "text": "Given the association between NR3C1 and acute respiratory distress syndrome, and the evidence that hydrocortisone, a NR3C1 agonist, improves outcomes in severe pulmonary infections and reduces mortality in severe community-acquired pneumonia, hydrocortisone may be effective in treating acute respiratory distress syndrome.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 38865154",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38865154",
+    "quote": "Corticosteroids mitigate the immune response to infection and improve outcomes for patients with several types of severe pulmonary infections.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38865154",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Corticosteroids mitigate the immune response to infection and improve outcomes for patients with several types of severe pulmonary infections."
+     },
+     {
+      "id": "P2",
+      "pmid": "38262670",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34957747",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "34345130",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "23353941",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 38865154"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38865154",
+   "title": "Low-Dose Corticosteroids for Critically Ill Adults With Severe Pulmonary Infections: A Review.",
+   "journal": "JAMA",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38865154/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38262670",
+   "title": "Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis.",
+   "journal": "BMJ open respiratory research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38262670/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34957747",
+   "title": "Current situation in ARDS in the light of recent studies: Classification, epidemiology and pharmacotherapeutics.",
+   "journal": "Tuberkuloz ve toraks",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34957747/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34345130",
+   "title": "Tuberculosis in Intensive Care Unit.",
+   "journal": "Indian journal of critical care medicine : peer-reviewed, official publication of Indian Society of Critical Care Medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34345130/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "23353941",
+   "title": "Surviving sepsis campaign: international guidelines for management of severe sepsis and septic shock: 2012.",
+   "journal": "Critical care medicine",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23353941/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33723251",
+   "title": "Plasma IL-6 levels following corticosteroid therapy as an indicator of ICU length of stay in critically ill COVID-19 patients.",
+   "journal": "Cell death discovery",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33723251/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36460583",
+   "title": "SFTPB (rs11130866) and NR3C1 (rs41423247) gene variants as potential clinical biomarkers for personalized treatment strategy selection in patients with severe COVID-19 pneumonia.",
+   "journal": "Respiratory investigation",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36460583/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40995703",
+   "title": "Glucocorticoid receptor polymorphisms and bone mineral density in patients receiving conventional glucocorticoid replacement.",
+   "journal": "Endokrynologia Polska",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40995703/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34601003",
+   "title": "Stress-induced glucocorticoids alter the Leydig cells' timing and steroidogenesis-related systems.",
+   "journal": "Molecular and cellular endocrinology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34601003/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:10:24+00:00"
+ }
+}

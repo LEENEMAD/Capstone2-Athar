@@ -1,0 +1,288 @@
+{
+ "candidate_id": "EFO_0000641__CHEMBL3137343",
+ "disease_id": "EFO_0000641",
+ "disease_name": "papillary thyroid carcinoma",
+ "drug_id": "CHEMBL3137343",
+ "drug_name": "pembrolizumab",
+ "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with papillary thyroid carcinoma. Pembrolizumab has shown efficacy in the treatment of papillary thyroid carcinoma. Pembrolizumab may be effective in treating papillary thyroid carcinoma due to its inhibition of PDCD1 and its demonstrated efficacy in other cancers.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pembrolizumab",
+   "object": "PDCD1",
+   "text": "Pembrolizumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "papillary thyroid carcinoma",
+   "text": "PDCD1 is associated with papillary thyroid carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "pembrolizumab",
+   "object": "PDCD1",
+   "text": "The mechanism of action of pembrolizumab involves inhibiting PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "34859901",
+    "quote": "",
+    "detail": "abstract does not mention PDCD1 or the mechanism of action of pembrolizumab"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "papillary thyroid carcinoma",
+   "text": "Pembrolizumab has shown efficacy in the treatment of papillary thyroid carcinoma.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 32507101",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "32507101",
+    "quote": "To our knowledge, this is the first case report showing the efficacy of nivolumab in the treatment of metastatic papillary thyroid carcinoma.",
+    "detail": "The abstract reports a case of response to nivolumab, an immune checkpoint inhibitor, in papillary thyroid carcinoma, but does not provide a primary endpoint or statistical significance."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pembrolizumab",
+   "object": "papillary thyroid carcinoma",
+   "text": "Pembrolizumab may be effective in treating papillary thyroid carcinoma due to its inhibition of PDCD1 and its demonstrated efficacy in other cancers.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 32507101",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32507101",
+    "quote": "To our knowledge, this is the first case report showing the efficacy of nivolumab in the treatment of metastatic papillary thyroid carcinoma.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34859901",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41646709",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "32507101",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "To our knowledge, this is the first case report showing the efficacy of nivolumab in the treatment of metastatic papillary thyroid carcinoma."
+     },
+     {
+      "id": "P4",
+      "pmid": "39472260",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "32960462",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 32507101"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34859901",
+   "title": "Platycodin D inhibits the malignant progression of papillary thyroid carcinoma by NF-\u03baB and enhances the therapeutic efficacy of pembrolizumab.",
+   "journal": "Drug development research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34859901/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41646709",
+   "title": "ICI-induced Granulomatous Sialadenitis is Responsive to Prednisone.",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41646709/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32507101",
+   "title": "Advanced papillary thyroid carcinoma responding to nivolumab.",
+   "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32507101/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39472260",
+   "title": "Neoadjuvant systemic therapy for inoperable differentiated thyroid cancers: Impact on tumor resectability.",
+   "journal": "Surgery",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39472260/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32960462",
+   "title": "CKS1B promotes cell proliferation and invasion by activating STAT3/PD-L1 and phosphorylation of Akt signaling in papillary thyroid carcinoma.",
+   "journal": "Journal of clinical laboratory analysis",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32960462/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41249602",
+   "title": "Integrated bulk and single-cell transcriptomic profiling reveals NECTIN-TIGIT interaction underlies T cell exhaustion in papillary thyroid carcinoma.",
+   "journal": "Clinical and experimental medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41249602/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39586745",
+   "title": "High Expression of Immune Checkpoint Molecules in Different Types of Thyroid Cancer.",
+   "journal": "Iranian journal of allergy, asthma, and immunology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39586745/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34671202",
+   "title": "Immunotherapy in colorectal cancer: current achievements and future perspective.",
+   "journal": "International journal of biological sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34671202/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:57:24+00:00"
+ }
+}

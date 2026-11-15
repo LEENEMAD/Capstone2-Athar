@@ -1,0 +1,146 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL852",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL852",
+ "drug_name": "melphalan",
+ "explanation": "Melphalan was used in a conditioning regimen for allogeneic peripheral blood stem cell transplantation in a patient with T-cell acute lymphoblastic leukemia. Melphalan was part of a regimen that included busulfan and total body irradiation for conditioning before stem cell transplantation in a patient with T-cell acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Melphalan was used in a conditioning regimen for allogeneic peripheral blood stem cell transplantation in a patient with T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 10483141",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10483141",
+    "quote": "The conditioning regimen consisted of busulfan (140 mg/m2/d for 2 days), total body irradiation (12 Gy) and melphalan (210 mg/m2).",
+    "detail": "abstract directly states the use of melphalan in the conditioning regimen"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Melphalan was part of a regimen that included busulfan and total body irradiation for conditioning before stem cell transplantation in a patient with T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 10483141",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10483141",
+    "quote": "The conditioning regimen consisted of busulfan (140 mg/m2/d for 2 days), total body irradiation (12 Gy) and melphalan (210 mg/m2).",
+    "detail": "The abstract directly states the use of melphalan in the conditioning regimen."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "melphalan",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Given its use in conditioning regimens for T-cell acute lymphoblastic leukemia, melphalan may have therapeutic potential for this disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38302839",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "10483141",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38302839",
+   "title": "Nelarabine-containing salvage therapy and conditioning regimen in transplants for pediatric T-cell acute lymphoblastic leukemia and lymphoma.",
+   "journal": "International journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38302839/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "10483141",
+   "title": "[Infantile T cell acute lymphoblastic leukemia complicated by thrombotic microangiopathy and human herpes virus 6 infection after allogeneic peripheral blood stem cell transplantation using CD34-positive cells].",
+   "journal": "[Rinsho ketsueki] The Japanese journal of clinical hematology",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10483141/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:32:16+00:00"
+ }
+}

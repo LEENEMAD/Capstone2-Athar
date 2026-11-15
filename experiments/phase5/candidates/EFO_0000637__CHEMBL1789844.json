@@ -1,0 +1,182 @@
+{
+ "candidate_id": "EFO_0000637__CHEMBL1789844",
+ "disease_id": "EFO_0000637",
+ "disease_name": "osteosarcoma",
+ "drug_id": "CHEMBL1789844",
+ "drug_name": "ipilimumab",
+ "explanation": "Ipilimumab showed some clinical activity in osteosarcoma, with two patients experiencing sustained partial responses and four patients having stable disease. Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma. Ipilimumab may be effective in treating osteosarcoma due to its ability to induce immune responses and stabilize tumor manifestations.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "ipilimumab",
+   "object": "osteosarcoma",
+   "text": "Ipilimumab showed some clinical activity in osteosarcoma, with two patients experiencing sustained partial responses and four patients having stable disease.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36190525",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36190525",
+    "quote": "Two patients had clinically significant sustained partial responses (1 rhabdomyosarcoma, 1 Ewing sarcoma) and 4 had stable disease.",
+    "detail": "Abstract reports sustained partial responses and stable disease in osteosarcoma patients."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "ipilimumab",
+   "object": "osteosarcoma",
+   "text": "Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34422638",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34422638",
+    "quote": "In an individual therapy attempt, an ongoing and profound remission of all tumor manifestations due to four cycles of immunotherapy with ipilimumab and nivolumab was reached.",
+    "detail": "The abstract directly states the profound remission of all tumor manifestations in a patient with metastatic advanced osteosarcoma."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "ipilimumab",
+   "object": "osteosarcoma",
+   "text": "Ipilimumab may be effective in treating osteosarcoma due to its ability to induce immune responses and stabilize tumor manifestations.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 26534966",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "26534966",
+    "quote": "Six subjects had confirmed stable disease for 4 to 10 cycles (melanoma, osteosarcoma, clear cell sarcoma, and synovial sarcoma).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26534966",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Six subjects had confirmed stable disease for 4 to 10 cycles (melanoma, osteosarcoma, clear cell sarcoma, and synovial sarcoma)."
+     },
+     {
+      "id": "P2",
+      "pmid": "36190525",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34422638",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This report presents the case of a 37-year-old patient with metastatic advanced osteosarcoma, who had no more established options for tumor treatment left."
+     },
+     {
+      "id": "P4",
+      "pmid": "31635553",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Treatment of our patient with the combination of an anti-PD-1 antibody (Nivolumab) and an anti-CTLA4 antibody (Ipilimumab) showed a stabilization of life-threatening retrocardiac tumoral masses that had previous significantly progressed despite radiotherapy, while one bone lesion in the right os ilium was growing and needed treatment with concomitant radiotherapy."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 26534966, 34422638, 31635553"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26534966",
+   "title": "Phase I Clinical Trial of Ipilimumab in Pediatric Patients with Advanced Solid Tumors.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26534966/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36190525",
+   "title": "A Phase I/II Trial of Nivolumab plus Ipilimumab in Children and Young Adults with Relapsed/Refractory Solid Tumors: A Children's Oncology Group Study ADVL1412.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36190525/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34422638",
+   "title": "Case Report: Dual Checkpoint Inhibition in Advanced Metastatic Osteosarcoma Results in Remission of All Tumor Manifestations-A Report of a Stunning Success in a 37-Year-Old Patient.",
+   "journal": "Frontiers in oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34422638/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "31635553",
+   "title": "NGS-analysis to the rescue: dual checkpoint inhibition in metastatic osteosarcoma - a case report and review of the literature.",
+   "journal": "Acta clinica Belgica",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31635553/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:46:40+00:00"
+ }
+}

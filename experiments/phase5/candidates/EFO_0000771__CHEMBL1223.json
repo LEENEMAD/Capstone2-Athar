@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0000771__CHEMBL1223",
+ "disease_id": "EFO_0000771",
+ "disease_name": "bacterial disease",
+ "drug_id": "CHEMBL1223",
+ "drug_name": "penicillin g",
+ "explanation": "Penicillin G was effective in treating cutaneous diphtheria, cervicofacial actinomycosis, and pelvic actinomycosis. Penicillin G was used to treat malignant syphilis in a young woman. Penicillin g may be worth investigating as a treatment for bacterial disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "penicillin g",
+   "object": "bacterial disease",
+   "text": "Penicillin G was effective in treating cutaneous diphtheria, cervicofacial actinomycosis, and pelvic actinomycosis.",
+   "evidence": [
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 2751201",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2751201",
+    "quote": "Treatment with Penicillin G or V for six weeks produced a favourable response.",
+    "detail": "Abstracts provide evidence for the effectiveness of penicillin G in treating cervicofacial actinomycosis."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "penicillin g",
+   "object": "bacterial disease",
+   "text": "Penicillin G was used to treat malignant syphilis in a young woman.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36217269",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36217269",
+    "quote": "MS was diagnosed according to established MS diagnostic criteria. The lesions regressed after treatment with 2 400 000 units penicillin G benzathine by intramuscular injection weekly for three consecutive weeks.",
+    "detail": "Abstract directly states the treatment with penicillin G resulted in regression of lesions in a case of malignant syphilis."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "penicillin g",
+   "object": "bacterial disease",
+   "text": "Penicillin g may be worth investigating as a treatment for bacterial disease.",
+   "evidence": [],
+   "source": "system",
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 2751201",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2751201",
+    "quote": "Treatment with Penicillin G or V for six weeks produced a favourable response.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35384775",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36217269",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "26525966",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The patient was treated with penicillin G and erythromycin, followed by a slow healing of the lesion."
+     },
+     {
+      "id": "P4",
+      "pmid": "2751201",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Treatment with Penicillin G or V for six weeks produced a favourable response."
+     },
+     {
+      "id": "P5",
+      "pmid": "19188130",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 2751201; limited in PMID 26525966"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35384775",
+   "title": "The treatment outcome and predictors of serological response in syphilis in a sexually transmitted infections center, China.",
+   "journal": "International journal of STD & AIDS",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35384775/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36217269",
+   "title": "Malignant syphilis in a young woman: A case report.",
+   "journal": "The Journal of international medical research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36217269/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26525966",
+   "title": "[Cutaneous diphtheria after a minor injury in Sri Lanka].",
+   "journal": "Der Hautarzt; Zeitschrift fur Dermatologie, Venerologie, und verwandte Gebiete",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26525966/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "2751201",
+   "title": "[Cervicofacial actinomycosis. Apropos of 2 atypical locations].",
+   "journal": "Annales d'oto-laryngologie et de chirurgie cervico faciale : bulletin de la Societe d'oto-laryngologie des hopitaux de Paris",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2751201/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19188130",
+   "title": "[Pelvic actinomycosis in Tunisia: five cases].",
+   "journal": "Sante (Montrouge, France)",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19188130/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T14:04:48+00:00"
+ }
+}

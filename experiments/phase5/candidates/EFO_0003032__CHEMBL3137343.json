@@ -1,0 +1,230 @@
+{
+ "candidate_id": "EFO_0003032__CHEMBL3137343",
+ "disease_id": "EFO_0003032",
+ "disease_name": "anaplastic large cell lymphoma",
+ "drug_id": "CHEMBL3137343",
+ "drug_name": "pembrolizumab",
+ "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with anaplastic large cell lymphoma. Pembrolizumab has been approved for treating some types of relapsed or refractory lymphomas, including anaplastic large-cell lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pembrolizumab",
+   "object": "PDCD1",
+   "text": "Pembrolizumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "anaplastic large cell lymphoma",
+   "text": "PDCD1 is associated with anaplastic large cell lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Pembrolizumab has been approved for treating some types of relapsed or refractory lymphomas, including anaplastic large-cell lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32394185",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32394185",
+    "quote": "Nivolumab and pembrolizumab have been approved by the U.S. Food and Drug Administration for treating patients with some types of relapsed or refractory (R/R) lymphomas.",
+    "detail": "Directly states approval for treating relapsed or refractory lymphomas, including anaplastic large-cell lymphoma."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Several cases reports have described a dramatic and durable response to PD-1 blockade in patients with relapsed or refractory anaplastic large-cell lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pembrolizumab",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Given the association of PDCD1 with anaplastic large cell lymphoma and the promising results of PD-1 blockade in this disease, further investigation of pembrolizumab for anaplastic large cell lymphoma is warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39644109",
+   "title": "Immune Checkpoints and Their Inhibition in T-Cell Lymphomas.",
+   "journal": "Folia biologica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39644109/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32394185",
+   "title": "PD-1/PD-L1 Pathway and Its Blockade in Patients with Classic Hodgkin Lymphoma and Non-Hodgkin Large-Cell Lymphomas.",
+   "journal": "Current hematologic malignancy reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32394185/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30943788",
+   "title": "Existing and Emerging Therapies for Cutaneous T-Cell Lymphoma.",
+   "journal": "Journal of cutaneous medicine and surgery",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30943788/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35081690",
+   "title": "Programmed cell death ligand 1 expression in aggressive pediatric non-Hodgkin lymphomas: frequency, genetic mechanisms, and clinical significance.",
+   "journal": "Haematologica",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35081690/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34363798",
+   "title": "Clinicopathological features and prognostic significance of programmed death ligand 1 in pediatric ALK-positive anaplastic large cell lymphoma: results of the ALCL99 treatment in Japan.",
+   "journal": "Human pathology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34363798/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34671202",
+   "title": "Immunotherapy in colorectal cancer: current achievements and future perspective.",
+   "journal": "International journal of biological sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34671202/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:46:31+00:00"
+ }
+}

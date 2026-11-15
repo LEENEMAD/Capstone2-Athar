@@ -1,0 +1,42 @@
+{
+ "candidate_id": "EFO_1000318__CHEMBL178",
+ "disease_id": "EFO_1000318",
+ "disease_name": "Langerhans Cell Histiocytosis",
+ "drug_id": "CHEMBL178",
+ "drug_name": "daunorubicin",
+ "explanation": null,
+ "claims": [],
+ "flagged_claims": [],
+ "literature": [],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "No shared gene in the graph and no literature found, so no explanation was generated."
+ ],
+ "status": "insufficient_evidence",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:30:51+00:00"
+ }
+}

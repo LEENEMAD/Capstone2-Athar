@@ -1,0 +1,254 @@
+{
+ "candidate_id": "EFO_1001465__CHEMBL1908360",
+ "disease_id": "EFO_1001465",
+ "disease_name": "gliosarcoma",
+ "drug_id": "CHEMBL1908360",
+ "drug_name": "everolimus",
+ "explanation": "Everolimus inhibits FKBP1A. FKBP1A is associated with gliosarcoma. Everolimus targets MTOR. MTOR is associated with gliosarcoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "everolimus",
+   "object": "FKBP1A",
+   "text": "Everolimus inhibits FKBP1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "FKBP1A",
+   "object": "gliosarcoma",
+   "text": "FKBP1A is associated with gliosarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: FKBP1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FKBP1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "everolimus",
+   "object": "MTOR",
+   "text": "Everolimus targets MTOR.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MTOR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MTOR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "MTOR",
+   "object": "gliosarcoma",
+   "text": "MTOR is associated with gliosarcoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: MTOR associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MTOR associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "FKBP1A",
+   "object": "SLC3A2",
+   "text": "SLC3A2 expression is associated with chemotherapeutic outcome in glioblastoma (GB) patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GB, SLC3A2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "mechanism",
+   "subject": "everolimus",
+   "object": "MTOR",
+   "text": "Everolimus inhibits MTOR, which is involved in autophagy pathways.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "42427600",
+    "quote": "",
+    "detail": "The abstract does not mention Everolimus or MTOR inhibition."
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "everolimus",
+   "object": "gliosarcoma",
+   "text": "Everolimus may inhibit gliosarcoma by targeting both FKBP1A and MTOR, affecting autophagy and chemotherapeutic response.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37484811",
+   "title": "Integrated analysis of FKBP1A/SLC3A2 axis in everolimus inducing ferroptosis of breast cancer and anti-proliferation of T lymphocyte.",
+   "journal": "International journal of medical sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37484811/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42427600",
+   "title": "Engineering CAR T Cells for Hepatocellular Carcinoma Recurrence after Liver Transplantation.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42427600/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29439667",
+   "title": "Impact of PKC\u03b5 downregulation on autophagy in glioblastoma cells.",
+   "journal": "BMC cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29439667/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42104587",
+   "title": "Primary Gliosarcoma With Mesenchymal Differentiation Resembling Follicular Dendritic Cell Sarcoma.",
+   "journal": "Neuropathology : official journal of the Japanese Society of Neuropathology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42104587/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24756805",
+   "title": "Everolimus.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24756805/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.571,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:35:00+00:00"
+ }
+}

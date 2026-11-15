@@ -1,0 +1,292 @@
+{
+ "candidate_id": "MONDO_0007915__CHEMBL1201836",
+ "disease_id": "MONDO_0007915",
+ "disease_name": "systemic lupus erythematosus",
+ "drug_id": "CHEMBL1201836",
+ "drug_name": "ofatumumab",
+ "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with systemic lupus erythematosus. Given the association of MS4A1 with systemic lupus erythematosus and the mechanism of action of ofatumumab, ofatumumab may be effective in treating systemic lupus erythematosus by targeting B cells involved in the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ofatumumab",
+   "object": "MS4A1",
+   "text": "Ofatumumab binds to MS4A1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug binding agent MS4A1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug binding agent MS4A1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MS4A1",
+   "object": "systemic lupus erythematosus",
+   "text": "MS4A1 is associated with systemic lupus erythematosus.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MS4A1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MS4A1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "ofatumumab",
+   "object": "promising in SLE",
+   "text": "Ofatumumab is a promising therapy for systemic lupus erythematosus, as it is part of a class of B-cell-targeted therapies that have shown efficacy in SLE.",
+   "evidence": [
+    "P1",
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: SLE",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ofatumumab",
+   "object": "mechanism",
+   "text": "Ofatumumab binds to CD20, leading to B-cell depletion.",
+   "evidence": [
+    "P8"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CD20",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ofatumumab",
+   "object": "systemic lupus erythematosus",
+   "text": "Given the association of MS4A1 with systemic lupus erythematosus and the mechanism of action of ofatumumab, ofatumumab may be effective in treating systemic lupus erythematosus by targeting B cells involved in the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39339212",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39339212",
+    "quote": "Ocrelizumab and obinutuzumab, newer CD20-oriented SLE therapies, together with ofatumumab and veltuzumab, are also promising.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39339212",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Ocrelizumab and obinutuzumab, newer CD20-oriented SLE therapies, together with ofatumumab and veltuzumab, are also promising."
+     },
+     {
+      "id": "P2",
+      "pmid": "38642912",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36342225",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "27343722",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "33488082",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 39339212"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39339212",
+   "title": "Biologics in Systemic Lupus Erythematosus: Recent Evolutions and Benefits.",
+   "journal": "Pharmaceutics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39339212/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38642912",
+   "title": "Disrupting B and T-cell collaboration in autoimmune disease: T-cell engagers versus CAR T-cell therapy?",
+   "journal": "Clinical and experimental immunology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38642912/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36342225",
+   "title": "B cell depletion and inhibition in systemic lupus erythematosus.",
+   "journal": "Expert review of clinical immunology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36342225/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27343722",
+   "title": "Optimising B-cell depletion in autoimmune disease: is obinutuzumab the answer?",
+   "journal": "Drug discovery today",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27343722/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "33488082",
+   "title": "Emerging B-Cell Therapies in Systemic Lupus Erythematosus.",
+   "journal": "Therapeutics and clinical risk management",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33488082/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35594909",
+   "title": "Prominent B-Cell Signature Differentiates Discoid from Subacute Cutaneous Lupus Erythematosus.",
+   "journal": "The Journal of investigative dermatology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35594909/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "24699314",
+   "title": "Genetic variation and coronary atherosclerosis in patients with systemic lupus erythematosus.",
+   "journal": "Lupus",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24699314/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32482755",
+   "title": "The regulation and function of CD20: an \"enigma\" of B-cell biology and targeted therapy.",
+   "journal": "Haematologica",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32482755/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "25517315",
+   "title": "Inhibitors of SRC kinases impair antitumor activity of anti-CD20 monoclonal antibodies.",
+   "journal": "mAbs",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25517315/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:47:57+00:00"
+ }
+}

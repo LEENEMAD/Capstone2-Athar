@@ -1,0 +1,316 @@
+{
+ "candidate_id": "EFO_0001073__CHEMBL796",
+ "disease_id": "EFO_0001073",
+ "disease_name": "obesity",
+ "drug_id": "CHEMBL796",
+ "drug_name": "methylphenidate",
+ "explanation": "Methylphenidate inhibits the solute carrier family 6 member 3 (SLC6A3), which is associated with obesity. Methylphenidate inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with obesity. Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity. Given methylphenidate's effects on neurotransmitter transporters and appetite suppression, it may be worth investigating for its potential to treat obesity by modulating brain pathways involved in energy homeostasis and feeding behavior.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methylphenidate",
+   "object": "SLC6A3",
+   "text": "Methylphenidate inhibits the solute carrier family 6 member 3 (SLC6A3), which is associated with obesity.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC6A3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC6A3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "methylphenidate",
+   "object": "SLC6A2",
+   "text": "Methylphenidate inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with obesity.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC6A2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC6A2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "methylphenidate",
+   "object": "improves appetite and olfactory sensitivity in obesity",
+   "text": "Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34910595",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34910595",
+    "quote": "Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "methylphenidate",
+   "object": "reduces BMI in overweight children with ADHD",
+   "text": "Methylphenidate may facilitate favorable weight development in children with ADHD and overweight/obesity.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ADHD",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "methylphenidate",
+   "object": "obesity",
+   "text": "Given methylphenidate's effects on neurotransmitter transporters and appetite suppression, it may be worth investigating for its potential to treat obesity by modulating brain pathways involved in energy homeostasis and feeding behavior.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 30371133",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "30371133",
+    "quote": "Conclusion: Medication with methylphenidate may facilitate favorable weight development in children with ADHD and overweight/obesity.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27155860",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41476437",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34910595",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "30371133",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Conclusion: Medication with methylphenidate may facilitate favorable weight development in children with ADHD and overweight/obesity."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 30371133"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27155860",
+   "title": "Treatment Options for Narcolepsy.",
+   "journal": "CNS drugs",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27155860/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41476437",
+   "title": "Exploring the Theoretical Potential of Benzphetamine in the Treatment of Attention-Deficit/Hyperactivity Disorder (ADHD).",
+   "journal": "Cureus",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41476437/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34910595",
+   "title": "Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity.",
+   "journal": "Canadian journal of physiology and pharmacology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34910595/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "30371133",
+   "title": "Methylphenidate and Reduced Overweight in Children With ADHD.",
+   "journal": "Journal of attention disorders",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30371133/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "42811021",
+   "title": "Single-cell profiling identifies obesity-disrupted brain glucose sensing.",
+   "journal": "Nature communications",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42811021/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39057584",
+   "title": "Relationship of Genetic Polymorphisms and Microbial Composition with Binge Eating Disorder: A Systematic Review.",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39057584/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36031768",
+   "title": "Deficiency of transmembrane AMPA receptor regulatory protein \u03b3-8 leads to attention-deficit hyperactivity disorder-like behavior in mice.",
+   "journal": "Zoological research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36031768/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "36169235",
+   "title": "Post-treatment symptomatic improvement of the eastern Indian ADHD probands is influenced by CYP2D6 genetic variations.",
+   "journal": "Drug metabolism and personalized therapy",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36169235/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "29035364",
+   "title": "Sympathetic neuron-associated macrophages contribute to obesity by importing and metabolizing norepinephrine.",
+   "journal": "Nature medicine",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29035364/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "40516614",
+   "title": "Exploring genetic modifiers influencing adult eating behaviour: A scoping review.",
+   "journal": "Appetite",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40516614/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29230023",
+   "title": "Pharmacogenetics predictors of methylphenidate efficacy in childhood ADHD.",
+   "journal": "Molecular psychiatry",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29230023/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "25229170",
+   "title": "Association of SNAP-25, SLC6A2, and LPHN3 with OROS methylphenidate treatment response in attention-deficit/hyperactivity disorder.",
+   "journal": "Clinical neuropharmacology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25229170/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T14:27:22+00:00"
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "candidate_id": "EFO_0002617__CHEMBL1336",
+ "disease_id": "EFO_0002617",
+ "disease_name": "metastatic melanoma",
+ "drug_id": "CHEMBL1336",
+ "drug_name": "sorafenib",
+ "explanation": "Sorafenib inhibits BRAF, a gene associated with metastatic melanoma. Sorafenib inhibits KIT, a gene associated with metastatic melanoma. BRAF is associated with metastatic melanoma. Sorafenib has been investigated in various Phase I, II and III clinical trials for metastatic melanoma, with some showing promising results, although large randomized Phase III clinical trials are still needed to confirm these findings. Sorafenib may be effective in treating metastatic melanoma, particularly in patients with BRAF mutations, although further clinical trials are needed to confirm its efficacy.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "sorafenib",
+   "object": "BRAF",
+   "text": "Sorafenib inhibits BRAF, a gene associated with metastatic melanoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor BRAF [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor BRAF [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "sorafenib",
+   "object": "KIT",
+   "text": "Sorafenib inhibits KIT, a gene associated with metastatic melanoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KIT [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KIT [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "BRAF",
+   "object": "metastatic melanoma",
+   "text": "BRAF is associated with metastatic melanoma.",
+   "evidence": [
+    "G1",
+    "P10"
+   ],
+   "status": "supported",
+   "reason": "graph: BRAF associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: BRAF associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "sorafenib",
+   "object": "metastatic melanoma",
+   "text": "Sorafenib has been investigated in various Phase I, II and III clinical trials for metastatic melanoma, with some showing promising results, although large randomized Phase III clinical trials are still needed to confirm these findings.",
+   "evidence": [
+    "P2",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 22394203",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22394203",
+    "quote": "Combining it with dacarbazine doubled the response rate and the progression-free survival in metastatic melanoma patients.",
+    "detail": "Reports benefit in metastatic melanoma"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "sorafenib",
+   "object": "metastatic melanoma",
+   "text": "Sorafenib may be effective in treating metastatic melanoma, particularly in patients with BRAF mutations, although further clinical trials are needed to confirm its efficacy.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 22394203",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22394203",
+    "quote": "Combining it with dacarbazine doubled the response rate and the progression-free survival in metastatic melanoma patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38839271",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "22394203",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Combining it with dacarbazine doubled the response rate and the progression-free survival in metastatic melanoma patients."
+     },
+     {
+      "id": "P3",
+      "pmid": "19052265",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "18596389",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "However, these data need to be confirmed in prospective randomized phase III trials."
+     },
+     {
+      "id": "P5",
+      "pmid": "24432031",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 22394203; limited in PMID 18596389"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38839271",
+   "title": "Targeting the oncogenic m6A demethylase FTO suppresses tumourigenesis and potentiates immune response in hepatocellular carcinoma.",
+   "journal": "Gut",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38839271/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "22394203",
+   "title": "Sorafenib in melanoma.",
+   "journal": "Expert opinion on investigational drugs",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22394203/",
+   "matched": [
+    "drug_disease",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "19052265",
+   "title": "Targeting metastatic melanoma.",
+   "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19052265/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "18596389",
+   "title": "Metastatic melanoma: scientific rationale for sorafenib treatment and clinical results.",
+   "journal": "Onkologie",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18596389/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24432031",
+   "title": "Metastatic melanoma - a review of current and future drugs.",
+   "journal": "Drugs in context",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24432031/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "22037033",
+   "title": "Vemurafenib.",
+   "journal": "Nature reviews. Drug discovery",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22037033/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "27220785",
+   "title": "[Melanoma].",
+   "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27220785/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38319329",
+   "title": "Thyroid Cancer: A Review.",
+   "journal": "JAMA",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38319329/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24768112",
+   "title": "Sorafenib in radioactive iodine-refractory, locally advanced or metastatic differentiated thyroid cancer: a randomised, double-blind, phase 3 trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24768112/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "24468268",
+   "title": "Oncogenes in melanoma: an update.",
+   "journal": "European journal of cell biology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24468268/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29433850",
+   "title": "Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma: a randomised phase 3 non-inferiority trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29433850/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "30069758",
+   "title": "Regorafenib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069758/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:19:29+00:00"
+ }
+}

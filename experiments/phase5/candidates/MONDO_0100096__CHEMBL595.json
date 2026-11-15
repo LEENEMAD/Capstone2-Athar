@@ -1,0 +1,338 @@
+{
+ "candidate_id": "MONDO_0100096__CHEMBL595",
+ "disease_id": "MONDO_0100096",
+ "disease_name": "COVID-19",
+ "drug_id": "CHEMBL595",
+ "drug_name": "pioglitazone",
+ "explanation": "Pioglitazone is an enzyme that interacts with CYP3A4. CYP3A4 is associated with COVID-19. Pioglitazone is a carrier of ALB. ALB is associated with COVID-19. Pioglitazone may mitigate COVID-19 severity due to its anti-inflammatory effect.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pioglitazone",
+   "object": "CYP3A4",
+   "text": "Pioglitazone is an enzyme that interacts with CYP3A4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP3A4",
+   "object": "COVID-19",
+   "text": "CYP3A4 is associated with COVID-19.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "pioglitazone",
+   "object": "ALB",
+   "text": "Pioglitazone is a carrier of ALB.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug carrier ALB [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug carrier ALB [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "ALB",
+   "object": "COVID-19",
+   "text": "ALB is associated with COVID-19.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: ALB associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ALB associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "pioglitazone",
+   "object": "COVID-19",
+   "text": "Pioglitazone may mitigate COVID-19 severity due to its anti-inflammatory effect.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34124187",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34124187",
+    "quote": "Therefore, the potent anti-inflammatory effect of diabetic pharmacotherapies such as metformin, pioglitazone, sodium-glucose co-transporter-2 inhibitors (SGLT2Is), and dipeptidyl peptidase-4 (DPP4) inhibitors may mitigate COVID-19 severity.",
+    "detail": "Directly states the anti-inflammatory effect of pioglitazone may mitigate COVID-19 severity."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "pioglitazone",
+   "object": "COVID-19",
+   "text": "Pioglitazone may be worth investigating for its potential to reduce the severity of COVID-19 through its anti-inflammatory and anti-diabetic properties.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 37876609)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "37876609",
+    "quote": "KIN001 was safe and well-tolerated but had no significant effect on clinical outcome.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34124187",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Therefore, the potent anti-inflammatory effect of diabetic pharmacotherapies such as metformin, pioglitazone, sodium-glucose co-transporter-2 inhibitors (SGLT2Is), and dipeptidyl peptidase-4 (DPP4) inhibitors may mitigate COVID-19 severity."
+     },
+     {
+      "id": "P2",
+      "pmid": "32626922",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "we propose new interventions, including the use of amiodarone, simvastatin, pioglitazone and curcumin."
+     },
+     {
+      "id": "P3",
+      "pmid": "37876609",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "KIN001 was safe and well-tolerated but had no significant effect on clinical outcome."
+     },
+     {
+      "id": "P4",
+      "pmid": "33584268",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: negative in PMID 37876609; limited in PMID 34124187, 32626922"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34124187",
+   "title": "COVID-19 in Relation to Hyperglycemia and Diabetes Mellitus.",
+   "journal": "Frontiers in cardiovascular medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34124187/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32626922",
+   "title": "A dissection of SARS\u2010CoV2 with clinical implications (Review).",
+   "journal": "International journal of molecular medicine",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32626922/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37876609",
+   "title": "The KINETIC phase 2 randomized controlled trial of oral pamapimod-pioglitazone in non-critically ill COVID-19 inpatients.",
+   "journal": "iScience",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37876609/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33584268",
+   "title": "Perspectives of Antidiabetic Drugs in Diabetes With Coronavirus Infections.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33584268/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36422515",
+   "title": "Optimizing the use of Paxlovid in clinical practice.",
+   "journal": "Drugs of today (Barcelona, Spain : 1998)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36422515/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32479865",
+   "title": "Lack of antiviral activity of darunavir against SARS-CoV-2.",
+   "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32479865/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "17201456",
+   "title": "Pharmacokinetic interactions with thiazolidinediones.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17201456/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40406962",
+   "title": "An in-depth review of PPAR\u03b3 modulators as anti-diabetes therapeutics.",
+   "journal": "Drug metabolism reviews",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40406962/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35261981",
+   "title": "Albumin Kinetics in Sepsis and COVID-19.",
+   "journal": "Critical care explorations",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35261981/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "35379133",
+   "title": "COVID-19 and Inflammatory Markers.",
+   "journal": "Current vascular pharmacology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35379133/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "20110146",
+   "title": "Effect of thiazolidinediones on albuminuria and proteinuria in diabetes: a meta-analysis.",
+   "journal": "American journal of kidney diseases : the official journal of the National Kidney Foundation",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20110146/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38837240",
+   "title": "Metformin for preventing the progression of chronic kidney disease.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38837240/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "kept 6 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T17:14:30+00:00"
+ }
+}

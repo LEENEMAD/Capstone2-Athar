@@ -1,0 +1,224 @@
+{
+ "candidate_id": "EFO_0000637__CHEMBL1773",
+ "disease_id": "EFO_0000637",
+ "disease_name": "osteosarcoma",
+ "drug_id": "CHEMBL1773",
+ "drug_name": "capecitabine",
+ "explanation": "Capecitabine inhibits TYMS (thymidylate synthetase). TYMS is associated with osteosarcoma. The mechanism of capecitabine is thymidylate synthase inhibition.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "capecitabine",
+   "object": "TYMS",
+   "text": "Capecitabine inhibits TYMS (thymidylate synthetase).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TYMS [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TYMS [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TYMS",
+   "object": "osteosarcoma",
+   "text": "TYMS is associated with osteosarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TYMS associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TYMS associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "capecitabine",
+   "object": "TYMS",
+   "text": "The mechanism of capecitabine is thymidylate synthase inhibition.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (67% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (67% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "capecitabine",
+   "object": "TYMS",
+   "text": "TYMS polymorphisms are associated with capecitabine-related toxicity in patients.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "25800061",
+    "quote": "",
+    "detail": "No mention of TYMS polymorphisms associated with capecitabine-related toxicity."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "capecitabine",
+   "object": "osteosarcoma",
+   "text": "Given the association of TYMS with osteosarcoma and the mechanism of action of capecitabine, capecitabine may be worth investigating for osteosarcoma treatment.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "22799365",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "42453879",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "22799365",
+   "title": "Relationship between antimetabolite toxicity and pharmacogenetics in Turkish cancer patients.",
+   "journal": "Asian Pacific journal of cancer prevention : APJCP",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22799365/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42453879",
+   "title": "Metaplastic breast carcinoma with osteosarcomatous differentiation: a case report.",
+   "journal": "Frontiers in oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42453879/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36509232",
+   "title": "TYMSOS-miR-101-3p-NETO2 axis promotes osteosarcoma progression.",
+   "journal": "Molecular and cellular probes",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36509232/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "21301589",
+   "title": "Cancer chemotherapy: targeting folic acid synthesis.",
+   "journal": "Cancer management and research",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21301589/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25800061",
+   "title": "Pharmacogenomics of fluorouracil -based chemotherapy toxicity.",
+   "journal": "Expert opinion on drug metabolism & toxicology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25800061/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:43:19+00:00"
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "candidate_id": "EFO_0004252__CHEMBL3707227",
+ "disease_id": "EFO_0004252",
+ "disease_name": "nasopharyngeal neoplasm",
+ "drug_id": "CHEMBL3707227",
+ "drug_name": "atezolizumab",
+ "explanation": "Atezolizumab inhibits CD274. CD274 is associated with nasopharyngeal neoplasm. Atezolizumab's mechanism involves the programmed cell death 1 ligand. Atezolizumab has been approved as a second-line therapy for urothelial carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atezolizumab",
+   "object": "CD274",
+   "text": "Atezolizumab inhibits CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "nasopharyngeal neoplasm",
+   "text": "CD274 is associated with nasopharyngeal neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "atezolizumab",
+   "object": "programmed cell death 1 ligand",
+   "text": "Atezolizumab's mechanism involves the programmed cell death 1 ligand.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 27412122",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27412122",
+    "quote": "Atezolizumab (TecentriqTM)-a monoclonal antibody targeting programmed death ligand 1 (PD-L1 or CD274 antigen)-is being developed by Genentech as treatment for a variety of haematological malignancies and solid tumours.",
+    "detail": "Directly states the mechanism involves PD-L1"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "atezolizumab",
+   "object": "urothelial carcinoma",
+   "text": "Atezolizumab has been approved as a second-line therapy for urothelial carcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 27412122",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27412122",
+    "quote": "It been approved in the US as a second-line therapy for urothelial carcinoma.",
+    "detail": "Directly states the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "atezolizumab",
+   "object": "nasopharyngeal neoplasm",
+   "text": "Atezolizumab may be worth investigating for nasopharyngeal neoplasm due to its mechanism involving the programmed cell death 1 ligand and its approval for other cancers.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27412122",
+   "title": "Atezolizumab: First Global Approval.",
+   "journal": "Drugs",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27412122/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:24:31+00:00"
+ }
+}

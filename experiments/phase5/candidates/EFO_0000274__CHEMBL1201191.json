@@ -1,0 +1,161 @@
+{
+ "candidate_id": "EFO_0000274__CHEMBL1201191",
+ "disease_id": "EFO_0000274",
+ "disease_name": "atopic eczema",
+ "drug_id": "CHEMBL1201191",
+ "drug_name": "levocetirizine",
+ "explanation": "Levocetirizine antagonizes HRH1. HRH1 is associated with atopic eczema. Levocetirizine modulates the profile of inflammatory mediators including cytokines, growth factors, proteinases, and antiproteinases produced by eosinophils.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "levocetirizine",
+   "object": "HRH1",
+   "text": "Levocetirizine antagonizes HRH1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist HRH1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist HRH1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HRH1",
+   "object": "atopic eczema",
+   "text": "HRH1 is associated with atopic eczema.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HRH1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HRH1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "levocetirizine",
+   "object": "modulates inflammatory mediators",
+   "text": "Levocetirizine modulates the profile of inflammatory mediators including cytokines, growth factors, proteinases, and antiproteinases produced by eosinophils.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18034979",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18034979",
+    "quote": "The results of this study suggest that levocetirizine modulates the profile of inflammatory mediators including cytokines, growth factors, proteinases, and antiproteinases produced by eosinophils, which may be of importance in allergic inflammation and airway remodeling.",
+    "detail": "Directly states the claim's content."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "levocetirizine",
+   "object": "atopic eczema",
+   "text": "Levocetirizine may be effective in treating atopic eczema by modulating eosinophil-derived inflammatory mediators.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "18034979",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "18034979",
+   "title": "Levocetirizine and cytokine production and apoptosis of human eosinophils.",
+   "journal": "Allergy and asthma proceedings",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18034979/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41724883",
+   "title": "Risk of injury associated with the sedative potential of second-generation antihistamines: A nationwide retrospective cohort study.",
+   "journal": "British journal of clinical pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41724883/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:03:09+00:00"
+ }
+}

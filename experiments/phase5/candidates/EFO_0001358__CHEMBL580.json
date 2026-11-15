@@ -1,0 +1,262 @@
+{
+ "candidate_id": "EFO_0001358__CHEMBL580",
+ "disease_id": "EFO_0001358",
+ "disease_name": "post-traumatic stress disorder",
+ "drug_id": "CHEMBL580",
+ "drug_name": "lorazepam",
+ "explanation": "Lorazepam acts as a positive allosteric modulator of GABRA6. Lorazepam acts as a positive allosteric modulator of GABRA2. GABRA6 is associated with post-traumatic stress disorder. Lorazepam is a class of medications frequently prescribed to patients with post-traumatic stress disorder, but previous research has found little utility of using benzodiazepines in the PTSD population.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lorazepam",
+   "object": "GABRA6",
+   "text": "Lorazepam acts as a positive allosteric modulator of GABRA6.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug positive allosteric modulator GABRA6 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug positive allosteric modulator GABRA6 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lorazepam",
+   "object": "GABRA2",
+   "text": "Lorazepam acts as a positive allosteric modulator of GABRA2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug positive allosteric modulator GABRA2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug positive allosteric modulator GABRA2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "GABRA6",
+   "object": "post-traumatic stress disorder",
+   "text": "GABRA6 is associated with post-traumatic stress disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: GABRA6 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: GABRA6 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "lorazepam",
+   "object": "post-traumatic stress disorder",
+   "text": "Lorazepam is a class of medications frequently prescribed to patients with post-traumatic stress disorder, but previous research has found little utility of using benzodiazepines in the PTSD population.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33138006",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33138006",
+    "quote": "Benzodiazepines is a class of medications frequently prescribed to patients with post-traumatic stress disorder.",
+    "detail": "The abstract directly states that benzodiazepines, including lorazepam, are frequently prescribed to patients with PTSD, supporting the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "lorazepam",
+   "object": "post-traumatic stress disorder",
+   "text": "Lorazepam may be worth investigating for post-traumatic stress disorder due to its positive allosteric modulation of GABAA receptors associated with the disease, but its potential risks and benefits need further evaluation.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GABAA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33138006",
+   "title": "An Emulation of Randomized Trials of Administrating Benzodiazepines in PTSD Patients for Outcomes of Suicide-Related Events.",
+   "journal": "Journal of clinical medicine",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33138006/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25303703",
+   "title": "Post-traumatic stress disorder in intensive care unit patients.",
+   "journal": "Revista Brasileira de terapia intensiva",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25303703/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40203142",
+   "title": "Guanfacine as an Adjunct Treatment for Complex Post-Traumatic Stress Disorder: A Case Report.",
+   "journal": "Journal of the Korean Academy of Child and Adolescent Psychiatry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40203142/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42757083",
+   "title": "Periodic Catatonia in a Veteran With Post-traumatic Stress Disorder (PTSD) and Traumatic Brain Injury (TBI).",
+   "journal": "Cureus",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42757083/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "17316452",
+   "title": "Risk factors for post-traumatic stress disorder symptoms following critical illness requiring mechanical ventilation: a prospective cohort study.",
+   "journal": "Critical care (London, England)",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17316452/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39665190",
+   "title": "Single-Nucleus RNA Sequencing Reveals That Gabra6+ Neurons in Prefrontal Cortex Promote the Progression of PTSD After Shockwave-Induced TBI.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39665190/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "22237917",
+   "title": "Genome-wide association for fear conditioning in an advanced intercross mouse line.",
+   "journal": "Behavior genetics",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22237917/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30724801",
+   "title": "Early-life stress influences acute and sensitized responses of adult mice to cocaine by interacting with GABAA \u03b12 receptor expression.",
+   "journal": "Behavioural pharmacology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30724801/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "36469977",
+   "title": "Novel variants in GABAA receptor subunits: A possible association with benzodiazepine resistance in patients with drug-resistant epilepsy.",
+   "journal": "Epilepsy research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36469977/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "22817768",
+   "title": "Voluntary intravenous self-administration of alcohol detects an interaction between GABAergic manipulation and GABRG1 polymorphism genotype: a pilot study.",
+   "journal": "Alcoholism, clinical and experimental research",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22817768/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:11:49+00:00"
+ }
+}

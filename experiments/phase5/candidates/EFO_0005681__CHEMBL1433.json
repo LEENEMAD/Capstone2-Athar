@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0005681__CHEMBL1433",
+ "disease_id": "EFO_0005681",
+ "disease_name": "Staphylococcus aureus infection",
+ "drug_id": "CHEMBL1433",
+ "drug_name": "doxycycline",
+ "explanation": "Doxycycline-loaded coaxial nanofiber coating effectively inhibited bacterial growth up to 8 weeks in vivo. Given doxycycline's broad-spectrum antibacterial activity and anti-inflammatory properties, it may be effective in treating Staphylococcus aureus infection.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "doxycycline",
+   "object": "treatment",
+   "text": "Doxycycline is the most prescribed treatment for Staphylococcus aureus infection in the study.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40584732",
+    "quote": "",
+    "detail": "The abstract does not provide information on the most prescribed treatment for Staphylococcus aureus infection."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "doxycycline",
+   "object": "inhibits bacterial growth",
+   "text": "Doxycycline-loaded coaxial nanofiber coating effectively inhibited bacterial growth up to 8 weeks in vivo.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28357996",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28357996",
+    "quote": "Doxy released from NF coating inhibited bacterial growth up to 8 weeks in vivo.",
+    "detail": "The abstract directly states the claim."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "doxycycline",
+   "object": "Staphylococcus aureus infection",
+   "text": "Given doxycycline's broad-spectrum antibacterial activity and anti-inflammatory properties, it may be effective in treating Staphylococcus aureus infection.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 12478501",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "12478501",
+    "quote": "New applications for antibiotics in vascular surgery include the use of specific tetracyclines (doxycycline, azithromycin) as an inhibitor of matrix metalloproteinases to retard aortic aneurysm growth or for their antiinflammatory properties to retard atherogenesis related to Chylamydia pneumoniae.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "12478501",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "New applications for antibiotics in vascular surgery include the use of specific tetracyclines (doxycycline, azithromycin) as an inhibitor of matrix metalloproteinases to retard aortic aneurysm growth or for their antiinflammatory properties to retard atherogenesis related to Chylamydia pneumoniae."
+     },
+     {
+      "id": "P2",
+      "pmid": "28357996",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "18221183",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "quinolones and doxycycline may be active on some MRSA isolates, and add some this important clinical setting."
+     },
+     {
+      "id": "P4",
+      "pmid": "33851477",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "40584732",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 12478501, 18221183"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "12478501",
+   "title": "Antibiotics-why so many and when should we use them?",
+   "journal": "Seminars in vascular surgery",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12478501/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28357996",
+   "title": "Doxycycline-loaded coaxial nanofiber coating of titanium implants enhances osseointegration and inhibits Staphylococcus aureus infection.",
+   "journal": "Biomedical materials (Bristol, England)",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28357996/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "18221183",
+   "title": "Registered and investigational drugs for the treatment of methicillin-resistant Staphylococcus aureus infection.",
+   "journal": "Recent patents on anti-infective drug discovery",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18221183/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33851477",
+   "title": "Antibiotics and Imiquimod for Cutaneous T-Cell Lymphoma in Veterans: A Patient Population with Agent Orange Exposure.",
+   "journal": "The oncologist",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33851477/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40584732",
+   "title": "Epidemiological, Clinical, and Therapeutic Insights into Folliculitis Decalvans in Skin of Color: A Retrospective Descriptive Study of 17 Cases.",
+   "journal": "Skin appendage disorders",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40584732/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T03:03:26+00:00"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0005854__CHEMBL1200974",
+ "disease_id": "EFO_0005854",
+ "disease_name": "allergic rhinitis",
+ "drug_id": "CHEMBL1200974",
+ "drug_name": "carbinoxamine",
+ "explanation": "Carbinoxamine antagonizes the HRH1 receptor. HRH1 is associated with allergic rhinitis. Carbinoxamine is an antihistamine used to treat allergic rhinitis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "carbinoxamine",
+   "object": "HRH1",
+   "text": "Carbinoxamine antagonizes the HRH1 receptor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist HRH1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist HRH1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HRH1",
+   "object": "allergic rhinitis",
+   "text": "HRH1 is associated with allergic rhinitis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HRH1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HRH1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "carbinoxamine",
+   "object": "antihistamine",
+   "text": "Carbinoxamine is an antihistamine used to treat allergic rhinitis.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 9270",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "9270",
+    "quote": "Their use is frequently accompanied by undesirable side-effects, notably CNS depression, dryness of mucous membranes, and gastrointestinal effects.",
+    "detail": "The abstract directly states that antihistamines, including carbinoxamine, are used to treat allergic rhinitis."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "carbinoxamine",
+   "object": "sustained release",
+   "text": "Carbinoxamine-resin complexes can achieve sustained release in vivo.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "32805380",
+    "quote": "",
+    "rejected_quote": "The resultant microencapsulated carbinoxamine-resin complexes were dispersed into the medium to obtain the final suspensions. | The resultant microencapsulated carbinoxamine-resin complexes were dispersed into the medium to obtain the final suspensions.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "carbinoxamine",
+   "object": "allergic rhinitis",
+   "text": "Carbinoxamine may be effective in treating allergic rhinitis due to its ability to antagonize HRH1 receptors.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32805380",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30032018",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32805380",
+   "title": "Studies on the in vitro ion exchange kinetics and thermodynamics and in vivo pharmacokinetics of the carbinoxamine-resin complex.",
+   "journal": "International journal of pharmaceutics",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32805380/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30032018",
+   "title": "Development and full validation of a liquid chromatography-tandem mass spectrometry method for determination of carbinoxamine in beagle plasma and its application to a pharmacokinetic study.",
+   "journal": "Journal of chromatography. B, Analytical technologies in the biomedical and life sciences",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30032018/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9270",
+   "title": "Antihistamines: pharmacology and clinical use.",
+   "journal": "Drugs",
+   "year": 1976,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9270/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T03:39:58+00:00"
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "candidate_id": "EFO_0000501__CHEMBL1738797",
+ "disease_id": "EFO_0000501",
+ "disease_name": "follicular thyroid carcinoma",
+ "drug_id": "CHEMBL1738797",
+ "drug_name": "alectinib",
+ "explanation": "Alectinib inhibits RET, a gene associated with follicular thyroid carcinoma. RET is associated with follicular thyroid carcinoma. Alectinib has shown systemic and central nervous system efficacy in the treatment of ALK-positive non-small-cell lung cancer, which includes RET-rearranged tumors.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "alectinib",
+   "object": "RET",
+   "text": "Alectinib inhibits RET, a gene associated with follicular thyroid carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor RET [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor RET [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "RET",
+   "object": "follicular thyroid carcinoma",
+   "text": "RET is associated with follicular thyroid carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: RET associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: RET associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "alectinib",
+   "object": "follicular thyroid carcinoma",
+   "text": "Alectinib has shown systemic and central nervous system efficacy in the treatment of ALK-positive non-small-cell lung cancer, which includes RET-rearranged tumors.",
+   "evidence": [
+    "P6",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28586279",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28586279",
+    "quote": "Alectinib, a highly selective inhibitor of anaplastic lymphoma kinase (ALK), has shown systemic and central nervous system (CNS) efficacy in the treatment of ALK-positive non-small-cell lung cancer (NSCLC).",
+    "detail": "The abstract directly states the systemic and central nervous system efficacy of alectinib in ALK-positive non-small-cell lung cancer."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "alectinib",
+   "object": "follicular thyroid carcinoma",
+   "text": "Given alectinib's inhibition of RET and the association of RET with follicular thyroid carcinoma, alectinib may be worth investigating for the treatment of follicular thyroid carcinoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38672067",
+   "title": "Molecular Pathology of Thyroid Tumors: Essential Points to Comprehend Regarding the Latest WHO Classification.",
+   "journal": "Biomedicines",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38672067/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29281951",
+   "title": "Gene Fusions in Thyroid Cancer.",
+   "journal": "Thyroid : official journal of the American Thyroid Association",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29281951/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41833902",
+   "title": "MTAP loss is frequent in oncogene-driven NSCLC and may confer sensitivity to combined PRMT5 inhibitors and targeted therapies.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41833902/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "26798590",
+   "title": "Alectinib in RET-rearranged non-small cell lung cancer-Another progress in precision medicine?",
+   "journal": "Translational lung cancer research",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26798590/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28293986",
+   "title": "Clear Cell Change in Thyroid Carcinoma: A Clinicopathologic and Molecular Study with Identification of Variable Genetic Anomalies.",
+   "journal": "Thyroid : official journal of the American Thyroid Association",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28293986/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30069772",
+   "title": "Alectinib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069772/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28586279",
+   "title": "Alectinib versus Crizotinib in Untreated ALK-Positive Non-Small-Cell Lung Cancer.",
+   "journal": "The New England journal of medicine",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28586279/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:33:49+00:00"
+ }
+}

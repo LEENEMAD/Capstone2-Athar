@@ -1,0 +1,308 @@
+{
+ "candidate_id": "MONDO_0007254__CHEMBL526",
+ "disease_id": "MONDO_0007254",
+ "disease_name": "breast cancer",
+ "drug_id": "CHEMBL526",
+ "drug_name": "propofol",
+ "explanation": "Propofol targets SCN4A, a sodium voltage-gated channel alpha subunit 4. Propofol targets SCN2A, a sodium voltage-gated channel alpha subunit 2. SCN4A is associated with breast cancer. SCN2A is associated with breast cancer. Propofol may be repurposed for breast cancer therapy through promoting apoptosis and arresting cell cycle. Propofol could be investigated for its potential in inhibiting tumor metastasis and improving the prognosis of patients with breast cancer after surgery.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "propofol",
+   "object": "SCN4A",
+   "text": "Propofol targets SCN4A, a sodium voltage-gated channel alpha subunit 4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target SCN4A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target SCN4A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "propofol",
+   "object": "SCN2A",
+   "text": "Propofol targets SCN2A, a sodium voltage-gated channel alpha subunit 2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target SCN2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target SCN2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "SCN4A",
+   "object": "breast cancer",
+   "text": "SCN4A is associated with breast cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: SCN4A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SCN4A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "SCN2A",
+   "object": "breast cancer",
+   "text": "SCN2A is associated with breast cancer.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: SCN2A associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SCN2A associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "propofol",
+   "object": "breast cancer",
+   "text": "Propofol may be repurposed for breast cancer therapy through promoting apoptosis and arresting cell cycle.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39364744",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39364744",
+    "quote": "Breast cancer is the most prevalent cancer among women worldwide, characterized by a high mortality rate and propensity for metastasis.",
+    "detail": "The abstract directly supports the claim by stating that propofol promotes apoptosis and arrests the cell cycle in breast cancer cells, which aligns with the claim."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "propofol",
+   "object": "breast cancer",
+   "text": "Propofol could be investigated for its potential in inhibiting tumor metastasis and improving the prognosis of patients with breast cancer after surgery.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 39364744",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39364744",
+    "quote": "Propofol, one of the most widely used intravenous anesthetics in surgery, has exhibited a positive association with improved survival outcomes in patients with breast cancer post\u2010surgery.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31309884",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31645288",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34299272",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "36603139",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39364744",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Propofol, one of the most widely used intravenous anesthetics in surgery, has exhibited a positive association with improved survival outcomes in patients with breast cancer post\u2010surgery."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 39364744"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31309884",
+   "title": "Breast Cancer and Anesthesia.",
+   "journal": "Current pharmaceutical design",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31309884/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31645288",
+   "title": "Recurrence of breast cancer after regional or general anaesthesia: a randomised controlled trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31645288/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34299272",
+   "title": "Breast Cancer and Anaesthesia: Genetic Influence.",
+   "journal": "International journal of molecular sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34299272/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36603139",
+   "title": "Previous chemotherapy can cause PONV.",
+   "journal": "Advances in clinical and experimental medicine : official organ Wroclaw Medical University",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36603139/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39364744",
+   "title": "Repurposing propofol for breast cancer therapy through promoting apoptosis and arresting cell cycle.",
+   "journal": "Oncology reports",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39364744/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38809397",
+   "title": "Transporter Genes and statin-induced Hepatotoxicity.",
+   "journal": "Cardiovascular drugs and therapy",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38809397/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38151817",
+   "title": "The Methyltransferases METTL7A and METTL7B Confer Resistance to Thiol-Based Histone Deacetylase Inhibitors.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38151817/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27087154",
+   "title": "Effect of ABCB1 rs12720464 and rs1055302 polymorphisms in Chinese patients on the time course of action of rocuronium administered as a single dose.",
+   "journal": "International journal of clinical pharmacology and therapeutics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27087154/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35064216",
+   "title": "A single nucleotide polymorphism-based formula to predict the risk of propofol TCI concentration being over 4 \u03bcg mL-1 at the time of loss of consciousness.",
+   "journal": "The pharmacogenomics journal",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35064216/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:24:52+00:00"
+ }
+}

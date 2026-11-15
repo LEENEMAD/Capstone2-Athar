@@ -1,0 +1,310 @@
+{
+ "candidate_id": "EFO_0000621__CHEMBL888",
+ "disease_id": "EFO_0000621",
+ "disease_name": "neuroblastoma",
+ "drug_id": "CHEMBL888",
+ "drug_name": "gemcitabine",
+ "explanation": "gemcitabine inhibits TYMS, which is associated with neuroblastoma. gemcitabine inhibits RRM1, which is associated with neuroblastoma. Gemcitabine is highly sensitive against neuroblastoma in vitro and in vivo, with IC50s ranging between 3 nmol/L and 4 micromol/L. Gemcitabine inhibits tumor angiogenesis and reduces tumor perfusion and inflammation in neuroblastoma-bearing mice.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "TYMS",
+   "text": "gemcitabine inhibits TYMS, which is associated with neuroblastoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target TYMS [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target TYMS [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "RRM1",
+   "text": "gemcitabine inhibits RRM1, which is associated with neuroblastoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor RRM1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor RRM1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "gemcitabine",
+   "object": "neuroblastoma",
+   "text": "Gemcitabine is highly sensitive against neuroblastoma in vitro and in vivo, with IC50s ranging between 3 nmol/L and 4 micromol/L.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15867251",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15867251",
+    "quote": "The IC50s for gemcitabine in 11 neuroblastoma lines ranged between 3 nmol/L and 4 micromol/L.",
+    "detail": "IC50 values match the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "gemcitabine",
+   "object": "neuroblastoma",
+   "text": "Gemcitabine inhibits tumor angiogenesis and reduces tumor perfusion and inflammation in neuroblastoma-bearing mice.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28655786",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28655786",
+    "quote": "metronomic gemcitabine significantly inhibited tumor angiogenesis and reduced tumor perfusion and inflammation in vivo, while standard gemcitabine did not.",
+    "detail": "inhibits tumor angiogenesis and reduces tumor perfusion and inflammation"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "gemcitabine",
+   "object": "neuroblastoma",
+   "text": "Given gemcitabine's high sensitivity and anti-angiogenic properties in neuroblastoma, further investigation of gemcitabine as a therapeutic agent for neuroblastoma is warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 28655786)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "28655786",
+    "quote": "Furthermore, metronomic gemcitabine yielded a 40%-50% decrease in tumor mass at the end of treatment as compared with control mice (P = 0.002; ANOVA on ranks with Dunn test), while standard gemcitabine failed to significantly reduce tumor growth.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15867251",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "These results suggest that clinical application of gemcitabine to the treatment of neuroblastoma is warranted."
+     },
+     {
+      "id": "P2",
+      "pmid": "28655786",
+      "finding": "negative",
+      "verdict": "partially_supports",
+      "quote": "Furthermore, metronomic gemcitabine yielded a 40%-50% decrease in tumor mass at the end of treatment as compared with control mice (P = 0.002; ANOVA on ranks with Dunn test), while standard gemcitabine failed to significantly reduce tumor growth."
+     },
+     {
+      "id": "P3",
+      "pmid": "17894887",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24603724",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "15907366",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 28655786; limited in PMID 15867251"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15867251",
+   "title": "Sensitivity to gemcitabine and its metabolizing enzymes in neuroblastoma.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15867251/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28655786",
+   "title": "Pharmacokinetics and Pharmacodynamics-Based Mathematical Modeling Identifies an Optimal Protocol for Metronomic Chemotherapy.",
+   "journal": "Cancer research",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28655786/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17894887",
+   "title": "OncomiRs: the discovery and progress of microRNAs in cancers.",
+   "journal": "Molecular cancer",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17894887/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24603724",
+   "title": "TL-118 and gemcitabine drug combination display therapeutic efficacy in a MYCN amplified orthotopic neuroblastoma murine model--evaluation by MRI.",
+   "journal": "PloS one",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24603724/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "15907366",
+   "title": "Antagonistic effects of sequential administration of BL1521, a histone deacetylase inhibitor, and gemcitabine to neuroblastoma cells.",
+   "journal": "Cancer letters",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15907366/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32625092",
+   "title": "Germline and Somatic Pharmacogenomics to Refine Rectal Cancer Patients Selection for Neo-Adjuvant Chemoradiotherapy.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32625092/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "27888622",
+   "title": "Quantification and expert evaluation of evidence for chemopredictive biomarkers to personalize cancer treatment.",
+   "journal": "Oncotarget",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27888622/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30848214",
+   "title": "Establishment and Characterization of Pemetrexed-resistant NCI-H460/PMT Cells.",
+   "journal": "Anti-cancer agents in medicinal chemistry",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30848214/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "26883171",
+   "title": "Structural analysis of disease-related TDP-43 D169G mutation: linking enhanced stability and caspase cleavage efficiency to protein accumulation.",
+   "journal": "Scientific reports",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26883171/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "16807441",
+   "title": "Pharmacogenomics and gemcitabine.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16807441/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "23905902",
+   "title": "Do hENT1 and RRM1 predict the clinical benefit of gemcitabine in pancreatic cancer?",
+   "journal": "Biomarkers in medicine",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23905902/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:18:57+00:00"
+ }
+}

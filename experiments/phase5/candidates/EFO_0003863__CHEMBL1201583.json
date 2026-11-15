@@ -1,0 +1,142 @@
+{
+ "candidate_id": "EFO_0003863__CHEMBL1201583",
+ "disease_id": "EFO_0003863",
+ "disease_name": "urogenital neoplasm",
+ "drug_id": "CHEMBL1201583",
+ "drug_name": "bevacizumab",
+ "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with urogenital neoplasm. Bevacizumab is an inhibitor of VEGFA, which is crucial for angiogenesis and has been used in the treatment of cancers and ophthalmic diseases.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "bevacizumab",
+   "object": "VEGFA",
+   "text": "Bevacizumab inhibits VEGFA.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor VEGFA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor VEGFA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "VEGFA",
+   "object": "urogenital neoplasm",
+   "text": "VEGFA is associated with urogenital neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: VEGFA associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: VEGFA associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "bevacizumab",
+   "object": "VEGFA",
+   "text": "Bevacizumab is an inhibitor of VEGFA, which is crucial for angiogenesis and has been used in the treatment of cancers and ophthalmic diseases.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26775688",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26775688",
+    "quote": "The targeting of vascular endothelial growth factor A (VEGFA), a crucial regulator of both normal and pathological angiogenesis, has revealed innovative therapeutic approaches in oncology and ophthalmology.",
+    "detail": "Directly states the role of VEGFA and bevacizumab in treating cancers and ophthalmic diseases."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "bevacizumab",
+   "object": "urogenital neoplasm",
+   "text": "Bevacizumab may be worth investigating for urogenital neoplasm due to its inhibition of VEGFA, a key regulator of angiogenesis.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26775688",
+   "title": "Ten years of anti-vascular endothelial growth factor therapy.",
+   "journal": "Nature reviews. Drug discovery",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26775688/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:54:10+00:00"
+ }
+}

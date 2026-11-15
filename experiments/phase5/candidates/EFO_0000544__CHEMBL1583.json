@@ -1,0 +1,200 @@
+{
+ "candidate_id": "EFO_0000544__CHEMBL1583",
+ "disease_id": "EFO_0000544",
+ "disease_name": "infection",
+ "drug_id": "CHEMBL1583",
+ "drug_name": "bacampicillin",
+ "explanation": "Bacampicillin was effective in treating bacterial infections of the lower respiratory tract, including pneumonia and exacerbation of chronic bronchitis. Bacampicillin was effective in treating urinary tract infections, sinusitis, and otitis media. Given its efficacy and lower adverse effects, bacampicillin may be a suitable alternative for treating various bacterial infections, including respiratory tract infections.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "bacampicillin",
+   "object": "infection",
+   "text": "Bacampicillin was effective in treating bacterial infections of the lower respiratory tract, including pneumonia and exacerbation of chronic bronchitis.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 7012996",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "7012996",
+    "quote": "Thirty-eight patients were treated with bacampicillin (800 mg twice a day), and 39 were treated with amoxicillin (500 mg three times a day).",
+    "detail": "The abstract reports the efficacy of bacampicillin in treating bacterial infections of the lower respiratory tract, including pneumonia and exacerbation of chronic bronchitis."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "bacampicillin",
+   "object": "infection",
+   "text": "Bacampicillin was effective in treating urinary tract infections, sinusitis, and otitis media.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 3545941",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "3545941",
+    "quote": "In acute sinusitis 92% and 96% of the patients were either cured or improved when treated with 400 and 800 mg bacampicillin twice daily respectively.",
+    "detail": "Abstract reports efficacy in treating sinusitis, one of the claimed diseases."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "bacampicillin",
+   "object": "infection",
+   "text": "Given its efficacy and lower adverse effects, bacampicillin may be a suitable alternative for treating various bacterial infections, including respiratory tract infections.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 3545941",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "3545941",
+    "quote": "In exacerbation of chronic bronchitis, 800 mg bacampicillin twice daily was the minimum effective dosage and 84% of the patients were either cured or improved with this regimen.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "511357",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "27639454",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "3813511",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "7012996",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The two groups were roughly comparable in terms of demographic factors and clinical diagnosis."
+     },
+     {
+      "id": "P5",
+      "pmid": "3545941",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "In exacerbation of chronic bronchitis, 800 mg bacampicillin twice daily was the minimum effective dosage and 84% of the patients were either cured or improved with this regimen."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 3545941; limited in PMID 7012996"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "511357",
+   "title": "Dose dependence in human absorption of aminopenicillins.",
+   "journal": "Infection",
+   "year": 1979,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/511357/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27639454",
+   "title": "Antimicrobial drug use in primary healthcare clinics: a retrospective evaluation.",
+   "journal": "International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27639454/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "3813511",
+   "title": "Penicillins, cephalosporins, and tetracyclines in treatment of hamsters with fatal leptospirosis.",
+   "journal": "Antimicrobial agents and chemotherapy",
+   "year": 1986,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3813511/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "7012996",
+   "title": "Controlled comparative trial of bacampicillin and amoxicillin in therapy of bacterial infections of the lower respiratory tract.",
+   "journal": "Reviews of infectious diseases",
+   "year": 1981,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7012996/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "3545941",
+   "title": "The clinical efficacy and safety of bacampicillin twice daily in comparative studies.",
+   "journal": "The Journal of international medical research",
+   "year": 1987,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3545941/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T23:24:45+00:00"
+ }
+}

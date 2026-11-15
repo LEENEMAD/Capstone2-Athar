@@ -1,0 +1,268 @@
+{
+ "candidate_id": "EFO_0005687__CHEMBL134",
+ "disease_id": "EFO_0005687",
+ "disease_name": "fibromyalgia",
+ "drug_id": "CHEMBL134",
+ "drug_name": "clonidine",
+ "explanation": "Clonidine acts as an agonist on ADRA2A. Clonidine acts as an agonist on ADRA2C. ADRA2A is associated with fibromyalgia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "clonidine",
+   "object": "ADRA2A",
+   "text": "Clonidine acts as an agonist on ADRA2A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "clonidine",
+   "object": "ADRA2C",
+   "text": "Clonidine acts as an agonist on ADRA2C.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA2C [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA2C [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "ADRA2A",
+   "object": "fibromyalgia",
+   "text": "ADRA2A is associated with fibromyalgia.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRA2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRA2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "clonidine",
+   "object": "fibromyalgia",
+   "text": "Clonidine, an adrenergic receptor alpha-2 agonist, is used off-label to suppress opioid withdrawal symptoms and may help in the stabilization, tapering, withdrawal, and relapses stages of addiction, which is relevant to fibromyalgia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "31873938",
+    "quote": "",
+    "detail": "Abstract does not mention clonidine or its effects on fibromyalgia."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "clonidine",
+   "object": "fibromyalgia",
+   "text": "Clonidine, an adrenergic receptor alpha-2 agonist, decreases IGF-1 levels, which are decreased in fibromyalgia patients.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IGF-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "clonidine",
+   "object": "fibromyalgia",
+   "text": "Clonidine, acting as an adrenergic receptor alpha-2 agonist, may help in managing fibromyalgia through its effects on IGF-1 levels and adrenergic receptor modulation.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IGF-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31873938",
+   "title": "Holistic approach to opioid use disorder: Think nitric oxide!",
+   "journal": "Journal of opioid management",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31873938/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "7966079",
+   "title": "Somatomedin C (insulin-like growth factor 1) levels decrease during acute changes of stress related hormones. Relevance for fibromyalgia.",
+   "journal": "The Journal of rheumatology",
+   "year": 1994,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7966079/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9228141",
+   "title": "Hypothalamic-pituitary-insulin-like growth factor-I axis dysfunction in patients with fibromyalgia.",
+   "journal": "The Journal of rheumatology",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9228141/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32665319",
+   "title": "Mirtazapine, an \u03b12 Antagonist-Type Antidepressant, Reverses Pain and Lack of Morphine Analgesia in Fibromyalgia-Like Mouse Models.",
+   "journal": "The Journal of pharmacology and experimental therapeutics",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32665319/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38132444",
+   "title": "Activation of Adrenoceptor Alpha-2 (ADRA2A) Promotes Chemosensitization to Carboplatin in Ovarian Cancer Cell Lines.",
+   "journal": "Current issues in molecular biology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38132444/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "27376152",
+   "title": "Whole-exome sequencing identifies ADRA2A mutation in atypical familial partial lipodystrophy.",
+   "journal": "JCI insight",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27376152/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "18071056",
+   "title": "Ethnic and genetic determinants of cardiovascular response to the selective alpha 2-adrenoceptor agonist dexmedetomidine.",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18071056/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "11317218",
+   "title": "An in-frame deletion in the alpha(2C) adrenergic receptor is common in African--Americans.",
+   "journal": "Molecular psychiatry",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11317218/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 6 of 11 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T03:16:09+00:00"
+ }
+}

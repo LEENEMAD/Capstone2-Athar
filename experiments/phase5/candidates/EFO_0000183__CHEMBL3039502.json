@@ -1,0 +1,319 @@
+{
+ "candidate_id": "EFO_0000183__CHEMBL3039502",
+ "disease_id": "EFO_0000183",
+ "disease_name": "Hodgkins lymphoma",
+ "drug_id": "CHEMBL3039502",
+ "drug_name": "duvelisib",
+ "explanation": "Duvelisib inhibits PIK3CD. Duvelisib inhibits PIK3CG. PIK3CD is associated with Hodgkins lymphoma. PIK3CG is associated with Hodgkins lymphoma. Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax, which may have implications for Hodgkins lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "duvelisib",
+   "object": "PIK3CD",
+   "text": "Duvelisib inhibits PIK3CD.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PIK3CD [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PIK3CD [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "duvelisib",
+   "object": "PIK3CG",
+   "text": "Duvelisib inhibits PIK3CG.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PIK3CG [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PIK3CG [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "PIK3CD",
+   "object": "Hodgkins lymphoma",
+   "text": "PIK3CD is associated with Hodgkins lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PIK3CD associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PIK3CD associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "PIK3CG",
+   "object": "Hodgkins lymphoma",
+   "text": "PIK3CG is associated with Hodgkins lymphoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: PIK3CG associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PIK3CG associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "duvelisib",
+   "object": "Hodgkins lymphoma",
+   "text": "Duvelisib is effective in therapy of T-cell lymphoma, which includes Hodgkins lymphoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "34188446",
+    "quote": "",
+    "detail": "abstract does not provide evidence of effectiveness in T-cell lymphoma or Hodgkins lymphoma"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "duvelisib",
+   "object": "Hodgkins lymphoma",
+   "text": "Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax, which may have implications for Hodgkins lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28017967",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28017967",
+    "quote": "Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax (ABT-199).",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "duvelisib",
+   "object": "Hodgkins lymphoma",
+   "text": "Duvelisib may be worth investigating for Hodgkins lymphoma due to its inhibition of PI3K\u03b4 and PI3K\u03b3, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34188446",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "28017967",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39836493",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34188446",
+   "title": "A Highly Sensitive Nonextraction-Assisted HPLC Method with Fluorescence Detection for Quantification of Duvelisib in Plasma Samples and its Application to Pharmacokinetic Study in Rats.",
+   "journal": "Drug design, development and therapy",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34188446/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28017967",
+   "title": "Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax (ABT-199).",
+   "journal": "Leukemia",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28017967/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39836493",
+   "title": "Targeting TTK Inhibits Tumorigenesis of T-Cell Lymphoma Through Dephosphorylating p38\u03b1 and Activating AMPK/mTOR Pathway.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39836493/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35990641",
+   "title": "Genomic crossroads between non-Hodgkin's lymphoma and common variable immunodeficiency.",
+   "journal": "Frontiers in immunology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35990641/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24619588",
+   "title": "Idelalisib for the treatment of indolent non-Hodgkin's lymphoma.",
+   "journal": "Drugs of today (Barcelona, Spain : 1998)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24619588/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40978950",
+   "title": "Activated PI3 Kinase Delta Syndrome: Molecular Pathogenesis and Emerging Therapeutics.",
+   "journal": "Cureus",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40978950/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37140091",
+   "title": "In vivo activity of the dual PI3K\u03b4 and PI3K\u03b3 inhibitor duvelisib against pediatric acute lymphoblastic leukemia xenografts.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37140091/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "18425371",
+   "title": "1p31, 7q21 and 18q21 chromosomal aberrations and candidate genes in acquired vinblastine resistance of human cervical carcinoma KB cells.",
+   "journal": "Oncology reports",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18425371/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "21888455",
+   "title": "Molecular cytogenetic analysis of chemoresistant non-Hodgkin's lymphoma patients with p53 abnormalities using fluorescence in situ hybridisation and comparative genomic hybridisation.",
+   "journal": "Archives of Iranian medicine",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21888455/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.714,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:24:46+00:00"
+ }
+}

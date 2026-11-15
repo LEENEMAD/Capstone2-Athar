@@ -1,0 +1,315 @@
+{
+ "candidate_id": "EFO_0000220__CHEMBL727",
+ "disease_id": "EFO_0000220",
+ "disease_name": "acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL727",
+ "drug_name": "thioguanine",
+ "explanation": "Thioguanine inhibits IMPDH1, a gene associated with acute lymphoblastic leukemia. Thioguanine inhibits IMPDH2, a gene associated with acute lymphoblastic leukemia. The primary cytotoxic mechanism of thioguanine involves the incorporation of thioguanine nucleotides into DNA, which impede replication and transcription processes. Given the inhibition of IMPDH1 and IMPDH2 by thioguanine, and their association with acute lymphoblastic leukemia, thioguanine may be worth investigating for its potential as a therapeutic agent in acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "thioguanine",
+   "object": "IMPDH1",
+   "text": "Thioguanine inhibits IMPDH1, a gene associated with acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor IMPDH1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor IMPDH1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "thioguanine",
+   "object": "IMPDH2",
+   "text": "Thioguanine inhibits IMPDH2, a gene associated with acute lymphoblastic leukemia.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor IMPDH2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor IMPDH2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "thioguanine",
+   "object": "6-mercaptopurine and methotrexate are essential for the cure of acute lymphoblastic leukemia.",
+   "text": "Maintenance therapy with oral methotrexate and 6-mercaptopurine is essential for the cure of acute lymphoblastic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: cure",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "thioguanine",
+   "object": "6-thioguanine nucleotides impede replication and transcription processes, inducing cytotoxicity.",
+   "text": "The primary cytotoxic mechanism of thioguanine involves the incorporation of thioguanine nucleotides into DNA, which impede replication and transcription processes.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35654820",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35654820",
+    "quote": "The primary cytotoxic mechanism involves the incorporation of thioguanine nucleotides (TGNs) into DNA (as DNA-TG), which may be enhanced by the inhibition of de novo purine synthesis by other MTX/6-MP metabolites.",
+    "detail": "The abstract directly states the primary cytotoxic mechanism of thioguanine involves the incorporation of thioguanine nucleotides into DNA."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "thioguanine",
+   "object": "acute lymphoblastic leukemia",
+   "text": "Given the inhibition of IMPDH1 and IMPDH2 by thioguanine, and their association with acute lymphoblastic leukemia, thioguanine may be worth investigating for its potential as a therapeutic agent in acute lymphoblastic leukemia.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 35654820",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35654820",
+    "quote": "Maintenance therapy (MT) with oral methotrexate (MTX) and 6-mercaptopurine (6-MP) is essential for the cure of acute lymphoblastic leukemia (ALL).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35654820",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Maintenance therapy (MT) with oral methotrexate (MTX) and 6-mercaptopurine (6-MP) is essential for the cure of acute lymphoblastic leukemia (ALL)."
+     },
+     {
+      "id": "P2",
+      "pmid": "29759551",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "6-thioguanine nucleotides, derived from 6-mercaptopurine, impede replication and transcription processes, inducing cytotoxicity."
+     },
+     {
+      "id": "P3",
+      "pmid": "33714975",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35501736",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The Thiopurine Enhanced ALL Maintenance (TEAM) trial investigates a novel strategy for ALL maintenance."
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 35654820; limited in PMID 29759551, 35501736"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35654820",
+   "title": "Maintenance therapy for acute lymphoblastic leukemia: basic science and clinical translations.",
+   "journal": "Leukemia",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35654820/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29759551",
+   "title": "Genomics and pharmacogenomics of pediatric acute lymphoblastic leukemia.",
+   "journal": "Critical reviews in oncology/hematology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29759551/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33714975",
+   "title": "Hepatic sinusoidal obstruction syndrome and short-term application of 6-thioguanine in pediatric acute lymphoblastic leukemia.",
+   "journal": "Leukemia",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33714975/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35501736",
+   "title": "Thiopurine Enhanced ALL Maintenance (TEAM): study protocol for a randomized study to evaluate the improvement in disease-free survival by adding very low dose 6-thioguanine to 6-mercaptopurine/methotrexate-based maintenance therapy in pediatric and adult patients (0-45 years) with newly diagnosed B-cell precursor or T-cell acute lymphoblastic leukemia treated according to the intermediate risk-hig",
+   "journal": "BMC cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35501736/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41253930",
+   "title": "Influence of xanthine oxidase and inosine monophosphate dehydrogenase polymorphisms on 6-mercaptopurine treatment response in pediatric acute lymphoblastic leukemia.",
+   "journal": "Scientific reports",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41253930/",
+   "matched": [
+    "drug_gene",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39159789",
+   "title": "Genetic polymorphisms and their association with methotrexate polyglutamates during maintenance treatment in Korean children and young adults with acute lymphoblastic leukemia.",
+   "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39159789/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32077136",
+   "title": "Precision therapy of 6-mercaptopurine in Chinese children with acute lymphoblastic leukaemia.",
+   "journal": "British journal of clinical pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32077136/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29683944",
+   "title": "SLCO1B1 Polymorphisms are Associated With Drug Intolerance in Childhood Leukemia Maintenance Therapy.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29683944/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32372428",
+   "title": "Effects of various genetic polymorphisms on thiopurine treatment-associated outcomes for Korean patients with Crohn's disease.",
+   "journal": "British journal of clinical pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32372428/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "26332308",
+   "title": "Impact of Genetic Polymorphisms on 6-Thioguanine Nucleotide Levels and Toxicity in Pediatric Patients with IBD Treated with Azathioprine.",
+   "journal": "Inflammatory bowel diseases",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26332308/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "32124692",
+   "title": "Clinical Application of Thiopurine Pharmacogenomics in Pediatrics.",
+   "journal": "Current drug metabolism",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32124692/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "26576726",
+   "title": "Apoptosome activation, an important molecular instigator in 6-mercaptopurine induced Leydig cell death.",
+   "journal": "Scientific reports",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26576726/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:54:53+00:00"
+ }
+}

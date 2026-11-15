@@ -1,0 +1,331 @@
+{
+ "candidate_id": "EFO_1001951__CHEMBL1289601",
+ "disease_id": "EFO_1001951",
+ "disease_name": "colorectal carcinoma",
+ "drug_id": "CHEMBL1289601",
+ "drug_name": "lenvatinib",
+ "explanation": "Lenvatinib targets FGFR3. Lenvatinib inhibits KDR. FGFR3 is associated with colorectal carcinoma. KDR is associated with colorectal carcinoma. Lenvatinib demonstrates antitumor activities against colorectal cancer xenografts.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lenvatinib",
+   "object": "FGFR3",
+   "text": "Lenvatinib targets FGFR3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target FGFR3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target FGFR3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lenvatinib",
+   "object": "KDR",
+   "text": "Lenvatinib inhibits KDR.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "FGFR3",
+   "object": "colorectal carcinoma",
+   "text": "FGFR3 is associated with colorectal carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: FGFR3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FGFR3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "colorectal carcinoma",
+   "text": "KDR is associated with colorectal carcinoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "lenvatinib",
+   "object": "colorectal carcinoma",
+   "text": "Lenvatinib demonstrates antitumor activities against colorectal cancer xenografts.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 25425971",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25425971",
+    "quote": "E7080 effectively disrupted CRC cell-mediated VEGF-stimulated growth of HUVEC in vitro.",
+    "detail": "Abstract reports antitumor activities of lenvatinib against colorectal cancer xenografts."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "lenvatinib",
+   "object": "colorectal carcinoma",
+   "text": "Lenvatinib effectively disrupts CRC cell-mediated VEGF-stimulated growth of HUVEC in vitro.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CRC, HUVEC, VEGF",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "lenvatinib",
+   "object": "colorectal carcinoma",
+   "text": "Lenvatinib may be effective in treating colorectal carcinoma by targeting FGFR3, KDR, FLT4, and KIT, and disrupting VEGF-stimulated growth of HUVEC.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HUVEC, VEGF",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29547556",
+   "title": "Update in Systemic and Targeted Therapies in Gastrointestinal Oncology.",
+   "journal": "Biomedicines",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29547556/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25425971",
+   "title": "E7080 (lenvatinib), a multi-targeted tyrosine kinase inhibitor, demonstrates antitumor activities against colorectal cancer xenografts.",
+   "journal": "Neoplasia (New York, N.Y.)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25425971/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40935679",
+   "title": "Synergistic Anticancer Effects of Lenvatinib and Celastrol via Reactive Oxygen Species-Mediated Endoplasmic Reticulum Stress and JNK Signaling in Colon Cancer Cells.",
+   "journal": "Cancer research and treatment",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40935679/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28524162",
+   "title": "Targeted sequencing-based analyses of candidate gene variants in ulcerative colitis-associated colorectal neoplasia.",
+   "journal": "British journal of cancer",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28524162/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37386758",
+   "title": "Detection of Nine Oncogenes Amplification in Lung and Colorectal Cancer Formalin-Fixed Paraffin-Embedded Tissue Samples using Combined Next-Generation Sequencing-Based Script and Digital Droplet Polymerase Chain Reaction.",
+   "journal": "Cancer control : journal of the Moffitt Cancer Center",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37386758/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "26224133",
+   "title": "Fibroblast growth factor receptor signaling in hereditary and neoplastic disease: biologic and clinical implications.",
+   "journal": "Cancer metastasis reviews",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26224133/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41666187",
+   "title": "Exploring the crosstalk between the FGF/FGFR pathway and tumor microenvironment in clear cell renal cell carcinoma.",
+   "journal": "PloS one",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41666187/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34800587",
+   "title": "Perfluorooctane sulfonic acid (PFOS) inhibits vessel formation in a human 3D co-culture angiogenesis model (NCFs/HUVECs).",
+   "journal": "Environmental pollution (Barking, Essex : 1987)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34800587/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "11525567",
+   "title": "Technology evaluation: IMC-1C11, ImClone Systems.",
+   "journal": "Current opinion in molecular therapeutics",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11525567/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "27398740",
+   "title": "Efficacy of lenvatinib in treating thyroid cancer.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27398740/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38201446",
+   "title": "Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes.",
+   "journal": "Cancers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38201446/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "39306048",
+   "title": "Discovery of novel, orally bioavailable phenylacetamide derivatives as multikinase inhibitors and in vivo efficacy study in hepatocellular carcinoma animal models.",
+   "journal": "Bioorganic & medicinal chemistry letters",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39306048/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.714,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 7 of 9 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:48:04+00:00"
+ }
+}

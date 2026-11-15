@@ -1,0 +1,302 @@
+{
+ "candidate_id": "EFO_0000503__CHEMBL888",
+ "disease_id": "EFO_0000503",
+ "disease_name": "gastric adenocarcinoma",
+ "drug_id": "CHEMBL888",
+ "drug_name": "gemcitabine",
+ "explanation": "gemcitabine targets TYMS gemcitabine inhibits POLE",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "TYMS",
+   "text": "gemcitabine targets TYMS",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target TYMS [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target TYMS [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "POLE",
+   "text": "gemcitabine inhibits POLE",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLE [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLE [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "gemcitabine",
+   "object": "associated with gastric adenocarcinoma",
+   "text": "gemcitabine is associated with gastric adenocarcinoma",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "25778705",
+    "quote": "",
+    "detail": "abstract does not mention any association between gemcitabine and gastric adenocarcinoma"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "gemcitabine",
+   "object": "gastric adenocarcinoma",
+   "text": "gemcitabine may be effective in treating gastric adenocarcinoma due to its inhibition of key DNA replication and repair genes.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25778705",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41151612",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "40427051",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41255816",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "26174345",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25778705",
+   "title": "Tumor profiling of gastric and esophageal carcinoma reveal different treatment options.",
+   "journal": "Cancer biology & therapy",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25778705/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41151612",
+   "title": "[Current progress and latest therapeutic options in immuno-oncology].",
+   "journal": "Deutsche medizinische Wochenschrift (1946)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41151612/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40427051",
+   "title": "The Development and Assessment of a Unique Disulfidptosis-Associated lncRNA Profile for Immune Microenvironment Prediction and Personalized Therapy in Gastric Adenocarcinoma.",
+   "journal": "Biomedicines",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40427051/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41255816",
+   "title": "Primary adenocarcinoma from a gastric heterotopic pancreas: A case report.",
+   "journal": "World journal of gastrointestinal endoscopy",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41255816/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "26174345",
+   "title": "[Synchronous cancer duplicities of pancreas and stomach/kidney and their surgical treatment].",
+   "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26174345/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "22929309",
+   "title": "Epstein-barr virus infected gastric adenocarcinoma expresses latent and lytic viral transcripts and has a distinct human gene expression profile.",
+   "journal": "Infectious agents and cancer",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22929309/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "3878231",
+   "title": "Treatment of advanced colorectal and gastric adenocarcinomas with 5-fluorouracil combined with high-dose folinic acid. An update.",
+   "journal": "Chemioterapia : international journal of the Mediterranean Society of Chemotherapy",
+   "year": 1985,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3878231/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27888622",
+   "title": "Quantification and expert evaluation of evidence for chemopredictive biomarkers to personalize cancer treatment.",
+   "journal": "Oncotarget",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27888622/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30848214",
+   "title": "Establishment and Characterization of Pemetrexed-resistant NCI-H460/PMT Cells.",
+   "journal": "Anti-cancer agents in medicinal chemistry",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30848214/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "34540650",
+   "title": "A Four-Gene-Based Risk Score With High Prognostic Value in Gastric Cancer.",
+   "journal": "Frontiers in oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34540650/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39632053",
+   "title": "[Renal Pelvic Cancer with Inferior Vena Cava Tumor Thrombus: A Case Report].",
+   "journal": "Hinyokika kiyo. Acta urologica Japonica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39632053/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "41794844",
+   "title": "DNA Repair gene alterations and efficacy from gemcitabine and nab-paclitaxel with/without durvalumab and tremelimumab in metastatic pancreatic ductal adenocarcinoma.",
+   "journal": "Nature communications",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41794844/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 4 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T02:05:18+00:00"
+ }
+}

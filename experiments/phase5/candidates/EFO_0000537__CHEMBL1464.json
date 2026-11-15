@@ -1,0 +1,344 @@
+{
+ "candidate_id": "EFO_0000537__CHEMBL1464",
+ "disease_id": "EFO_0000537",
+ "disease_name": "hypertension",
+ "drug_id": "CHEMBL1464",
+ "drug_name": "warfarin",
+ "explanation": "Warfarin is an enzyme of CYP1A2. CYP1A2 is associated with hypertension. Warfarin is an inhibitor of VKORC1. VKORC1 is associated with hypertension.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "warfarin",
+   "object": "CYP1A2",
+   "text": "Warfarin is an enzyme of CYP1A2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP1A2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP1A2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP1A2",
+   "object": "hypertension",
+   "text": "CYP1A2 is associated with hypertension.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP1A2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP1A2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "warfarin",
+   "object": "VKORC1",
+   "text": "Warfarin is an inhibitor of VKORC1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor VKORC1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor VKORC1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "VKORC1",
+   "object": "hypertension",
+   "text": "VKORC1 is associated with hypertension.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: VKORC1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: VKORC1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "warfarin",
+   "object": "hypertension",
+   "text": "Warfarin may not be non-inferior to LAA occlusion for stroke prevention in patients with nonvalvular atrial fibrillation.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: LAA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "warfarin",
+   "object": "hypertension",
+   "text": "Warfarin's interaction with CYP1A2 and VKORC1 may influence its efficacy in managing hypertension.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "24998121",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35989750",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25439172",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "21921273",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "38447552",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24998121",
+   "title": "Prospective randomized evaluation of the Watchman Left Atrial Appendage Closure device in patients with atrial fibrillation versus long-term warfarin therapy: the PREVAIL trial.",
+   "journal": "Journal of the American College of Cardiology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24998121/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35989750",
+   "title": "Warfarin Failure in a Patient With Chronic Thromboembolic Pulmonary Hypertension: A Case Report and Literature Review.",
+   "journal": "Cureus",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35989750/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25439172",
+   "title": "Cardiovascular news 2013/2014.",
+   "journal": "Revista clinica espanola",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25439172/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "21921273",
+   "title": "Cardiovascular pharmacogenomics.",
+   "journal": "Circulation research",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21921273/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38447552",
+   "title": "Relationship of Warfarin and Apixaban with Vascular Function in Patients with Atrial Fibrillation.",
+   "journal": "Journal of vascular research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38447552/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "19999796",
+   "title": "[Side effects of caffeine].",
+   "journal": "Polski merkuriusz lekarski : organ Polskiego Towarzystwa Lekarskiego",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19999796/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36701157",
+   "title": "CYP1A2 Genetic Variation, Coffee Intake, and Kidney Dysfunction.",
+   "journal": "JAMA network open",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36701157/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35622425",
+   "title": "Drug Interactions Affecting Oral Anticoagulant Use.",
+   "journal": "Circulation. Arrhythmia and electrophysiology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35622425/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "21366359",
+   "title": "Duloxetine: clinical pharmacokinetics and drug interactions.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21366359/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "28281786",
+   "title": "Susceptiveness of Vitamin K epOxide Reductase Complex Subunit 1 Gene Polymorphism in Essential Hypertension.",
+   "journal": "Genetic testing and molecular biomarkers",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28281786/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "35677518",
+   "title": "Portal Vein Thrombosis in Cirrhosis.",
+   "journal": "Journal of clinical and experimental hepatology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35677518/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "24897277",
+   "title": "Warfarin pharmacogenetic trials: is there a future for pharmacogenetic-guided dosing?",
+   "journal": "Pharmacogenomics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24897277/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T03:18:33+00:00"
+ }
+}

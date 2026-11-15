@@ -1,0 +1,292 @@
+{
+ "candidate_id": "MONDO_0005180__CHEMBL1536",
+ "disease_id": "MONDO_0005180",
+ "disease_name": "Parkinson disease",
+ "drug_id": "CHEMBL1536",
+ "drug_name": "ergocalciferol",
+ "explanation": "Ergocalciferol targets CACNA1A, a calcium voltage-gated channel subunit alpha1 A. Ergocalciferol targets CACNA1C, a calcium voltage-gated channel subunit alpha1 C. CACNA1A is associated with Parkinson disease. Ergocalciferol may be beneficial in reducing the risk of hip fractures and potentially slowing the progression of Parkinson disease through its effects on calcium voltage-gated channels and vitamin D receptor activation.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ergocalciferol",
+   "object": "CACNA1A",
+   "text": "Ergocalciferol targets CACNA1A, a calcium voltage-gated channel subunit alpha1 A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target CACNA1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target CACNA1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ergocalciferol",
+   "object": "CACNA1C",
+   "text": "Ergocalciferol targets CACNA1C, a calcium voltage-gated channel subunit alpha1 C.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target CACNA1C [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target CACNA1C [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CACNA1A",
+   "object": "Parkinson disease",
+   "text": "CACNA1A is associated with Parkinson disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ergocalciferol",
+   "object": "Parkinson disease",
+   "text": "Ergocalciferol supplementation may reduce the risk of hip fractures in elderly men with Parkinson disease.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "17372126",
+    "quote": "",
+    "detail": "The abstract does not mention ergocalciferol and instead discusses risedronate and vitamin D2."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ergocalciferol",
+   "object": "Parkinson disease",
+   "text": "Ergocalciferol may be beneficial in reducing the risk of hip fractures and potentially slowing the progression of Parkinson disease through its effects on calcium voltage-gated channels and vitamin D receptor activation.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 23637537",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23637537",
+    "quote": "Vitamin D supplementation is suggested to reduce the risk of falls in older institutionalized or ambulatory individuals by 20%.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "41219598",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The neuroprotective role of vitamin D suggests the potential benefit of vitamin supplementation in slowing the progression of such conditions and promoting brain health."
+     },
+     {
+      "id": "P2",
+      "pmid": "17372126",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "There is a high incidence of hip fractures in patients with Parkinson disease (PD)."
+     },
+     {
+      "id": "P3",
+      "pmid": "23637537",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Vitamin D supplementation is suggested to reduce the risk of falls in older institutionalized or ambulatory individuals by 20%."
+     },
+     {
+      "id": "P4",
+      "pmid": "40917632",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 23637537; limited in PMID 41219598, 17372126"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41219598",
+   "title": "Vitamin D and Brain Health.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41219598/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17372126",
+   "title": "Risedronate and ergocalciferol prevent hip fracture in elderly men with Parkinson disease.",
+   "journal": "Neurology",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17372126/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23637537",
+   "title": "Vitamin D reduces falls and hip fractures in vascular Parkinsonism but not in Parkinson's disease.",
+   "journal": "Therapeutics and clinical risk management",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23637537/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40917632",
+   "title": "Striatal metabolomic alterations in a mouse model of Parkinson's disease: A comprehensive liquid chromatography-mass spectrometry analysis.",
+   "journal": "IBRO neuroscience reports",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40917632/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24534762",
+   "title": "Evaluation of polyglutamine repeats in autosomal dominant Parkinson's disease.",
+   "journal": "Neurobiology of aging",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24534762/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41009775",
+   "title": "Repeat Variants, Biomarkers, and Molecular Signatures in Parkinson's Disease: ATXN2, ATXN3, CACNA1A, PRNP, TBP, C9ORF72, TOMM40, APOE, and POLG-A Swedish Perspective.",
+   "journal": "International journal of molecular sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41009775/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37306960",
+   "title": "Pleiotropic Association of CACNA1C Variants With Neuropsychiatric Disorders.",
+   "journal": "Schizophrenia bulletin",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37306960/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "41033114",
+   "title": "Epigenomic profile of GBA1 in Parkinson's disease.",
+   "journal": "Parkinsonism & related disorders",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41033114/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "31199560",
+   "title": "Identification of potential diagnostic biomarkers for Parkinson's disease.",
+   "journal": "FEBS open bio",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31199560/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "22202668",
+   "title": "Neurochemical characterization of the striatum and the nucleus accumbens in L-type Ca(v)1.3 channels knockout mice.",
+   "journal": "Neurochemistry international",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22202668/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T12:32:20+00:00"
+ }
+}

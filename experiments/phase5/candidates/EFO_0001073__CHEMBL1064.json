@@ -1,0 +1,268 @@
+{
+ "candidate_id": "EFO_0001073__CHEMBL1064",
+ "disease_id": "EFO_0001073",
+ "disease_name": "obesity",
+ "drug_id": "CHEMBL1064",
+ "drug_name": "simvastatin",
+ "explanation": "Simvastatin inhibits HMGCR. HMGCR is associated with obesity.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "simvastatin",
+   "object": "HMGCR",
+   "text": "Simvastatin inhibits HMGCR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HMGCR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HMGCR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HMGCR",
+   "object": "obesity",
+   "text": "HMGCR is associated with obesity.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HMGCR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HMGCR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "simvastatin",
+   "object": "depression",
+   "text": "Simvastatin added to escitalopram showed no significant effect on improving depressive symptoms in patients with major depression and obesity.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40465256",
+    "quote": "",
+    "rejected_quote": "Primary end point analysis in the intention-to-treat sample showed no significant treatment effect of add-on simvastatin in MADRS scores (mixed models for repeated measures least squares mean difference, 0.47 points; 95% CI, -2.08 to 3.02; P = .71). | Primary end point analysis in the intention-to-treat sample showed no significant treatment effect of add-on simvastatin in MADRS scores (mixed models for repeated measures least squares mean difference, 0.47 points; 95% CI, -2.08 to 3.02; P = .71).",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "simvastatin",
+   "object": "obesity",
+   "text": "Simvastatin may be worth investigating for obesity due to its mechanism of inhibiting HMGCR, which is associated with obesity.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40465256",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "22345417",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "28548953",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38830896",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "16392875",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40465256",
+   "title": "Simvastatin as Add-On Treatment to Escitalopram in Patients With Major Depression and Obesity: A Randomized Clinical Trial.",
+   "journal": "JAMA psychiatry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40465256/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "22345417",
+   "title": "Liraglutide-associated acute pancreatitis.",
+   "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22345417/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "28548953",
+   "title": "From rapalogs to anti-aging formula.",
+   "journal": "Oncotarget",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28548953/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38830896",
+   "title": "Apolipoprotein O modulates cholesterol metabolism via NRF2/CYB5R3 independent of LDL receptor.",
+   "journal": "Cell death & disease",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38830896/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "16392875",
+   "title": "Gout in solid organ transplantation: a challenging clinical problem.",
+   "journal": "Drugs",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16392875/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36203933",
+   "title": "The AMPK pathway in fatty liver disease.",
+   "journal": "Frontiers in physiology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36203933/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36382190",
+   "title": "Advances in multi-omics study of biomarkers of glycolipid metabolism disorder.",
+   "journal": "Computational and structural biotechnology journal",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36382190/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "36963401",
+   "title": "Targeting the mevalonate pathway suppresses ARID1A-inactivated cancers by promoting pyroptosis.",
+   "journal": "Cancer cell",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36963401/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34425670",
+   "title": "A Novel Splice Site Variant in the LDLRAP1 Gene Causes Familial Hypercholesterolemia.",
+   "journal": "Iranian biomedical journal",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34425670/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T14:41:29+00:00"
+ }
+}

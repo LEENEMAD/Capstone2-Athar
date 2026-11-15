@@ -1,0 +1,308 @@
+{
+ "candidate_id": "EFO_0000403__CHEMBL428647",
+ "disease_id": "EFO_0000403",
+ "disease_name": "diffuse large B-cell lymphoma",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": "Paclitaxel inhibits TUBB, a gene associated with diffuse large B-cell lymphoma. TUBB is associated with diffuse large B-cell lymphoma. Paclitaxel exhibited a significant inhibitory effect on Adriamycin-resistant diffuse large B-cell lymphoma (DLBCL) cells. Paclitaxel may be effective in treating diffuse large B-cell lymphoma by targeting TUBB and other genes involved in ribosome biosynthesis and apoptosis pathways.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB",
+   "text": "Paclitaxel inhibits TUBB, a gene associated with diffuse large B-cell lymphoma.",
+   "evidence": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TUBB",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "TUBB is associated with diffuse large B-cell lymphoma.",
+   "evidence": [
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "inhibits Adriamycin-resistant DLBCL",
+   "text": "Paclitaxel exhibited a significant inhibitory effect on Adriamycin-resistant diffuse large B-cell lymphoma (DLBCL) cells.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35263200",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35263200",
+    "quote": "Paclitaxel exhibited a significant inhibitory effect on Adriamycin-resistant DLBCL, which may have played a role in the five hub genes (UBC, TSR1, WDR46, HSP90AA1 and NOP56) and ribosome biosynthesis in eukaryotes pathway, but the specific regulation needs further experimental verification.",
+    "detail": "The abstract directly states the significant inhibitory effect of Paclitaxel on Adriamycin-resistant DLBCL cells."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "inhibits DLBCL through hub genes and ribosome biosynthesis",
+   "text": "Paclitaxel may inhibit DLBCL by regulating hub genes (UBC, TSR1, WDR46, HSP90AA1, and NOP56) and the ribosome biosynthesis in eukaryotes pathway.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HSP90AA1, NOP56, TSR1, UBC, WDR46",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Paclitaxel may be effective in treating diffuse large B-cell lymphoma by targeting TUBB and other genes involved in ribosome biosynthesis and apoptosis pathways.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 24423982",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "24423982",
+    "quote": "Furthermore, the effective dose of taxane can be lowered when it is combined with other anticancer drugs.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35263200",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The results of the network function module analysis showed that the inhibition of Pfeiffer/ADM by Paclitaxel was closely related to ribosome biosynthesis in eukaryotes."
+     },
+     {
+      "id": "P2",
+      "pmid": "24423982",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Furthermore, the effective dose of taxane can be lowered when it is combined with other anticancer drugs."
+     },
+     {
+      "id": "P3",
+      "pmid": "39156944",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: benefit in PMID 24423982; limited in PMID 35263200"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35263200",
+   "title": "RNA-seq and integrated network analysis reveals the hub genes and key pathway of paclitaxel inhibition on Adriamycin resistant diffuse large B cell lymphoma cells.",
+   "journal": "Bioengineered",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35263200/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "24423982",
+   "title": "Development of taxane-containing chemotherapy of doxorubicin-resistant diffuse large B-cell lymphoma.",
+   "journal": "Anti-cancer drugs",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24423982/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39156944",
+   "title": "Synchronous Invasive Ductal Carcinoma of Breast and Diffuse Large B-cell Lymphoma: A Case Report.",
+   "journal": "Journal of cancer & allied specialties",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39156944/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28985567",
+   "title": "Genetic and Functional Drivers of Diffuse Large B Cell Lymphoma.",
+   "journal": "Cell",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28985567/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30879165",
+   "title": "Improved in vivo targeting of BCL-2 phenotypic conversion through hollow gold nanoshell delivery.",
+   "journal": "Apoptosis : an international journal on programmed cell death",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30879165/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34294680",
+   "title": "Guanylate-binding proteins induce apoptosis of leukemia cells by regulating MCL-1 and BAK.",
+   "journal": "Oncogenesis",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34294680/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "42147334",
+   "title": "Unraveling novel therapeutic targets for diffuse large B-cell lymphoma: a plasma multi-omics study.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42147334/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32067498",
+   "title": "Actinic keratosis: where do we stand and where is the future going to take us?",
+   "journal": "Expert opinion on emerging drugs",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32067498/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "37754248",
+   "title": "2-Methoxyestradiol as an Antiproliferative Agent for Long-Term Estrogen-Deprived Breast Cancer Cells.",
+   "journal": "Current issues in molecular biology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37754248/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38045198",
+   "title": "Identification and validation of 5-methylcytosine-associated genes in diffuse large B-cell lymphoma.",
+   "journal": "Heliyon",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38045198/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "28620450",
+   "title": "Predicting Outcomes of Hormone and Chemotherapy in the Molecular Taxonomy of Breast Cancer International Consortium (METABRIC) Study by Biochemically-inspired Machine Learning.",
+   "journal": "F1000Research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28620450/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T00:54:28+00:00"
+ }
+}

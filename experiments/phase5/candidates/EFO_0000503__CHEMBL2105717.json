@@ -1,0 +1,304 @@
+{
+ "candidate_id": "EFO_0000503__CHEMBL2105717",
+ "disease_id": "EFO_0000503",
+ "disease_name": "gastric adenocarcinoma",
+ "drug_id": "CHEMBL2105717",
+ "drug_name": "cabozantinib",
+ "explanation": "Cabozantinib inhibits KDR. Cabozantinib inhibits MET. KDR is associated with gastric adenocarcinoma. MET is associated with gastric adenocarcinoma. Cabozantinib in combination with nab-paclitaxel improved animal survival in preclinical models of gastric adenocarcinoma. Cabozantinib may be effective in treating gastric adenocarcinoma by inhibiting KDR and MET, which are associated with the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cabozantinib",
+   "object": "KDR",
+   "text": "Cabozantinib inhibits KDR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "cabozantinib",
+   "object": "MET",
+   "text": "Cabozantinib inhibits MET.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor MET [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor MET [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "gastric adenocarcinoma",
+   "text": "KDR is associated with gastric adenocarcinoma.",
+   "evidence": [
+    "G1",
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "MET",
+   "object": "gastric adenocarcinoma",
+   "text": "MET is associated with gastric adenocarcinoma.",
+   "evidence": [
+    "G2",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: MET associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MET associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "cabozantinib",
+   "object": "nab-paclitaxel",
+   "text": "Cabozantinib in combination with nab-paclitaxel improved animal survival in preclinical models of gastric adenocarcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30166402",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30166402",
+    "quote": "Nab-paclitaxel increased animal survival that was further improved by the addition of antiangiogenic agents ramucirumab (or its murine version DC101), cabozantinib and nintedanib.",
+    "detail": "Directly states the claim's content."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "cabozantinib",
+   "object": "gastric adenocarcinoma",
+   "text": "Cabozantinib may be effective in treating gastric adenocarcinoma by inhibiting KDR and MET, which are associated with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 30166402",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "30166402",
+    "quote": "In GAC patient-derived xenografts the combination of nab-paclitaxel and nintedanib reduced tumor growth over single agents alone.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30166402",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In GAC patient-derived xenografts the combination of nab-paclitaxel and nintedanib reduced tumor growth over single agents alone."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 30166402"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30166402",
+   "title": "Augmentation of Nab-Paclitaxel Chemotherapy Response by Mechanistically Diverse Antiangiogenic Agents in Preclinical Gastric Cancer Models.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30166402/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18763120",
+   "title": "Coexpression of vascular endothelial growth factor and its receptor KDR on gastric adenocarcinoma MGC803 cell line and stimulation of exogenous VEGF(165) to MGC803 cells.",
+   "journal": "Science in China. Series C, Life sciences",
+   "year": 2000,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18763120/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26536165",
+   "title": "Cabozantinib for the treatment of progressive metastatic medullary thyroid cancer.",
+   "journal": "Expert review of clinical pharmacology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26536165/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38143440",
+   "title": "Druggable genomic landscapes of high-grade gliomas.",
+   "journal": "Frontiers in medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38143440/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36603169",
+   "title": "Immunotherapy and Targeted Therapy for Advanced Gastroesophageal Cancer: ASCO Guideline.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36603169/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31278206",
+   "title": "British Society of Gastroenterology guidelines on the diagnosis and management of patients at risk of gastric adenocarcinoma.",
+   "journal": "Gut",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31278206/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38502889",
+   "title": "Systemic Therapy for Advanced Hepatocellular Carcinoma: ASCO Guideline Update.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38502889/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "24002501",
+   "title": "Cabozantinib in progressive medullary thyroid cancer.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24002501/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "37824217",
+   "title": "Loss of ATOH1 in Pit Cell Drives Stemness and Progression of Gastric Adenocarcinoma by Activating AKT/mTOR Signaling through GAS1.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37824217/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "25141489",
+   "title": "Immunohistochemical detection of RET proto-oncogene product in tumoral and nontumoral mucosae of gastric cancer.",
+   "journal": "Analytical and quantitative cytopathology and histopathology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25141489/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38319329",
+   "title": "Thyroid Cancer: A Review.",
+   "journal": "JAMA",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38319329/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.917,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T02:19:30+00:00"
+ }
+}

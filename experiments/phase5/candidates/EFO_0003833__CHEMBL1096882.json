@@ -1,0 +1,209 @@
+{
+ "candidate_id": "EFO_0003833__CHEMBL1096882",
+ "disease_id": "EFO_0003833",
+ "disease_name": "brain neoplasm",
+ "drug_id": "CHEMBL1096882",
+ "drug_name": "fludarabine",
+ "explanation": "Fludarabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit. Fludarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. POLD1 is associated with brain neoplasm. POLE is associated with brain neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "fludarabine",
+   "object": "POLD1",
+   "text": "Fludarabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "fludarabine",
+   "object": "POLE",
+   "text": "Fludarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLE [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLE [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "POLD1",
+   "object": "brain neoplasm",
+   "text": "POLD1 is associated with brain neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: POLD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "POLE",
+   "object": "brain neoplasm",
+   "text": "POLE is associated with brain neoplasm.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: POLE associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLE associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "fludarabine",
+   "object": "POLE-mutant cancers",
+   "text": "Fludarabine shows increased sensitivity in POLE-mutant cancers, with IC50 values of 4.62 \u03bcmol/L for POLE P286R-mutant cells compared to 11.1 \u03bcmol/L for wild-type cells.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: P286R",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "fludarabine",
+   "object": "brain neoplasm",
+   "text": "Fludarabine may be worth investigating for brain neoplasm due to its sensitivity in POLE-mutant cancers, which are associated with brain neoplasm.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "42104577",
+   "title": "Successful Treatment of POLD1 Deficiency With HSCT: Report of Two Years' Experience.",
+   "journal": "Pediatric transplantation",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42104577/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9812423",
+   "title": "Clinical, radiological and histological presentations of dysembryoplastic neuroepithelial tumors (DNT). Report of two cases.",
+   "journal": "Folia neuropathologica",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9812423/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29559562",
+   "title": "Adjuvant Treatment for POLE Proofreading Domain-Mutant Cancers: Sensitivity to Radiotherapy, Chemotherapy, and Nucleoside Analogues.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29559562/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:29:31+00:00"
+ }
+}

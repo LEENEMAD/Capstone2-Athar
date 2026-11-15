@@ -1,0 +1,331 @@
+{
+ "candidate_id": "MONDO_0005090__CHEMBL1276308",
+ "disease_id": "MONDO_0005090",
+ "disease_name": "schizophrenia",
+ "drug_id": "CHEMBL1276308",
+ "drug_name": "mifepristone",
+ "explanation": "Mifepristone is an enzyme of CYP2D6. Mifepristone is an enzyme of CYP3A5. CYP2D6 is associated with schizophrenia. CYP3A5 is associated with schizophrenia. Mifepristone, as a potent antagonist of glucocorticoid receptors, has been studied or is currently being investigated as a potential therapeutic agent for psychotic depression, posttraumatic stress disorder, and alcohol and cocaine dependence, as well as for mitigating the weight gain associated with the use of antipsychotic drugs and for improving cognitive dysfunction in schizophrenia and bipolar disorder.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "mifepristone",
+   "object": "CYP2D6",
+   "text": "Mifepristone is an enzyme of CYP2D6.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP2D6 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP2D6 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "mifepristone",
+   "object": "CYP3A5",
+   "text": "Mifepristone is an enzyme of CYP3A5.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A5 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A5 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CYP2D6",
+   "object": "schizophrenia",
+   "text": "CYP2D6 is associated with schizophrenia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP2D6 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP2D6 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CYP3A5",
+   "object": "schizophrenia",
+   "text": "CYP3A5 is associated with schizophrenia.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A5 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A5 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "mifepristone",
+   "object": "schizophrenia",
+   "text": "Mifepristone, as a potent antagonist of glucocorticoid receptors, has been studied or is currently being investigated as a potential therapeutic agent for psychotic depression, posttraumatic stress disorder, and alcohol and cocaine dependence, as well as for mitigating the weight gain associated with the use of antipsychotic drugs and for improving cognitive dysfunction in schizophrenia and bipolar disorder.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 23814820",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23814820",
+    "quote": "Mifepristone, as a potent antagonist of glucocorticoid receptors, has been studied or is currently being investigated as a potential therapeutic agent for psychotic depression, posttraumatic stress disorder, and alcohol and cocaine dependence, as well as for mitigating the weight gain associated with the use of antipsychotic drugs and for improving cognitive dysfunction in schizophrenia and bipolar disorder.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "mifepristone",
+   "object": "schizophrenia",
+   "text": "Mifepristone restored LTP impaired by prior acute stress, which is relevant to the stress response and could have implications for understanding neuropsychiatric disorders including schizophrenia.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: LTP",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "mifepristone",
+   "object": "schizophrenia",
+   "text": "Given mifepristone's antagonism of NR3C1 and its association with CYP2D6 and CYP3A5, which are both linked to schizophrenia, and its potential to restore LTP impaired by stress, mifepristone may be worth investigating for its therapeutic effects on schizophrenia.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: LTP",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26725721",
+   "title": "Antiglucocorticoid and related treatments for psychosis.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26725721/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40912357",
+   "title": "Activation of glucocorticoid receptors facilitates ex vivo high-frequency network oscillations in the anterior cingulate cortex.",
+   "journal": "Neuroscience",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40912357/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23814820",
+   "title": "Mifepristone as a therapeutic agent in psychiatry.",
+   "journal": "Journal of psychosocial nursing and mental health services",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23814820/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "17197369",
+   "title": "Common efficacy of psychotropic drugs in restoring stress-induced impairment of prefrontal plasticity.",
+   "journal": "Neurotoxicity research",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17197369/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35860174",
+   "title": "Neurocognitive functioning in bipolar disorder: What we know and what we don't.",
+   "journal": "Dialogues in clinical neuroscience",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35860174/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38993656",
+   "title": "The Black Book of Psychotropic Dosing and Monitoring.",
+   "journal": "Psychopharmacology bulletin",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38993656/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "27793422",
+   "title": "[Therapeutic drug monitoring of olanzapine].",
+   "journal": "Therapie",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27793422/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29785610",
+   "title": "Evaluation of Strategies for the Assessment of Drug-Drug Interactions Involving Cytochrome P450 Enzymes.",
+   "journal": "European journal of drug metabolism and pharmacokinetics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29785610/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "8765473",
+   "title": "Identification of CYP3A4 as the principal enzyme catalyzing mifepristone (RU 486) oxidation in human liver microsomes.",
+   "journal": "Biochemical pharmacology",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8765473/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "28340122",
+   "title": "Potential Role of Patients' CYP3A-Status in Clozapine Pharmacokinetics.",
+   "journal": "The international journal of neuropsychopharmacology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28340122/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "34575384",
+   "title": "Review: Influence of the CYP450 Genetic Variation on the Treatment of Psychotic Disorders.",
+   "journal": "Journal of clinical medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34575384/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "16684709",
+   "title": "Comparative analysis of substrate and inhibitor interactions with CYP3A4 and CYP3A5.",
+   "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16684709/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.714,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 7 of 8 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:07:46+00:00"
+ }
+}

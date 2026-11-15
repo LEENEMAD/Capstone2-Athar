@@ -1,0 +1,258 @@
+{
+ "candidate_id": "EFO_0000464__CHEMBL1201027",
+ "disease_id": "EFO_0000464",
+ "disease_name": "emphysema",
+ "drug_id": "CHEMBL1201027",
+ "drug_name": "glycopyrrolate",
+ "explanation": "Glycopyrrolate acts as an antagonist to CHRM3. CHRM3 is associated with emphysema.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "glycopyrrolate",
+   "object": "CHRM3",
+   "text": "Glycopyrrolate acts as an antagonist to CHRM3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "direction not stated; graph records antagonist",
+   "graph_check": {
+    "result": "partial",
+    "detail": "direction not stated; graph records antagonist"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "27916620",
+    "quote": "",
+    "detail": "The abstract does not mention CHRM3 or any direct evidence of glycopyrrolate acting as an antagonist to CHRM3."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CHRM3",
+   "object": "emphysema",
+   "text": "CHRM3 is associated with emphysema.",
+   "evidence": [
+    "G1",
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "graph: CHRM3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CHRM3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "glycopyrrolate",
+   "object": "improvement in lung function",
+   "text": "GFF MDI demonstrated superiority over placebo and monocomponent MDIs and was well tolerated, thus providing an additional treatment option for patients with moderate-to-very severe COPD.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GFF, MDI",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "glycopyrrolate",
+   "object": "beneficial effects on health status",
+   "text": "Beneficial effects of GFF MDI on health status, rescue medication use, and exacerbation risk in symptomatic patients with COPD increased as a function of baseline symptom burden.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GFF, MDI",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "glycopyrrolate",
+   "object": "emphysema",
+   "text": "Given the association of CHRM3 with emphysema and the improvement in lung function and health status with glycopyrrolate, further investigation of glycopyrrolate for treating emphysema is warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27916620",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "28720336",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29774778",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "3619169",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28821260",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27916620",
+   "title": "Efficacy and Safety of Glycopyrrolate/Formoterol Metered Dose Inhaler Formulated Using Co-Suspension Delivery Technology in Patients With COPD.",
+   "journal": "Chest",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27916620/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28720336",
+   "title": "Baseline Symptom Score Impact on Benefits of Glycopyrrolate/Formoterol Metered Dose Inhaler in COPD.",
+   "journal": "Chest",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28720336/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29774778",
+   "title": "An overview of glycopyrrolate/eFlow\u00ae CS in COPD.",
+   "journal": "Expert review of respiratory medicine",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29774778/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "3619169",
+   "title": "Intravenous use of glycopyrrolate in acute respiratory distress due to bronchospastic pulmonary disease.",
+   "journal": "Annals of emergency medicine",
+   "year": 1987,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3619169/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28821260",
+   "title": "24-h bronchodilation and inspiratory capacity improvements with glycopyrrolate/formoterol fumarate via co-suspension delivery technology in COPD.",
+   "journal": "Respiratory research",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28821260/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30214182",
+   "title": "Gene expression profile of human lung in a relatively early stage of COPD with emphysema.",
+   "journal": "International journal of chronic obstructive pulmonary disease",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30214182/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.3,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:12:48+00:00"
+ }
+}

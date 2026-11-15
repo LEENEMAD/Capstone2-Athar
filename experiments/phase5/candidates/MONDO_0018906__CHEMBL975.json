@@ -1,0 +1,84 @@
+{
+ "candidate_id": "MONDO_0018906__CHEMBL975",
+ "disease_id": "MONDO_0018906",
+ "disease_name": "follicular lymphoma",
+ "drug_id": "CHEMBL975",
+ "drug_name": "mesna",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "hypothesis",
+   "subject": "mesna",
+   "object": "follicular lymphoma",
+   "text": "Mesna may be worth investigating for treating follicular lymphoma due to its potential to mitigate chemotherapy-induced toxicity.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11911406",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11911406",
+   "title": "High dose cyclophosphamide plus recombinant human granulocyte-colony stimulating factor (rhG-CSF) in the treatment of follicular, low grade non-Hodgkin's lymphoma: CALGB 9150.",
+   "journal": "Leukemia & lymphoma",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11911406/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:26:44+00:00"
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "candidate_id": "MONDO_0000873__CHEMBL1563",
+ "disease_id": "MONDO_0000873",
+ "disease_name": "lymphoblastic lymphoma",
+ "drug_id": "CHEMBL1563",
+ "drug_name": "daunorubicin",
+ "explanation": "Daunorubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with lymphoblastic lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "daunorubicin",
+   "object": "TOP2A",
+   "text": "Daunorubicin inhibits TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "lymphoblastic lymphoma",
+   "text": "TOP2A is associated with lymphoblastic lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "daunorubicin",
+   "object": "chemotherapy",
+   "text": "Daunorubicin is used in chemotherapy regimens for lymphoblastic lymphoma, such as the LNH-84 protocol and the FRALLE and LALA protocols.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FRALLE, LALA, LNH-84",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "daunorubicin",
+   "object": "chemotherapy",
+   "text": "Daunorubicin was used as a component of the four-drug induction chemotherapy regimen for de novo pediatric high-risk acute lymphoblastic leukemia and lymphoblastic lymphoma.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "24357218",
+    "quote": "",
+    "detail": "abstract discusses mitoxantrone as a substitute for daunorubicin, not the use of daunorubicin in the regimen"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "daunorubicin",
+   "object": "lymphoblastic lymphoma",
+   "text": "Daunorubicin may be effective in treating lymphoblastic lymphoma due to its inhibition of TOP2A, a gene associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "41161782",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "1607914",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "1993221",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24357218",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "34115047",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41161782",
+   "title": "Mixed-phenotype acute leukemia with trilineage differentiation presenting as a non-leukemic mediastinal tumor.",
+   "journal": "Journal of clinical and experimental hematopathology : JCEH",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41161782/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "1607914",
+   "title": "Prognosis and treatment of lymphoblastic lymphoma in adults: a report on 80 patients.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1607914/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "1993221",
+   "title": "Effect of tamoxifen on cell lines displaying the multidrug-resistant phenotype.",
+   "journal": "Blood",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1993221/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24357218",
+   "title": "Mitoxantrone as a substitute for daunorubicin during induction in newly diagnosed lymphoblastic leukemia and lymphoma.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24357218/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34115047",
+   "title": "Philadelphia chromosome-positive B-lymphoblastic lymphoma successfully treated with chemotherapy regimen containing imatinib: A rare case report and literature review.",
+   "journal": "Medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34115047/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25229655",
+   "title": "Fatty acid esters of phloridzin induce apoptosis of human liver cancer cells through altered gene expression.",
+   "journal": "PloS one",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25229655/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:53:44+00:00"
+ }
+}

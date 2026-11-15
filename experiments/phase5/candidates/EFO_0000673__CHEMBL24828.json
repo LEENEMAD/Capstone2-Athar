@@ -1,0 +1,255 @@
+{
+ "candidate_id": "EFO_0000673__CHEMBL24828",
+ "disease_id": "EFO_0000673",
+ "disease_name": "prostate adenocarcinoma",
+ "drug_id": "CHEMBL24828",
+ "drug_name": "vandetanib",
+ "explanation": "Vandetanib inhibits ERBB4, which is associated with prostate adenocarcinoma. Vandetanib inhibits SRC, which is associated with prostate adenocarcinoma. Vandetanib exerts activity against oncogenic RET kinase, which is common in medullary and papillary thyroid carcinomas but also associated with prostate adenocarcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "vandetanib",
+   "object": "ERBB4",
+   "text": "Vandetanib inhibits ERBB4, which is associated with prostate adenocarcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor ERBB4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor ERBB4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "vandetanib",
+   "object": "SRC",
+   "text": "Vandetanib inhibits SRC, which is associated with prostate adenocarcinoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SRC [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SRC [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "vandetanib",
+   "object": "EGFR, ERBB3, ERBB2",
+   "text": "Vandetanib is a multitargeted kinase inhibitor that exhibits potent activity against EGFR, ERBB3, and ERBB2, all of which are associated with prostate adenocarcinoma.",
+   "evidence": [
+    "P9"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "17136225",
+    "quote": "",
+    "detail": "No specific activity against EGFR, ERBB3, or ERBB2 in prostate adenocarcinoma is mentioned."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "vandetanib",
+   "object": "RET",
+   "text": "Vandetanib exerts activity against oncogenic RET kinase, which is common in medullary and papillary thyroid carcinomas but also associated with prostate adenocarcinoma.",
+   "evidence": [
+    "P9"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 17136225",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17136225",
+    "quote": "Furthermore, vandetanib exerts activity against oncogenic RET kinase, the overexpression of which is common in medullary and papillary thyroid carcinomas.",
+    "detail": "Directly states vandetanib's activity against oncogenic RET kinase, which is common in medullary and papillary thyroid carcinomas."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "vandetanib",
+   "object": "prostate adenocarcinoma",
+   "text": "Given vandetanib's inhibition of multiple kinases associated with prostate adenocarcinoma, including ERBB4, SRC, KDR, EGFR, ERBB3, ERBB2, and RET, it may be worth investigating vandetanib as a therapeutic option for prostate adenocarcinoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40630673",
+   "title": "A momentous progress update: epidermal growth factor receptor inhibitors as viable agents for combating cancer.",
+   "journal": "RSC medicinal chemistry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40630673/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37010714",
+   "title": "Identification of Bone Metastatic and Prognostic Alternative Splicing Signatures in Prostate Adenocarcinoma.",
+   "journal": "Biochemical genetics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37010714/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41207813",
+   "title": "Neoadjuvant Antiandrogen Therapy With or Without MEK or SRC Inhibition for Unfavorable-risk Prostate Cancer: A Phase 2 Randomized Clinical Trial.",
+   "journal": "European urology oncology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41207813/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41077163",
+   "title": "Vascular endothelial cells and angiogenesis.",
+   "journal": "Pharmacological research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41077163/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25662515",
+   "title": "Src protein-tyrosine kinase structure, mechanism, and small molecule inhibitors.",
+   "journal": "Pharmacological research",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25662515/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "12107087",
+   "title": "Molecular profiling of angiogenesis markers.",
+   "journal": "The American journal of pathology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12107087/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "17491265",
+   "title": "[Expression of kinase insert domain-containing receptor in prostate adenocarcinoma].",
+   "journal": "Zhonghua nan ke xue = National journal of andrology",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17491265/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "26874741",
+   "title": "The discovery of 2-substituted phenol quinazolines as potent RET kinase inhibitors with improved KDR selectivity.",
+   "journal": "European journal of medicinal chemistry",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26874741/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "17136225",
+   "title": "Vandetanib, a novel multitargeted kinase inhibitor, in cancer therapy.",
+   "journal": "Drugs of today (Barcelona, Spain : 1998)",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17136225/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:27:14+00:00"
+ }
+}

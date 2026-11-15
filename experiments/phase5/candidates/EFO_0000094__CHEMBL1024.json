@@ -1,0 +1,216 @@
+{
+ "candidate_id": "EFO_0000094__CHEMBL1024",
+ "disease_id": "EFO_0000094",
+ "disease_name": "B-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1024",
+ "drug_name": "ifosfamide",
+ "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with B-cell acute lymphoblastic leukemia. Ifosfamide, in combination with rituximab, carboplatin, and etoposide, showed an encouraging objective response rate and an acceptable toxicity profile in patients with B-cell acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ifosfamide",
+   "object": "CYP2C8",
+   "text": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug.",
+   "evidence": [
+    "G1",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP2C8 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP2C8 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP2C8",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "CYP2C8 is associated with B-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1",
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP2C8 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP2C8 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "ifosfamide",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Ifosfamide, in combination with rituximab, carboplatin, and etoposide, showed an encouraging objective response rate and an acceptable toxicity profile in patients with B-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18816698",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18816698",
+    "quote": "Thus, the CR/PR rate for the entire group was 12/20 (60%).",
+    "detail": "The abstract reports an encouraging objective response rate of 60% in patients with B-cell acute lymphoblastic leukemia."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "mechanism",
+   "subject": "ifosfamide",
+   "object": "CYP2C8",
+   "text": "Ifosfamide activates CYP2C8, which is involved in the oxidative metabolism of the drug.",
+   "evidence": [
+    "G1",
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "9157990",
+    "quote": "",
+    "detail": "The abstract does not mention CYP2C8 activation by ifosfamide."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ifosfamide",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Ifosfamide may be effective in treating B-cell acute lymphoblastic leukemia due to its activation of CYP2C8, which is associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "18816698",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "1421370",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "18816698",
+   "title": "A study of rituximab and ifosfamide, carboplatin, and etoposide chemotherapy in children with recurrent/refractory B-cell (CD20+) non-Hodgkin lymphoma and mature B-cell acute lymphoblastic leukemia: a report from the Children's Oncology Group.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18816698/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "1421370",
+   "title": "Favorable outcome of B-cell acute lymphoblastic leukemia in childhood: a report of three consecutive studies of the BFM group.",
+   "journal": "Blood",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1421370/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27287205",
+   "title": "Identification of genetic variants in pharmacokinetic genes associated with Ewing Sarcoma treatment outcome.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27287205/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "9157990",
+   "title": "Enhanced cyclophosphamide and ifosfamide activation in primary human hepatocyte cultures: response to cytochrome P-450 inducers and autoinduction by oxazaphosphorines.",
+   "journal": "Cancer research",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9157990/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T18:13:48+00:00"
+ }
+}

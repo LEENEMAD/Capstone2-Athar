@@ -1,0 +1,221 @@
+{
+ "candidate_id": "EFO_0003833__CHEMBL118",
+ "disease_id": "EFO_0003833",
+ "disease_name": "brain neoplasm",
+ "drug_id": "CHEMBL118",
+ "drug_name": "celecoxib",
+ "explanation": "Celecoxib inhibits PTGS2, which is associated with brain neoplasm. PTGS2 is associated with brain neoplasm. Celecoxib is an enzyme of CYP2C8, which is associated with brain neoplasm. CYP2C8 is associated with brain neoplasm. Celecoxib is a CYP2C8 inhibitor, which is relevant to its pharmacokinetics.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "celecoxib",
+   "object": "PTGS2",
+   "text": "Celecoxib inhibits PTGS2, which is associated with brain neoplasm.",
+   "evidence": [
+    "G2",
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PTGS2",
+   "object": "brain neoplasm",
+   "text": "PTGS2 is associated with brain neoplasm.",
+   "evidence": [
+    "G2",
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "graph: PTGS2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PTGS2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "celecoxib",
+   "object": "CYP2C8",
+   "text": "Celecoxib is an enzyme of CYP2C8, which is associated with brain neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP2C8 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP2C8 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CYP2C8",
+   "object": "brain neoplasm",
+   "text": "CYP2C8 is associated with brain neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP2C8 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP2C8 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "celecoxib",
+   "object": "CYP2C8",
+   "text": "Celecoxib is a CYP2C8 inhibitor, which is relevant to its pharmacokinetics.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 16118328",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16118328",
+    "quote": "However, even when CYP2C9 is a major determinant of clearance, it is necessary to consider CYP2C8 genotype (e.g., ibuprofen) and, possibly, CYP3A4 activity (e.g., celecoxib, valdecoxib, and meloxicam) also.",
+    "detail": "Directly states that CYP2C8 genotype is relevant to celecoxib's pharmacokinetics."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "celecoxib",
+   "object": "brain neoplasm",
+   "text": "Given the association of PTGS2 and CYP2C8 with brain neoplasm, celecoxib, which inhibits both, may have therapeutic potential for brain neoplasm.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "16118328",
+   "title": "Impact of CYP2C9 genotype on pharmacokinetics: are all cyclooxygenase inhibitors the same?",
+   "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16118328/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42078931",
+   "title": "Safety, tolerability, pharmacokinetics, and pharmacodynamics of zapnometinib: results from a phase I clinical study.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42078931/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36757813",
+   "title": "Stabilization of E-cadherin adhesions by COX-2/GSK3\u03b2 signaling is a targetable pathway in metastatic breast cancer.",
+   "journal": "JCI insight",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36757813/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36750552",
+   "title": "COX-2/PGE2 upregulation contributes to the chromosome 17p-deleted lymphoma.",
+   "journal": "Oncogenesis",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36750552/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:32:03+00:00"
+ }
+}

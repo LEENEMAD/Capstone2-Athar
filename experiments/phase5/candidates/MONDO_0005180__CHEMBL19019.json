@@ -1,0 +1,341 @@
+{
+ "candidate_id": "MONDO_0005180__CHEMBL19019",
+ "disease_id": "MONDO_0005180",
+ "disease_name": "Parkinson disease",
+ "drug_id": "CHEMBL19019",
+ "drug_name": "naltrexone",
+ "explanation": "Naltrexone antagonizes the opioid receptor mu 1 (OPRM1). Naltrexone antagonizes the opioid receptor delta 1 (OPRD1). OPRM1 is associated with Parkinson disease with an evidence score of 0.34. Naltrexone may be the most effective form of current pharmacotherapy for gambling disorder, particularly for individuals with a co-occurring substance-use disorder or with a family history of alcoholism, and may also be effective in reducing gambling disorder symptoms in individuals with Parkinson's disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "naltrexone",
+   "object": "OPRM1",
+   "text": "Naltrexone antagonizes the opioid receptor mu 1 (OPRM1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist OPRM1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist OPRM1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "naltrexone",
+   "object": "OPRD1",
+   "text": "Naltrexone antagonizes the opioid receptor delta 1 (OPRD1).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist OPRD1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist OPRD1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "OPRM1",
+   "object": "Parkinson disease",
+   "text": "OPRM1 is associated with Parkinson disease with an evidence score of 0.34.",
+   "evidence": [
+    "G1",
+    "P8"
+   ],
+   "status": "supported",
+   "reason": "graph: OPRM1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: OPRM1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "naltrexone",
+   "object": "Parkinson disease",
+   "text": "Naltrexone may be the most effective form of current pharmacotherapy for gambling disorder, particularly for individuals with a co-occurring substance-use disorder or with a family history of alcoholism, and may also be effective in reducing gambling disorder symptoms in individuals with Parkinson's disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 24904757",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "24904757",
+    "quote": "Considering co-occurring disorders may be particularly important when devising a treatment plan for GD: extant data suggest that the opioid antagonist naltrexone may by the most effective form of current pharmacotherapy for GD, particularly for individuals with a co-occurring substance-use disorder (SUD) or with a family history of alcoholism.",
+    "detail": "Directly states naltrexone is the most effective form of current pharmacotherapy for GD, particularly for individuals with a co-occurring SUD or family history of alcoholism."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "naltrexone",
+   "object": "Parkinson disease",
+   "text": "Naltrexone may be effective in reducing impulsive-compulsive behaviors in Parkinson's disease, although further research is needed.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "27373317",
+    "quote": "",
+    "detail": "first quote was not exact; accepted on retry. no exact match found",
+    "rejected_quote": "There is insufficient evidence for all other pharmacological treatments in treating ICDs in PD, including amantadine, serotonin selective reuptake inhibitors, antipsychotics, anticonvulsants, and opioid antagonists (e.g. naltrexone)."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "naltrexone",
+   "object": "Parkinson disease",
+   "text": "Naltrexone may be effective in managing impulsive-compulsive behaviors in Parkinson's disease due to its antagonistic effects on opioid receptors associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "24904757",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "28890053",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "27373317",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41090493",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24904757",
+   "title": "Treatment of Gambling Disorders.",
+   "journal": "Current treatment options in psychiatry",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24904757/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28890053",
+   "title": "Intrastriatal Chromospheres' Transplant Reduces Nociception in Hemiparkinsonian Rats.",
+   "journal": "Neuroscience",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28890053/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27373317",
+   "title": "Management of impulse control disorders in Parkinson's disease.",
+   "journal": "International psychogeriatrics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27373317/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41090493",
+   "title": "Pharmacological and non-pharmacological treatments for impulsive-compulsive behaviors in Parkinson's disease.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41090493/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35960604",
+   "title": "Parkinson's disease and iatrogenic impulsive-compulsive behaviors: A case/non-case study to build a complete model of individual vulnerability.",
+   "journal": "Journal of behavioral addictions",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35960604/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34599261",
+   "title": "Exome-wide association study of levodopa-induced dyskinesia in Parkinson's disease.",
+   "journal": "Scientific reports",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34599261/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38706338",
+   "title": "Topiramate Versus Naltrexone for Alcohol Use Disorder: A Genotype-Stratified Double-Blind Randomized Controlled Trial.",
+   "journal": "The American journal of psychiatry",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38706338/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "15584875",
+   "title": "Alcoholism: genes and mechanisms.",
+   "journal": "Pharmacogenomics",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15584875/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "25823631",
+   "title": "The role of opioidergic genes in the treatment outcome of drug addiction pharmacotherapy: A systematic review.",
+   "journal": "The American journal on addictions",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25823631/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "42133415",
+   "title": "[OPRD1 gene polymorphism (rs4654327) as a potential predictor of the effectiveness of long-acting naltrexone in patients with alcohol addiction].",
+   "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42133415/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "36982820",
+   "title": "Gene Expression Profiling as a Novel Diagnostic Tool for Neurodegenerative Disorders.",
+   "journal": "International journal of molecular sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36982820/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "29541058",
+   "title": "Dopaminergic and Opioid Pathways Associated with Impulse Control Disorders in Parkinson's Disease.",
+   "journal": "Frontiers in neurology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29541058/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 6 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T12:38:20+00:00"
+ }
+}

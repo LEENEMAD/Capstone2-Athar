@@ -1,0 +1,275 @@
+{
+ "candidate_id": "EFO_0000708__CHEMBL1201583",
+ "disease_id": "EFO_0000708",
+ "disease_name": "squamous cell lung carcinoma",
+ "drug_id": "CHEMBL1201583",
+ "drug_name": "bevacizumab",
+ "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with squamous cell lung carcinoma. Bevacizumab combined with radiotherapy significantly inhibited NSCLC cell proliferation, migration and invasion. Bevacizumab was effective in treating brain radiation necrosis in a patient with squamous cell lung carcinoma. Bevacizumab may be effective in treating squamous cell lung carcinoma by inhibiting VEGFA, which is associated with the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "bevacizumab",
+   "object": "VEGFA",
+   "text": "Bevacizumab inhibits VEGFA.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor VEGFA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor VEGFA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "VEGFA",
+   "object": "squamous cell lung carcinoma",
+   "text": "VEGFA is associated with squamous cell lung carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: VEGFA associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: VEGFA associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "bevacizumab",
+   "object": "squamous cell lung carcinoma",
+   "text": "Bevacizumab combined with radiotherapy significantly inhibited NSCLC cell proliferation, migration and invasion.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35836870",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35836870",
+    "quote": "bevacizumab combined with radiotherapy significantly inhibited NSCLC cell proliferation, migration and invasion.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "bevacizumab",
+   "object": "squamous cell lung carcinoma",
+   "text": "Bevacizumab was effective in treating brain radiation necrosis in a patient with squamous cell lung carcinoma.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39703530",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39703530",
+    "quote": "Through the evaluation of clinical symptoms and imaging data, the patient was diagnosed with cerebral radiation necrosis a few months after receiving local radiotherapy for intracranial metastatic lesions.",
+    "detail": "Abstract reports the diagnosis and treatment of brain radiation necrosis with bevacizumab in a patient with squamous cell lung carcinoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "bevacizumab",
+   "object": "squamous cell lung carcinoma",
+   "text": "Bevacizumab may be effective in treating squamous cell lung carcinoma by inhibiting VEGFA, which is associated with the disease.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 30693655",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30693655",
+    "quote": "Bevacizumab-based treatment may serve as one effective treatment strategy for non-squamous cell lung carcinoma with malignant ascites.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35836870",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "38200409",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24316967",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "39703530",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30693655",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Bevacizumab-based treatment may serve as one effective treatment strategy for non-squamous cell lung carcinoma with malignant ascites."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 30693655"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35836870",
+   "title": "XRCC2 reduced the sensitivity of NSCLC to radio-chemotherapy by arresting the cell cycle.",
+   "journal": "American journal of translational research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35836870/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38200409",
+   "title": "Pulsatilla saponin D regulates ras-related C3 botulinum toxin substrate 3 (RAC3) to overcome resistance to paclitaxel in lung adenocarcinoma cells.",
+   "journal": "BMC cancer",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38200409/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24316967",
+   "title": "Combination of paclitaxel and bevacizumab in heavily pre-treated non-small-cell lung cancer (NSCLC) patients: a case series study on 15 patients.",
+   "journal": "Bulletin du cancer",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24316967/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39703530",
+   "title": "Brain radiation necrosis treated with bevacizumab in a patient with advanced squamous cell lung carcinoma: A case report.",
+   "journal": "Oncology letters",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39703530/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30693655",
+   "title": "Clinical efficacy of concurrent bevacizumab for malignant ascites in nonsquamous cell carcinoma of the lung.",
+   "journal": "Asia-Pacific journal of clinical oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30693655/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41052050",
+   "title": "Efficacy of Modified Peanut Skin Decoction for Lung Cancer Myelosuppression.",
+   "journal": "Journal of visualized experiments : JoVE",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41052050/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "27876017",
+   "title": "Increased Wnt5a in squamous cell lung carcinoma inhibits endothelial cell motility.",
+   "journal": "BMC cancer",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27876017/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "26775688",
+   "title": "Ten years of anti-vascular endothelial growth factor therapy.",
+   "journal": "Nature reviews. Drug discovery",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26775688/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:05:32+00:00"
+ }
+}

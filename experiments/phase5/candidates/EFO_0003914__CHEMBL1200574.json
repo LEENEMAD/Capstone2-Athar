@@ -1,0 +1,154 @@
+{
+ "candidate_id": "EFO_0003914__CHEMBL1200574",
+ "disease_id": "EFO_0003914",
+ "disease_name": "atherosclerosis",
+ "drug_id": "CHEMBL1200574",
+ "drug_name": "sodium chloride",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "sodium chloride",
+   "object": "atherosclerosis",
+   "text": "Dietary sodium chloride restriction enhances aortic wall lipid storage and raises plasma lipid concentration in LDL receptor knockout mice.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: LDL",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "sodium chloride",
+   "object": "atherosclerosis",
+   "text": "In atherosclerosis, increased total IL-17A levels and expression in CD4+ T helper and \u03b3\u03b4 T cells have been demonstrated.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CD4, IL-17A",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "sodium chloride",
+   "object": "atherosclerosis",
+   "text": "Reducing sodium chloride intake may inhibit atherosclerosis progression by modulating IL-17A levels and lipid metabolism.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IL-17A",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37534516",
+   "title": "Effect of low-sodium salt applied to Chinese modified DASH diet on arterial stiffness in older patients with hypertension and type 2 diabetes.",
+   "journal": "Nutricion hospitalaria",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37534516/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32753932",
+   "title": "Practical Strategy for Treating Chronic Kidney Disease (CKD)-Associated with Hypertension.",
+   "journal": "International journal of nephrology and renovascular disease",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32753932/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12562870",
+   "title": "Dietary sodium chloride restriction enhances aortic wall lipid storage and raises plasma lipid concentration in LDL receptor knockout mice.",
+   "journal": "Journal of lipid research",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12562870/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28663097",
+   "title": "Interleukin 17A in atherosclerosis - Regulation and pathophysiologic effector function.",
+   "journal": "Cytokine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28663097/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:17:35+00:00"
+ }
+}

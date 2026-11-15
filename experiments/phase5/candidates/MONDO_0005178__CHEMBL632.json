@@ -1,0 +1,323 @@
+{
+ "candidate_id": "MONDO_0005178__CHEMBL632",
+ "disease_id": "MONDO_0005178",
+ "disease_name": "osteoarthritis",
+ "drug_id": "CHEMBL632",
+ "drug_name": "betamethasone",
+ "explanation": "Betamethasone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1) gene. The NR3C1 gene is associated with osteoarthritis with an evidence score of 0.61.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "betamethasone",
+   "object": "NR3C1",
+   "text": "Betamethasone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1) gene.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "osteoarthritis",
+   "text": "The NR3C1 gene is associated with osteoarthritis with an evidence score of 0.61.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "betamethasone",
+   "object": "osteoarthritis",
+   "text": "Betamethasone was found to be superior to placebo and similar to methylprednisolone acetate in treating osteoarthritis of the knee joint.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "18031088",
+    "quote": "",
+    "detail": "No mention of betamethasone being superior to placebo or similar to methylprednisolone acetate for treating osteoarthritis of the knee joint."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "betamethasone",
+   "object": "osteoarthritis",
+   "text": "Intra-articular injections of betamethasone provided long-lasting improvement of clinical efficacy parameters in patients with osteoarthritis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "18031088",
+    "quote": "",
+    "detail": "Abstract discusses rimexolone, not betamethasone"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "betamethasone",
+   "object": "osteoarthritis",
+   "text": "Given betamethasone's agonistic effect on NR3C1 and its clinical efficacy in treating osteoarthritis, further investigation into its potential as a therapeutic agent for osteoarthritis is warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 28035387)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "28035387",
+    "quote": "However, no significant differences were observed following treatment with piroxicam or indomethacin.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39103081",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Notably, the authors were particularly interested in recent high-quality methodology randomized controlled trials focusing on hand (methotrexate, denosumab, colchicine, topical betamethasone) and knee OA with conflicting results about stem cell injection."
+     },
+     {
+      "id": "P2",
+      "pmid": "18031088",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35651409",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "33145802",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28035387",
+      "finding": "negative",
+      "verdict": "partially_supports",
+      "quote": "However, no significant differences were observed following treatment with piroxicam or indomethacin."
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 28035387; limited in PMID 39103081"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39103081",
+   "title": "Osteoarthritis year in review 2024: Epidemiology and therapy.",
+   "journal": "Osteoarthritis and cartilage",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39103081/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18031088",
+   "title": "[Not Available].",
+   "journal": "BioDrugs : clinical immunotherapeutics, biopharmaceuticals and gene therapy",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18031088/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35651409",
+   "title": "Role and Effectiveness of Intra-articular Injection of Hyaluronic Acid in the Treatment of Knee Osteoarthritis: A Systematic Review.",
+   "journal": "Cureus",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35651409/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33145802",
+   "title": "Temporomandibular joint injections in dogs with temporomandibular joint pain: 11 cases (2015-2019).",
+   "journal": "The Journal of small animal practice",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33145802/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28035387",
+   "title": "Therapeutic mechanisms of ibuprofen, prednisone and betamethasone in osteoarthritis.",
+   "journal": "Molecular medicine reports",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28035387/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39105347",
+   "title": "Synovial expression of glucocorticoid receptor parallels fibroblast activation in patients with rheumatoid arthritis.",
+   "journal": "European journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39105347/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38779430",
+   "title": "Network Analysis of Osteoarthritis Progression Using a Steiner Minimal Tree Algorithm.",
+   "journal": "Journal of inflammation research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38779430/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27452434",
+   "title": "The importance of selecting the right internal control gene to study the effects of antenatal glucocorticoid administration in human placenta.",
+   "journal": "Placenta",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27452434/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "28104732",
+   "title": "Iatrogenic Cushing's Syndrome Due to Topical Ocular Glucocorticoid Treatment.",
+   "journal": "Pediatrics",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28104732/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "24725461",
+   "title": "Articular cartilage chondrocytes express aromatase and use enzymes involved in estrogen metabolism.",
+   "journal": "Arthritis research & therapy",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24725461/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "41848880",
+   "title": "ESR1 polymorphisms were associated with aromatase inhibitors induced musculoskeletal symptoms in breast cancer patients.",
+   "journal": "Breast cancer research and treatment",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41848880/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "31352133",
+   "title": "Enhanced glucocorticoid exposure facilitates the expression of genes involved in prostaglandin and estrogen syntheses in bovine placentomes at induced parturition.",
+   "journal": "Theriogenology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31352133/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T12:05:16+00:00"
+ }
+}

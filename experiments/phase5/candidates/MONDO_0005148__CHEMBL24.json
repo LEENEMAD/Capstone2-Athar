@@ -1,0 +1,308 @@
+{
+ "candidate_id": "MONDO_0005148__CHEMBL24",
+ "disease_id": "MONDO_0005148",
+ "disease_name": "type 2 diabetes mellitus",
+ "drug_id": "CHEMBL24",
+ "drug_name": "atenolol",
+ "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with type 2 diabetes mellitus.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atenolol",
+   "object": "ADRB1",
+   "text": "Atenolol antagonizes ADRB1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist ADRB1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist ADRB1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRB1",
+   "object": "type 2 diabetes mellitus",
+   "text": "ADRB1 is associated with type 2 diabetes mellitus.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "P1",
+    "P2",
+    "P3",
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "atenolol",
+   "object": "type 2 diabetes mellitus",
+   "text": "Atenolol is effective in treating hypertension in patients with type 2 diabetes mellitus.",
+   "evidence": [
+    "P2",
+    "P4",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "9834750",
+    "quote": "",
+    "detail": "The abstract does not mention atenolol's effectiveness in treating hypertension in patients with type 2 diabetes mellitus."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "atenolol",
+   "object": "type 2 diabetes mellitus",
+   "text": "Atenolol may be beneficial in managing type 2 diabetes mellitus by modulating ADRB1 activity, given its association with the disease and its effectiveness in hypertension treatment.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "19355995",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "9834750",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "15516153",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "14524737",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "16114984",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "19355995",
+   "title": "Irbesartan and hydrochlorothiazide association in the treatment of hypertension.",
+   "journal": "Current vascular pharmacology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19355995/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9834750",
+   "title": "Care of adults with type 2 diabetes mellitus. A review of the evidence.",
+   "journal": "The Journal of family practice",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9834750/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "15516153",
+   "title": "Prevention of type 2 diabetes mellitus through inhibition of the Renin-Angiotensin system.",
+   "journal": "Drugs",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15516153/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "14524737",
+   "title": "Lacidipine: a review of its use in the management of hypertension.",
+   "journal": "Drugs",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14524737/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "16114984",
+   "title": "Trandolapril/verapamil sustained release: a review of its use in the treatment of essential hypertension.",
+   "journal": "Drugs",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16114984/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40441323",
+   "title": "Investigating ADRB1 and ADRB3 polymorphisms as risk factors for type 2 diabetes: A retrospective study.",
+   "journal": "Gene",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40441323/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36752289",
+   "title": "Preliminary Study of the Distinctive Mechanism of Shenqi Compound in Treating Rats with Type 2 Diabetes Mellitus by Comparing with Metformin.",
+   "journal": "Current vascular pharmacology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36752289/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31624248",
+   "title": "Chronic stress promotes gastric cancer progression and metastasis: an essential role for ADRB2.",
+   "journal": "Cell death & disease",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31624248/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40160309",
+   "title": "Association between beta-1-adrenoceptor blockade and risk of Raynaud's phenomenon: Mendelian randomisation study.",
+   "journal": "Journal of scleroderma and related disorders",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40160309/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "41865191",
+   "title": "Palmatine ameliorates MASLD in type 2 diabetes by modulating hepatic apoptosis and inflammation.",
+   "journal": "Scientific reports",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41865191/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "18249219",
+   "title": "Interaction of single nucleotide polymorphisms in ADRB2, ADRB3, TNF, IL6, IGF1R, LIPC, LEPR, and GHRL with physical activity on the risk of type 2 diabetes mellitus and changes in characteristics of the metabolic syndrome: The Finnish Diabetes Prevention Study.",
+   "journal": "Metabolism: clinical and experimental",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18249219/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "18615004",
+   "title": "beta-adrenergic receptor gene polymorphisms and beta-blocker treatment outcomes in hypertension.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18615004/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:44:49+00:00"
+ }
+}

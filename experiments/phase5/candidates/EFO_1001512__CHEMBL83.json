@@ -1,0 +1,281 @@
+{
+ "candidate_id": "EFO_1001512__CHEMBL83",
+ "disease_id": "EFO_1001512",
+ "disease_name": "endometrial carcinoma",
+ "drug_id": "CHEMBL83",
+ "drug_name": "tamoxifen",
+ "explanation": "Tamoxifen modulates CYP19A1, which is associated with endometrial carcinoma. Tamoxifen modulates ESR1, which is associated with endometrial carcinoma. Tamoxifen may be worth investigating as a treatment for endometrial carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tamoxifen",
+   "object": "CYP19A1",
+   "text": "Tamoxifen modulates CYP19A1, which is associated with endometrial carcinoma.",
+   "evidence": [
+    "G2",
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP19A1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP19A1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "tamoxifen",
+   "object": "ESR1",
+   "text": "Tamoxifen modulates ESR1, which is associated with endometrial carcinoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug modulator ESR1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug modulator ESR1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "tamoxifen",
+   "object": "endometrial carcinoma",
+   "text": "Tamoxifen may be worth investigating as a treatment for endometrial carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35063278",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35063278",
+    "quote": "In this study, the aim was to assess the efficacy and tolerability of everolimus(E)/letrozole (L) or medroxyprogesterone acetate(M)/tamoxifen(T) in the treatment of metastatic EC.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37061093",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35063278",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In this study, the aim was to assess the efficacy and tolerability of everolimus(E)/letrozole (L) or medroxyprogesterone acetate(M)/tamoxifen(T) in the treatment of metastatic EC."
+     },
+     {
+      "id": "P3",
+      "pmid": "9128804",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "15097798",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "2471590",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 35063278"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37061093",
+   "title": "Endometrial biopsy: Indications, techniques and recommendations. An evidence-based guideline for clinical practice.",
+   "journal": "Journal of gynecology obstetrics and human reproduction",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37061093/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35063278",
+   "title": "A randomized phase II trial of everolimus and letrozole or hormonal therapy in women with advanced, persistent or recurrent endometrial carcinoma: A GOG Foundation study.",
+   "journal": "Gynecologic oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35063278/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9128804",
+   "title": "Endometrial cancer.",
+   "journal": "Current problems in cancer",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9128804/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15097798",
+   "title": "Endometrial hyperplasia: a review.",
+   "journal": "Obstetrical & gynecological survey",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15097798/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "2471590",
+   "title": "Megestrol acetate: clinical experience.",
+   "journal": "Cancer treatment reviews",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2471590/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39717045",
+   "title": "Exploring the potential role of ENPP2 in polycystic ovary syndrome and endometrial cancer through bioinformatic analysis.",
+   "journal": "PeerJ",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39717045/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "29182028",
+   "title": "Altered expression of lysophosphatidic acid receptors, in association with the synthesis of estrogens and androgens in type 1 endometrial cancer biology.",
+   "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29182028/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "19088019",
+   "title": "Pharmacogenetics in breast cancer therapy.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19088019/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24481325",
+   "title": "GPER-mediated proliferation and estradiol production in breast cancer-associated fibroblasts.",
+   "journal": "Endocrine-related cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24481325/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "37257767",
+   "title": "Casein kinase 1 controls the shuttling of epidermal growth factor receptor and estrogen receptor in endometrial carcinoma induced by breast cancer hormonal therapy: Relevance of GPER1/Src.",
+   "journal": "Cellular signalling",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37257767/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "31990345",
+   "title": "Estrogen/estrogen receptor promotes the proliferation of endometrial carcinoma cells by enhancing hMOF expression.",
+   "journal": "Japanese journal of clinical oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31990345/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "34392831",
+   "title": "ESR1 mutation as an emerging clinical biomarker in metastatic hormone receptor-positive breast cancer.",
+   "journal": "Breast cancer research : BCR",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34392831/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:57:24+00:00"
+ }
+}

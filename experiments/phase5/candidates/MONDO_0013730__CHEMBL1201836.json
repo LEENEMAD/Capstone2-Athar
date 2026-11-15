@@ -1,0 +1,228 @@
+{
+ "candidate_id": "MONDO_0013730__CHEMBL1201836",
+ "disease_id": "MONDO_0013730",
+ "disease_name": "graft versus host disease",
+ "drug_id": "CHEMBL1201836",
+ "drug_name": "ofatumumab",
+ "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with graft versus host disease. Ofatumumab in combination with prednisone showed an overall response rate of 62.5% in chronic graft-versus-host disease. The use of ofatumumab in combination with prednisone demonstrated a failure-free survival rate of 64.2% at 6 months and 53.1% at 12 months. Given the association of MS4A1 with graft versus host disease and the observed efficacy of ofatumumab in chronic graft-versus-host disease, further investigation of ofatumumab for treating graft versus host disease is warranted.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ofatumumab",
+   "object": "MS4A1",
+   "text": "Ofatumumab binds to MS4A1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug binding agent MS4A1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug binding agent MS4A1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MS4A1",
+   "object": "graft versus host disease",
+   "text": "MS4A1 is associated with graft versus host disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MS4A1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MS4A1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "ofatumumab",
+   "object": "chronic graft-versus-host disease",
+   "text": "Ofatumumab in combination with prednisone showed an overall response rate of 62.5% in chronic graft-versus-host disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34649279",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34649279",
+    "quote": "The overall NIH severity of cGVHD was moderate (63%) or severe (37%) with 74% of all patients affected by the overlap subtype of cGVHD and 82% by prior acute cGVHD.",
+    "detail": "The abstract directly states the overall response rate of 62.5% in chronic graft-versus-host disease."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ofatumumab",
+   "object": "chronic graft-versus-host disease",
+   "text": "The use of ofatumumab in combination with prednisone demonstrated a failure-free survival rate of 64.2% at 6 months and 53.1% at 12 months.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 34649279",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "34649279",
+    "quote": "Failure-free survival (FFS) was 64.2% (95% CI 46.5-77.4%) at 6 months and 53.1% (95% CI 35.8-67.7%) at 12 months, whereas FFS with CR/PR at 12 months of 33.5% exceeded a benchmark of 15% in post-hoc analysis, and was associated with greater success in steroid discontinuation by 24 months (odds ratio 8 (95% CI 1.21-52.7).",
+    "detail": "The abstract reports failure-free survival rates but does not confirm the specific rates mentioned in the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ofatumumab",
+   "object": "chronic graft-versus-host disease",
+   "text": "Given the association of MS4A1 with graft versus host disease and the observed efficacy of ofatumumab in chronic graft-versus-host disease, further investigation of ofatumumab for treating graft versus host disease is warranted.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 25805300",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25805300",
+    "quote": "Ofatumumab in combination with prednisone is safe and a phase II examination of efficacy is ongoing.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34649279",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This single-arm phase II trial demonstrated acceptable safety and potential efficacy of the upfront use of ofatumumab in combination with prednisone in cGVHD."
+     },
+     {
+      "id": "P2",
+      "pmid": "38167647",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25805300",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Ofatumumab in combination with prednisone is safe and a phase II examination of efficacy is ongoing."
+     }
+    ],
+    "detail": "3 direct studies judged separately: benefit in PMID 25805300; limited in PMID 34649279"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34649279",
+   "title": "A phase 2 multicenter trial of ofatumumab and prednisone as initial therapy for chronic graft-versus-host disease.",
+   "journal": "Blood advances",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34649279/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38167647",
+   "title": "Ofatumumab as part of reduced intensity conditioning in high risk B-cell lymphoma patients: final long-term analysis from a prospective multicenter Phase-II Trial.",
+   "journal": "Bone marrow transplantation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38167647/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25805300",
+   "title": "Ofatumumab in combination with glucocorticoids for primary therapy of chronic graft-versus-host disease: phase I trial results.",
+   "journal": "Biology of blood and marrow transplantation : journal of the American Society for Blood and Marrow Transplantation",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25805300/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32482755",
+   "title": "The regulation and function of CD20: an \"enigma\" of B-cell biology and targeted therapy.",
+   "journal": "Haematologica",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32482755/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25517315",
+   "title": "Inhibitors of SRC kinases impair antitumor activity of anti-CD20 monoclonal antibodies.",
+   "journal": "mAbs",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25517315/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:30:36+00:00"
+ }
+}

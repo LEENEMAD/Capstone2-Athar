@@ -1,0 +1,177 @@
+{
+ "candidate_id": "EFO_0000588__CHEMBL1201568",
+ "disease_id": "EFO_0000588",
+ "disease_name": "mesothelioma",
+ "drug_id": "CHEMBL1201568",
+ "drug_name": "pegfilgrastim",
+ "explanation": "Pegfilgrastim activates CSF3R. CSF3R is associated with mesothelioma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pegfilgrastim",
+   "object": "CSF3R",
+   "text": "Pegfilgrastim activates CSF3R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist CSF3R [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist CSF3R [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CSF3R",
+   "object": "mesothelioma",
+   "text": "CSF3R is associated with mesothelioma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CSF3R associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CSF3R associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "pegfilgrastim",
+   "object": "CSF3R",
+   "text": "The mechanism of action of pegfilgrastim involves CSF3R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40645038",
+    "quote": "",
+    "detail": "The abstract does not mention CSF3R or pegfilgrastim's mechanism of action."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pegfilgrastim",
+   "object": "G-CSF receptor",
+   "text": "Pegfilgrastim is a G-CSF analog that can be used to assess the bioactivities of G-CSF products.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CSF",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pegfilgrastim",
+   "object": "mesothelioma",
+   "text": "Pegfilgrastim may be worth investigating for its potential to modulate CSF3R and alleviate mesothelioma symptoms due to its association with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40645038",
+   "title": "A new STAT3-based potency assay for human G-CSF analog therapeutics.",
+   "journal": "Journal of pharmaceutical and biomedical analysis",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40645038/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27544379",
+   "title": "Granulocyte Colony-Stimulating Factor Ameliorates Skeletal Muscle Dysfunction in Amyotrophic Lateral Sclerosis Mice and Improves Proliferation of SOD1-G93A Myoblasts in vitro.",
+   "journal": "Neuro-degenerative diseases",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27544379/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:24:16+00:00"
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "candidate_id": "EFO_0000764__CHEMBL118",
+ "disease_id": "EFO_0000764",
+ "disease_name": "HIV infection",
+ "drug_id": "CHEMBL118",
+ "drug_name": "celecoxib",
+ "explanation": "Celecoxib inhibits PTGS2. PTGS2 is associated with HIV infection. Celecoxib reduced chronic immune activation and improved T cell-dependent vaccine responses in HIV-infected patients. Celecoxib may be worth investigating for its potential to modulate immune activation and improve T cell function in HIV infection.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "celecoxib",
+   "object": "PTGS2",
+   "text": "Celecoxib inhibits PTGS2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PTGS2",
+   "object": "HIV infection",
+   "text": "PTGS2 is associated with HIV infection.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: PTGS2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PTGS2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "celecoxib",
+   "object": "HIV infection",
+   "text": "Celecoxib downregulated immune activation in terms of CD38 density on CD8+ T cells, IgA levels, and a combined score for inflammatory markers, and improved T cell-dependent functions in vivo.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CD38, CD8",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "celecoxib",
+   "object": "HIV infection",
+   "text": "Celecoxib reduced chronic immune activation and improved T cell-dependent vaccine responses in HIV-infected patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 21490090",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "21490090",
+    "quote": "Chronic HIV infection is characterized by chronic immune activation and dysfunctional T cells with elevated intracellular cyclic AMP (cAMP), which inhibits the T cell activation capability.",
+    "detail": "abstract directly states the claim's content"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "celecoxib",
+   "object": "HIV infection",
+   "text": "Celecoxib may be worth investigating for its potential to modulate immune activation and improve T cell function in HIV infection.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 16549964",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16549964",
+    "quote": "COX-2i together with CART improved markers for persistent immune activation, particularly in patients with viraemia, as well as enhanced perforin expression, and thereby strengthened COX-2 as a potential therapeutic target in HIV infection.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "21490090",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Chronic HIV infection is characterized by chronic immune activation and dysfunctional T cells with elevated intracellular cyclic AMP (cAMP), which inhibits the T cell activation capability."
+     },
+     {
+      "id": "P2",
+      "pmid": "16549964",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "COX-2i together with CART improved markers for persistent immune activation, particularly in patients with viraemia, as well as enhanced perforin expression, and thereby strengthened COX-2 as a potential therapeutic target in HIV infection."
+     }
+    ],
+    "detail": "2 direct studies judged separately: benefit in PMID 16549964; limited in PMID 21490090"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "21490090",
+   "title": "An exploratory trial of cyclooxygenase type 2 inhibitor in HIV-1 infection: downregulated immune activation and improved T cell-dependent vaccine responses.",
+   "journal": "Journal of virology",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21490090/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "16549964",
+   "title": "Immune modulatory effects of cyclooxygenase type 2 inhibitors in HIV patients on combination antiretroviral treatment.",
+   "journal": "AIDS (London, England)",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16549964/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24252529",
+   "title": "[Pharmacokinetic interactions].",
+   "journal": "Enfermedades infecciosas y microbiologia clinica",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24252529/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "14727985",
+   "title": "Management of protease inhibitor-associated hyperlipidemia.",
+   "journal": "American journal of cardiovascular drugs : drugs, devices, and other interventions",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14727985/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34182907",
+   "title": "A Review on Pharmacokinetic and Pharmacodynamic Drug Interactions of Adrenergic \u03b2-blockers with Clinically Relevant Drugs-An Overview.",
+   "journal": "Current drug metabolism",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34182907/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35954291",
+   "title": "Investigation of Radiotracer Metabolic Stability In Vitro with CYP-Overexpressing Hepatoma Cell Lines.",
+   "journal": "Cells",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35954291/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39192637",
+   "title": "Identification and Analysis of Differentially Expressed Genes Associated with Ferroptosis and HIV in PASMCs Based on Bioinformatics.",
+   "journal": "Current HIV research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39192637/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27321752",
+   "title": "Effect of Cocaine on HIV Infection and Inflammasome Gene Expression Profile in HIV Infected Macrophages.",
+   "journal": "Scientific reports",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27321752/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "36757813",
+   "title": "Stabilization of E-cadherin adhesions by COX-2/GSK3\u03b2 signaling is a targetable pathway in metastatic breast cancer.",
+   "journal": "JCI insight",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36757813/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36750552",
+   "title": "COX-2/PGE2 upregulation contributes to the chromosome 17p-deleted lymphoma.",
+   "journal": "Oncogenesis",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36750552/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:50:01+00:00"
+ }
+}

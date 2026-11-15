@@ -1,0 +1,310 @@
+{
+ "candidate_id": "EFO_0000309__CHEMBL44657",
+ "disease_id": "EFO_0000309",
+ "disease_name": "Burkitts lymphoma",
+ "drug_id": "CHEMBL44657",
+ "drug_name": "etoposide",
+ "explanation": "Etoposide inhibits TOP2A, a DNA topoisomerase II alpha. Etoposide inhibits TOP2B, a DNA topoisomerase II beta. TOP2A is associated with Burkitts lymphoma. Etoposide was part of a chemotherapy regimen that was effective in treating advanced Burkitts lymphoma in a heart transplant recipient. Etoposide may be effective in treating Burkitts lymphoma due to its role as a DNA topoisomerase II inhibitor targeting genes associated with the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "TOP2A",
+   "text": "Etoposide inhibits TOP2A, a DNA topoisomerase II alpha.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "TOP2B",
+   "text": "Etoposide inhibits TOP2B, a DNA topoisomerase II beta.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2B [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2B [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "Burkitts lymphoma",
+   "text": "TOP2A is associated with Burkitts lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "chemotherapy",
+   "text": "Etoposide was used in the EPOCH-R regimen, which achieved high rates of freedom from progression and overall survival in patients with Burkitts lymphoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: EPOCH-R",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "chemotherapy",
+   "text": "Etoposide was part of a chemotherapy regimen that was effective in treating advanced Burkitts lymphoma in a heart transplant recipient.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32077552",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32077552",
+    "quote": "She remains without evidence of disease at 19 months post-treatment.",
+    "detail": "The abstract reports a positive outcome for the patient."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "etoposide",
+   "object": "Burkitts lymphoma",
+   "text": "Etoposide may be effective in treating Burkitts lymphoma due to its role as a DNA topoisomerase II inhibitor targeting genes associated with the disease.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 24224624",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "24224624",
+    "quote": "The rates of freedom from progression of disease and overall survival were, respectively, 95% and 100% with DA-EPOCH-R and 100% and 90% with SC-EPOCH-RR.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "24224624",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "The rates of freedom from progression of disease and overall survival were, respectively, 95% and 100% with DA-EPOCH-R and 100% and 90% with SC-EPOCH-RR."
+     },
+     {
+      "id": "P2",
+      "pmid": "1616963",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "33928009",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "9688310",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "32077552",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "She remains without evidence of disease at 19 months post-treatment."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 24224624; limited in PMID 32077552"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24224624",
+   "title": "Low-intensity therapy in adults with Burkitt's lymphoma.",
+   "journal": "The New England journal of medicine",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24224624/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "1616963",
+   "title": "AIDS lymphomas.",
+   "journal": "International journal of STD & AIDS",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1616963/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33928009",
+   "title": "Severe type-B lactic acidosis in a patient with bilateral renal Burkitt's lymphoma.",
+   "journal": "Clinical nephrology. Case studies",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33928009/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "9688310",
+   "title": "Resistance to etoposide-induced apoptosis in a Burkitt's lymphoma cell line.",
+   "journal": "International journal of cancer",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9688310/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32077552",
+   "title": "Long-term remission in an adult heart transplant recipient with advanced Burkitt's lymphoma post-transplant lymphoproliferative disorder after anthracycline-free chemotherapy: A case report and literature review.",
+   "journal": "Transplant infectious disease : an official journal of the Transplantation Society",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32077552/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24336569",
+   "title": "Genetic screens in human cells using the CRISPR-Cas9 system.",
+   "journal": "Science (New York, N.Y.)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24336569/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40990248",
+   "title": "ATRX cooperates with TOP2B for replication fork stability and DNA damage response through G-quadruplex regulation.",
+   "journal": "Nucleic acids research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40990248/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "25945730",
+   "title": "Differential Targeting of Human Topoisomerase II Isoforms with Small Molecules.",
+   "journal": "Journal of medicinal chemistry",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25945730/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:06:18+00:00"
+ }
+}
