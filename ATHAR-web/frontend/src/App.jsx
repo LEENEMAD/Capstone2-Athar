@@ -1,43 +1,16 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, Route, Routes, useNavigate, useParams } from 'react-router-dom'
+import { Link, Navigate, Route, Routes, useNavigate, useParams } from 'react-router-dom'
+import { AccountsPage, ActivityPage } from './admin'
 import { createPrediction, getCandidate, getDiseases } from './api'
+import { AuthProvider, ForcedPasswordChange, LoginPage, useAuth } from './auth'
+import { ErrorPanel, Layout } from './layout'
+import ProfilePage from './profile'
 
 const TIER_LABEL = { A: 'Tier A', B: 'Tier B', C: 'Tier C' }
 const WARNING_LABEL = {
   few_known_uses: 'Few known uses',
   possible_duplicate_form: 'Possible duplicate form',
   no_shared_genes: 'No shared genes',
-}
-
-function Brand() {
-  return (
-    <Link className="brand" to="/" aria-label="ATHAR home">
-      <img src="/athar-mark.png" alt="" width="58" height="20" />
-      <span className="brand-name">
-        <strong lang="ar" dir="rtl">أثر</strong>
-        <small>ATHAR</small>
-      </span>
-    </Link>
-  )
-}
-
-function Layout({ children }) {
-  return (
-    <div className="app-shell">
-      <header className="topbar">
-        <Brand />
-        <nav>
-          <Link to="/">New analysis</Link>
-          <span className="mode"><i aria-hidden="true" />Research mode</span>
-        </nav>
-      </header>
-      <main>{children}</main>
-      <footer>
-        <span lang="ar" dir="rtl">أثر</span>
-        <span>ATHAR, an explainable drug-repurposing research platform. Capstone project, Al Hussein Technical University.</span>
-      </footer>
-    </div>
-  )
 }
 
 function Warning({ children }) {
@@ -51,10 +24,6 @@ function Warning({ children }) {
 
 function Tier({ value }) {
   return <span className={`tier tier-${value?.toLowerCase()}`}>{TIER_LABEL[value] || value}</span>
-}
-
-function ErrorPanel({ message }) {
-  return <div className="error-panel" role="alert">{message}</div>
 }
 
 /* ---------------------------------------------------------------- Home */
@@ -482,13 +451,38 @@ function Candidate() {
   )
 }
 
-export default function App() {
+/* ------------------------------------------------------------- Routing */
+
+function Gate() {
+  const { user } = useAuth()
+
+  // The server checks every request too; these checks only decide what to show.
+  if (user === undefined) return <div className="auth-page"><p className="muted">Loading…</p></div>
+  if (user === null) return <LoginPage />
+  if (user.must_change_password) return <ForcedPasswordChange />
+
+  const adminOnly = (page) => (user.role === 'admin'
+    ? page
+    : <Layout><ErrorPanel message="This page is for administrators." /></Layout>)
+
   return (
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/results/:diseaseId" element={<Results />} />
       <Route path="/candidate/:candidateId" element={<Candidate />} />
+      <Route path="/profile" element={<ProfilePage />} />
+      <Route path="/admin" element={<Navigate to="/admin/accounts" replace />} />
+      <Route path="/admin/accounts" element={adminOnly(<AccountsPage />)} />
+      <Route path="/admin/activity" element={adminOnly(<ActivityPage />)} />
       <Route path="*" element={<Layout><ErrorPanel message="This page doesn't exist. Go back to the disease list." /><p><Link className="back" to="/">Back to diseases</Link></p></Layout>} />
     </Routes>
+  )
+}
+
+export default function App() {
+  return (
+    <AuthProvider>
+      <Gate />
+    </AuthProvider>
   )
 }
