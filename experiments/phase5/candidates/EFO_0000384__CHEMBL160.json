@@ -1,0 +1,340 @@
+{
+ "candidate_id": "EFO_0000384__CHEMBL160",
+ "disease_id": "EFO_0000384",
+ "disease_name": "Crohn's disease",
+ "drug_id": "CHEMBL160",
+ "drug_name": "cyclosporine",
+ "explanation": "Cyclosporine targets PPIF. PPIF is associated with Crohn's disease. Cyclosporine is an enzyme of CYP3A4. CYP3A4 is associated with Crohn's disease. Cyclosporine therapy has emerged as a novel agent for the management of severe refractory ulcerative colitis, a form of inflammatory bowel disease that includes Crohn's disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cyclosporine",
+   "object": "PPIF",
+   "text": "Cyclosporine targets PPIF.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target PPIF [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target PPIF [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PPIF",
+   "object": "Crohn's disease",
+   "text": "PPIF is associated with Crohn's disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PPIF associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PPIF associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "cyclosporine",
+   "object": "CYP3A4",
+   "text": "Cyclosporine is an enzyme of CYP3A4.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CYP3A4",
+   "object": "Crohn's disease",
+   "text": "CYP3A4 is associated with Crohn's disease.",
+   "evidence": [
+    "G2",
+    "P7",
+    "P8"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A4 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A4 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "cyclosporine",
+   "object": "Crohn's disease",
+   "text": "Cyclosporine therapy has emerged as a novel agent for the management of severe refractory ulcerative colitis, a form of inflammatory bowel disease that includes Crohn's disease.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 31620649",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31620649",
+    "quote": "cyclosporine therapy has emerged as a novel agent for the management of severe refractory ulcerative colitis (UC).",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "cyclosporine",
+   "object": "Crohn's disease",
+   "text": "Cyclosporine may be effective in managing severe Crohn's disease due to its interaction with PPIF, CYP3A4, and SLC10A2, which are all associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31562236",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30837080",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35431854",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "31620649",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31562236",
+   "title": "British Society of Gastroenterology consensus guidelines on the management of inflammatory bowel disease in adults.",
+   "journal": "Gut",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31562236/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30837080",
+   "title": "A comprehensive review and update on ulcerative colitis.",
+   "journal": "Disease-a-month : DM",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30837080/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35431854",
+   "title": "Severe Vulvar and Perianal Crohn's Disease: A Case Report and Review of the Literature.",
+   "journal": "Case reports in dermatology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35431854/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "31620649",
+   "title": "A novel player: cyclosporine therapy in the management of inflammatory bowel disease.",
+   "journal": "Translational gastroenterology and hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31620649/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24755650",
+   "title": "The mitochondrial permeability transition pore is a dispensable element for mitochondrial calcium efflux.",
+   "journal": "Cell calcium",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24755650/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33495413",
+   "title": "Overexpression of TICRR and PPIF confer poor prognosis in endometrial cancer identified by gene co-expression network analysis.",
+   "journal": "Aging",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33495413/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31393129",
+   "title": "Crohn's Disease Is Associated with Decreased CYP3A4 and P-Glycoprotein Protein Expression.",
+   "journal": "Molecular pharmaceutics",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31393129/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "28301431",
+   "title": "CYP3A4 Activity is Markedly Lower in Patients with Crohn's Disease.",
+   "journal": "Inflammatory bowel diseases",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28301431/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "19218475",
+   "title": "Calcineurin inhibitor nephrotoxicity.",
+   "journal": "Clinical journal of the American Society of Nephrology : CJASN",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19218475/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "31742659",
+   "title": "Clinical relevance of St. John's wort drug interactions revisited.",
+   "journal": "British journal of pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31742659/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "14684580",
+   "title": "Human ileal bile acid transporter gene ASBT (SLC10A2) is transactivated by the glucocorticoid receptor.",
+   "journal": "Gut",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14684580/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "42435330",
+   "title": "Novel SLC10A2 variants induce primary bile acid malabsorption and dysbiosis with IBD-like features.",
+   "journal": "Inflammatory bowel diseases",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42435330/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 6 of 8 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T00:07:33+00:00"
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0003106__CHEMBL2109042",
+ "disease_id": "EFO_0003106",
+ "disease_name": "pneumonia",
+ "drug_id": "CHEMBL2109042",
+ "drug_name": "influenza virus vaccine",
+ "explanation": "Influenza virus vaccine can prevent pneumonia in high-risk groups. Influenza virus vaccine is recommended for the elderly to prevent pneumonia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "influenza virus vaccine",
+   "object": "pneumonia",
+   "text": "Influenza virus vaccine can prevent pneumonia in high-risk groups.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 8668849",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "8668849",
+    "quote": "Only by annual administration of influenza virus vaccine prior to the epidemic can health care providers expect to prevent influenza virus pneumonia and its associated complications in high-risk groups.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "influenza virus vaccine",
+   "object": "pneumonia",
+   "text": "Influenza virus vaccine is recommended for the elderly to prevent pneumonia.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 9360402",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "9360402",
+    "quote": "Influenza virus infection is a serious problem in the elderly because of the high pneumonia complication rate and a significant increase in mortality.",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "influenza virus vaccine",
+   "object": "pneumonia",
+   "text": "Influenza virus vaccine may reduce the severity and incidence of pneumonia in individuals with respiratory diseases.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "8668849",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30337924",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "9360402",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "1609168",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "17583619",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "8668849",
+   "title": "Influenza virus pneumonia: pathogenesis, treatment, and prevention.",
+   "journal": "Seminars in respiratory infections",
+   "year": 1995,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8668849/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30337924",
+   "title": "Bordetella bronchiseptica Colonization Limits Efficacy, but Not Immunogenicity, of Live-Attenuated Influenza Virus Vaccine and Enhances Pathogenesis After Influenza Challenge.",
+   "journal": "Frontiers in immunology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30337924/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9360402",
+   "title": "[Efficacy and adverse reactions of influenza vaccine in the elderly].",
+   "journal": "Nihon rinsho. Japanese journal of clinical medicine",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9360402/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "1609168",
+   "title": "Influenza virus vaccine: a need for emphasis.",
+   "journal": "Seminars in respiratory infections",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1609168/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "17583619",
+   "title": "[Clinicoepidemiological characteristics of community-acquired pneumonia in children aged less than 6 years old].",
+   "journal": "Anales de pediatria (Barcelona, Spain : 2003)",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17583619/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:10:14+00:00"
+ }
+}

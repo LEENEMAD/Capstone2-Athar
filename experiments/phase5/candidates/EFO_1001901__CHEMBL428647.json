@@ -1,0 +1,279 @@
+{
+ "candidate_id": "EFO_1001901__CHEMBL428647",
+ "disease_id": "EFO_1001901",
+ "disease_name": "neuroendocrine neoplasm",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": "Paclitaxel inhibits TUBB4A, a tubulin beta 4A class IVa. Paclitaxel inhibits TUBB3, a tubulin beta 3 class III. TUBB4A is associated with neuroendocrine neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB4A",
+   "text": "Paclitaxel inhibits TUBB4A, a tubulin beta 4A class IVa.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB4A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB4A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB3",
+   "text": "Paclitaxel inhibits TUBB3, a tubulin beta 3 class III.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TUBB4A",
+   "object": "neuroendocrine neoplasm",
+   "text": "TUBB4A is associated with neuroendocrine neoplasm.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB4A associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB4A associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "neuroendocrine neoplasm",
+   "text": "Paclitaxel was used in the treatment of a patient with neuroendocrine carcinoma of the esophagogastric junction, a subtype of neuroendocrine neoplasm.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "33362382",
+    "quote": "",
+    "detail": "No mention of paclitaxel or its use in the treatment of neuroendocrine carcinoma of the esophagogastric junction."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "neuroendocrine neoplasm",
+   "text": "Paclitaxel may be effective in treating neuroendocrine neoplasm by inhibiting tubulin beta isoforms associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33362382",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35046363",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33362382",
+   "title": "Tuberous sclerosis patient with neuroendocrine carcinoma of the esophagogastric junction: A case report.",
+   "journal": "World journal of gastroenterology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33362382/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35046363",
+   "title": "[Case of Unresectable Gastric Mixed Neuroendocrine Neoplasm(MiNEN)Treated with Chemotherapy].",
+   "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35046363/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35642978",
+   "title": "Large Cell Neuroendocrine Carcinoma of the Skin/Conjunctiva: A Series of 6 Cases including 1 Combined Case With Squamous Cell Carcinoma.",
+   "journal": "The American Journal of dermatopathology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35642978/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32466539",
+   "title": "A 30-Year Long-Term Experience in Appendix Neuroendocrine Neoplasms-Granting a Positive Outcome.",
+   "journal": "Cancers",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32466539/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30879165",
+   "title": "Improved in vivo targeting of BCL-2 phenotypic conversion through hollow gold nanoshell delivery.",
+   "journal": "Apoptosis : an international journal on programmed cell death",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30879165/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34294680",
+   "title": "Guanylate-binding proteins induce apoptosis of leukemia cells by regulating MCL-1 and BAK.",
+   "journal": "Oncogenesis",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34294680/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28620450",
+   "title": "Predicting Outcomes of Hormone and Chemotherapy in the Molecular Taxonomy of Breast Cancer International Consortium (METABRIC) Study by Biochemically-inspired Machine Learning.",
+   "journal": "F1000Research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28620450/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29849941",
+   "title": "A novel liver metastasis-correlated protein of pancreatic neuroendocrine neoplasm (PanNEN) discovered by proteomic analysis.",
+   "journal": "Oncotarget",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29849941/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "25416788",
+   "title": "Mechanisms of resistance to cabazitaxel.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25416788/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39915011",
+   "title": "RNF31 induces paclitaxel resistance by sustaining ALYREF cytoplasmic-nuclear shuttling in human triple-negative breast cancer.",
+   "journal": "Clinical and translational medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39915011/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:09:03+00:00"
+ }
+}

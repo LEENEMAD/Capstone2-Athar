@@ -1,0 +1,324 @@
+{
+ "candidate_id": "EFO_0003914__CHEMBL192",
+ "disease_id": "EFO_0003914",
+ "disease_name": "atherosclerosis",
+ "drug_id": "CHEMBL192",
+ "drug_name": "sildenafil",
+ "explanation": "Sildenafil inhibits PDE5A. PDE5A is associated with atherosclerosis. Sildenafil's mechanism of action includes vasodilation. Sildenafil improves microcirculatory function and exercise work tolerance in diet-induced obesity. Sildenafil may improve microcirculatory function and exercise tolerance, potentially benefiting atherosclerosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "sildenafil",
+   "object": "PDE5A",
+   "text": "Sildenafil inhibits PDE5A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDE5A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDE5A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDE5A",
+   "object": "atherosclerosis",
+   "text": "PDE5A is associated with atherosclerosis.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: PDE5A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDE5A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "sildenafil",
+   "object": "vasodilation",
+   "text": "Sildenafil's mechanism of action includes vasodilation.",
+   "evidence": [
+    "P3",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32315926",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "cites no gene in the evidence pack"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32315926",
+    "quote": "In that sense, PDE5 inhibitors, which cause vasodilation in peripheral veins, can increase blood build up in tissues of patients with DF and its stand-alone usage or its usage with already used treatments can increase tissue healing speed and quality.",
+    "detail": "Directly states the mechanism of action includes vasodilation."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "sildenafil",
+   "object": "improves microcirculatory function",
+   "text": "Sildenafil improves microcirculatory function and exercise work tolerance in diet-induced obesity.",
+   "evidence": [
+    "P5",
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39345415",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39345415",
+    "quote": "In contrast, it amplifies the microcirculatory effects of exercise training. Sildenafil synergizes with exercise training to improve performance during an incremental exercise test.",
+    "detail": "Improves exercise work tolerance and performance in diet-induced obesity"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "sildenafil",
+   "object": "atherosclerosis",
+   "text": "Sildenafil may improve microcirculatory function and exercise tolerance, potentially benefiting atherosclerosis.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 39345415",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39345415",
+    "quote": "Sildenafil synergizes with exercise training to improve performance during an incremental exercise test.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "18276980",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "34249284",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This study proposes to inhibit phosphodiesterase by vasodilatation of the pulmonary vascular bed and the MUC1 over expression by interleukin6, the Sildenafil with the SGLT2 and N-Acetylcysteine."
+     },
+     {
+      "id": "P3",
+      "pmid": "32315926",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In that sense, PDE5 inhibitors, which cause vasodilation in peripheral veins, can increase blood build up in tissues of patients with DF and its stand-alone usage or its usage with already used treatments can increase tissue healing speed and quality."
+     },
+     {
+      "id": "P4",
+      "pmid": "33478246",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Furthermore, supplementation with hydrogen sulfide, tetrahydrobiopterin, and nitrite/nitrate has shown beneficial effects at the vascular level."
+     },
+     {
+      "id": "P5",
+      "pmid": "39345415",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Sildenafil synergizes with exercise training to improve performance during an incremental exercise test."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 39345415; limited in PMID 34249284, 32315926, 33478246"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "18276980",
+   "title": "Prostacyclin among prostanoids.",
+   "journal": "Pharmacological reports : PR",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18276980/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34249284",
+   "title": "Pulmonary Covid Fibrosis a New Pharmaceutic Approach.",
+   "journal": "International journal of preventive medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34249284/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32315926",
+   "title": "A new approach at diabetic foot treatment: Phosphodiesterase 5 inhibitors.",
+   "journal": "Medical hypotheses",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32315926/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33478246",
+   "title": "Novel Insights Regarding Nitric Oxide and Cardiovascular Diseases.",
+   "journal": "Angiology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33478246/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39345415",
+   "title": "Increased cGMP improves microvascular exercise training adaptations independent of endothelial nitric oxide synthase.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39345415/",
+   "matched": [
+    "drug_disease",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40204283",
+   "title": "Increased cGMP improves microvascular exercise training adaptations in diet-induced obesity.",
+   "journal": "American journal of physiology. Endocrinology and metabolism",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40204283/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31053768",
+   "title": "Effect of a phosphodiesterase-5A (PDE5A) gene polymorphism on response to sildenafil therapy in canine pulmonary hypertension.",
+   "journal": "Scientific reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31053768/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27529513",
+   "title": "Use of sildenafil or other phosphodiesterase inhibitors and risk of melanoma.",
+   "journal": "British journal of cancer",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27529513/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "37524825",
+   "title": "A genome-wide association study identifies 41 loci associated with eicosanoid levels.",
+   "journal": "Communications biology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37524825/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39750022",
+   "title": "Curbside Consult Optimizing Statin Therapy in the Elderly: A Personalized Approach to Cardiovascular Disease Prevention.",
+   "journal": "Cardiology in review",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39750022/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "21383523",
+   "title": "Pharmacokinetics of bosentan in routinely treated Japanese pediatric patients with pulmonary arterial hypertension.",
+   "journal": "Drug metabolism and pharmacokinetics",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21383523/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "40996388",
+   "title": "CYP2C19 Genotype-Guided Antiplatelet Therapy in Precision Medicine for Stroke.",
+   "journal": "JACC. Asia",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40996388/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:26:56+00:00"
+ }
+}

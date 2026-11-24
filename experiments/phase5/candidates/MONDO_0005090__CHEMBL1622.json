@@ -1,0 +1,318 @@
+{
+ "candidate_id": "MONDO_0005090__CHEMBL1622",
+ "disease_id": "MONDO_0005090",
+ "disease_name": "schizophrenia",
+ "drug_id": "CHEMBL1622",
+ "drug_name": "folic acid",
+ "explanation": "Folic acid acts as an enzyme on MTHFR. MTHFR is associated with schizophrenia. Folic acid supplementation may improve negative symptoms in schizophrenia patients, according to a meta-analysis. Folic acid supplementation may be beneficial for schizophrenia patients, particularly those with MTHFR gene polymorphisms, by improving negative symptoms and addressing folate deficiency.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "folic acid",
+   "object": "MTHFR",
+   "text": "Folic acid acts as an enzyme on MTHFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme MTHFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme MTHFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MTHFR",
+   "object": "schizophrenia",
+   "text": "MTHFR is associated with schizophrenia.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P6",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: MTHFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MTHFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "folic acid",
+   "object": "schizophrenia",
+   "text": "Folic acid supplementation may improve negative symptoms in schizophrenia patients, according to a meta-analysis.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29785555",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29785555",
+    "quote": "Our findings suggest that pooled FA + AP treatment improves negative symptoms in schizophrenia patients.",
+    "detail": "Directly states improvement in negative symptoms in schizophrenia patients."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "folic acid",
+   "object": "schizophrenia",
+   "text": "Folic acid deficiency is associated with psychiatric symptoms in various patient groups, including those on anticonvulsants and medical patients.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "2682787",
+    "quote": "",
+    "rejected_quote": "1. The incidence of folic acid deficiency is high in patients with various psychiatric disorders including depression, dementia and schizophrenia. 2. In epileptics on anticonvulsants, folate deficiency often occurs because anticonvulsants inhibit folate absorption. In these patients folate deficienc | 1. The incidence of folic acid deficiency is high in patients with various psychiatric disorders including depression, dementia and schizophrenia.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "folic acid",
+   "object": "schizophrenia",
+   "text": "Folic acid supplementation may be beneficial for schizophrenia patients, particularly those with MTHFR gene polymorphisms, by improving negative symptoms and addressing folate deficiency.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 29785555",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29785555",
+    "quote": "Our findings suggest that pooled FA + AP treatment improves negative symptoms in schizophrenia patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35311615",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35156551",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "2682787",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "29785555",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Our findings suggest that pooled FA + AP treatment improves negative symptoms in schizophrenia patients."
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 29785555"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35311615",
+   "title": "Clinician guidelines for the treatment of psychiatric disorders with nutraceuticals and phytoceuticals: The World Federation of Societies of Biological Psychiatry (WFSBP) and Canadian Network for Mood and Anxiety Treatments (CANMAT) Taskforce.",
+   "journal": "The world journal of biological psychiatry : the official journal of the World Federation of Societies of Biological Psychiatry",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35311615/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35156551",
+   "title": "Efficacy of B-vitamins and vitamin D therapy in improving depressive and anxiety disorders: a systematic review of randomized controlled trials.",
+   "journal": "Nutritional neuroscience",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35156551/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "2682787",
+   "title": "Folic acid and psychopathology.",
+   "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2682787/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29785555",
+   "title": "Folic acid/methylfolate for the treatment of psychopathology in schizophrenia: a systematic review and meta-analysis.",
+   "journal": "Psychopharmacology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29785555/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40282401",
+   "title": "MTHFR Gene Polymorphisms: A Single Gene with Wide-Ranging Clinical Implications-A Review.",
+   "journal": "Genes",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40282401/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "9342205",
+   "title": "Methylenetetrahydrofolate reductase variant and schizophrenia/depression.",
+   "journal": "American journal of medical genetics",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9342205/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25449138",
+   "title": "Methylenetetrahydrofolate reductase (MTHFR) C677T polymorphism: epidemiology, metabolism and the associated diseases.",
+   "journal": "European journal of medical genetics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25449138/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29532755",
+   "title": "Homocysteine and Hyperhomocysteinaemia.",
+   "journal": "Current medicinal chemistry",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29532755/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "37223083",
+   "title": "Association between 15 insertion/deletion genetic polymorphisms and risk of schizophrenia using pooled samples.",
+   "journal": "EXCLI journal",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37223083/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "2755489",
+   "title": "Exclusion of linkage to 5q11-13 in families with schizophrenia and other psychiatric disorders.",
+   "journal": "Nature",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2755489/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "24494987",
+   "title": "Folate, folic acid and 5-methyltetrahydrofolate are not the same thing.",
+   "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24494987/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "26433846",
+   "title": "Methotrexate and Pralatrexate.",
+   "journal": "Dermatologic clinics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26433846/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:00:57+00:00"
+ }
+}

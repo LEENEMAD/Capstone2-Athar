@@ -1,0 +1,209 @@
+{
+ "candidate_id": "EFO_0004142__CHEMBL3301587",
+ "disease_id": "EFO_0004142",
+ "disease_name": "colorectal neoplasm",
+ "drug_id": "CHEMBL3301587",
+ "drug_name": "durvalumab",
+ "explanation": "Durvalumab inhibits CD274. CD274 is associated with colorectal neoplasm. Fusobacterium nucleatum is inversely associated with tumor CD274 expression in colorectal cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "durvalumab",
+   "object": "CD274",
+   "text": "Durvalumab inhibits CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "colorectal neoplasm",
+   "text": "CD274 is associated with colorectal neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "durvalumab",
+   "object": "CD274",
+   "text": "The mechanism of durvalumab is to inhibit the CD274 molecule.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37430006",
+    "quote": "",
+    "detail": "The abstract does not mention durvalumab or CD274 mechanism."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "PDIA3",
+   "object": "colorectal neoplasm",
+   "text": "PDIA3 is associated with colorectal neoplasms and is involved in STAT3/PD-1 signaling, which promotes tumor progression.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-1, PDIA3, STAT3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "Fusobacterium nucleatum",
+   "object": "colorectal neoplasm",
+   "text": "Fusobacterium nucleatum is inversely associated with tumor CD274 expression in colorectal cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37538192",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37538192",
+    "quote": "Inverse relationship between Fusobacterium nucleatum amount and tumor CD274 (PD-L1) expression in colorectal carcinoma.",
+    "detail": "directly states the inverse association"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "durvalumab",
+   "object": "colorectal neoplasm",
+   "text": "Durvalumab may be effective in treating colorectal neoplasms by targeting CD274, which is associated with tumor progression and may be influenced by PDIA3 and Fusobacterium nucleatum.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PDIA3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38761176",
+   "title": "PDIA3 driven STAT3/PD-1 signaling promotes M2 TAM polarization and aggravates colorectal cancer progression.",
+   "journal": "Aging",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38761176/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37538192",
+   "title": "Inverse relationship between Fusobacterium nucleatum amount and tumor CD274 (PD-L1) expression in colorectal carcinoma.",
+   "journal": "Clinical & translational immunology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37538192/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37430006",
+   "title": "Construction and validation of a gene expression classifier to predict immunotherapy response in primary triple-negative breast cancer.",
+   "journal": "Communications medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37430006/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:10:51+00:00"
+ }
+}

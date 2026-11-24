@@ -1,0 +1,308 @@
+{
+ "candidate_id": "EFO_0000183__CHEMBL650",
+ "disease_id": "EFO_0000183",
+ "disease_name": "Hodgkins lymphoma",
+ "drug_id": "CHEMBL650",
+ "drug_name": "methylprednisolone",
+ "explanation": "Methylprednisolone acts as an agonist on NR3C1. NR3C1 is associated with Hodgkins lymphoma. Methylprednisolone was used in a desensitization protocol for brentuximab vedotin in patients with refractory Hodgkin's lymphoma. Methylprednisolone was associated with the resolution of complete heart block in a patient with coronavirus disease 2019 and Hodgkin's lymphoma. Methylprednisolone may be worth investigating for its potential in managing Hodgkin's lymphoma, given its association with NR3C1 and its use in desensitization protocols for patients with the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methylprednisolone",
+   "object": "NR3C1",
+   "text": "Methylprednisolone acts as an agonist on NR3C1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "Hodgkins lymphoma",
+   "text": "NR3C1 is associated with Hodgkins lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "methylprednisolone",
+   "object": "desensitization protocol",
+   "text": "Methylprednisolone was used in a desensitization protocol for brentuximab vedotin in patients with refractory Hodgkin's lymphoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35060420",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35060420",
+    "quote": "Intradermal skin tests were positive. Before desensitization, premedication with methylprednisolone and chlorphenamine was administered, as well as fluid therapy with 0.9% physiological solution at 100 cc/hour at induction stage, 250 cc/hour at maintenance stage, and increased to 500 cc/hour in case of hypersensitivity reaction.",
+    "detail": "Desensitization protocol including methylprednisolone use is described."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "methylprednisolone",
+   "object": "complete heart block",
+   "text": "Methylprednisolone was associated with the resolution of complete heart block in a patient with coronavirus disease 2019 and Hodgkin's lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34289133",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34289133",
+    "quote": "Methylprednisolone and remdesivir were started with rapid resolution of the CHB.",
+    "detail": "Abstract directly states the resolution of complete heart block with methylprednisolone."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "methylprednisolone",
+   "object": "Hodgkins lymphoma",
+   "text": "Methylprednisolone may be worth investigating for its potential in managing Hodgkin's lymphoma, given its association with NR3C1 and its use in desensitization protocols for patients with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35060420",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35060420",
+    "quote": "Drug desensitization in 12 or 16 steps allows tolerable administration of brentuximab vedotin after moderate to severe anaphylaxis.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35060420",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Drug desensitization in 12 or 16 steps allows tolerable administration of brentuximab vedotin after moderate to severe anaphylaxis."
+     },
+     {
+      "id": "P2",
+      "pmid": "34289133",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Methylprednisolone and remdesivir were started with rapid resolution of the CHB."
+     },
+     {
+      "id": "P3",
+      "pmid": "12476042",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "17296587",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "35347028",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 35060420, 34289133"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35060420",
+   "title": "Desensitization to Brentuximab Vedotin after anaphylaxis in refractory Hodgkin's lymphoma.",
+   "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35060420/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34289133",
+   "title": "Reversible complete heart block in a patient with coronavirus disease 2019.",
+   "journal": "Pacing and clinical electrophysiology : PACE",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34289133/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12476042",
+   "title": "Modified ESHAP as salvage chemotherapy for recurrent or refractory non-Hodgkin's lymphoma: results of a single-center study of 32 patients. Modified etoposide, methylprednisolone, cytarabine and cisplatin.",
+   "journal": "Chemotherapy",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12476042/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "17296587",
+   "title": "Gemcitabine, cisplatin and methylprednisolone for the treatment of patients with peripheral T-cell lymphoma: the Royal Marsden Hospital experience.",
+   "journal": "Haematologica",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17296587/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35347028",
+   "title": "Usefulness of Medication Guidance Sheets for Patients With Non-Hodgkin's Lymphoma Receiving ESHAP\u00b1R Therapy.",
+   "journal": "Anticancer research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35347028/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35488449",
+   "title": "ABCB1 gene polymorphisms impact the effect of high-dose intravenous methylprednisolone therapy on optic neuritis associated with AQP4-IgG-positive neuromyelitis optica spectrum disorder.",
+   "journal": "Journal of clinical pharmacy and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35488449/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25601472",
+   "title": "Long noncoding RNA GAS5: a novel marker involved in glucocorticoid response.",
+   "journal": "Current molecular medicine",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25601472/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "18425371",
+   "title": "1p31, 7q21 and 18q21 chromosomal aberrations and candidate genes in acquired vinblastine resistance of human cervical carcinoma KB cells.",
+   "journal": "Oncology reports",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18425371/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "21888455",
+   "title": "Molecular cytogenetic analysis of chemoresistant non-Hodgkin's lymphoma patients with p53 abnormalities using fluorescence in situ hybridisation and comparative genomic hybridisation.",
+   "journal": "Archives of Iranian medicine",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21888455/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36277691",
+   "title": "Concurrence of osteonecrosis and steroid myopathy secondary to oral steroid therapy in a patient with ABCB1 gene polymorphisms: A case report.",
+   "journal": "Frontiers in endocrinology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36277691/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "28749817",
+   "title": "Prednisolone and Prednisone Pharmacokinetics in Pediatric Renal Transplant Recipients-A Prospective Study.",
+   "journal": "Therapeutic drug monitoring",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28749817/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T19:55:40+00:00"
+ }
+}

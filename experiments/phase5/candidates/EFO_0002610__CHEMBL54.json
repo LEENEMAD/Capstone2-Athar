@@ -1,0 +1,322 @@
+{
+ "candidate_id": "EFO_0002610__CHEMBL54",
+ "disease_id": "EFO_0002610",
+ "disease_name": "cocaine dependence",
+ "drug_id": "CHEMBL54",
+ "drug_name": "haloperidol",
+ "explanation": "Haloperidol acts as an inverse agonist on DRD2. Haloperidol acts as an inverse agonist on DRD3. DRD2 is associated with cocaine dependence. Haloperidol has been evaluated for its efficacy in treating cocaine dependence, with some studies showing reduced dropout rates. Haloperidol may be effective in treating cocaine dependence by modulating dopamine receptor activity, particularly DRD2 and DRD3.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "haloperidol",
+   "object": "DRD2",
+   "text": "Haloperidol acts as an inverse agonist on DRD2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inverse agonist DRD2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inverse agonist DRD2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "haloperidol",
+   "object": "DRD3",
+   "text": "Haloperidol acts as an inverse agonist on DRD3.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inverse agonist DRD3 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inverse agonist DRD3 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "DRD2",
+   "object": "cocaine dependence",
+   "text": "DRD2 is associated with cocaine dependence.",
+   "evidence": [
+    "G1",
+    "P6",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: DRD2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DRD2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "haloperidol",
+   "object": "cocaine dependence",
+   "text": "Haloperidol has been evaluated for its efficacy in treating cocaine dependence, with some studies showing reduced dropout rates.",
+   "evidence": [
+    "P1",
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26992929",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26992929",
+    "quote": "Comparing any antipsychotic drugs versus placebo, we found that antipsychotics reduced dropout: eight studies, 397 participants, risk ratio (RR) 0.75 (95% confidence interval (CI) 0.57 to 0.97), moderate quality of evidence.",
+    "detail": "The abstract reports a reduced dropout rate for antipsychotic drugs compared to placebo."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "haloperidol",
+   "object": "cocaine dependence",
+   "text": "Haloperidol may be effective in treating cocaine dependence by modulating dopamine receptor activity, particularly DRD2 and DRD3.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 15837586",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "15837586",
+    "quote": "Haloperidol treatment reverses behavioural and anatomical changes in cocaine-dependent mice.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26992929",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "17636840",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "15837586",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Haloperidol treatment reverses behavioural and anatomical changes in cocaine-dependent mice."
+     },
+     {
+      "id": "P4",
+      "pmid": "37259499",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "10427612",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 15837586"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26992929",
+   "title": "Antipsychotic medications for cocaine dependence.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26992929/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17636840",
+   "title": "Antipsychotic medications for cocaine dependence.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17636840/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "15837586",
+   "title": "Haloperidol treatment reverses behavioural and anatomical changes in cocaine-dependent mice.",
+   "journal": "Neurobiology of disease",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15837586/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37259499",
+   "title": "Evaluation of oxidative stress and its association with drug therapy in inpatients treated for cocaine dependence.",
+   "journal": "Drug and chemical toxicology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37259499/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "10427612",
+   "title": "Alcohol dependence and hospitalization in schizophrenia.",
+   "journal": "Schizophrenia research",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10427612/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24359476",
+   "title": "The dopamine receptor D2 (DRD2) SNP rs1076560 is associated with opioid addiction.",
+   "journal": "Annals of human genetics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24359476/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "10023512",
+   "title": "No association between D2 dopamine receptor (DRD2) alleles or haplotypes and cocaine dependence or severity of cocaine dependence in European- and African-Americans.",
+   "journal": "Biological psychiatry",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10023512/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37249604",
+   "title": "The DRD2 Antagonist Haloperidol Mediates Autophagy-Induced Ferroptosis to Increase Temozolomide Sensitivity by Promoting Endoplasmic Reticulum Stress in Glioblastoma.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37249604/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "12893467",
+   "title": "No association between D3 dopamine receptor (DRD3) alleles and cocaine dependence.",
+   "journal": "Addiction biology",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12893467/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "22507762",
+   "title": "Psychotropic drug effects on gene transcriptomics relevant to Parkinson's disease.",
+   "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22507762/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29723151",
+   "title": "[The effect of antipsychotic drug on monoamine receptors in peripheral blood mononuclear cells: affinity linked mechanism].",
+   "journal": "Biomeditsinskaia khimiia",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29723151/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "23241418",
+   "title": "Association study of 37 genes related to serotonin and dopamine neurotransmission and neurotrophic factors in cocaine dependence.",
+   "journal": "Genes, brain, and behavior",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23241418/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:07:20+00:00"
+ }
+}

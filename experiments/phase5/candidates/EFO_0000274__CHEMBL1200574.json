@@ -1,0 +1,147 @@
+{
+ "candidate_id": "EFO_0000274__CHEMBL1200574",
+ "disease_id": "EFO_0000274",
+ "disease_name": "atopic eczema",
+ "drug_id": "CHEMBL1200574",
+ "drug_name": "sodium chloride",
+ "explanation": "Sodium chloride may influence atopic eczema through its interaction with acetylcholine pathways, given the role of acetylcholine in pruritus and cutaneous reactions.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "doxepin",
+   "object": "atopic eczema",
+   "text": "Doxepin reduced ACH provoked flare size more than 53% and wheal size about 48% in atopic eczema patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ACH",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "VIP and ACh",
+   "object": "atopic eczema",
+   "text": "VIP and ACh induced blood flow increase and wheal and flare reactions in atopic eczema patients.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VIP",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "sodium chloride",
+   "object": "atopic eczema",
+   "text": "Sodium chloride may influence atopic eczema through its interaction with acetylcholine pathways, given the role of acetylcholine in pruritus and cutaneous reactions.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 9617439",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "9617439",
+    "quote": "In AE patients, the intensity was similar to that experienced by the control subjects, but the quality of sensation was different: ACh induced pain in the control subjects, pruritus in AE patients, and a mixture of pain and itching in AE patients showing no symptoms.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11260249",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "9617439",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In AE patients, the intensity was similar to that experienced by the control subjects, but the quality of sensation was different: ACh induced pain in the control subjects, pruritus in AE patients, and a mixture of pain and itching in AE patients showing no symptoms."
+     }
+    ],
+    "detail": "2 direct studies judged separately: limited in PMID 9617439"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11260249",
+   "title": "Doxepin affects acetylcholine induced cutaneous reactions in atopic eczema.",
+   "journal": "Experimental dermatology",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11260249/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9617439",
+   "title": "Cutaneous reactions and sensations after intracutaneous injection of vasoactive intestinal polypeptide and acetylcholine in atopic eczema patients and healthy controls.",
+   "journal": "Archives of dermatological research",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9617439/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:54:59+00:00"
+ }
+}

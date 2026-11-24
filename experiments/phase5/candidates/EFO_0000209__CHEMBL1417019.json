@@ -1,0 +1,255 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL1417019",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1417019",
+ "drug_name": "mitoxantrone",
+ "explanation": "Mitoxantrone inhibits TOP2A (DNA topoisomerase II alpha). Mitoxantrone is effective in treating childhood T-cell lymphoma/T-cell acute lymphoblastic leukemia. Mitoxantrone is used in the salvage treatment for patients not achieving complete remission in T-cell acute lymphoblastic leukemia. Mitoxantrone may be effective in treating T-cell acute lymphoblastic leukemia due to its inhibition of TOP2A, a key enzyme targeted by mitoxantrone.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "mitoxantrone",
+   "object": "TOP2A",
+   "text": "Mitoxantrone inhibits TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "mitoxantrone",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Mitoxantrone is effective in treating childhood T-cell lymphoma/T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 8625112",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "8625112",
+    "quote": "Mitoxantrone is effective in treating childhood T-cell malignancies.",
+    "detail": "direct statement of effectiveness"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "mitoxantrone",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Mitoxantrone is used in the salvage treatment for patients not achieving complete remission in T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15637138",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15637138",
+    "quote": "Patients with T-cell acute lymphoblastic leukemias (T-ALLs) within the Leucemies Aigues Lymphoblastiques de l'Adulte-94 (LALA-94) prospective trial were treated with a 4-drug per 4-week induction, with intermediate-dose cytarabine and mitoxantrone salvage treatment for patients not achieving complete remission (CR) in 1 course.",
+    "detail": "The abstract directly states that mitoxantrone was used in the salvage treatment for patients not achieving complete remission in T-cell acute lymphoblastic leukemia."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "mitoxantrone",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Mitoxantrone may be effective in treating T-cell acute lymphoblastic leukemia due to its inhibition of TOP2A, a key enzyme targeted by mitoxantrone.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 8625112",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "8625112",
+    "quote": "Mitoxantrone is effective in treating childhood T-cell malignancies.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15637138",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "8625112",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Mitoxantrone is effective in treating childhood T-cell malignancies."
+     },
+     {
+      "id": "P3",
+      "pmid": "2586146",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "20019844",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "42558160",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 8625112"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15637138",
+   "title": "Impact of TCR status and genotype on outcome in adult T-cell acute lymphoblastic leukemia: a LALA-94 study.",
+   "journal": "Blood",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15637138/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "8625112",
+   "title": "Mitoxantrone is effective in treating childhood T-cell lymphoma/T-cell acute lymphoblastic leukemia.",
+   "journal": "Cancer",
+   "year": 1995,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8625112/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "2586146",
+   "title": "Efficient formation of cytosine arabinoside-5'-triphosphate in leukemic blasts of human T-cell acute lymphoblastic leukemia.",
+   "journal": "Leukemia research",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2586146/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "20019844",
+   "title": "Chemotherapeutic drug-induced ABCG2 promoter demethylation as a novel mechanism of acquired multidrug resistance.",
+   "journal": "Neoplasia (New York, N.Y.)",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20019844/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "42558160",
+   "title": "Acute lymphoblastic leukemia presenting as myocardial infiltration mimicking hypertrophic cardiomyopathy: a case report.",
+   "journal": "Frontiers in oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42558160/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25309961",
+   "title": "The DN2 Myeloid-T (DN2mt) Progenitor is a Target Cell for Leukemic Transformation by the TLX1 Oncogene.",
+   "journal": "Journal of bone marrow research",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25309961/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "21533509",
+   "title": "Human DNA topoisomerase II-alpha.",
+   "journal": "International journal of oncology",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21533509/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27088089",
+   "title": "Inhibition of DNA Topoisomerase Type II\u03b1 (TOP2A) by Mitoxantrone and Its Halogenated Derivatives: A Combined Density Functional and Molecular Docking Study.",
+   "journal": "BioMed research international",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27088089/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 4 of 5 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:37:39+00:00"
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL1691",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL1691",
+ "drug_name": "betaxolol",
+ "explanation": "Betaxolol antagonizes ADRB1. ADRB1 is associated with glaucoma. Betaxolol was used in the Early Manifest Glaucoma Trial to reduce intraocular pressure and slow glaucoma progression. Brimonidine, a drug similar to betaxolol, is effective in lowering intraocular pressure and has neuroprotective properties in glaucoma. Given the association of ADRB1 with glaucoma and the effectiveness of betaxolol in reducing intraocular pressure, betaxolol may be worth investigating for its potential to slow glaucoma progression through modulation of ADRB1 activity.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "betaxolol",
+   "object": "ADRB1",
+   "text": "Betaxolol antagonizes ADRB1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist ADRB1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist ADRB1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRB1",
+   "object": "glaucoma",
+   "text": "ADRB1 is associated with glaucoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "betaxolol",
+   "object": "glaucoma",
+   "text": "Betaxolol was used in the Early Manifest Glaucoma Trial to reduce intraocular pressure and slow glaucoma progression.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 12365904",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "12365904",
+    "quote": "To provide the results of the Early Manifest Glaucoma Trial, which compared the effect of immediately lowering the intraocular pressure (IOP), vs no treatment or later treatment, on the progression of newly detected open-angle glaucoma.",
+    "detail": "abstract states the trial's objective and results supporting the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "betaxolol",
+   "object": "glaucoma",
+   "text": "Brimonidine, a drug similar to betaxolol, is effective in lowering intraocular pressure and has neuroprotective properties in glaucoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15989664",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15989664",
+    "quote": "Brimonidine has demonstrated neuroprotective properties in laboratory animal studies.",
+    "detail": "Abstract mentions neuroprotective properties in animal studies, supporting the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "betaxolol",
+   "object": "glaucoma",
+   "text": "Given the association of ADRB1 with glaucoma and the effectiveness of betaxolol in reducing intraocular pressure, betaxolol may be worth investigating for its potential to slow glaucoma progression through modulation of ADRB1 activity.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 2569884",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "2569884",
+    "quote": "Drugs classified as beta-blockers have proved to be valuable in the treatment of patients with glaucoma.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "12365904",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "15989664",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "2569884",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Drugs classified as beta-blockers have proved to be valuable in the treatment of patients with glaucoma."
+     },
+     {
+      "id": "P4",
+      "pmid": "10571351",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 2569884"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "12365904",
+   "title": "Reduction of intraocular pressure and glaucoma progression: results from the Early Manifest Glaucoma Trial.",
+   "journal": "Archives of ophthalmology (Chicago, Ill. : 1960)",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12365904/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "15989664",
+   "title": "Brimonidine.",
+   "journal": "Expert opinion on investigational drugs",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15989664/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "2569884",
+   "title": "Betaxolol.",
+   "journal": "Australian and New Zealand journal of ophthalmology",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2569884/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "10571351",
+   "title": "Early Manifest Glaucoma Trial: design and baseline data.",
+   "journal": "Ophthalmology",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10571351/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19266054",
+   "title": "Pharmacogenetics of ophthalmic topical beta-blockers.",
+   "journal": "Personalized medicine",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19266054/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41147667",
+   "title": "Glaucoma diagnosis and treatment in the era of precision medicine.",
+   "journal": "Pharmacogenomics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41147667/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37857642",
+   "title": "Paternal methamphetamine exposure induces higher sensitivity to methamphetamine in male offspring through driving ADRB1 on CaMKII-positive neurons in mPFC.",
+   "journal": "Translational psychiatry",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37857642/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "17635183",
+   "title": "Association of CYP2D6 and ADRB1 genes with hypotensive and antichronotropic action of betaxolol in patients with arterial hypertension.",
+   "journal": "Fundamental & clinical pharmacology",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17635183/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:23:30+00:00"
+ }
+}

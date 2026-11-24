@@ -1,0 +1,202 @@
+{
+ "candidate_id": "MONDO_0010679__CHEMBL1064",
+ "disease_id": "MONDO_0010679",
+ "disease_name": "Duchenne muscular dystrophy",
+ "drug_id": "CHEMBL1064",
+ "drug_name": "simvastatin",
+ "explanation": "Simvastatin offers new prospects for the treatment of Duchenne muscular dystrophy. Simvastatin treatment of mdx mice did not result in improved running performance, grip strength, or specific force of the single muscle.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "simvastatin",
+   "object": "Duchenne muscular dystrophy",
+   "text": "Simvastatin offers new prospects for the treatment of Duchenne muscular dystrophy.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 27141415",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27141415",
+    "quote": "Simvastatin offers new prospects for the treatment of Duchenne muscular dystrophy.",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "simvastatin",
+   "object": "Duchenne muscular dystrophy",
+   "text": "Simvastatin treatment of mdx mice did not result in improved running performance, grip strength, or specific force of the single muscle.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34479633",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34479633",
+    "quote": "In our study, simvastatin treatment of mdx mice did not result in improved running performance, grip strength, or specific force of the single muscle.",
+    "detail": "exact match"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "simvastatin",
+   "object": "Duchenne muscular dystrophy",
+   "text": "Simvastatin may be worth investigating for Duchenne muscular dystrophy due to its potential benefits, despite negative results in mouse models.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 34479633)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "34479633",
+    "quote": "Simvastatin does not alleviate muscle pathology in a mouse model of Duchenne muscular dystrophy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27141415",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Here, we discuss our recent findings showing the potential of simvastatin as a novel therapy for DMD."
+     },
+     {
+      "id": "P2",
+      "pmid": "34479633",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "Simvastatin does not alleviate muscle pathology in a mouse model of Duchenne muscular dystrophy."
+     },
+     {
+      "id": "P3",
+      "pmid": "33044191",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "To validate properly the effectiveness of simvastatin, two independent labs tested the effects of 12-week simvastatin treatment in either young (starting at 4 weeks of age) or adult (starting at 12 weeks of age) mdx mice. In neither study were benefits of simvastatin treatment observed on muscle function, histology or expression of genes involved in fibrosis, regeneration, oxidative stress and autophagy."
+     },
+     {
+      "id": "P4",
+      "pmid": "35216132",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "We confirmed the positive effects of microdystrophin, and of simvastatin, when administrated separately, but detected no additive effect by their combination."
+     },
+     {
+      "id": "P5",
+      "pmid": "35359432",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "Simvastatin and Muscle: Zebrafish and Chicken Show that the Benefits are not Worth the Damage."
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 34479633, 33044191, 35359432; limited in PMID 27141415, 35216132"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27141415",
+   "title": "Simvastatin offers new prospects for the treatment of Duchenne muscular dystrophy.",
+   "journal": "Rare diseases (Austin, Tex.)",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27141415/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34479633",
+   "title": "Simvastatin does not alleviate muscle pathology in a mouse model of Duchenne muscular dystrophy.",
+   "journal": "Skeletal muscle",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34479633/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33044191",
+   "title": "Simvastatin Treatment Does Not Ameliorate Muscle Pathophysiology in a Mouse Model for Duchenne Muscular Dystrophy.",
+   "journal": "Journal of neuromuscular diseases",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33044191/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35216132",
+   "title": "Co-Administration of Simvastatin Does Not Potentiate the Benefit of Gene Therapy in the mdx Mouse Model for Duchenne Muscular Dystrophy.",
+   "journal": "International journal of molecular sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35216132/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35359432",
+   "title": "Simvastatin and Muscle: Zebrafish and Chicken Show that the Benefits are not Worth the Damage.",
+   "journal": "Frontiers in cell and developmental biology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35359432/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:08:02+00:00"
+ }
+}

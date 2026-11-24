@@ -1,0 +1,308 @@
+{
+ "candidate_id": "EFO_0004264__CHEMBL35",
+ "disease_id": "EFO_0004264",
+ "disease_name": "vascular disease",
+ "drug_id": "CHEMBL35",
+ "drug_name": "furosemide",
+ "explanation": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport. SLC12A1 is associated with vascular disease with an evidence score of 0.62. Furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease. Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease. Furosemide's inhibition of SLC12A1 may influence vascular fluid dynamics, warranting further investigation for its potential role in vascular disease management.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "furosemide",
+   "object": "SLC12A1",
+   "text": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC12A1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC12A1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "SLC12A1",
+   "object": "vascular disease",
+   "text": "SLC12A1 is associated with vascular disease with an evidence score of 0.62.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: SLC12A1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC12A1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "furosemide",
+   "object": "vascular disease",
+   "text": "Furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 3079623",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "3079623",
+    "quote": "Administration of contrast material did not significantly reduce renal function in any patient group.",
+    "detail": "The abstract directly states that furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "furosemide",
+   "object": "vascular disease",
+   "text": "Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease.",
+   "evidence": [
+    "P10"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33103446",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33103446",
+    "quote": "Furosemide, a loop diuretic that inhibits Na+-K+-2Cl- cotransporters, induced a dose-dependent dilation in lymphatic vessels and decreased the magnitude and frequency of spontaneous contractions, thereby reducing the ability of these vessels to propel lymph.",
+    "detail": "Directly states the dose-dependent dilation effect of furosemide on lymphatic vessels."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "furosemide",
+   "object": "vascular disease",
+   "text": "Furosemide's inhibition of SLC12A1 may influence vascular fluid dynamics, warranting further investigation for its potential role in vascular disease management.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 19274487",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "19274487",
+    "quote": "Because the kidney has a very large capacity for Mg excretion, hypermagnesemia usually occurs in the setting of renal insufficiency and excessive Mg intake. Body excretion of Mg can be enhanced by use of saline diuresis, furosemide, or dialysis depending on the clinical situation.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "3940417",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "6495179",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "9973020",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "3079623",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "19274487",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Because the kidney has a very large capacity for Mg excretion, hypermagnesemia usually occurs in the setting of renal insufficiency and excessive Mg intake. Body excretion of Mg can be enhanced by use of saline diuresis, furosemide, or dialysis depending on the clinical situation."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 19274487"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "3940417",
+   "title": "Plasma cell infiltrates in atherosclerotic abdominal aortic aneurysms.",
+   "journal": "American journal of clinical pathology",
+   "year": 1986,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3940417/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "6495179",
+   "title": "Value of periangiography hydration.",
+   "journal": "Surgery",
+   "year": 1984,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6495179/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9973020",
+   "title": "A prospective randomized trial of prevention measures in patients at high risk for contrast nephropathy: results of the P.R.I.N.C.E. Study. Prevention of Radiocontrast Induced Nephropathy Clinical Evaluation.",
+   "journal": "Journal of the American College of Cardiology",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9973020/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "3079623",
+   "title": "Contrast media for angiography: effect on renal function.",
+   "journal": "Radiology",
+   "year": 1986,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3079623/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19274487",
+   "title": "Magnesium metabolism in health and disease.",
+   "journal": "International urology and nephrology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19274487/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25834041",
+   "title": "Osmoregulation requires brain expression of the renal Na-K-2Cl cotransporter NKCC2.",
+   "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25834041/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28402032",
+   "title": "Furosemide loading test in a case of homozygous solute carrier family 12, member 1 (SLC12A1) mutation (g.62382825G>A, p.Pro372Leu) in Japanese Black cattle.",
+   "journal": "Animal science journal = Nihon chikusan Gakkaiho",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28402032/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29310800",
+   "title": "Matrix Metalloproteinases, Vascular Remodeling, and Vascular Disease.",
+   "journal": "Advances in pharmacology (San Diego, Calif.)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29310800/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "12378824",
+   "title": "Potassium channels and erectile dysfunction.",
+   "journal": "Vascular pharmacology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12378824/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "33103446",
+   "title": "Renal lymphatic vessel dynamics.",
+   "journal": "American journal of physiology. Renal physiology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33103446/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "35078204",
+   "title": "Hypocalcemia-Induced QT Interval Prolongation.",
+   "journal": "Cardiology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35078204/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:33:19+00:00"
+ }
+}

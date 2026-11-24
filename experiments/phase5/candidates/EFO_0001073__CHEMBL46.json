@@ -1,0 +1,346 @@
+{
+ "candidate_id": "EFO_0001073__CHEMBL46",
+ "disease_id": "EFO_0001073",
+ "disease_name": "obesity",
+ "drug_id": "CHEMBL46",
+ "drug_name": "ondansetron",
+ "explanation": "Ondansetron targets HTR1A. HTR1A is associated with obesity. Ondansetron targets OPRM1. OPRM1 is associated with obesity. Ondansetron is used perioperatively in adolescents with obesity.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ondansetron",
+   "object": "HTR1A",
+   "text": "Ondansetron targets HTR1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target HTR1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target HTR1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HTR1A",
+   "object": "obesity",
+   "text": "HTR1A is associated with obesity.",
+   "evidence": [
+    "G1",
+    "P1",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: HTR1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HTR1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "ondansetron",
+   "object": "OPRM1",
+   "text": "Ondansetron targets OPRM1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target OPRM1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target OPRM1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "OPRM1",
+   "object": "obesity",
+   "text": "OPRM1 is associated with obesity.",
+   "evidence": [
+    "G2",
+    "P9"
+   ],
+   "status": "supported",
+   "reason": "graph: OPRM1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: OPRM1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "P1",
+   "object": "obesity",
+   "text": "Ondansetron is used perioperatively in adolescents with obesity.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32107710",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32107710",
+    "quote": "Additionally, all patients were given fentanyl, ondansetron, morphine, and acetaminophen perioperatively.",
+    "detail": "The abstract directly states that ondansetron was given perioperatively to adolescents undergoing bariatric surgery."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "ondansetron",
+   "object": "obesity",
+   "text": "Ondansetron, by modulating HTR1A and OPRM1, may influence weight regulation and be worth investigating for obesity management.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32107710",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "23728641",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "20308818",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "8048005",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "8957225",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32107710",
+   "title": "Implications of Perioperative Polypharmacy in Adolescents Undergoing Bariatric Surgery: a Single-Center Experience.",
+   "journal": "Obesity surgery",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32107710/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "23728641",
+   "title": "Drug therapy for obstructive sleep apnoea in adults.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23728641/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20308818",
+   "title": "Electroacupoint stimulation for postoperative nausea and vomiting in patients undergoing supratentorial craniotomy.",
+   "journal": "Journal of neurosurgical anesthesiology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20308818/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "8048005",
+   "title": "The 5-HT4 receptor mediates 5-hydroxytryptamine-induced rise in short circuit current in the human jejunum in vitro.",
+   "journal": "Surgery",
+   "year": 1994,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8048005/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "8957225",
+   "title": "The role of the 5-HT4 receptor in Cl- secretion in human jejunal mucosa.",
+   "journal": "European journal of pharmacology",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8957225/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "23633212",
+   "title": "Genome-wide association of single-nucleotide polymorphisms with weight loss outcomes after Roux-en-Y gastric bypass surgery.",
+   "journal": "The Journal of clinical endocrinology and metabolism",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23633212/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34673574",
+   "title": "Melanocortin 4 receptor stimulation prevents antidepressant-associated weight gain in mice caused by long-term fluoxetine exposure.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34673574/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "28294082",
+   "title": "Genetics of fat intake in the determination of body mass.",
+   "journal": "Nutrition research reviews",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28294082/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "33807560",
+   "title": "A Systematic Review of Genetic Polymorphisms Associated with Binge Eating Disorder.",
+   "journal": "Nutrients",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33807560/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "31227296",
+   "title": "Pharmacogenetics of Postoperative Nausea and Vomiting.",
+   "journal": "Journal of perianesthesia nursing : official journal of the American Society of PeriAnesthesia Nurses",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31227296/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "23739600",
+   "title": "[Pharmacogenetics and the treatment of addiction].",
+   "journal": "Nederlands tijdschrift voor geneeskunde",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23739600/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "41153348",
+   "title": "Exploring Genetic Heterogeneity in Type 2 Diabetes Subtypes.",
+   "journal": "Genes",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41153348/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T14:34:42+00:00"
+ }
+}

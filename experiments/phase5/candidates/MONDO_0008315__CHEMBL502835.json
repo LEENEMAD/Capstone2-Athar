@@ -1,0 +1,344 @@
+{
+ "candidate_id": "MONDO_0008315__CHEMBL502835",
+ "disease_id": "MONDO_0008315",
+ "disease_name": "prostate cancer",
+ "drug_id": "CHEMBL502835",
+ "drug_name": "nintedanib",
+ "explanation": "Nintedanib inhibits FGFR2, a gene associated with prostate cancer. Nintedanib targets SRC, a gene associated with prostate cancer. FGFR2 is associated with prostate cancer. Nintedanib has shown promising clinical efficacy in combination with docetaxel for treating patients with locally advanced and metastatic non-small-cell lung cancer, and has been found to be clinically promising in several other solid tumors including prostate cancer. Nintedanib may be effective in treating prostate cancer by targeting FGFR2 and SRC, and potentially inducing entosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "nintedanib",
+   "object": "FGFR2",
+   "text": "Nintedanib inhibits FGFR2, a gene associated with prostate cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FGFR2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FGFR2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "nintedanib",
+   "object": "SRC",
+   "text": "Nintedanib targets SRC, a gene associated with prostate cancer.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target SRC [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target SRC [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "FGFR2",
+   "object": "prostate cancer",
+   "text": "FGFR2 is associated with prostate cancer.",
+   "evidence": [
+    "G1",
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: FGFR2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FGFR2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "nintedanib",
+   "object": "prostate cancer",
+   "text": "Nintedanib has shown promising clinical efficacy in combination with docetaxel for treating patients with locally advanced and metastatic non-small-cell lung cancer, and has been found to be clinically promising in several other solid tumors including prostate cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26677336",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26677336",
+    "quote": "Nintedanib has also shown promising clinical efficacy in combination with docetaxel and has been approved for treating patients with locally advanced and metastatic non-small-cell lung cancer in Europe.",
+    "detail": "directly states the claim's content"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "nintedanib",
+   "object": "prostate cancer",
+   "text": "Nintedanib can promote entosis during prostate cancer treatment by modulating the CDC42 pathway.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CDC42",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "nintedanib",
+   "object": "prostate cancer",
+   "text": "Nintedanib may be effective in treating prostate cancer by targeting FGFR2 and SRC, and potentially inducing entosis.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 30867745",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "30867745",
+    "quote": "Nintedanib can promote entosis during prostate cancer treatment by modulating the CDC42 pathway.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25430078",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "26677336",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "30867745",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Nintedanib can promote entosis during prostate cancer treatment by modulating the CDC42 pathway."
+     },
+     {
+      "id": "P4",
+      "pmid": "24849708",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "42482896",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 30867745"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25430078",
+   "title": "Nintedanib: first global approval.",
+   "journal": "Drugs",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25430078/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26677336",
+   "title": "Profile of nintedanib in the treatment of solid tumors: the evidence to date.",
+   "journal": "OncoTargets and therapy",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26677336/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30867745",
+   "title": "Induction of entosis in prostate cancer cells by nintedanib and its therapeutic implications.",
+   "journal": "Oncology letters",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30867745/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24849708",
+   "title": "Randomized phase II study of nintedanib in metastatic castration-resistant prostate cancer postdocetaxel.",
+   "journal": "Anti-cancer drugs",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24849708/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "42482896",
+   "title": "Enzalutamide-associated acute exacerbation of interstitial lung abnormality: a case report.",
+   "journal": "Frontiers in medicine",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42482896/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31161538",
+   "title": "Erdafitinib: First Global Approval.",
+   "journal": "Drugs",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31161538/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "23558953",
+   "title": "Identification of targetable FGFR gene fusions in diverse cancers.",
+   "journal": "Cancer discovery",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23558953/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34850536",
+   "title": "FGF7-FGFR2 autocrine signaling increases growth and chemoresistance of fusion-positive rhabdomyosarcomas.",
+   "journal": "Molecular oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34850536/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30067981",
+   "title": "Adaptive Fibrogenic Reprogramming of Osteosarcoma Stem Cells Promotes Metastatic Growth.",
+   "journal": "Cell reports",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30067981/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38905496",
+   "title": "Analysis of toxicity and mechanisms of DEHP in prostate cancer with network toxicology and molecular docking strategy.",
+   "journal": "International journal of surgery (London, England)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38905496/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38809199",
+   "title": "Targeting TUBB3 Suppresses Anoikis Resistance and Bone Metastasis in Prostate Cancer.",
+   "journal": "Advanced healthcare materials",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38809199/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "41077163",
+   "title": "Vascular endothelial cells and angiogenesis.",
+   "journal": "Pharmacological research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41077163/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:02:26+00:00"
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "candidate_id": "EFO_0003047__CHEMBL1389",
+ "disease_id": "EFO_0003047",
+ "disease_name": "hepatitis C virus infection",
+ "drug_id": "CHEMBL1389",
+ "drug_name": "levonorgestrel",
+ "explanation": "Levonorgestrel is an enzyme of CYP3A4. Levonorgestrel is an enzyme of CYP3A5. CYP3A4 is associated with hepatitis C virus infection. CYP3A5 is associated with hepatitis C virus infection.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "levonorgestrel",
+   "object": "CYP3A4",
+   "text": "Levonorgestrel is an enzyme of CYP3A4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "levonorgestrel",
+   "object": "CYP3A5",
+   "text": "Levonorgestrel is an enzyme of CYP3A5.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A5 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A5 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CYP3A4",
+   "object": "hepatitis C virus infection",
+   "text": "CYP3A4 is associated with hepatitis C virus infection.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CYP3A5",
+   "object": "hepatitis C virus infection",
+   "text": "CYP3A5 is associated with hepatitis C virus infection.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A5 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A5 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "levonorgestrel",
+   "object": "safety with glecaprevir/pibrentasvir",
+   "text": "Levonorgestrel was coadministered with glecaprevir/pibrentasvir in a phase 1 study and did not cause Grade \u22652 ALT elevation.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ALT",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "levonorgestrel",
+   "object": "hepatitis C virus infection",
+   "text": "Levonorgestrel may interact with CYP3A4/5, which are associated with hepatitis C virus infection, potentially affecting the efficacy and safety of antiviral treatments.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38654438",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31819666",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38654438",
+   "title": "Phase 1 study of safety and tolerability of an oral contraceptive containing low-dose ethinyl oestradiol combined with glecaprevir/pibrentasvir treatment in healthy premenopausal women.",
+   "journal": "Journal of viral hepatitis",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38654438/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31819666",
+   "title": "Elbasvir/grazoprevir in women with hepatitis C virus infection taking oral contraceptives or hormone replacement therapy.",
+   "journal": "International journal of women's health",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31819666/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23230035",
+   "title": "Boceprevir: a recently approved protease inhibitor for hepatitis C virus infection.",
+   "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23230035/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24927617",
+   "title": "Rhabdomyolysis in a hepatitis C virus infected patient treated with telaprevir and simvastatin.",
+   "journal": "Annals of hepatology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24927617/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34674227",
+   "title": "Determining the Exposure Threshold for Levonorgestrel Efficacy Using an Integrated Model Based Meta-Analysis Approach.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34674227/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35723889",
+   "title": "Development of a Translational Exposure-Bracketing Approach to Streamline the Development of Hormonal Contraceptive Drug Products.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35723889/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30395700",
+   "title": "A further insight into the metabolic profile of the nuclear receptor Rev-erb agonist, SR9009.",
+   "journal": "Drug testing and analysis",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30395700/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "23715232",
+   "title": "[Influence of CYP3A4/5 polymorphisms in the pharmacokinetics of levonorgestrel: a pilot study].",
+   "journal": "Biomedica : revista del Instituto Nacional de Salud",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23715232/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:54:45+00:00"
+ }
+}

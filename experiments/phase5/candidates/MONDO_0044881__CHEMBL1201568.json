@@ -1,0 +1,154 @@
+{
+ "candidate_id": "MONDO_0044881__CHEMBL1201568",
+ "disease_id": "MONDO_0044881",
+ "disease_name": "hematopoietic and lymphoid cell neoplasm",
+ "drug_id": "CHEMBL1201568",
+ "drug_name": "pegfilgrastim",
+ "explanation": "Pegfilgrastim acts as an agonist on CSF3R. CSF3R is associated with hematopoietic and lymphoid cell neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pegfilgrastim",
+   "object": "CSF3R",
+   "text": "Pegfilgrastim acts as an agonist on CSF3R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist CSF3R [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist CSF3R [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CSF3R",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "CSF3R is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CSF3R associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CSF3R associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pegfilgrastim",
+   "object": "ameliorates skeletal muscle dysfunction",
+   "text": "Pegfilgrastim ameliorates skeletal muscle dysfunction in amyotrophic lateral sclerosis (ALS) mice.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ALS",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "pegfilgrastim",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "Pegfilgrastim may be worth investigating for hematopoietic and lymphoid cell neoplasm due to its interaction with CSF3R, a gene associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40645038",
+   "title": "A new STAT3-based potency assay for human G-CSF analog therapeutics.",
+   "journal": "Journal of pharmaceutical and biomedical analysis",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40645038/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27544379",
+   "title": "Granulocyte Colony-Stimulating Factor Ameliorates Skeletal Muscle Dysfunction in Amyotrophic Lateral Sclerosis Mice and Improves Proliferation of SOD1-G93A Myoblasts in vitro.",
+   "journal": "Neuro-degenerative diseases",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27544379/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:53:40+00:00"
+ }
+}

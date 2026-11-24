@@ -1,0 +1,266 @@
+{
+ "candidate_id": "EFO_0003931__CHEMBL469",
+ "disease_id": "EFO_0003931",
+ "disease_name": "bone fracture",
+ "drug_id": "CHEMBL469",
+ "drug_name": "ketorolac",
+ "explanation": "Ketorolac inhibits PTGS2. Ketorolac inhibits PTGS1. PTGS2 is associated with bone fracture. Ketorolac was used in a study comparing its efficacy with morphine in long bone fractures, showing similar pain relief but fewer side effects.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ketorolac",
+   "object": "PTGS2",
+   "text": "Ketorolac inhibits PTGS2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ketorolac",
+   "object": "PTGS1",
+   "text": "Ketorolac inhibits PTGS1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "PTGS2",
+   "object": "bone fracture",
+   "text": "PTGS2 is associated with bone fracture.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PTGS2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PTGS2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ketorolac",
+   "object": "bone fracture",
+   "text": "Ketorolac was used in a study comparing its efficacy with morphine in long bone fractures, showing similar pain relief but fewer side effects.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28828342",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28828342",
+    "quote": "According to the fewer side effects of ketorolac and effective pain release versus morphine, ketorolac could be suggested to use.",
+    "detail": "The abstract directly supports the claim by stating that ketorolac provided effective pain relief with fewer side effects compared to morphine."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ketorolac",
+   "object": "bone fracture",
+   "text": "Ketorolac, by inhibiting PTGS2 and PTGS1, may affect bone fracture healing, warranting further investigation into its potential benefits and risks in fracture management.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "41418127",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37242821",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "21308296",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "28828342",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "23702435",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41418127",
+   "title": "Hypoglycaemia after post-operative oral analgesics administration: A case series.",
+   "journal": "JPMA. The Journal of the Pakistan Medical Association",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41418127/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37242821",
+   "title": "Ketorolac Loaded Poly(lactic-co-glycolic acid) Coating of AZ31 in the Treatment of Bone Fracture Pain.",
+   "journal": "Polymers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37242821/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "21308296",
+   "title": "Treatment with paracetamol, ketorolac or etoricoxib did not hinder alveolar bone healing: a histometric study in rats.",
+   "journal": "Journal of applied oral science : revista FOB",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21308296/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28828342",
+   "title": "Effect of Intravenous Morphine and Ketorolac on Pain Control in Long Bones Fractures.",
+   "journal": "Advanced biomedical research",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28828342/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "23702435",
+   "title": "Sublingual ketorolac versus sublingual tramadol for moderate to severe post-traumatic bone pain in children: a double-blind, randomised, controlled trial.",
+   "journal": "Archives of disease in childhood",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23702435/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40754702",
+   "title": "COX-2 in Fracture Callus Chondro-Osseous Junction Osteoclasts Regulates Chondrocyte Hypertrophy and Callus Vasculogenesis.",
+   "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40754702/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41101073",
+   "title": "Shangke Jiegu tablet enhances callus formation during fracture repair by promoting angiogenesis-osteogenesis coupling via PTGS2-PGE2/EP4 axis.",
+   "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41101073/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:56:40+00:00"
+ }
+}

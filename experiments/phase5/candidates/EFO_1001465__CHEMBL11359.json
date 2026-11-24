@@ -1,0 +1,204 @@
+{
+ "candidate_id": "EFO_1001465__CHEMBL11359",
+ "disease_id": "EFO_1001465",
+ "disease_name": "gliosarcoma",
+ "drug_id": "CHEMBL11359",
+ "drug_name": "cisplatin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "9L gliosarcoma",
+   "text": "Intralesionally implanted cisplatin cures primary brain tumor in rats.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: cures",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "9L gliosarcoma",
+   "text": "Intralesional sustained release of cisplatin from biodegradable polymer is safe and effective for the treatment of brain 9L gliosarcoma in rats.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: safe and effective",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cisplatin",
+   "object": "gliosarcoma",
+   "text": "Intratumoral delivery of cisplatin may be more effective than systemic administration for treating gliosarcoma due to the blood-brain barrier and blood-tumor barrier.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 28288892)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "28288892",
+    "quote": "Systemically administered chemotherapeutic drugs are often ineffective in the treatment of invasive brain tumors due to poor therapeutic index.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "9142181",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Intralesionally implanted cisplatin cures primary brain tumor in rats."
+     },
+     {
+      "id": "P2",
+      "pmid": "28288892",
+      "finding": "negative",
+      "verdict": "partially_supports",
+      "quote": "Systemically administered chemotherapeutic drugs are often ineffective in the treatment of invasive brain tumors due to poor therapeutic index."
+     },
+     {
+      "id": "P3",
+      "pmid": "15033826",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "3142506",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "9092852",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 28288892; limited in PMID 9142181"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "9142181",
+   "title": "Intralesionally implanted cisplatin cures primary brain tumor in rats.",
+   "journal": "Journal of surgical oncology",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9142181/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28288892",
+   "title": "MR image-guided delivery of cisplatin-loaded brain-penetrating nanoparticles to invasive glioma with focused ultrasound.",
+   "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28288892/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "15033826",
+   "title": "Assessment of in vivo chemotherapy-induced DNA damage in a p53-mutated rat tumor by micronuclei assay.",
+   "journal": "Annals of the New York Academy of Sciences",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15033826/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "3142506",
+   "title": "[The effect on the tumor vessel permeability by hyperosmotic blood brain barrier disruption].",
+   "journal": "No to shinkei = Brain and nerve",
+   "year": 1988,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3142506/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "9092852",
+   "title": "Prediction of drug cytotoxicity in 9L rat brain tumor by using flow cytometry with a deoxyribonucleic acid-binding dye.",
+   "journal": "Neurosurgery",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9092852/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "kept 3 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:24:40+00:00"
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "candidate_id": "EFO_0002918__CHEMBL538943",
+ "disease_id": "EFO_0002918",
+ "disease_name": "rhabdomyosarcoma",
+ "drug_id": "CHEMBL538943",
+ "drug_name": "vinorelbine",
+ "explanation": "Vinorelbine inhibits TUBB3. TUBB3 is associated with rhabdomyosarcoma. Maintenance chemotherapy with vinorelbine and low-dose cyclophosphamide has shown better survival in high-risk localized rhabdomyosarcoma. Vinorelbine may be effective in treating rhabdomyosarcoma due to its tubulin-inhibiting mechanism and demonstrated clinical activity.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "vinorelbine",
+   "object": "TUBB3",
+   "text": "Vinorelbine inhibits TUBB3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TUBB3",
+   "object": "rhabdomyosarcoma",
+   "text": "TUBB3 is associated with rhabdomyosarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "vinorelbine",
+   "object": "rhabdomyosarcoma",
+   "text": "Vinorelbine has shown significant activity in patients with relapsed or refractory rhabdomyosarcoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38936378",
+    "quote": "",
+    "detail": "The abstract does not mention vinorelbine or its activity in rhabdomyosarcoma."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "vinorelbine",
+   "object": "rhabdomyosarcoma",
+   "text": "Maintenance chemotherapy with vinorelbine and low-dose cyclophosphamide has shown better survival in high-risk localized rhabdomyosarcoma.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37568826",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37568826",
+    "quote": "Maintenance chemotherapy (MC) defines the administration of prolonged relatively low-intensity chemotherapy with the aim of 'maintaining' tumor complete remission.",
+    "detail": "The abstract directly states the benefit of maintenance chemotherapy with vinorelbine and low-dose cyclophosphamide for high-risk localized rhabdomyosarcoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "vinorelbine",
+   "object": "rhabdomyosarcoma",
+   "text": "Vinorelbine may be effective in treating rhabdomyosarcoma due to its tubulin-inhibiting mechanism and demonstrated clinical activity.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 31813450",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31813450",
+    "quote": "In a recent article, Bisogno et al. reported in a randomized trial that addition of metronomic maintenance therapy (MMT) with vinorelbine plus cyclophosphamide for children with rhabdomyosarcoma resulted in a significant increase in overall and event-free survival.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38936378",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31813450",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "In a recent article, Bisogno et al. reported in a randomized trial that addition of metronomic maintenance therapy (MMT) with vinorelbine plus cyclophosphamide for children with rhabdomyosarcoma resulted in a significant increase in overall and event-free survival."
+     },
+     {
+      "id": "P3",
+      "pmid": "37205905",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Conclusion: We present a novel study of MMT with oral vinorelbine and continuous low doses of cyclophosphamide in real-world pediatric patients with RMS. Our findings showed that the MMT strategy significantly improved patient outcomes and may be an effective treatment for high-risk and relapsed patients."
+     },
+     {
+      "id": "P4",
+      "pmid": "36577832",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "37568826",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This paper aims to report an update of the RMS2005 trial, which demonstrated better survival for patients with high-risk localized rhabdomyosarcoma (RMS) when MC with vinorelbine and low-dose cyclophosphamide was added to standard chemotherapy, and to discuss the published experience on MC in RMS."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 31813450, 37205905; limited in PMID 37568826"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38936378",
+   "title": "Addition of temsirolimus to chemotherapy in children, adolescents, and young adults with intermediate-risk rhabdomyosarcoma (ARST1431): a randomised, open-label, phase 3 trial from the Children's Oncology Group.",
+   "journal": "The Lancet. Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38936378/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31813450",
+   "title": "Metronomic Maintenance Therapy for Rhabdomyosarcoma.",
+   "journal": "Trends in cancer",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31813450/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37205905",
+   "title": "Oral vinorelbine and continuous low doses of cyclophosphamide in pediatric rhabdomyosarcoma: a real-world study.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37205905/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36577832",
+   "title": "Harnessing immunotherapy to enhance the systemic anti-tumor effects of thermosensitive liposomes.",
+   "journal": "Drug delivery and translational research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36577832/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37568826",
+   "title": "Maintenance Chemotherapy for Patients with Rhabdomyosarcoma.",
+   "journal": "Cancers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37568826/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "22306125",
+   "title": "Association between class III \u03b2-tubulin expression and response to paclitaxel/vinorebine-based chemotherapy for non-small cell lung cancer: a meta-analysis.",
+   "journal": "Lung cancer (Amsterdam, Netherlands)",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22306125/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "20029418",
+   "title": "Class III beta-tubulin expression and in vitro resistance to microtubule targeting agents.",
+   "journal": "British journal of cancer",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20029418/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31377428",
+   "title": "Identification of molecular signatures and pathways to identify novel therapeutic targets in Alzheimer's disease: Insights from a systems biomedicine perspective.",
+   "journal": "Genomics",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31377428/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:18:27+00:00"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "candidate_id": "EFO_1000158__CHEMBL1096882",
+ "disease_id": "EFO_1000158",
+ "disease_name": "Central Nervous System Neoplasm",
+ "drug_id": "CHEMBL1096882",
+ "drug_name": "fludarabine",
+ "explanation": "Fludarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. POLE is associated with Central Nervous System Neoplasm with an evidence score of 0.69. Fludarabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit. POLD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.67. Fludarabine shows increased sensitivity in POLD1-mutant cells compared to wild-type cells.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "fludarabine",
+   "object": "POLE",
+   "text": "Fludarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLE [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLE [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "POLE",
+   "object": "Central Nervous System Neoplasm",
+   "text": "POLE is associated with Central Nervous System Neoplasm with an evidence score of 0.69.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: POLE associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLE associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "fludarabine",
+   "object": "POLD1",
+   "text": "Fludarabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLD1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLD1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "POLD1",
+   "object": "Central Nervous System Neoplasm",
+   "text": "POLD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.67.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: POLD1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLD1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "fludarabine",
+   "object": "POLD1",
+   "text": "Fludarabine shows increased sensitivity in POLD1-mutant cells compared to wild-type cells.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29559562",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29559562",
+    "quote": "Pole-mutant cells displayed significantly increased sensitivity to cytarabine and fludarabine (IC50Pole P286R-mutant vs. wild-type: 0.05 vs. 0.17 \u03bcmol/L for cytarabine, 4.62 vs. 11.1 \u03bcmol/L for fludarabine; P < 0.001 for both comparisons).",
+    "detail": "The abstract directly states the increased sensitivity of POLD1-mutant cells to fludarabine compared to wild-type cells."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "fludarabine",
+   "object": "Central Nervous System Neoplasm",
+   "text": "Fludarabine may be effective in treating Central Nervous System Neoplasm by targeting DNA polymerase genes such as POLE and POLD1.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29559562",
+   "title": "Adjuvant Treatment for POLE Proofreading Domain-Mutant Cancers: Sensitivity to Radiotherapy, Chemotherapy, and Nucleoside Analogues.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29559562/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42104577",
+   "title": "Successful Treatment of POLD1 Deficiency With HSCT: Report of Two Years' Experience.",
+   "journal": "Pediatric transplantation",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42104577/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:18:12+00:00"
+ }
+}

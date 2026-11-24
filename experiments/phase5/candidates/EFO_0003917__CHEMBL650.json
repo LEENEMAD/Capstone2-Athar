@@ -1,0 +1,246 @@
+{
+ "candidate_id": "EFO_0003917__CHEMBL650",
+ "disease_id": "EFO_0003917",
+ "disease_name": "premature birth",
+ "drug_id": "CHEMBL650",
+ "drug_name": "methylprednisolone",
+ "explanation": "Methylprednisolone acts as an agonist on the glucocorticoid receptor encoded by NR3C1. NR3C1 is associated with premature birth with an evidence score of 0.34 and 7 records. Methylprednisolone was used in a case of \u03b2-thalassemia in a pregnant woman, leading to a spontaneous delivery of a baby girl. Methylprednisolone may be worth investigating as a treatment for premature birth.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methylprednisolone",
+   "object": "NR3C1",
+   "text": "Methylprednisolone acts as an agonist on the glucocorticoid receptor encoded by NR3C1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "premature birth",
+   "text": "NR3C1 is associated with premature birth with an evidence score of 0.34 and 7 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "methylprednisolone",
+   "object": "premature birth",
+   "text": "Methylprednisolone was used in a case of \u03b2-thalassemia in a pregnant woman, leading to a spontaneous delivery of a baby girl.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37597431",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37597431",
+    "quote": "A pregnant Indonesian female (gestational age of 36 weeks), 21 years old, complained of general weakness.",
+    "detail": "Describes the use of methylprednisolone in a \u03b2-thalassemia pregnant woman leading to a spontaneous delivery."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "methylprednisolone",
+   "object": "premature birth",
+   "text": "Methylprednisolone was used in a critically ill pregnant woman with COVID-19, and the pregnancy progressed well.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: COVID-19",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "methylprednisolone",
+   "object": "premature birth",
+   "text": "Methylprednisolone may be worth investigating as a treatment for premature birth.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 34584807",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "34584807",
+    "quote": "Since high-dose corticosteroids improve fetal lung maturation and as well as cytokine storm due to COVID-19, this case provides an insight into the management of pregnant COVID-19 patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37597431",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "34584807",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Since high-dose corticosteroids improve fetal lung maturation and as well as cytokine storm due to COVID-19, this case provides an insight into the management of pregnant COVID-19 patients."
+     },
+     {
+      "id": "P3",
+      "pmid": "33983909",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: limited in PMID 34584807"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37597431",
+   "title": "Challenge in diagnosis of hemoglobin E/beta thalassemia during pregnancy: A case report.",
+   "journal": "International journal of surgery case reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37597431/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34584807",
+   "title": "High-Dose Corticosteroids for a Pregnant Woman Critically Ill With Coronavirus Disease 2019.",
+   "journal": "Cureus",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34584807/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33983909",
+   "title": "Delayed Severe Hemolytic Transfusion Reaction During Pregnancy in a Woman with \u03b2-Thalassemia Intermediate: Successful Outcome After Eculizumab Administration.",
+   "journal": "The American journal of case reports",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33983909/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33027708",
+   "title": "Delivery room skin-to-skin contact in preterm infants affects long-term expression of stress response genes.",
+   "journal": "Psychoneuroendocrinology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33027708/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35488449",
+   "title": "ABCB1 gene polymorphisms impact the effect of high-dose intravenous methylprednisolone therapy on optic neuritis associated with AQP4-IgG-positive neuromyelitis optica spectrum disorder.",
+   "journal": "Journal of clinical pharmacy and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35488449/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25601472",
+   "title": "Long noncoding RNA GAS5: a novel marker involved in glucocorticoid response.",
+   "journal": "Current molecular medicine",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25601472/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:42:28+00:00"
+ }
+}

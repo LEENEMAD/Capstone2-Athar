@@ -1,0 +1,200 @@
+{
+ "candidate_id": "EFO_0003931__CHEMBL1200539",
+ "disease_id": "EFO_0003931",
+ "disease_name": "bone fracture",
+ "drug_id": "CHEMBL1200539",
+ "drug_name": "carbonate",
+ "explanation": "Lanthanum carbonate was not associated with increased risk of bone fractures in patients with end-stage renal disease. Given the safety profile and potential bone health benefits of carbonate, it may be worth investigating its efficacy in promoting bone fracture healing.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "carbonate",
+   "object": "bone fracture",
+   "text": "Lanthanum carbonate was not associated with increased risk of bone fractures in patients with end-stage renal disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30352437",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30352437",
+    "quote": "LaC was not associated with increased risk of mortality, bone fractures, or any secondary outcome.",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "carbonate",
+   "object": "bone fracture",
+   "text": "In a double-blind randomised control trial, lithium, a potential treatment for bone fractures, was proposed to increase the rate and predictability of long bone fracture healing.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "31915160",
+    "quote": "",
+    "detail": "The abstract does not report the results of the trial, only the protocol."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "carbonate",
+   "object": "bone fracture",
+   "text": "Given the safety profile and potential bone health benefits of carbonate, it may be worth investigating its efficacy in promoting bone fracture healing.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39036416",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39036416",
+    "quote": "These results showed that the treated group had more osteogenic activity than the control group.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30352437",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "27479781",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "31915160",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "18291308",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39036416",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "These results showed that the treated group had more osteogenic activity than the control group."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 39036416"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30352437",
+   "title": "Long-Term Mortality and Bone Safety in Patients with End-Stage Renal Disease Receiving Lanthanum Carbonate.",
+   "journal": "Nephron",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30352437/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27479781",
+   "title": "Lanthanum carbonate: safety data after 10 years.",
+   "journal": "Nephrology (Carlton, Vic.)",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27479781/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31915160",
+   "title": "Lithium for Fracture Treatment (LiFT): a double-blind randomised control trial protocol.",
+   "journal": "BMJ open",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31915160/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "18291308",
+   "title": "The health benefits of calcium citrate malate: a review of the supporting science.",
+   "journal": "Advances in food and nutrition research",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18291308/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39036416",
+   "title": "Experimental long bone fracture healing in goats with cockle shell-based calcium carbonate bone paste.",
+   "journal": "Veterinary and animal science",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39036416/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:06:22+00:00"
+ }
+}

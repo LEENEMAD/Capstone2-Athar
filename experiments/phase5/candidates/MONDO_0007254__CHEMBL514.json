@@ -1,0 +1,345 @@
+{
+ "candidate_id": "MONDO_0007254__CHEMBL514",
+ "disease_id": "MONDO_0007254",
+ "disease_name": "breast cancer",
+ "drug_id": "CHEMBL514",
+ "drug_name": "lomustine",
+ "explanation": "Lomustine inhibits the enzyme CYP2D6. Lomustine inhibits the enzyme CYP3A4. CYP2D6 is associated with breast cancer. Lomustine can increase the clearance of vincristine, a chemotherapy drug used in breast cancer treatment.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lomustine",
+   "object": "CYP2D6",
+   "text": "Lomustine inhibits the enzyme CYP2D6.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP2D6 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP2D6 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lomustine",
+   "object": "CYP3A4",
+   "text": "Lomustine inhibits the enzyme CYP3A4.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CYP2D6",
+   "object": "breast cancer",
+   "text": "CYP2D6 is associated with breast cancer.",
+   "evidence": [
+    "G1",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP2D6 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP2D6 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "lomustine",
+   "object": "breast cancer",
+   "text": "Lomustine was found to be active against breast cancer cell lines in vitro.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "12029443",
+    "quote": "",
+    "detail": "No mention of lomustine's activity against breast cancer cell lines."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "lomustine",
+   "object": "breast cancer",
+   "text": "Lomustine can increase the clearance of vincristine, a chemotherapy drug used in breast cancer treatment.",
+   "evidence": [
+    "P12"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 10613614",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "10613614",
+    "quote": "The systemic clearance of vincristine was 63% higher (925 +/- 61 versus 569 +/- 76 mL/min [mean +/- SEM]; P = .004), the elimination half-life was 35% shorter (12.7 +/- 0.6 versus 19.4 +/- 3.6 hours; P = .13), and the total area under the plasma concentration-time curve was 43% smaller (37.3 +/- 2.4 versus 65.1 +/- 10.1 ng x h/mL; P = .04) in patients who were receiving carbamazepine or phenytoin than in the control group.",
+    "detail": "The abstract shows increased clearance of vincristine, but does not state the effect on lomustine."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "lomustine",
+   "object": "breast cancer",
+   "text": "Lomustine may be repurposed for the treatment of breast cancer due to its interaction with CYP2D6 and CYP3A4, and its activity against breast cancer cell lines.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "24769600",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "29604436",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "12029443",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "2314410",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "3652053",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24769600",
+   "title": "Patients with primary brain tumors.",
+   "journal": "Oncology nursing forum",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24769600/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29604436",
+   "title": "Investigational chemotherapy and novel pharmacokinetic mechanisms for the treatment of breast cancer brain metastases.",
+   "journal": "Pharmacological research",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29604436/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12029443",
+   "title": "Cytotoxic efficacy of bendamustine in human leukemia and breast cancer cell lines.",
+   "journal": "Journal of cancer research and clinical oncology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12029443/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "2314410",
+   "title": "The effect of chemotherapy on the in vivo frequency of glycophorin A 'null' variant erythrocytes.",
+   "journal": "Mutation research",
+   "year": 1990,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2314410/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "3652053",
+   "title": "Estrogen receptor-binding affinity and cytotoxic activity of three new estrogen-nitrosourea conjugates in human breast cancer cell lines in vitro.",
+   "journal": "Cancer treatment reports",
+   "year": 1987,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3652053/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "21185724",
+   "title": "Tamoxifen, cytochrome P450 genes and breast cancer clinical outcomes.",
+   "journal": "Breast (Edinburgh, Scotland)",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21185724/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30536272",
+   "title": "Impacts of Cytochrome P450 2D6 (CYP2D6) Genetic Polymorphism in Tamoxifen Therapy for Breast Cancer.",
+   "journal": "Revista brasileira de ginecologia e obstetricia : revista da Federacao Brasileira das Sociedades de Ginecologia e Obstetricia",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30536272/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "8258200",
+   "title": "Inhibitory effects of anticancer drugs on dextromethorphan-O-demethylase activity in human liver microsomes.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8258200/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41783142",
+   "title": "A network-driven computational framework for identifying FDA-approved drug repurposing across heterogeneous brain cancers.",
+   "journal": "Frontiers in molecular biosciences",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41783142/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39348077",
+   "title": "Ticagrelor and Statins: Dangerous Liaisons?",
+   "journal": "Cardiovascular drugs and therapy",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39348077/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39467980",
+   "title": "Clinical Pharmacology of Asciminib: A Review.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39467980/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "10613614",
+   "title": "Cytochrome P450-inducing antiepileptics increase the clearance of vincristine in patients with brain tumors.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10613614/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.583,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:11:24+00:00"
+ }
+}

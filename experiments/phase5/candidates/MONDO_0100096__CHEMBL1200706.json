@@ -1,0 +1,186 @@
+{
+ "candidate_id": "MONDO_0100096__CHEMBL1200706",
+ "disease_id": "MONDO_0100096",
+ "disease_name": "COVID-19",
+ "drug_id": "CHEMBL1200706",
+ "drug_name": "aluminum hydroxide",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "aluminum hydroxide",
+   "object": "RBD-Fc vaccine",
+   "text": "Aluminum hydroxide combined with \u03b1-C-GC significantly improved the RBD-Fc vaccine's induction of RBD-specific T-cell responses.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GC, RBD",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "aluminum hydroxide",
+   "object": "RBD-Fc vaccine",
+   "text": "Aluminum hydroxide with \u03b1-GC-CPOEt synergistically elicited more robust neutralizing antibodies.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "aluminum hydroxide",
+   "object": "COVID-19",
+   "text": "Aluminum hydroxide may enhance the immune response to SARS-CoV-2 subunit vaccines, making it a potential adjuvant for COVID-19 vaccines.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39034218",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35402394",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37514070",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35568591",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39034218",
+   "title": "Aluminum hydroxide and immunostimulatory glycolipid adjuvant combination for enhanced COVID-19 subunit vaccine immunogenicity.",
+   "journal": "Vaccine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39034218/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35402394",
+   "title": "Biological Nanoparticles in Vaccine Development.",
+   "journal": "Frontiers in bioengineering and biotechnology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35402394/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37514070",
+   "title": "Aluminum Adjuvants-'Back to the Future'.",
+   "journal": "Pharmaceutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37514070/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35568591",
+   "title": "Receptor-binding domain recombinant protein on alum-CpG induces broad protection against SARS-CoV-2 variants of concern.",
+   "journal": "Vaccine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35568591/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T17:04:18+00:00"
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "candidate_id": "EFO_1001951__CHEMBL3545185",
+ "disease_id": "EFO_1001951",
+ "disease_name": "colorectal carcinoma",
+ "drug_id": "CHEMBL3545185",
+ "drug_name": "selinexor",
+ "explanation": "Selinexor inhibits XPO1. XPO1 is associated with colorectal carcinoma. Selinexor acts as an exportin-1 inhibitor. Selinexor has clinical activity in endometrial cancer, a cancer type related to colorectal cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "selinexor",
+   "object": "XPO1",
+   "text": "Selinexor inhibits XPO1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor XPO1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor XPO1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "XPO1",
+   "object": "colorectal carcinoma",
+   "text": "XPO1 is associated with colorectal carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: XPO1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: XPO1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "selinexor",
+   "object": "XPO1",
+   "text": "Selinexor acts as an exportin-1 inhibitor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "selinexor",
+   "object": "XPO1",
+   "text": "Selinexor inhibits the nuclear export of tumor suppressor proteins including p53, which is relevant to colorectal cancer.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37669480",
+    "quote": "",
+    "detail": "The abstract does not mention colorectal cancer or any relevant findings for that disease."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "selinexor",
+   "object": "colorectal carcinoma",
+   "text": "Selinexor has clinical activity in endometrial cancer, a cancer type related to colorectal cancer.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37669480",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37669480",
+    "quote": "Selinexor inhibits exportin-1 (XPO1) resulting in nuclear accumulation of tumor suppressor proteins including p53 and has clinical activity in endometrial cancer (EC).",
+    "detail": "The abstract directly states that selinexor has clinical activity in endometrial cancer."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "selinexor",
+   "object": "colorectal carcinoma",
+   "text": "Selinexor may be effective in treating colorectal carcinoma by inhibiting XPO1 and promoting the nuclear accumulation of tumor suppressor proteins such as p53.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26864624",
+   "title": "RCC1-dependent activation of Ran accelerates cell cycle and DNA repair, inhibiting DNA damage-induced cell senescence.",
+   "journal": "Molecular biology of the cell",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26864624/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37945593",
+   "title": "Nuclear transport proteins: structure, function, and disease relevance.",
+   "journal": "Signal transduction and targeted therapy",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37945593/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37669480",
+   "title": "Oral Selinexor as Maintenance Therapy After First-Line Chemotherapy for Advanced or Recurrent Endometrial Cancer.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37669480/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36986600",
+   "title": "Transcriptional Regulation of Liver-Type OATP1B3 (Lt-OATP1B3) and Cancer-Type OATP1B3 (Ct-OATP1B3) Studied in Hepatocyte-Derived and Colon Cancer-Derived Cell Lines.",
+   "journal": "Pharmaceutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36986600/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:44:10+00:00"
+ }
+}

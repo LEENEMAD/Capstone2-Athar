@@ -1,0 +1,261 @@
+{
+ "candidate_id": "EFO_0000673__CHEMBL1289601",
+ "disease_id": "EFO_0000673",
+ "disease_name": "prostate adenocarcinoma",
+ "drug_id": "CHEMBL1289601",
+ "drug_name": "lenvatinib",
+ "explanation": "Lenvatinib targets KIT. Lenvatinib inhibits KDR. KIT is associated with prostate adenocarcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lenvatinib",
+   "object": "KIT",
+   "text": "Lenvatinib targets KIT.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target KIT [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target KIT [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lenvatinib",
+   "object": "KDR",
+   "text": "Lenvatinib inhibits KDR.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KIT",
+   "object": "prostate adenocarcinoma",
+   "text": "KIT is associated with prostate adenocarcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: KIT associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KIT associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "lenvatinib",
+   "object": "prostate adenocarcinoma",
+   "text": "Lenvatinib has shown activity in hepatocellular carcinoma, which shares similar signaling pathways with prostate adenocarcinoma.",
+   "evidence": [
+    "P7"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "27398740",
+    "quote": "",
+    "detail": "No mention of lenvatinib's activity in hepatocellular carcinoma or prostate adenocarcinoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "lenvatinib",
+   "object": "prostate adenocarcinoma",
+   "text": "Given the inhibition of KDR and KIT by lenvatinib, and their association with prostate adenocarcinoma, lenvatinib may be worth investigating for its potential in treating prostate adenocarcinoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36949759",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36949759",
+   "title": "Roles of cuproptosis-related gene DLAT in various cancers: a bioinformatic analysis and preliminary verification on pro-survival autophagy.",
+   "journal": "PeerJ",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36949759/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27842445",
+   "title": "Cabozantinib in genitourinary malignancies.",
+   "journal": "Future oncology (London, England)",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27842445/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38082365",
+   "title": "ADP-dependent glucokinase controls metabolic fitness in prostate cancer progression.",
+   "journal": "Military Medical Research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38082365/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29433850",
+   "title": "Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma: a randomised phase 3 non-inferiority trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29433850/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "12107087",
+   "title": "Molecular profiling of angiogenesis markers.",
+   "journal": "The American journal of pathology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12107087/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "17491265",
+   "title": "[Expression of kinase insert domain-containing receptor in prostate adenocarcinoma].",
+   "journal": "Zhonghua nan ke xue = National journal of andrology",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17491265/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "27398740",
+   "title": "Efficacy of lenvatinib in treating thyroid cancer.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27398740/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38201446",
+   "title": "Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes.",
+   "journal": "Cancers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38201446/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "39306048",
+   "title": "Discovery of novel, orally bioavailable phenylacetamide derivatives as multikinase inhibitors and in vivo efficacy study in hepatocellular carcinoma animal models.",
+   "journal": "Bioorganic & medicinal chemistry letters",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39306048/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:35:36+00:00"
+ }
+}

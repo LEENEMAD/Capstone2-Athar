@@ -1,0 +1,184 @@
+{
+ "candidate_id": "EFO_0003106__CHEMBL1541",
+ "disease_id": "EFO_0003106",
+ "disease_name": "pneumonia",
+ "drug_id": "CHEMBL1541",
+ "drug_name": "cefixime",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cefixime",
+   "object": "pneumonia",
+   "text": "Cefixime is recommended as an antibiotic for the treatment of community-acquired pneumonia in children.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "29932038",
+    "quote": "",
+    "detail": "No mention of cefixime or its recommendation for community-acquired pneumonia in children."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cefixime",
+   "object": "pneumonia",
+   "text": "Cefixime is suggested as a treatment for uncomplicated gonococcal urethritis and gonococcal cervicitis, which can be associated with pneumonia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "9129868",
+    "quote": "",
+    "detail": "No mention of cefixime for gonococcal urethritis or cervicitis, or pneumonia."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cefixime",
+   "object": "pneumonia",
+   "text": "Cefixime may be effective in treating pneumonia, given its established use in related infections and its potential antibiofilm properties.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29932038",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "9129868",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "32538597",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35695000",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29932038",
+   "title": "Community-Acquired Pneumonia in Children.",
+   "journal": "Recent patents on inflammation & allergy drug discovery",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29932038/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9129868",
+   "title": "Grepafloxacin.",
+   "journal": "Drugs",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9129868/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32538597",
+   "title": "Management of Fever in Infants and Young Children.",
+   "journal": "American family physician",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32538597/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35695000",
+   "title": "Enoxacin-based derivatives: antimicrobial and antibiofilm agent: a biology-oriented drug synthesis (BIODS) approach.",
+   "journal": "Future medicinal chemistry",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35695000/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:14:23+00:00"
+ }
+}

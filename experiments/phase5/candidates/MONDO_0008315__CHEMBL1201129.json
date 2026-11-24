@@ -1,0 +1,289 @@
+{
+ "candidate_id": "MONDO_0008315__CHEMBL1201129",
+ "disease_id": "MONDO_0008315",
+ "disease_name": "prostate cancer",
+ "drug_id": "CHEMBL1201129",
+ "drug_name": "decitabine",
+ "explanation": "Decitabine inhibits DNMT3B. DNMT3B is associated with prostate cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "decitabine",
+   "object": "DNMT3B",
+   "text": "Decitabine inhibits DNMT3B.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT3A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT3A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "DNMT3B",
+   "object": "prostate cancer",
+   "text": "DNMT3B is associated with prostate cancer.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "graph: DNMT3B associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DNMT3B associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "prostate cancer",
+   "text": "Decitabine attenuated tumor growth in NEPC patient-derived xenograft models and in RB1-deficient castration-resistant prostate adenocarcinoma models.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NEPC, RB1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "prostate cancer",
+   "text": "Decitabine increased expression of B7-H3, an emerging druggable target, via demethylation of B7-H3.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: B7-H3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "decitabine",
+   "object": "prostate cancer",
+   "text": "Decitabine may be effective in treating prostate cancer by targeting DNMT3B and potentially increasing the expression of B7-H3, a druggable target.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: B7-H3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37967200",
+   "title": "Targeting DNA methylation and B7-H3 in RB1-deficient and neuroendocrine prostate cancer.",
+   "journal": "Science translational medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37967200/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35159219",
+   "title": "S-Adenosylmethionine: From the Discovery of Its Inhibition of Tumorigenesis to Its Use as a Therapeutic Agent.",
+   "journal": "Cells",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35159219/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "14584964",
+   "title": "Decitabine: 2'-deoxy-5-azacytidine, Aza dC, DAC, dezocitidine, NSC 127716.",
+   "journal": "Drugs in R&D",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14584964/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "12757405",
+   "title": "Decitabine: 2'-deoxy-5-azacytidine, Aza dC, DAC, dezocitidine, NSC 127716.",
+   "journal": "Drugs in R&D",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12757405/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35804015",
+   "title": "DNMT1-mediated epigenetic silencing of TRAF6 promotes prostate cancer tumorigenesis and metastasis by enhancing EZH2 stability.",
+   "journal": "Oncogene",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35804015/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39287090",
+   "title": "PTBP1 Regulates DNMT3B Alternative Splicing by Interacting With RALY to Enhance the Radioresistance of Prostate Cancer.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39287090/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32661416",
+   "title": "The DNA methylation landscape of advanced prostate cancer.",
+   "journal": "Nature genetics",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32661416/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34790902",
+   "title": "Discovery of a first-in-class reversible DNMT1-selective inhibitor with improved tolerability and efficacy in acute myeloid leukemia.",
+   "journal": "Nature cancer",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34790902/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30538122",
+   "title": "DNA Methylation Controls Metastasis-Suppressive 14q32-Encoded miRNAs.",
+   "journal": "Cancer research",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30538122/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "29641532",
+   "title": "Germline mutations in candidate predisposition genes in individuals with cutaneous melanoma and at least two independent additional primary cancers.",
+   "journal": "PloS one",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29641532/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "36095024",
+   "title": "Whole-exome sequencing reveals a comprehensive germline mutation landscape and identifies twelve novel predisposition genes in Chinese prostate cancer patients.",
+   "journal": "PLoS genetics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36095024/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38450850",
+   "title": "Chronic myelomonocytic leukemia: 2024 update on diagnosis, risk stratification and management.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38450850/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:57:47+00:00"
+ }
+}

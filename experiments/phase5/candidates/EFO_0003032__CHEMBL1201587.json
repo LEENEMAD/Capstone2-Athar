@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0003032__CHEMBL1201587",
+ "disease_id": "EFO_0003032",
+ "disease_name": "anaplastic large cell lymphoma",
+ "drug_id": "CHEMBL1201587",
+ "drug_name": "alemtuzumab",
+ "explanation": "Alemtuzumab was used in allogeneic hematopoietic cell transplant following crizotinib monotherapy for relapsed/refractory anaplastic large cell lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Alemtuzumab has been shown to be a highly active new treatment option for the treatment of refractory or relapsed Hodgkin's lymphoma and relapsed systemic anaplastic large cell lymphoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "22045523",
+    "quote": "",
+    "detail": "The abstract does not mention alemtuzumab being a highly active treatment for refractory or relapsed Hodgkin's lymphoma or relapsed systemic anaplastic large cell lymphoma."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Alemtuzumab was used in allogeneic hematopoietic cell transplant following crizotinib monotherapy for relapsed/refractory anaplastic large cell lymphoma.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29719098",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29719098",
+    "quote": "Ultimately, allogeneic HCT appears safe and potentially curative after remission induction with CRZ.",
+    "detail": "The abstract supports the claim by stating that allogeneic HCT is potentially curative after remission induction with crizotinib."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "alemtuzumab",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Given its efficacy in treating relapsed and refractory anaplastic large cell lymphoma, alemtuzumab warrants further investigation as a potential first-line therapy for this disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "22045523",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30943788",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37043116",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "29719098",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "16555177",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "22045523",
+   "title": "[Proteins in haematology].",
+   "journal": "Therapeutische Umschau. Revue therapeutique",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22045523/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30943788",
+   "title": "Existing and Emerging Therapies for Cutaneous T-Cell Lymphoma.",
+   "journal": "Journal of cutaneous medicine and surgery",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30943788/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37043116",
+   "title": "First-Line Therapy for Nodal T-cell Non-Hodgkin Lymphomas: an Unmet Need in Hematology.",
+   "journal": "Current oncology reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37043116/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29719098",
+   "title": "Allogeneic hematopoietic cell transplant following crizotinib monotherapy for relapsed/refractory anaplastic large cell lymphoma.",
+   "journal": "Pediatric transplantation",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29719098/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "16555177",
+   "title": "[Peripheral T-cell lymphoma: diagnosis and treatment].",
+   "journal": "Deutsche medizinische Wochenschrift (1946)",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16555177/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:35:05+00:00"
+ }
+}

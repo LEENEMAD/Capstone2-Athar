@@ -1,0 +1,324 @@
+{
+ "candidate_id": "EFO_0001075__CHEMBL502835",
+ "disease_id": "EFO_0001075",
+ "disease_name": "ovarian carcinoma",
+ "drug_id": "CHEMBL502835",
+ "drug_name": "nintedanib",
+ "explanation": "Nintedanib inhibits FGFR2. Nintedanib inhibits KDR. FGFR2 is associated with ovarian carcinoma. Nintedanib has demonstrated activity in relapsed ovarian cancer and may improve progression-free survival.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "nintedanib",
+   "object": "FGFR2",
+   "text": "Nintedanib inhibits FGFR2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FGFR2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FGFR2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "nintedanib",
+   "object": "KDR",
+   "text": "Nintedanib inhibits KDR.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "FGFR2",
+   "object": "ovarian carcinoma",
+   "text": "FGFR2 is associated with ovarian carcinoma.",
+   "evidence": [
+    "G1",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: FGFR2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FGFR2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "nintedanib",
+   "object": "ovarian carcinoma",
+   "text": "Nintedanib has demonstrated activity in relapsed ovarian cancer and may improve progression-free survival.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 24371652",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "24371652",
+    "quote": "\u25ba Nintedanib is an anti-angiogenic agent that has demonstrated activity in relapsed ovarian cancer.",
+    "detail": "Directly states the claim's content."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "nintedanib",
+   "object": "ovarian carcinoma",
+   "text": "Nintedanib may be effective in treating ovarian carcinoma by targeting FGFR2, KDR, and FLT4, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36603894",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "28465743",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24316305",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24648773",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "24371652",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36603894",
+   "title": "Targeted therapy for mucinous ovarian carcinoma: evidence from clinical trials.",
+   "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36603894/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28465743",
+   "title": "Antiangiogenic Treatment in Ovarian Cancer in the Era of Evidenced-Based Medicine.",
+   "journal": "Maedica",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28465743/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24316305",
+   "title": "Incorporation of anti-angiogenesis therapy in the management of advanced ovarian carcinoma--mechanistics, review of phase III randomized clinical trials, and regulatory implications.",
+   "journal": "Gynecologic oncology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24316305/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24648773",
+   "title": "Profile of pazopanib and its potential in the treatment of epithelial ovarian cancer.",
+   "journal": "International journal of women's health",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24648773/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24371652",
+   "title": "Prolonged response of relapsed high grade serous ovarian carcinoma to the oral angiokinase inhibitor nintedanib in a patient with a germline BRCA1 mutation.",
+   "journal": "Gynecologic oncology case reports",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24371652/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38697030",
+   "title": "Comprehensive Genomic Characterization in Ovarian Low-Grade and Chemosensitive and Chemoresistant High-Grade Serous Carcinomas.",
+   "journal": "Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38697030/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38154497",
+   "title": "Fibroblast Growth Factor Receptors and Ligands in Context of Bevacizumab Response in Ovarian Carcinoma: An Exploratory Analysis of AGO-OVAR11/ICON-7.",
+   "journal": "Laboratory investigation; a journal of technical methods and pathology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38154497/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34850536",
+   "title": "FGF7-FGFR2 autocrine signaling increases growth and chemoresistance of fusion-positive rhabdomyosarcomas.",
+   "journal": "Molecular oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34850536/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30067981",
+   "title": "Adaptive Fibrogenic Reprogramming of Osteosarcoma Stem Cells Promotes Metastatic Growth.",
+   "journal": "Cell reports",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30067981/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39013886",
+   "title": "Immunomic longitudinal profiling of the NeoPembrOv trial identifies drivers of immunoresistance in high-grade ovarian carcinoma.",
+   "journal": "Nature communications",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39013886/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "34439877",
+   "title": "GNAi2/gip2-Regulated Transcriptome and Its Therapeutic Significance in Ovarian Cancer.",
+   "journal": "Biomolecules",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34439877/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "39711508",
+   "title": "The Discovery of a Novel AXL/Triple Angiokinase Inhibitor Based on 6-Chloro-Substituted Indolinone and Side Chain Methyl Substitution Inhibiting Pancreatic Cancer Growth and Metastasis.",
+   "journal": "Journal of medicinal chemistry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39711508/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T18:10:19+00:00"
+ }
+}

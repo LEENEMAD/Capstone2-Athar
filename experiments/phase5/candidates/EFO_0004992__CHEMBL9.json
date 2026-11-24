@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0004992__CHEMBL9",
+ "disease_id": "EFO_0004992",
+ "disease_name": "Otitis media",
+ "drug_id": "CHEMBL9",
+ "drug_name": "norfloxacin",
+ "explanation": "Given norfloxacin's effectiveness against common bacterial isolates in otitis media and its favorable susceptibilities in resistant strains, norfloxacin may be a valuable adjunct or alternative in the treatment of otitis media.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "norfloxacin",
+   "object": "otitis media",
+   "text": "Norfloxacin was effective against isolates of S. aureus, P. mirabilis, and K. spp. in otitis media.",
+   "evidence": [
+    "P3",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "31307545",
+    "quote": "",
+    "rejected_quote": "S. aureus was 83.3% susceptible to gentamicin and clarithromycin, while 75% of the isolates were susceptible to amoxicillin-clavulanic acid and chloramphenicol, however, 66.7% the isolates were susceptible to ciprofloxacin, norfloxacin and erythromycin. | S. aureus was 83.3% susceptible to gentamicin and clarithromycin, while 75% of the isolates were susceptible to amoxicillin-clavulanic acid and chloramphenicol, however, 66.7% the isolates were susceptible to ciprofloxacin, norfloxacin and erythromycin.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "norfloxacin",
+   "object": "otitis media",
+   "text": "Norfloxacin showed favorable susceptibilities in CCL-resistant strains of H. influenzae.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CCL",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "norfloxacin",
+   "object": "otitis media",
+   "text": "Given norfloxacin's effectiveness against common bacterial isolates in otitis media and its favorable susceptibilities in resistant strains, norfloxacin may be a valuable adjunct or alternative in the treatment of otitis media.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 10356885",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "10356885",
+    "quote": "It is suggested that the combination of FOM otic solution and NFLX is useful for the treatment of chronic otitis media.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "10356885",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "It is suggested that the combination of FOM otic solution and NFLX is useful for the treatment of chronic otitis media."
+     },
+     {
+      "id": "P2",
+      "pmid": "3546157",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "31307545",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Proteus mirabilis was 100% susceptible to norfloxacin and ciprofloxacin while 87.5% of the isolates were susceptible to cefixime and gentamicin."
+     },
+     {
+      "id": "P4",
+      "pmid": "8089550",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Many CCL-resistant strains detected in 1991 showed resistance to ABPC and EM, but showed favorable susceptibilities to cefixime and norfloxacin."
+     },
+     {
+      "id": "P5",
+      "pmid": "26609503",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 10356885, 31307545, 8089550"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "10356885",
+   "title": "[Combination effect of fosfomycin otic solution and norfloxacin against chronic otitis media].",
+   "journal": "Kansenshogaku zasshi. The Journal of the Japanese Association for Infectious Diseases",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10356885/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "3546157",
+   "title": "Clinical efficacy of ofloxacin in the treatment of otorhinolaryngological infections.",
+   "journal": "Infection",
+   "year": 1986,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3546157/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31307545",
+   "title": "Bacterial profile and antimicrobial susceptibility patterns in chronic suppurative otitis media at the University of Gondar Comprehensive Specialized Hospital, Northwest Ethiopia.",
+   "journal": "BMC research notes",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31307545/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "8089550",
+   "title": "[Antimicrobial susceptibilities of Haemophilus influenzae isolated from the nasopharynx of children].",
+   "journal": "Kansenshogaku zasshi. The Journal of the Japanese Association for Infectious Diseases",
+   "year": 1994,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8089550/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "26609503",
+   "title": "Bacterial profile and antimicrobial susceptibility patterns of otitis media in Ayder Teaching and Referral Hospital, Mekelle University, Northern Ethiopia.",
+   "journal": "SpringerPlus",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26609503/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:33:37+00:00"
+ }
+}

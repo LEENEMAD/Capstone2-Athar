@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_1001901__CHEMBL1351",
+ "disease_id": "EFO_1001901",
+ "disease_name": "neuroendocrine neoplasm",
+ "drug_id": "CHEMBL1351",
+ "drug_name": "carboplatin",
+ "explanation": "Given its established use in treating neuroendocrine neoplasms, particularly in combination with etoposide, carboplatin warrants further investigation for its potential as a therapeutic agent in neuroendocrine neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "carboplatin",
+   "object": "neuroendocrine neoplasm",
+   "text": "Carboplatin is used in the treatment of neuroendocrine neoplasm, particularly in the context of metastatic gastrointestinal neuroendocrine carcinoma (NEC).",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NEC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "carboplatin",
+   "object": "neuroendocrine neoplasm",
+   "text": "Carboplatin is used in combination with etoposide as an alternative first-line regimen for advanced gastrointestinal NEC.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NEC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "carboplatin",
+   "object": "neuroendocrine neoplasm",
+   "text": "Given its established use in treating neuroendocrine neoplasms, particularly in combination with etoposide, carboplatin warrants further investigation for its potential as a therapeutic agent in neuroendocrine neoplasm.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 28161703",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "28161703",
+    "quote": "Substituting carboplatin for cisplatin or irinotecan for etoposide is considered alternative first-line regimen.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35464591",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "28161703",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Substituting carboplatin for cisplatin or irinotecan for etoposide is considered alternative first-line regimen."
+     },
+     {
+      "id": "P3",
+      "pmid": "38787529",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "A 74-year-old man with obstructive jaundice presented with a thickened distal bile duct wall."
+     },
+     {
+      "id": "P4",
+      "pmid": "22417997",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "1553917",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 28161703, 38787529"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35464591",
+   "title": "Sore Throat: Can It Be Primary Laryngeal Small Cell Carcinoma?",
+   "journal": "Cureus",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35464591/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28161703",
+   "title": "Neuroendocrine Cancer, Therapeutic Strategies in G3 Cancers.",
+   "journal": "Digestion",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28161703/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38787529",
+   "title": "Mixed neuroendocrine-non-neuroendocrine neoplasm of the bile duct with long-term prognosis after neoadjuvant chemotherapy.",
+   "journal": "Clinical journal of gastroenterology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38787529/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "22417997",
+   "title": "Intracranial spread of Merkel cell carcinoma to the cerebellopontine angle.",
+   "journal": "Journal of cutaneous medicine and surgery",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22417997/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "1553917",
+   "title": "Amphicrine carcinoma of the uterine cervix.",
+   "journal": "American journal of clinical pathology",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1553917/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:21:59+00:00"
+ }
+}

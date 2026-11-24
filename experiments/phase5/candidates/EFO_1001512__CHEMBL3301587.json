@@ -1,0 +1,260 @@
+{
+ "candidate_id": "EFO_1001512__CHEMBL3301587",
+ "disease_id": "EFO_1001512",
+ "disease_name": "endometrial carcinoma",
+ "drug_id": "CHEMBL3301587",
+ "drug_name": "durvalumab",
+ "explanation": "Durvalumab inhibits CD274. CD274 is associated with endometrial carcinoma. Durvalumab may be effective in treating endometrial carcinoma, especially in mismatch repair proficient cases.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "durvalumab",
+   "object": "CD274",
+   "text": "Durvalumab inhibits CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "endometrial carcinoma",
+   "text": "CD274 is associated with endometrial carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "durvalumab",
+   "object": "advanced endometrial carcinoma",
+   "text": "Durvalumab is approved as first-line therapy in the European Union for advanced endometrial carcinoma in mismatch repair proficient cases, combined with carboplatin and paclitaxel chemotherapy, followed by maintenance therapy with the PARP inhibitor olaparib, in combination with durvalumab.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PARP",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "durvalumab",
+   "object": "advanced endometrial carcinoma",
+   "text": "Durvalumab, in combination with chemotherapy, is associated with beneficial outcomes in advanced-stage or recurrent endometrial cancer.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40578947",
+    "quote": "",
+    "detail": "The abstract does not mention durvalumab in combination with chemotherapy for advanced-stage or recurrent endometrial cancer, nor does it report any beneficial outcomes for this combination."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "durvalumab",
+   "object": "endometrial carcinoma",
+   "text": "Durvalumab may be effective in treating endometrial carcinoma, especially in mismatch repair proficient cases.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39983761",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39983761",
+    "quote": "For MMRd tumors, several immune checkpoint inhibitors in combination with chemotherapy or as monotherapy have been approved in recent years.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39983761",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "For MMRd tumors, several immune checkpoint inhibitors in combination with chemotherapy or as monotherapy have been approved in recent years."
+     },
+     {
+      "id": "P2",
+      "pmid": "36612250",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "40578947",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40558283",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "For MMRp-positive cases, the 2025 version introduces the use of Olaparib alongside Durvalumab and CHTH."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 39983761, 40558283"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39983761",
+   "title": "[Endometrial cancer].",
+   "journal": "Deutsche medizinische Wochenschrift (1946)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39983761/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36612250",
+   "title": "Results of PD-L1 Analysis of Women Treated with Durvalumab in Advanced Endometrial Carcinoma (PHAEDRA).",
+   "journal": "Cancers",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36612250/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40578947",
+   "title": "Immunotherapy and Chemotherapy for Advanced or Recurrent Endometrial Carcinoma.",
+   "journal": "Anticancer research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40578947/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40558283",
+   "title": "Updated Guidelines for the Diagnosis and Treatment of Endometrial Carcinoma: The Polish Society of Gynecological Oncology (2025v).",
+   "journal": "Current oncology (Toronto, Ont.)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40558283/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37106127",
+   "title": "Mapping the functional interactions at the tumor-immune checkpoint interface.",
+   "journal": "Communications biology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37106127/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34158412",
+   "title": "Identification of an immune checkpoint gene signature that accurately predicts prognosis and immunotherapy response in endometrial carcinoma.",
+   "journal": "Aging",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34158412/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37430006",
+   "title": "Construction and validation of a gene expression classifier to predict immunotherapy response in primary triple-negative breast cancer.",
+   "journal": "Communications medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37430006/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:52:25+00:00"
+ }
+}

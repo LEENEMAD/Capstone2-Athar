@@ -1,0 +1,259 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL1201044",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL1201044",
+ "drug_name": "dapiprazole",
+ "explanation": "Dapiprazole acts as an antagonist of ADRA1A. ADRA1A is associated with glaucoma with an evidence score of 0.55 and 17 records. The mechanism of dapiprazole involves blocking the alpha-1a adrenergic receptor. Dapiprazole was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise. Given dapiprazole's mechanism of blocking ADRA1A and its effectiveness in treating pigmentary and angle-closure glaucoma, it may be worth investigating dapiprazole for its potential in managing primary open-angle glaucoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dapiprazole",
+   "object": "ADRA1A",
+   "text": "Dapiprazole acts as an antagonist of ADRA1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "direction not stated; graph records antagonist",
+   "graph_check": {
+    "result": "partial",
+    "detail": "direction not stated; graph records antagonist"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "10180516",
+    "quote": "",
+    "detail": "No mention of ADRA1A or its antagonism."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRA1A",
+   "object": "glaucoma",
+   "text": "ADRA1A is associated with glaucoma with an evidence score of 0.55 and 17 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRA1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRA1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "dapiprazole",
+   "object": "ADRA1A",
+   "text": "The mechanism of dapiprazole involves blocking the alpha-1a adrenergic receptor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "matches a mechanism whose source text is incomplete",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "10180516",
+    "quote": "",
+    "detail": "No mention of alpha-1a adrenergic receptor mechanism."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "dapiprazole",
+   "object": "pigmentary glaucoma",
+   "text": "Dapiprazole was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 10180516",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10180516",
+    "quote": "Dapiprazole, an alpha-adrenergic blocking agent, was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise.",
+    "detail": "Directly states the effectiveness of dapiprazole in treating pigmentary glaucoma and preventing pressure spikes after exercise."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "dapiprazole",
+   "object": "angle-closure glaucoma",
+   "text": "Dapiprazole, an alpha-adrenergic blocking agent, was found to be effective in preventing the development of an acute attack of angle-closure glaucoma in patients with anatomically narrow angles.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "7557512",
+    "quote": "",
+    "detail": "abstract discusses additive miotic effects but does not report effectiveness in preventing acute attack of angle-closure glaucoma"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "dapiprazole",
+   "object": "glaucoma",
+   "text": "Given dapiprazole's mechanism of blocking ADRA1A and its effectiveness in treating pigmentary and angle-closure glaucoma, it may be worth investigating dapiprazole for its potential in managing primary open-angle glaucoma.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 10180516",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10180516",
+    "quote": "Dapiprazole, an alpha-adrenergic blocking agent, was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "10180516",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Dapiprazole, an alpha-adrenergic blocking agent, was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise."
+     },
+     {
+      "id": "P2",
+      "pmid": "7557512",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "6126199",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "These results suggest a potential interest of dapiprazole in glaucoma, with particular reference to the topical treatment of angle-closure glaucoma."
+     },
+     {
+      "id": "P4",
+      "pmid": "2572162",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 10180516; limited in PMID 6126199"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "10180516",
+   "title": "Diagnosis and management of pigmentary glaucoma.",
+   "journal": "Current opinion in ophthalmology",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10180516/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "7557512",
+   "title": "The additive miotic effects of dapiprazole and pilocarpine.",
+   "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+   "year": 1995,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7557512/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "6126199",
+   "title": "Effects of dapiprazole on pupillary size and intraocular pressure in rabbits.",
+   "journal": "Arzneimittel-Forschung",
+   "year": 1982,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6126199/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "2572162",
+   "title": "[Effects of combined instillation of dapiprazole and epinephrine on human anterior chamber depth, intraocular pressure and pupil diameter].",
+   "journal": "Nippon Ganka Gakkai zasshi",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2572162/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "33056970",
+   "title": "[Features of blood pressure in mice with a genetic defect of different subtypes of \u03b11-adrenoreceptors].",
+   "journal": "Vestnik oftalmologii",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33056970/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:45:57+00:00"
+ }
+}

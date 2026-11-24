@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0000503__CHEMBL1351",
+ "disease_id": "EFO_0000503",
+ "disease_name": "gastric adenocarcinoma",
+ "drug_id": "CHEMBL1351",
+ "drug_name": "carboplatin",
+ "explanation": "Carboplatin and paclitaxel are active in both advanced gastric and esophageal cancer. Given the activity of carboplatin in advanced gastric cancer and its combination with paclitaxel, carboplatin may be worth investigating further for gastric adenocarcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "carboplatin",
+   "object": "gastric adenocarcinoma",
+   "text": "Carboplatin and paclitaxel are active in both advanced gastric and esophageal cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 25155802",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25155802",
+    "quote": "Carboplatin/paclitaxel is active in both advanced gastric and esophageal cancer.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "carboplatin",
+   "object": "gastric adenocarcinoma",
+   "text": "In a phase II trial, the combination of paclitaxel, carboplatin, and oral etoposide resulted in a partial response in 25% of evaluable patients with advanced gastric adenocarcinoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 14514979",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "14514979",
+    "quote": "We conclude that the current regimen of paclitaxel, carboplatin, and oral etoposide is not recommended in advanced gastric carcinoma owing to unacceptable myelotoxicity.",
+    "detail": "abstract concludes the regimen is not recommended due to myelotoxicity, contradicting the claim of partial response"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "carboplatin",
+   "object": "gastric adenocarcinoma",
+   "text": "Given the activity of carboplatin in advanced gastric cancer and its combination with paclitaxel, carboplatin may be worth investigating further for gastric adenocarcinoma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "mixed published evidence: benefit in PMID 11748462, no benefit in PMID 14514979",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "mixed",
+    "pmid": "11748462",
+    "quote": "It appears that in advanced cancer patients, the paclitaxel-carboplatin combination is an effective second-line treatment, resulting in partial response and disease stability in 61% of patients as well as in a prolongation of median survival.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25155802",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Survival in patients with metastatic esophageal and gastric cancer is dismal. No standard treatment has been established. Carboplatin/paclitaxel is active in both advanced gastric and esophageal cancer."
+     },
+     {
+      "id": "P2",
+      "pmid": "14514979",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "We conclude that the current regimen of paclitaxel, carboplatin, and oral etoposide is not recommended in advanced gastric carcinoma owing to unacceptable myelotoxicity."
+     },
+     {
+      "id": "P3",
+      "pmid": "20534684",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "A 42-year-old man was found to have an adenocarcinoma arising from ectopic gastric mucosa in Meckel's diverticulum, as diagnosed with surgical pathology."
+     },
+     {
+      "id": "P4",
+      "pmid": "22938085",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "We report a case involving a 62-year-old Japanese woman with synchronous locally-advanced poorly-differentiated lung adenocarcinoma and poorly-differentiated gastric adenocarcinoma, containing signet-ring cells distinguished by immunohistochemical profiles."
+     },
+     {
+      "id": "P5",
+      "pmid": "11748462",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "It appears that in advanced cancer patients, the paclitaxel-carboplatin combination is an effective second-line treatment, resulting in partial response and disease stability in 61% of patients as well as in a prolongation of median survival."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 11748462; negative in PMID 14514979; limited in PMID 25155802, 20534684, 22938085"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25155802",
+   "title": "Carboplatin and paclitaxel as first-line treatment of unresectable or metastatic esophageal or gastric cancer.",
+   "journal": "Diseases of the esophagus : official journal of the International Society for Diseases of the Esophagus",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25155802/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "14514979",
+   "title": "Paclitaxel, carboplatin, and oral etoposide in advanced gastric adenocarcinoma: association with severe myelotoxicity.",
+   "journal": "Medical oncology (Northwood, London, England)",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14514979/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20534684",
+   "title": "Successful treatment of gastric adenocarcinoma in a Meckel's diverticulum with pemetrexed plus carboplatin.",
+   "journal": "Japanese journal of clinical oncology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20534684/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "22938085",
+   "title": "Synchronous lung and gastric cancers successfully treated with carboplatin and pemetrexed: a case report.",
+   "journal": "Journal of medical case reports",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22938085/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "11748462",
+   "title": "Paclitaxel and carboplatin in pretreated advanced gastric cancer: a phase II study.",
+   "journal": "Oncology reports",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11748462/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "mixed",
+ "notes": [
+  "kept 3 of 6 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:58:11+00:00"
+ }
+}

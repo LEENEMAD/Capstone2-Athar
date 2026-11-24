@@ -1,0 +1,324 @@
+{
+ "candidate_id": "EFO_0003914__CHEMBL24",
+ "disease_id": "EFO_0003914",
+ "disease_name": "atherosclerosis",
+ "drug_id": "CHEMBL24",
+ "drug_name": "atenolol",
+ "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with atherosclerosis. Atenolol has no clear benefit in reducing cardiovascular morbidity and mortality in hypertension, as shown in recent meta-analyses. A study found that ADRB1 haplotype variation is associated with mortality risk, and beta-blockers may be preferred in subgroups of patients defined by ADRB1 or ADRB2 polymorphisms.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atenolol",
+   "object": "ADRB1",
+   "text": "Atenolol antagonizes ADRB1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist ADRB1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist ADRB1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRB1",
+   "object": "atherosclerosis",
+   "text": "ADRB1 is associated with atherosclerosis.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "P11"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "atenolol",
+   "object": "atherosclerosis",
+   "text": "Atenolol has no clear benefit in reducing cardiovascular morbidity and mortality in hypertension, as shown in recent meta-analyses.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 22661898",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22661898",
+    "quote": "However, evidence from recent meta-analyses have demonstrated no benefit afforded by atenolol compared with placebo in risk of mortality, myocardial infarction, or stroke, and a higher risk of mortality and stroke with atenolol/propranolol compared with other antihypertensive drug classes.",
+    "detail": "The abstract directly states the lack of benefit for atenolol in reducing cardiovascular morbidity and mortality in hypertension."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "atenolol",
+   "object": "atherosclerosis",
+   "text": "A study found that ADRB1 haplotype variation is associated with mortality risk, and beta-blockers may be preferred in subgroups of patients defined by ADRB1 or ADRB2 polymorphisms.",
+   "evidence": [
+    "P12"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18615004",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18615004",
+    "quote": "ADRB1 haplotype variation is associated with mortality risk, and beta-blockers may be preferred in subgroups of patients defined by ADRB1 or ADRB2 polymorphisms.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "atenolol",
+   "object": "atherosclerosis",
+   "text": "Investigating atenolol's effects on ADRB1 and ADRB2 polymorphisms in atherosclerosis patients may reveal subgroups that benefit from atenolol treatment.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 22661898)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "22661898",
+    "quote": "However, evidence from recent meta-analyses have demonstrated no benefit afforded by atenolol compared with placebo in risk of mortality, myocardial infarction, or stroke, and a higher risk of mortality and stroke with atenolol/propranolol compared with other antihypertensive drug classes.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "22661898",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "However, evidence from recent meta-analyses have demonstrated no benefit afforded by atenolol compared with placebo in risk of mortality, myocardial infarction, or stroke, and a higher risk of mortality and stroke with atenolol/propranolol compared with other antihypertensive drug classes."
+     },
+     {
+      "id": "P2",
+      "pmid": "17323586",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "14524737",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "30874510",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "19355995",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 22661898"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "22661898",
+   "title": "Use of carvedilol in hypertension: an update.",
+   "journal": "Vascular health and risk management",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22661898/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17323586",
+   "title": "Olmesartan medoxomil: current status of its use in monotherapy.",
+   "journal": "Vascular health and risk management",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17323586/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "14524737",
+   "title": "Lacidipine: a review of its use in the management of hypertension.",
+   "journal": "Drugs",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14524737/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "30874510",
+   "title": "Coronary artery disease associated with factor V Leiden mutation: a case report.",
+   "journal": "Turk Kardiyoloji Dernegi arsivi : Turk Kardiyoloji Derneginin yayin organidir",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30874510/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19355995",
+   "title": "Irbesartan and hydrochlorothiazide association in the treatment of hypertension.",
+   "journal": "Current vascular pharmacology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19355995/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36137075",
+   "title": "The impact of Mendelian sleep and circadian genetic variants in a population setting.",
+   "journal": "PLoS genetics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36137075/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25216946",
+   "title": "Chronic cardiovascular disease-associated gene network analysis in human umbilical vein endothelial cells exposed to 2,3,7,8-tetrachlorodibenzo-p-dioxin.",
+   "journal": "Cardiovascular toxicology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25216946/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31624248",
+   "title": "Chronic stress promotes gastric cancer progression and metastasis: an essential role for ADRB2.",
+   "journal": "Cell death & disease",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31624248/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40160309",
+   "title": "Association between beta-1-adrenoceptor blockade and risk of Raynaud's phenomenon: Mendelian randomisation study.",
+   "journal": "Journal of scleroderma and related disorders",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40160309/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "32680596",
+   "title": "Genetic variations in G-protein signal pathways influence progression of coronary artery calcification: Results from the Heinz Nixdorf Recall study.",
+   "journal": "Atherosclerosis",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32680596/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "23417868",
+   "title": "Up-to date knowledge on the in vivo transcriptomic effect of the Mediterranean diet in humans.",
+   "journal": "Molecular nutrition & food research",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23417868/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "18615004",
+   "title": "beta-adrenergic receptor gene polymorphisms and beta-blocker treatment outcomes in hypertension.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18615004/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:19:21+00:00"
+ }
+}

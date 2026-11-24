@@ -1,0 +1,291 @@
+{
+ "candidate_id": "EFO_0000514__CHEMBL359744",
+ "disease_id": "EFO_0000514",
+ "disease_name": "germ cell tumor",
+ "drug_id": "CHEMBL359744",
+ "drug_name": "doxorubicin",
+ "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha. TOP2A is associated with germ cell tumor. Doxorubicin is used in the treatment of testicular germ cell tumors. Doxorubicin is used in the treatment of primitive neuroectodermal tumor of the testis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "doxorubicin",
+   "object": "TOP2A",
+   "text": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "germ cell tumor",
+   "text": "TOP2A is associated with germ cell tumor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "testicular germ cell tumor",
+   "text": "Doxorubicin is used in the treatment of testicular germ cell tumors.",
+   "evidence": [
+    "P2",
+    "P3",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34689500",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34689500",
+    "quote": "Six cycles of IE (ifosfamide, etoposide) and VAC (vincristine, doxorubicin, cyclophosphamide) chemotherapy were given after sperm preservation.",
+    "detail": "The abstract mentions doxorubicin as part of the chemotherapy regimen for testicular germ cell tumors."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "primitive neuroectodermal tumor",
+   "text": "Doxorubicin is used in the treatment of primitive neuroectodermal tumor of the testis.",
+   "evidence": [
+    "P2",
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34689500",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34689500",
+    "quote": "Six cycles of IE (ifosfamide, etoposide) and VAC (vincristine, doxorubicin, cyclophosphamide) chemotherapy were given after sperm preservation.",
+    "detail": "Doxorubicin is used in the chemotherapy regimen for PNET of the testis."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "doxorubicin",
+   "object": "germ cell tumor",
+   "text": "Doxorubicin may be effective in treating germ cell tumors due to its inhibition of TOP2A, a gene associated with germ cell tumors.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32743423",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "28443239",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34689500",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35509789",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "15138708",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32743423",
+   "title": "Rare case of Richter syndrome with testicular involvement successfully obtained good prognosis with rapid operation and immunochemotherapy.",
+   "journal": "IJU case reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32743423/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28443239",
+   "title": "Primitive Neuro Ectodermal Tumor Arising in a Testicular Teratoma with Retroperitoneal Metastasis: A Case Report and Review of Literature.",
+   "journal": "Urology case reports",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28443239/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34689500",
+   "title": "Primitive Neuroectodermal Tumor of the Testis.",
+   "journal": "Journal of the College of Physicians and Surgeons--Pakistan : JCPSP",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34689500/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35509789",
+   "title": "Successful management of testicular primitive neuroectodermal tumor with multiple bone metastases.",
+   "journal": "IJU case reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35509789/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "15138708",
+   "title": "Ubiquitous induction of resistance to platinum drugs in human ovarian, cervical, germ-cell and lung carcinoma tumor cells overexpressing isoforms 1 and 2 of dihydrodiol dehydrogenase.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15138708/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "9504690",
+   "title": "Immunohistochemical and two-parameter flow cytometric studies of DNA topoisomerase II alpha in human epithelial ovarian carcinoma and germ cell tumor.",
+   "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9504690/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28791339",
+   "title": "Identification of novel genetic etiology and key molecular pathways for seminoma via network-based studies.",
+   "journal": "International journal of oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28791339/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40729680",
+   "title": "Inhibition of UBE2C Promotes Parkin-Mediated K63-Linked Ubiquitination of TOP2A to Induce Senescence and Increase Sensitivity of Doxorubicin in Breast Cancer.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40729680/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T17:50:01+00:00"
+ }
+}

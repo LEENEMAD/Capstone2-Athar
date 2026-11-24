@@ -1,0 +1,313 @@
+{
+ "candidate_id": "EFO_0000681__CHEMBL1024",
+ "disease_id": "EFO_0000681",
+ "disease_name": "renal cell carcinoma",
+ "drug_id": "CHEMBL1024",
+ "drug_name": "ifosfamide",
+ "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with renal cell carcinoma. NR1I2 is associated with renal cell carcinoma. Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%. Given the association of CYP2C8 and NR1I2 with renal cell carcinoma, and the demonstrated efficacy of ifosfamide in treating this disease, further investigation of ifosfamide as a potential therapeutic agent for renal cell carcinoma is warranted.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ifosfamide",
+   "object": "CYP2C8",
+   "text": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P9"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP2C8 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP2C8 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP2C8",
+   "object": "renal cell carcinoma",
+   "text": "CYP2C8 is associated with renal cell carcinoma.",
+   "evidence": [
+    "G1",
+    "P11"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP2C8 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP2C8 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "NR1I2",
+   "object": "renal cell carcinoma",
+   "text": "NR1I2 is associated with renal cell carcinoma.",
+   "evidence": [
+    "G2",
+    "P10",
+    "P11"
+   ],
+   "status": "supported",
+   "reason": "graph: NR1I2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR1I2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ifosfamide",
+   "object": "renal cell carcinoma",
+   "text": "Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 1795011",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "1795011",
+    "quote": "Among 29 evaluable patients with progressive metastatic renal cell cancer treated by interferon alpha 2b in combination with vindesine and ifosfamide, we have observed an objective (complete and partial) response rate of 24.1% and an overall (complete and partial response and stable disease) response rate of 58.6%",
+    "detail": "The abstract directly states the objective and overall response rates for ifosfamide in renal cell carcinoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ifosfamide",
+   "object": "renal cell carcinoma",
+   "text": "Given the association of CYP2C8 and NR1I2 with renal cell carcinoma, and the demonstrated efficacy of ifosfamide in treating this disease, further investigation of ifosfamide as a potential therapeutic agent for renal cell carcinoma is warranted.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 1795011",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "1795011",
+    "quote": "Because we could not find any differences (sex, age, WHO performance status, prior therapy, site of metastatic disease) between responding and non-responding patients, we believe that the treatment might modify intrinsic characteristics of the tumour growth and/or host-tumour relationship in the long term.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39328725",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "26788166",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "1795011",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Because we could not find any differences (sex, age, WHO performance status, prior therapy, site of metastatic disease) between responding and non-responding patients, we believe that the treatment might modify intrinsic characteristics of the tumour growth and/or host-tumour relationship in the long term."
+     },
+     {
+      "id": "P4",
+      "pmid": "33102100",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28414684",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 1795011"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39328725",
+   "title": "Beyond Bones: Exploring Primitive Neuroectodermal Tumor of Kidney.",
+   "journal": "Indian journal of surgical oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39328725/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26788166",
+   "title": "Primary synovial sarcoma of the kidney: A case report.",
+   "journal": "Oncology letters",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26788166/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "1795011",
+   "title": "Ifosfamide, vindesine and recombinant alpha-interferon combination chemotherapy for metastatic renal cell carcinoma.",
+   "journal": "Journal of cancer research and clinical oncology",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1795011/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33102100",
+   "title": "Primary Renal Synovial Sarcoma - A rare histology.",
+   "journal": "Urology case reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33102100/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28414684",
+   "title": "Who Shot the Cannonballs? Extensive Lung Metastases in a 39 Year Old Man.",
+   "journal": "The Journal of the Louisiana State Medical Society : official organ of the Louisiana State Medical Society",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28414684/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40359556",
+   "title": "Unraveling the molecular mechanisms of PFOA in clear cell renal cell carcinoma through network toxicology and molecular docking strategies.",
+   "journal": "International journal of surgery (London, England)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40359556/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "23677771",
+   "title": "Clinical pharmacology of axitinib.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23677771/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27287205",
+   "title": "Identification of genetic variants in pharmacokinetic genes associated with Ewing Sarcoma treatment outcome.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27287205/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "9157990",
+   "title": "Enhanced cyclophosphamide and ifosfamide activation in primary human hepatocyte cultures: response to cytochrome P-450 inducers and autoinduction by oxazaphosphorines.",
+   "journal": "Cancer research",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9157990/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "22723081",
+   "title": "The role of pharmacogenomics in metastatic renal cell carcinoma.",
+   "journal": "Cancer metastasis reviews",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22723081/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "41087473",
+   "title": "Pregnane X receptor (PXR) as a prognostic marker and therapeutic target in kidney renal clear cell carcinoma (KIRC) via AMPK pathway regulation.",
+   "journal": "Scientific reports",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41087473/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:08:16+00:00"
+ }
+}

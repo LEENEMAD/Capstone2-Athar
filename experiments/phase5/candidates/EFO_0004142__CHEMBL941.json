@@ -1,0 +1,288 @@
+{
+ "candidate_id": "EFO_0004142__CHEMBL941",
+ "disease_id": "EFO_0004142",
+ "disease_name": "colorectal neoplasm",
+ "drug_id": "CHEMBL941",
+ "drug_name": "imatinib",
+ "explanation": "Imatinib inhibits KIT. Imatinib inhibits PDGFRA. KIT is associated with colorectal neoplasm. PDGFRA is associated with colorectal neoplasm. Imatinib may be effective in treating colorectal neoplasm by targeting KIT and PDGFRA.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "imatinib",
+   "object": "KIT",
+   "text": "Imatinib inhibits KIT.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KIT [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KIT [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "imatinib",
+   "object": "PDGFRA",
+   "text": "Imatinib inhibits PDGFRA.",
+   "evidence": [
+    "G3",
+    "G4"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target PDGFRA [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target PDGFRA [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KIT",
+   "object": "colorectal neoplasm",
+   "text": "KIT is associated with colorectal neoplasm.",
+   "evidence": [
+    "G2",
+    "G7",
+    "P7",
+    "P8"
+   ],
+   "status": "supported",
+   "reason": "graph: KIT associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KIT associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "PDGFRA",
+   "object": "colorectal neoplasm",
+   "text": "PDGFRA is associated with colorectal neoplasm.",
+   "evidence": [
+    "G4",
+    "G5",
+    "P8"
+   ],
+   "status": "supported",
+   "reason": "graph: PDGFRB associated with disease [G4]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDGFRB associated with disease [G4]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "imatinib",
+   "object": "colorectal neoplasm",
+   "text": "Imatinib is used in the treatment of colorectal gastrointestinal stromal tumours.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37876119",
+    "quote": "",
+    "detail": "The abstract does not report any benefit of imatinib in colorectal gastrointestinal stromal tumours."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "imatinib",
+   "object": "colorectal neoplasm",
+   "text": "Imatinib may be effective in treating colorectal neoplasm by targeting KIT and PDGFRA.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 37876119",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "37876119",
+    "quote": "Perioperative imatinib and R0 resection were associated with improved RFS in high-risk patients with CR GIST.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37876119",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Perioperative imatinib and R0 resection were associated with improved RFS in high-risk patients with CR GIST."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 37876119"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37876119",
+   "title": "Assessing prognostic factors of long-term survival after surgery for colorectal gastrointestinal stromal tumours.",
+   "journal": "Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37876119/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33953878",
+   "title": "Computational study of zebrafish immune-targeted microarray data for prediction of preventive drug candidates.",
+   "journal": "Veterinary research forum : an international quarterly journal",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33953878/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31862477",
+   "title": "Properties of FDA-approved small molecule protein kinase inhibitors: A 2020 update.",
+   "journal": "Pharmacological research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31862477/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35905589",
+   "title": "Aptamer-conjugated nanoliposomes containing COL1A1 siRNA sensitize CRC cells to conventional chemotherapeutic drugs.",
+   "journal": "Colloids and surfaces. B, Biointerfaces",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35905589/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31782506",
+   "title": "miR-125 inhibits colorectal cancer proliferation and invasion by targeting TAZ.",
+   "journal": "Bioscience reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31782506/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32578014",
+   "title": "Ripretinib: First Approval.",
+   "journal": "Drugs",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32578014/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "14515284",
+   "title": "Gastrointestinal stromal tumours.",
+   "journal": "The British journal of surgery",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14515284/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "33737510",
+   "title": "Gastrointestinal stromal tumours.",
+   "journal": "Nature reviews. Disease primers",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33737510/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "29220298",
+   "title": "Gastrointestinal Stromal Tumors.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29220298/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:17:32+00:00"
+ }
+}

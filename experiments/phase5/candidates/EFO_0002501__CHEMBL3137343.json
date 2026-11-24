@@ -1,0 +1,166 @@
+{
+ "candidate_id": "EFO_0002501__CHEMBL3137343",
+ "disease_id": "EFO_0002501",
+ "disease_name": "anaplastic oligodendroglioma",
+ "drug_id": "CHEMBL3137343",
+ "drug_name": "pembrolizumab",
+ "explanation": "Pembrolizumab was tolerated with few serious toxicities in anaplastic oligodendroglioma patients. Pembrolizumab showed no apparent benefit in anaplastic oligodendroglioma patients with mismatch repair deficiency. Pembrolizumab may be worth investigating as a treatment for anaplastic oligodendroglioma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Pembrolizumab was tolerated with few serious toxicities in anaplastic oligodendroglioma patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29254497",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29254497",
+    "quote": "Pembrolizumab was tolerated with few serious toxicities, even in patients receiving concomitant therapy.",
+    "detail": "The abstract directly states the claim."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Pembrolizumab showed no apparent benefit in anaplastic oligodendroglioma patients with mismatch repair deficiency.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32823925",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32823925",
+    "quote": "pembrolizumab showed no apparent benefit in these patients.",
+    "detail": "directly states no apparent benefit"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "pembrolizumab",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Pembrolizumab may be worth investigating as a treatment for anaplastic oligodendroglioma.",
+   "evidence": [],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "mixed published evidence: benefit in PMID 33395066, no benefit in PMID 32823925",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "mixed",
+    "pmid": "33395066",
+    "quote": "Here, we describe an interesting case of recurrent anaplastic oligodendroglioma with MMRd, reporting a prolonged disease stability during pembrolizumab treatment.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29254497",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "2 anaplastic oligodendroglioma (8%)"
+     },
+     {
+      "id": "P2",
+      "pmid": "33395066",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Here, we describe an interesting case of recurrent anaplastic oligodendroglioma with MMRd, reporting a prolonged disease stability during pembrolizumab treatment."
+     },
+     {
+      "id": "P3",
+      "pmid": "32823925",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "pembrolizumab showed no apparent benefit in these patients."
+     }
+    ],
+    "detail": "3 direct studies judged separately: benefit in PMID 33395066; negative in PMID 32823925; limited in PMID 29254497"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29254497",
+   "title": "Retrospective review of safety and efficacy of programmed cell death-1 inhibitors in refractory high grade gliomas.",
+   "journal": "Journal for immunotherapy of cancer",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29254497/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33395066",
+   "title": "Prolonged benefit to pembrolizumab in anaplastic oligodendroglioma patient with mismatch repair deficiency: a case report.",
+   "journal": "Anti-cancer drugs",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33395066/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32823925",
+   "title": "Pembrolizumab Activity in Recurrent High-Grade Gliomas with Partial or Complete Loss of Mismatch Repair Protein Expression: A Monocentric, Observational and Prospective Pilot Study.",
+   "journal": "Cancers",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32823925/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "mixed",
+ "notes": [
+  "kept 2 of 3 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:32:16+00:00"
+ }
+}

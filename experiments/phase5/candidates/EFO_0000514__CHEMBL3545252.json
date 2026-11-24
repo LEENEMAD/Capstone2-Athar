@@ -1,0 +1,246 @@
+{
+ "candidate_id": "EFO_0000514__CHEMBL3545252",
+ "disease_id": "EFO_0000514",
+ "disease_name": "germ cell tumor",
+ "drug_id": "CHEMBL3545252",
+ "drug_name": "docetaxel",
+ "explanation": "Docetaxel inhibits TUBB3, a gene associated with germ cell tumor. Docetaxel inhibits TUBB, a gene associated with germ cell tumor. Docetaxel was used in a regimen with ifosfamide and nedaplatin as salvage therapy for patients with advanced germ cell tumor. Docetaxel was part of a regimen used in a case of mediastinal teratoma with malignant transformation into angiosarcoma. Docetaxel may be effective in treating germ cell tumors due to its tubulin-inhibiting mechanism and reported efficacy in clinical settings.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "docetaxel",
+   "object": "TUBB3",
+   "text": "Docetaxel inhibits TUBB3, a gene associated with germ cell tumor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "docetaxel",
+   "object": "TUBB",
+   "text": "Docetaxel inhibits TUBB, a gene associated with germ cell tumor.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "docetaxel",
+   "object": "germ cell tumor",
+   "text": "Docetaxel was used in a regimen with ifosfamide and nedaplatin as salvage therapy for patients with advanced germ cell tumor.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 23619987",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23619987",
+    "quote": "The docetaxel, ifosfamide and nedaplatin regimen was efficacious and well-tolerated as salvage chemotherapy for patients with advanced germ cell tumor.",
+    "detail": "The abstract directly states the regimen's efficacy for the disease."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "docetaxel",
+   "object": "germ cell tumor",
+   "text": "Docetaxel was part of a regimen used in a case of mediastinal teratoma with malignant transformation into angiosarcoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36874996",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36874996",
+    "quote": "A 31-year-old man with a primary mediastinal germ cell tumor underwent primary chemotherapy followed by post-chemotherapy resection, with angiosarcoma due to malignant transformation found in the surgical specimen.",
+    "detail": "The abstract directly states the use of docetaxel in a regimen that treated a case of mediastinal teratoma with malignant transformation into angiosarcoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "docetaxel",
+   "object": "germ cell tumor",
+   "text": "Docetaxel may be effective in treating germ cell tumors due to its tubulin-inhibiting mechanism and reported efficacy in clinical settings.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 23619987",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23619987",
+    "quote": "The docetaxel, ifosfamide and nedaplatin regimen was efficacious and well-tolerated as salvage chemotherapy for patients with advanced germ cell tumor.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36874996",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Although thoracic vertebral bone metastasis emerged 5 months after treatment, intensity-modulated radiation therapy was successful, and metastatic lesions have remained shrunken for 39 months after treatment."
+     },
+     {
+      "id": "P2",
+      "pmid": "23619987",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "The docetaxel, ifosfamide and nedaplatin regimen was efficacious and well-tolerated as salvage chemotherapy for patients with advanced germ cell tumor."
+     },
+     {
+      "id": "P3",
+      "pmid": "41889248",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Our findings suggest that including GemDMC as a component of sequential aHSCR is a promising salvage strategy for pediatric patients with relapsed/refractory metastatic GCT."
+     },
+     {
+      "id": "P4",
+      "pmid": "24399654",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 23619987; limited in PMID 36874996, 41889248"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36874996",
+   "title": "A case of mediastinal teratoma with malignant transformation into angiosarcoma and relapse with multiple bone metastases that was cured by a multidisciplinary treatment.",
+   "journal": "IJU case reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36874996/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "23619987",
+   "title": "Salvage chemotherapy with docetaxel, ifosfamide and nedaplatin (DIN) for patients with advanced germ cell tumors: a preliminary report.",
+   "journal": "Japanese journal of clinical oncology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23619987/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41889248",
+   "title": "Gemcitabine, Docetaxel, Melphalan, Carboplatin as Part of Sequential Cycles of High-Dose Chemotherapy With Autologous Hematopoietic Stem-Cell Rescue for Multiply Relapsed/Refractory Pediatric Germ Cell Tumors.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41889248/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24399654",
+   "title": "[Flagellate dermatitis after bleomycin chemotherapy in a patient with malignant germ cell tumor].",
+   "journal": "Deutsche medizinische Wochenschrift (1946)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24399654/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36191981",
+   "title": "\u03b2-Tubulin Isoforms Related to Docetaxel Sensitivity in 2D and 3D Cultured TNBC Cell Lines.",
+   "journal": "Anticancer research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36191981/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "19468031",
+   "title": "Class III beta-tubulin, but not ERCC1, is a strong predictive and prognostic marker in locally advanced head and neck squamous cell carcinoma.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19468031/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T02:26:34+00:00"
+ }
+}

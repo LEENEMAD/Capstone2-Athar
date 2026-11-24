@@ -1,0 +1,256 @@
+{
+ "candidate_id": "EFO_0000588__CHEMBL3989514",
+ "disease_id": "EFO_0000588",
+ "disease_name": "mesothelioma",
+ "drug_id": "CHEMBL3989514",
+ "drug_name": "irinotecan",
+ "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase I. TOP1 is associated with mesothelioma. Irinotecan's mechanism is as a DNA topoisomerase I inhibitor. Irinotecan in combination with p53 activator may be effective in treating mesothelioma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan inhibits TOP1, a DNA topoisomerase I.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP1",
+   "object": "mesothelioma",
+   "text": "TOP1 is associated with mesothelioma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan's mechanism is as a DNA topoisomerase I inhibitor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "irinotecan",
+   "object": "mesothelioma",
+   "text": "Combining irinotecan with p53 activator enhances growth inhibition of mesothelioma cells.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "32961616",
+    "quote": "",
+    "rejected_quote": "Combined use of irinotecan and p53 activator enhances growth inhibition of MM cells. | Combined use of irinotecan and p53 activator enhances growth inhibition of MM cells.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "irinotecan",
+   "object": "mesothelioma",
+   "text": "Irinotecan in combination with p53 activator may be effective in treating mesothelioma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 32961616",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "32961616",
+    "quote": "Combined use of irinotecan and p53 activator enhances growth inhibition of mesothelioma cells.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32961616",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Combined use of irinotecan and p53 activator enhances growth inhibition of mesothelioma cells."
+     },
+     {
+      "id": "P2",
+      "pmid": "12023787",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "11738949",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "12056700",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "14628425",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The combination of cisplatin and CPT-11 is well tolerated and has clinical benefits in patients with peritoneal mesothelioma."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 32961616, 14628425"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32961616",
+   "title": "Combined use of irinotecan and p53 activator enhances growth inhibition of mesothelioma cells.",
+   "journal": "FEBS open bio",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32961616/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12023787",
+   "title": "Phase I trials of pemetrexed.",
+   "journal": "Seminars in oncology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12023787/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "11738949",
+   "title": "Oxaliplatin: available data in non-colorectal gastrointestinal malignancies.",
+   "journal": "Critical reviews in oncology/hematology",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11738949/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "12056700",
+   "title": "Raltitrexed: current clinical status and future directions.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12056700/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "14628425",
+   "title": "Cisplatin and irinotecan (CPT-11) for peritoneal mesothelioma.",
+   "journal": "Cancer investigation",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14628425/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "16990856",
+   "title": "Topoisomerase I inhibitors: camptothecins and beyond.",
+   "journal": "Nature reviews. Cancer",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16990856/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:19:36+00:00"
+ }
+}

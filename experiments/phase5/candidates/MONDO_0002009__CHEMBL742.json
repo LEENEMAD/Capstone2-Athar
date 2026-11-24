@@ -1,0 +1,320 @@
+{
+ "candidate_id": "MONDO_0002009__CHEMBL742",
+ "disease_id": "MONDO_0002009",
+ "disease_name": "major depressive disorder",
+ "drug_id": "CHEMBL742",
+ "drug_name": "ketamine",
+ "explanation": "Ketamine targets DRD2, a dopamine receptor. Ketamine acts as a negative allosteric modulator of GRIN2A, a glutamate ionotropic receptor NMDA type subunit. DRD2 is associated with major depressive disorder. Ketamine has shown rapid onset with sustained antidepressant effects in patients with major depressive disorder. Given ketamine's rapid and sustained antidepressant effects and its interaction with genes associated with major depressive disorder, further investigation of ketamine as a treatment for major depressive disorder is warranted.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ketamine",
+   "object": "DRD2",
+   "text": "Ketamine targets DRD2, a dopamine receptor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target DRD2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target DRD2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ketamine",
+   "object": "GRIN2A",
+   "text": "Ketamine acts as a negative allosteric modulator of GRIN2A, a glutamate ionotropic receptor NMDA type subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug negative allosteric modulator GRIN2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug negative allosteric modulator GRIN2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "DRD2",
+   "object": "major depressive disorder",
+   "text": "DRD2 is associated with major depressive disorder.",
+   "evidence": [
+    "G1",
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "graph: DRD2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DRD2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ketamine",
+   "object": "rapid onset antidepressant effects",
+   "text": "Ketamine has shown rapid onset with sustained antidepressant effects in patients with major depressive disorder.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37729028",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37729028",
+    "quote": "Ketamine has shown rapid onset with sustained (up to several days) antidepressant effects in patients whose MDD has not responded to conventional antidepressant drugs.",
+    "detail": "matches claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ketamine",
+   "object": "major depressive disorder",
+   "text": "Given ketamine's rapid and sustained antidepressant effects and its interaction with genes associated with major depressive disorder, further investigation of ketamine as a treatment for major depressive disorder is warranted.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 37729028",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37729028",
+    "quote": "Ketamine has shown rapid onset with sustained (up to several days) antidepressant effects in patients whose MDD has not responded to conventional antidepressant drugs.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37729028",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Ketamine has shown rapid onset with sustained (up to several days) antidepressant effects in patients whose MDD has not responded to conventional antidepressant drugs."
+     },
+     {
+      "id": "P2",
+      "pmid": "37149345",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Ketamine and esketamine have rapid-onset antidepressant effects and may be considered for the management of treatment-resistant depression."
+     },
+     {
+      "id": "P3",
+      "pmid": "38293803",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Ketamine doses were 0.5 and 1 mg/kg, and the psychoactive control was fentanyl 50 mcg, given at weekly intervals."
+     },
+     {
+      "id": "P4",
+      "pmid": "33726522",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Nevertheless, concerns remain about the safety and tolerability of ketamine and esketamine in mood disorders."
+     },
+     {
+      "id": "P5",
+      "pmid": "41193806",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 37729028; limited in PMID 37149345, 38293803, 33726522"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37729028",
+   "title": "Ketamine: Mechanisms and Relevance to Treatment of Depression.",
+   "journal": "Annual review of medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37729028/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37149345",
+   "title": "Pharmacotherapy: Ketamine and Esketamine.",
+   "journal": "The Psychiatric clinics of North America",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37149345/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38293803",
+   "title": "Ketamine for treatment-resistant major depressive disorder: Double-blind active-controlled crossover study.",
+   "journal": "Journal of psychopharmacology (Oxford, England)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38293803/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33726522",
+   "title": "Synthesizing the Evidence for Ketamine and Esketamine in Treatment-Resistant Depression: An International Expert Opinion on the Available Evidence and Implementation.",
+   "journal": "The American journal of psychiatry",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33726522/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41193806",
+   "title": "Adenosine signalling drives antidepressant actions of ketamine and ECT.",
+   "journal": "Nature",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41193806/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37777856",
+   "title": "GWAS Meta-Analysis of Suicide Attempt: Identification of 12 Genome-Wide Significant Loci and Implication of Genetic Risks for Specific Health Factors.",
+   "journal": "The American journal of psychiatry",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37777856/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38806065",
+   "title": "Impact of gene-by-trauma interaction in MDD-related multimorbidity clusters.",
+   "journal": "Journal of affective disorders",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38806065/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35813936",
+   "title": "Molecular Mechanisms Associated with Antidepressant Treatment on Major Depression.",
+   "journal": "Complex psychiatry",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35813936/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "31330230",
+   "title": "Behavioral Changes and Neuronal Damage in Rhesus Monkeys after 10 Weeks of Ketamine Administration Involve Prefrontal Cortex Dopamine D2 Receptor and Dopamine Transporter.",
+   "journal": "Neuroscience",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31330230/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "41465113",
+   "title": "Role of Genetic and Epigenetic Biomarkers in Treatment-Resistant Depression: A Literature Review.",
+   "journal": "Genes",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41465113/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "40036489",
+   "title": "Restoring the Redox and Norepinephrine Homeostasis in Mouse Brains Promotes an Antidepressant Response.",
+   "journal": "Journal of the American Chemical Society",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40036489/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "36630309",
+   "title": "Shared and Distinct Brain Regions Targeted for Immediate Early Gene Expression by Ketamine and Psilocybin.",
+   "journal": "ACS chemical neuroscience",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36630309/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:10:07+00:00"
+ }
+}

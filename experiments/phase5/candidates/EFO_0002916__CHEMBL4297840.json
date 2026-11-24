@@ -1,0 +1,290 @@
+{
+ "candidate_id": "EFO_0002916__CHEMBL4297840",
+ "disease_id": "EFO_0002916",
+ "disease_name": "esophageal carcinoma",
+ "drug_id": "CHEMBL4297840",
+ "drug_name": "tislelizumab",
+ "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with esophageal carcinoma. Tislelizumab may be effective in improving survival and pathologic complete response in esophageal carcinoma patients.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tislelizumab",
+   "object": "PDCD1",
+   "text": "Tislelizumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "esophageal carcinoma",
+   "text": "PDCD1 is associated with esophageal carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "tislelizumab",
+   "object": "improves overall survival",
+   "text": "Tislelizumab improves overall survival in the first-line setting for esophageal carcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35448174",
+    "quote": "",
+    "detail": "No specific mention of tislelizumab improving overall survival in the first-line setting for esophageal carcinoma."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "tislelizumab",
+   "object": "pathologic complete response",
+   "text": "Tislelizumab, when added to neoadjuvant chemoradiotherapy, improves pathologic complete response rate in esophageal carcinoma.",
+   "evidence": [
+    "P2",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39978682",
+    "quote": "",
+    "detail": "The abstract does not report the pathologic complete response rate, only that 37.5% achieved MPR."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "tislelumab",
+   "object": "esophageal carcinoma",
+   "text": "Tislelizumab may be effective in improving survival and pathologic complete response in esophageal carcinoma patients.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39978682",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39978682",
+    "quote": "Sequential tislelizumab after NCRT in ESCC is safe and feasible. Further study is warranted to validate the efficacy of this combination mode.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35448174",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36922805",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36245591",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38807104",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39978682",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Sequential tislelizumab after NCRT in ESCC is safe and feasible. Further study is warranted to validate the efficacy of this combination mode."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 39978682"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35448174",
+   "title": "Immunotherapy in Squamous Cell Cancer of the Esophagus.",
+   "journal": "Current oncology (Toronto, Ont.)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35448174/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36922805",
+   "title": "Neoadjuvant chemoradiotherapy plus tislelizumab followed by surgery for esophageal carcinoma (CRISEC study): the protocol of a prospective, single-arm, phase II trial.",
+   "journal": "BMC cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36922805/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36245591",
+   "title": "Stratified treatment of localized cervical esophageal squamous cell carcinoma induced by neoadjuvant immunotherapy plus chemotherapy (SCENIC).",
+   "journal": "Journal of thoracic disease",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36245591/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38807104",
+   "title": "Cost-effectiveness analysis of tislelizumab vs. camrelizumab for the treatment of second-line locally advanced or metastatic esophageal squamous cell carcinoma.",
+   "journal": "BMC health services research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38807104/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39978682",
+   "title": "Neoadjuvant chemoradiotherapy plus sequential tislelizumab followed by surgery for esophageal carcinoma (CRISEC study): A single-arm, bicentric, phase 2 trial.",
+   "journal": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39978682/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38007705",
+   "title": "APOBEC3C is a novel target for the immune treatment of lower-grade gliomas.",
+   "journal": "Neurological research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38007705/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40165109",
+   "title": "Clinicopathological characteristics and the relationship of PD-L1 status, tumor mutation burden, and microsatellite instability in patients with esophageal carcinoma.",
+   "journal": "BMC cancer",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40165109/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40373876",
+   "title": "Concordance Between the PD-L1 Tumor Area Positivity Score and Combined Positive Score for Gastric or Esophageal Cancers Treated With Tislelizumab.",
+   "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40373876/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "33792623",
+   "title": "Tislelizumab Plus Chemotherapy vs Chemotherapy Alone as First-line Treatment for Advanced Squamous Non-Small-Cell Lung Cancer: A Phase 3 Randomized Clinical Trial.",
+   "journal": "JAMA oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33792623/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:42:28+00:00"
+ }
+}

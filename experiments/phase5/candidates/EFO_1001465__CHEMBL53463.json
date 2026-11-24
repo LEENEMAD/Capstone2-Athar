@@ -1,0 +1,264 @@
+{
+ "candidate_id": "EFO_1001465__CHEMBL53463",
+ "disease_id": "EFO_1001465",
+ "disease_name": "gliosarcoma",
+ "drug_id": "CHEMBL53463",
+ "drug_name": "doxorubicin",
+ "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha. TOP2A is associated with gliosarcoma. Local delivery of doxorubicin significantly extended survival in rats bearing 9L gliosarcoma. Doxorubicin, when delivered locally, is an effective monotherapeutic agent against experimental intracranial glioma. Doxorubicin may be effective in treating gliosarcoma due to its inhibition of TOP2A, a gene associated with gliosarcoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "doxorubicin",
+   "object": "TOP2A",
+   "text": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "gliosarcoma",
+   "text": "TOP2A is associated with gliosarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "gliosarcoma",
+   "text": "Local delivery of doxorubicin significantly extended survival in rats bearing 9L gliosarcoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 16312042",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16312042",
+    "quote": "Compared to control animals treated with no polymers or blank polymer, animals receiving DOX had significantly extended survival.",
+    "detail": "The abstract directly states that animals receiving doxorubicin had significantly extended survival."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "gliosarcoma",
+   "text": "Doxorubicin, when delivered locally, is an effective monotherapeutic agent against experimental intracranial glioma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 16312042",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16312042",
+    "quote": "Doxorubicin, when delivered locally, is an effective monotherapeutic agent against experimental intracranial glioma.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "doxorubicin",
+   "object": "gliosarcoma",
+   "text": "Doxorubicin may be effective in treating gliosarcoma due to its inhibition of TOP2A, a gene associated with gliosarcoma.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 16312042",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16312042",
+    "quote": "Doxorubicin, when delivered locally, is an effective monotherapeutic agent against experimental intracranial glioma.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "16312042",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Doxorubicin, when delivered locally, is an effective monotherapeutic agent against experimental intracranial glioma."
+     },
+     {
+      "id": "P2",
+      "pmid": "12464259",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "A strong NADPH- and liver microsome-dependent increase in 9L cytotoxicity was observed for the CYP prodrugs cyclophosphamide, ifosfamide, and methoxymorpholinyl doxorubicin (MMDX) but not with three other CYP prodrugs, procarbazine, dacarbazine, and tamoxifen."
+     },
+     {
+      "id": "P3",
+      "pmid": "20423688",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "9279878",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The rat 9L gliosarcoma tumor was implanted orthotopically in Fischer 344 rats in the caudate-putamen region."
+     },
+     {
+      "id": "P5",
+      "pmid": "25065849",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 16312042; limited in PMID 12464259, 9279878"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "16312042",
+   "title": "Local delivery of doxorubicin for the treatment of malignant brain tumors in rats.",
+   "journal": "Anticancer research",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16312042/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12464259",
+   "title": "Identification of novel enzyme-prodrug combinations for use in cytochrome P450-based gene therapy for cancer.",
+   "journal": "Archives of biochemistry and biophysics",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12464259/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20423688",
+   "title": "Metastatic gliosarcoma with a unique presentation and progression: case report and review of the literature.",
+   "journal": "Clinical neuropathology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20423688/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "9279878",
+   "title": "Liposome-mediated therapy of intracranial brain tumors in a rat model.",
+   "journal": "Pharmaceutical research",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9279878/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25065849",
+   "title": "Spinal metastasis of gliosarcoma: array-based comparative genomic hybridization for confirmation of metastatic spread.",
+   "journal": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25065849/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40729680",
+   "title": "Inhibition of UBE2C Promotes Parkin-Mediated K63-Linked Ubiquitination of TOP2A to Induce Senescence and Increase Sensitivity of Doxorubicin in Breast Cancer.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40729680/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:29:23+00:00"
+ }
+}

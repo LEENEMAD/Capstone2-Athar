@@ -1,0 +1,346 @@
+{
+ "candidate_id": "EFO_0000764__CHEMBL413",
+ "disease_id": "EFO_0000764",
+ "disease_name": "HIV infection",
+ "drug_id": "CHEMBL413",
+ "drug_name": "sirolimus",
+ "explanation": "Sirolimus is an enzyme of CYP3A4. Sirolimus is an enzyme of CYP3A5. CYP3A4 is associated with HIV infection. CYP3A5 is associated with HIV infection.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "sirolimus",
+   "object": "CYP3A4",
+   "text": "Sirolimus is an enzyme of CYP3A4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "sirolimus",
+   "object": "CYP3A5",
+   "text": "Sirolimus is an enzyme of CYP3A5.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A5 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A5 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CYP3A4",
+   "object": "HIV infection",
+   "text": "CYP3A4 is associated with HIV infection.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CYP3A5",
+   "object": "HIV infection",
+   "text": "CYP3A5 is associated with HIV infection.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A5 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A5 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "sirolimus",
+   "object": "HIV infection",
+   "text": "Sirolimus was used in allogeneic hematopoietic stem cell transplantation to prevent graft-versus-host disease in HIV-positive recipients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "33176119",
+    "quote": "",
+    "detail": "The abstract does not mention sirolimus use in HIV-positive recipients for preventing graft-versus-host disease."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "sirolimus",
+   "object": "HIV infection",
+   "text": "Sirolimus may be investigated for its potential to prevent graft-versus-host disease in HIV-positive recipients undergoing allogeneic hematopoietic stem cell transplantation.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33176119",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30782662",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "33217136",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41057323",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "23679875",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33176119",
+   "title": "Transplantation of T-cell receptor \u03b1/\u03b2-depleted allogeneic bone marrow in nonhuman primates.",
+   "journal": "Experimental hematology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33176119/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30782662",
+   "title": "Targeting mTOR with MLN0128 Overcomes Rapamycin and Chemoresistant Primary Effusion Lymphoma.",
+   "journal": "mBio",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30782662/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33217136",
+   "title": "Experience with a six-month regimen of Pneumocystis pneumonia prophylaxis in 122 HIV-positive kidney transplant recipients.",
+   "journal": "Transplant infectious disease : an official journal of the Transplantation Society",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33217136/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41057323",
+   "title": "Transient rapamycin treatment avoids unwanted host immune responses toward AAV-delivered anti-HIV antibodies.",
+   "journal": "Nature communications",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41057323/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "23679875",
+   "title": "Oral Kaposi's sarcoma: a review and update.",
+   "journal": "International journal of dermatology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23679875/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24252529",
+   "title": "[Pharmacokinetic interactions].",
+   "journal": "Enfermedades infecciosas y microbiologia clinica",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24252529/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "14727985",
+   "title": "Management of protease inhibitor-associated hyperlipidemia.",
+   "journal": "American journal of cardiovascular drugs : drugs, devices, and other interventions",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14727985/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31596164",
+   "title": "Temsirolimus metabolic pathways revisited.",
+   "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31596164/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "29801578",
+   "title": "The Pharmacogenetics of Immune-Modulating Therapy.",
+   "journal": "Advances in pharmacology (San Diego, Calif.)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29801578/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "19757141",
+   "title": "Paralytic ileus possibly associated with interaction between ritonavir/lopinavir and vincristine.",
+   "journal": "Pharmacy world & science : PWS",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19757141/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "33839311",
+   "title": "Pharmacogenetic predictors of nevirapine pharmacokinetics in Ghanaian children living with HIV with or without TB coinfection.",
+   "journal": "Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33839311/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "35202484",
+   "title": "PharmVar GeneFocus: CYP3A5.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35202484/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 6 of 8 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:42:50+00:00"
+ }
+}

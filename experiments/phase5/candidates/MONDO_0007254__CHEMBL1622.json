@@ -1,0 +1,319 @@
+{
+ "candidate_id": "MONDO_0007254__CHEMBL1622",
+ "disease_id": "MONDO_0007254",
+ "disease_name": "breast cancer",
+ "drug_id": "CHEMBL1622",
+ "drug_name": "folic acid",
+ "explanation": "Folic acid acts as an enzyme on DHFR. DHFR is associated with breast cancer. Folic acid acts as a transporter on ABCG2. Folic acid-conjugated nanoparticles can enhance the uptake of drugs by breast cancer cells and improve the anti-tumor effect. Folic acid may be repurposed to enhance the delivery and efficacy of drugs targeting breast cancer through receptor-mediated uptake.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "folic acid",
+   "object": "DHFR",
+   "text": "Folic acid acts as an enzyme on DHFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme DHFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme DHFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "DHFR",
+   "object": "breast cancer",
+   "text": "DHFR is associated with breast cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: DHFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DHFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "folic acid",
+   "object": "ABCG2",
+   "text": "Folic acid acts as a transporter on ABCG2.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter ABCG2 [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter ABCG2 [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "folic acid",
+   "object": "breast cancer",
+   "text": "Folic acid-conjugated nanoparticles can enhance the uptake of drugs by breast cancer cells and improve the anti-tumor effect.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36345958",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36345958",
+    "quote": "Finally, in comparison to lone SFN, the targeted therapy showed enhanced uptake by the intestinal villi indicating a suitable oral targeted therapy against breast carcinoma.",
+    "detail": "The abstract directly states the enhanced uptake of the targeted therapy by breast cancer cells, supporting the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "folic acid",
+   "object": "breast cancer",
+   "text": "Folic acid may be repurposed to enhance the delivery and efficacy of drugs targeting breast cancer through receptor-mediated uptake.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 34992370",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "34992370",
+    "quote": "Folic acid mediated targeting could lead to better uptake of nanoparticles by tumor cells and thus better killing of cancer cells.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34992370",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Folic acid mediated targeting could lead to better uptake of nanoparticles by tumor cells and thus better killing of cancer cells."
+     },
+     {
+      "id": "P2",
+      "pmid": "36345958",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Considering this, we envisaged and developed sulforaphane loaded folate engineered microbeads to target breast cancer cells over-expressing folate receptors."
+     },
+     {
+      "id": "P3",
+      "pmid": "37541534",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Under a micro acidic environment and folate receptor (FR)-mediated targeting, FPDPCNPs/DTX contributed to more uptake of DTX by MCF-7 cells."
+     },
+     {
+      "id": "P4",
+      "pmid": "36986861",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "36771058",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "FA-functionalized DATS-SLNs have demonstrated to be a promising therapeutic strategy for TNBC management."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 34992370, 36345958, 37541534, 36771058"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34992370",
+   "title": "Folic Acid Decorated Zeolitic Imidazolate Framework (ZIF-8) Loaded with Baicalin as a Nano-Drug Delivery System for Breast Cancer Therapy.",
+   "journal": "International journal of nanomedicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34992370/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36345958",
+   "title": "Folic acid engineered sulforaphane loaded microbeads for targeting breast cancer.",
+   "journal": "Journal of biomaterials science. Polymer edition",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36345958/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37541534",
+   "title": "pH-triggered \"PEG\" sheddable and folic acid-targeted nanoparticles for docetaxel delivery in breast cancer treatment.",
+   "journal": "International journal of pharmaceutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37541534/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36986861",
+   "title": "Development and Characterization of Folic Acid-Conjugated Amodiaquine-Loaded Nanoparticles-Efficacy in Cancer Treatment.",
+   "journal": "Pharmaceutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36986861/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36771058",
+   "title": "Folic Acid Functionalized Diallyl Trisulfide-Solid Lipid Nanoparticles for Targeting Triple Negative Breast Cancer.",
+   "journal": "Molecules (Basel, Switzerland)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36771058/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38899242",
+   "title": "Quinazoline Derivatives as Targeted Chemotherapeutic Agents.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38899242/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "9717989",
+   "title": "Clinical studies with MTA.",
+   "journal": "British journal of cancer",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9717989/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "24494987",
+   "title": "Folate, folic acid and 5-methyltetrahydrofolate are not the same thing.",
+   "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24494987/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "26433846",
+   "title": "Methotrexate and Pralatrexate.",
+   "journal": "Dermatologic clinics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26433846/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "26611713",
+   "title": "Sulfonation of raloxifene in HEK293 cells overexpressing SULT1A3: Involvement of breast cancer resistance protein (BCRP/ABCG2) and multidrug resistance-associated protein 4 (MRP4/ABCC4) in excretion of sulfate metabolites.",
+   "journal": "Drug metabolism and pharmacokinetics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26611713/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "17682070",
+   "title": "Evaluation of the role of breast cancer resistance protein (BCRP/ABCG2) and multidrug resistance-associated protein 4 (MRP4/ABCC4) in the urinary excretion of sulfate and glucuronide metabolites of edaravone (MCI-186; 3-methyl-1-phenyl-2-pyrazolin-5-one).",
+   "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17682070/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "12036927",
+   "title": "Analysis of methotrexate and folate transport by multidrug resistance protein 4 (ABCC4): MRP4 is a component of the methotrexate efflux system.",
+   "journal": "Cancer research",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12036927/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T12:59:35+00:00"
+ }
+}

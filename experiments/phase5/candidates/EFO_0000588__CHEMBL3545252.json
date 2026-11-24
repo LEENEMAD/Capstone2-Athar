@@ -1,0 +1,266 @@
+{
+ "candidate_id": "EFO_0000588__CHEMBL3545252",
+ "disease_id": "EFO_0000588",
+ "disease_name": "mesothelioma",
+ "drug_id": "CHEMBL3545252",
+ "drug_name": "docetaxel",
+ "explanation": "Docetaxel inhibits TUBB1, a gene associated with mesothelioma. Docetaxel inhibits TUBB2A, a gene associated with mesothelioma. TUBB1 is associated with mesothelioma. Pemetrexed is active in the treatment of mesothelioma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "docetaxel",
+   "object": "TUBB1",
+   "text": "Docetaxel inhibits TUBB1, a gene associated with mesothelioma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "docetaxel",
+   "object": "TUBB2A",
+   "text": "Docetaxel inhibits TUBB2A, a gene associated with mesothelioma.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB2A [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB2A [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TUBB1",
+   "object": "mesothelioma",
+   "text": "TUBB1 is associated with mesothelioma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pemetrexed",
+   "object": "mesothelioma",
+   "text": "Pemetrexed is active in the treatment of mesothelioma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18633241",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18633241",
+    "quote": "Pemetrexed (ALIMTA, LY231514) is a novel, multi targeted antifolate chemotherapy agent that is active in various tumors including mesothelioma, NSCLC, breast, colon and bladder carcinoma.",
+    "detail": "Directly states pemetrexed is active in mesothelioma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "docetaxel",
+   "object": "mesothelioma",
+   "text": "Docetaxel may be effective in treating mesothelioma due to its inhibition of tubulin beta isoforms associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "18633241",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "25430078",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "12023787",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "16291410",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "15117425",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "18633241",
+   "title": "[Pemetrexed].",
+   "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18633241/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25430078",
+   "title": "Nintedanib: first global approval.",
+   "journal": "Drugs",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25430078/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12023787",
+   "title": "Phase I trials of pemetrexed.",
+   "journal": "Seminars in oncology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12023787/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "16291410",
+   "title": "Pemetrexed: a multitargeted antifolate.",
+   "journal": "Clinical therapeutics",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16291410/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "15117425",
+   "title": "Pharmacology and mechanism of action of pemetrexed.",
+   "journal": "Clinical lung cancer",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15117425/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "26585358",
+   "title": "Genetic polymorphisms and paclitaxel- or docetaxel-induced toxicities: A systematic review.",
+   "journal": "Cancer treatment reviews",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26585358/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36191981",
+   "title": "\u03b2-Tubulin Isoforms Related to Docetaxel Sensitivity in 2D and 3D Cultured TNBC Cell Lines.",
+   "journal": "Anticancer research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36191981/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:30:57+00:00"
+ }
+}

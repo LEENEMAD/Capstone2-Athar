@@ -1,0 +1,291 @@
+{
+ "candidate_id": "EFO_0008528__CHEMBL359744",
+ "disease_id": "EFO_0008528",
+ "disease_name": "urothelial carcinoma",
+ "drug_id": "CHEMBL359744",
+ "drug_name": "doxorubicin",
+ "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha. TOP2A is associated with urothelial carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "doxorubicin",
+   "object": "TOP2A",
+   "text": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "urothelial carcinoma",
+   "text": "TOP2A is associated with urothelial carcinoma.",
+   "evidence": [
+    "G1",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "urothelial carcinoma",
+   "text": "Doxorubicin was used in the VESPER trial for the treatment of muscle-invasive bladder cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VESPER",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "urothelial carcinoma",
+   "text": "Doxorubicin is part of the dd-MVAC regimen, which showed improved 3-year progression-free survival in neoadjuvant therapy for muscle-invasive bladder cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: MVAC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "doxorubicin",
+   "object": "urothelial carcinoma",
+   "text": "Doxorubicin may be effective in treating urothelial carcinoma by targeting TOP2A, a key gene associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38142702",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30304985",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "26604440",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "42838705",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39748616",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38142702",
+   "title": "Perioperative dose-dense methotrexate, vinblastine, doxorubicin, and cisplatin in muscle-invasive bladder cancer (VESPER): survival endpoints at 5 years in an open-label, randomised, phase 3 study.",
+   "journal": "The Lancet. Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38142702/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30304985",
+   "title": "Updates and novel treatments in urothelial carcinoma.",
+   "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30304985/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26604440",
+   "title": "Intravesical chemotherapy in non-muscle-invasive bladder cancer.",
+   "journal": "Indian journal of urology : IJU : journal of the Urological Society of India",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26604440/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42838705",
+   "title": "Adamantinoma-like Ewing sarcoma of the bladder.",
+   "journal": "BMJ case reports",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42838705/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39748616",
+   "title": "Safety and Efficacy of Dose-Dense Methotrexate, Vinblastine, Doxorubicin, and Cisplatin with Pegfilgrastim in Japanese Patients with Advanced or Metastatic Urothelial Carcinoma.",
+   "journal": "Chemotherapy",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39748616/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37393350",
+   "title": "Pectolinarigenin inhibits bladder urothelial carcinoma cell proliferation by regulating DNA damage/autophagy pathways.",
+   "journal": "Cell death discovery",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37393350/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "33298978",
+   "title": "Copy number variations in primary tumor, serum and lymph node metastasis of bladder cancer patients treated with radical cystectomy.",
+   "journal": "Scientific reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33298978/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40729680",
+   "title": "Inhibition of UBE2C Promotes Parkin-Mediated K63-Linked Ubiquitination of TOP2A to Induce Senescence and Increase Sensitivity of Doxorubicin in Breast Cancer.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40729680/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:02:55+00:00"
+ }
+}

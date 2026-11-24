@@ -1,0 +1,322 @@
+{
+ "candidate_id": "EFO_0000691__CHEMBL24828",
+ "disease_id": "EFO_0000691",
+ "disease_name": "sarcoma",
+ "drug_id": "CHEMBL24828",
+ "drug_name": "vandetanib",
+ "explanation": "Vandetanib inhibits KDR. Vandetanib inhibits FLT4. KDR is associated with sarcoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "vandetanib",
+   "object": "KDR",
+   "text": "Vandetanib inhibits KDR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "vandetanib",
+   "object": "FLT4",
+   "text": "Vandetanib inhibits FLT4.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FLT4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FLT4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "sarcoma",
+   "text": "KDR is associated with sarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "vandetanib",
+   "object": "multitargeted kinase inhibitor",
+   "text": "Vandetanib is a multitargeted kinase inhibitor exhibiting potent activity against vascular endothelial growth factor receptor-2 (VEGFR-2; KDR) and, to a lesser extent, epidermal growth factor receptor (EGFR) and RET kinase.",
+   "evidence": [
+    "P9"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VEGFR-2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "vandetanib",
+   "object": "sarcoma",
+   "text": "Given vandetanib's inhibition of KDR and FLT4, and their association with sarcoma, vandetanib may be worth investigating for sarcoma treatment.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25662515",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37170983",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24240178",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "37879233",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "23981115",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25662515",
+   "title": "Src protein-tyrosine kinase structure, mechanism, and small molecule inhibitors.",
+   "journal": "Pharmacological research",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25662515/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37170983",
+   "title": "Traditional Chinese Medicine Targeting Sarcoma Virus Oncogene-related Diseases.",
+   "journal": "Current cancer drug targets",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37170983/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24240178",
+   "title": "An update on clinical trials of targeted therapies in thyroid cancer.",
+   "journal": "Current opinion in oncology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24240178/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37879233",
+   "title": "Everolimus in combination with vandetanib in children, adolescents, and young adults: a phase I study.",
+   "journal": "ESMO open",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37879233/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "23981115",
+   "title": "Incidence and relative risk of hepatic toxicity in patients treated with anti-angiogenic tyrosine kinase inhibitors for malignancy.",
+   "journal": "British journal of clinical pharmacology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23981115/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37361584",
+   "title": "Primary intracranial sarcomas: a clinicopathological investigation.",
+   "journal": "Frontiers in oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37361584/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "24093171",
+   "title": "Angiosarcomas and other sarcomas of endothelial origin.",
+   "journal": "Hematology/oncology clinics of North America",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24093171/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "26874741",
+   "title": "The discovery of 2-substituted phenol quinazolines as potent RET kinase inhibitors with improved KDR selectivity.",
+   "journal": "European journal of medicinal chemistry",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26874741/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "17136225",
+   "title": "Vandetanib, a novel multitargeted kinase inhibitor, in cancer therapy.",
+   "journal": "Drugs of today (Barcelona, Spain : 1998)",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17136225/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "24384851",
+   "title": "Malignant vascular tumors--an update.",
+   "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24384851/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "28423517",
+   "title": "Next generation sequencing of extraskeletal myxoid chondrosarcoma.",
+   "journal": "Oncotarget",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28423517/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "27283290",
+   "title": "Prognostic markers and response to vandetanib therapy in sporadic medullary thyroid cancer patients.",
+   "journal": "European journal of endocrinology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27283290/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:34:19+00:00"
+ }
+}

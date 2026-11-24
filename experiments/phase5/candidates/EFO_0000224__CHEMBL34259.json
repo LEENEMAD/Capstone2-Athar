@@ -1,0 +1,269 @@
+{
+ "candidate_id": "EFO_0000224__CHEMBL34259",
+ "disease_id": "EFO_0000224",
+ "disease_name": "acute promyelocytic leukemia",
+ "drug_id": "CHEMBL34259",
+ "drug_name": "methotrexate",
+ "explanation": "Methotrexate inhibits DHFR. DHFR is associated with acute promyelocytic leukemia. Methotrexate was used in maintenance therapy with 6-mercaptopurine for acute promyelocytic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methotrexate",
+   "object": "DHFR",
+   "text": "Methotrexate inhibits DHFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DHFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DHFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "DHFR",
+   "object": "acute promyelocytic leukemia",
+   "text": "DHFR is associated with acute promyelocytic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: DHFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DHFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "methotrexate",
+   "object": "used in combination with ATRA and idarubicin",
+   "text": "Methotrexate was used in combination with all-trans-retinoic acid (ATRA) and idarubicin in a phase 2 protocol for acute promyelocytic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ATRA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "methotrexate",
+   "object": "used in maintenance therapy",
+   "text": "Methotrexate was used in maintenance therapy with 6-mercaptopurine for acute promyelocytic leukemia.",
+   "evidence": [
+    "P1",
+    "P3",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 3422032",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "3422032",
+    "quote": "CR was achieved in 23 patients (68%). Only one patient had leukemic resistance. Other failures were a consequence of post-chemotherapy complications.",
+    "detail": "The abstract reports the use of methotrexate and 6-mercaptopurine in maintenance therapy for acute promyelocytic leukemia, supporting the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "methotrexate",
+   "object": "acute promyelocytic leukemia",
+   "text": "Methotrexate may be effective in treating acute promyelocytic leukemia by targeting DHFR, a gene associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "22715121",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12057059",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "3422032",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "34007366",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "16123994",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "22715121",
+   "title": "All-trans-retinoic acid, idarubicin, and IV arsenic trioxide as initial therapy in acute promyelocytic leukemia (APML4).",
+   "journal": "Blood",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22715121/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12057059",
+   "title": "Acute promyelocytic leukemia.",
+   "journal": "Current treatment options in oncology",
+   "year": 2000,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12057059/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "3422032",
+   "title": "Acute promyelocytic leukemia. Therapy results and prognostic factors.",
+   "journal": "Cancer",
+   "year": 1988,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3422032/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34007366",
+   "title": "Acute Promyelocytic Leukemia: A Long-Term Retrospective Study in Mexico.",
+   "journal": "Journal of hematology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34007366/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "16123994",
+   "title": "Reinduction of relapsed acute promyelocytic leukemia with ATRA and low dose antimetabolite-based chemotherapy.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16123994/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40911784",
+   "title": "PAX3-FOXO1 Drives Targetable Cell State-Dependent Metabolic Vulnerabilities in Rhabdomyosarcoma.",
+   "journal": "Cancer research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40911784/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34601503",
+   "title": "Metformin sensitises hepatocarcinoma cells to methotrexate by targeting dihydrofolate reductase.",
+   "journal": "Cell death & disease",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34601503/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:33:21+00:00"
+ }
+}

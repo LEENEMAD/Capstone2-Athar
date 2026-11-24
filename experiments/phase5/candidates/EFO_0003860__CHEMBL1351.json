@@ -1,0 +1,104 @@
+{
+ "candidate_id": "EFO_0003860__CHEMBL1351",
+ "disease_id": "EFO_0003860",
+ "disease_name": "pancreatic neoplasm",
+ "drug_id": "CHEMBL1351",
+ "drug_name": "carboplatin",
+ "explanation": "Carboplatin can induce apoptosis in human pancreatic carcinoma cell lines. Carboplatin may be effective in treating pancreatic neoplasm through inducing apoptosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "carboplatin",
+   "object": "pancreatic neoplasm",
+   "text": "Carboplatin can induce apoptosis in human pancreatic carcinoma cell lines.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 12569667",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "12569667",
+    "quote": "The combinations of chemotherapeutic drugs were able to induce the apoptosis of human pancreatic carcinoma cell lines.",
+    "detail": "Directly states that carboplatin can induce apoptosis in human pancreatic carcinoma cell lines."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "carboplatin",
+   "object": "pancreatic neoplasm",
+   "text": "Carboplatin may be effective in treating pancreatic neoplasm through inducing apoptosis.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 12569667",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "12569667",
+    "quote": "The combinations of chemotherapeutic drugs were able to induce the apoptosis of human pancreatic carcinoma cell lines.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "12569667",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The combinations of chemotherapeutic drugs were able to induce the apoptosis of human pancreatic carcinoma cell lines."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 12569667"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "12569667",
+   "title": "[Apoptosis of human pancreatic carcinoma cell lines induced by combinations of chemotherapeutic drugs].",
+   "journal": "Zhongguo yi xue ke xue yuan xue bao. Acta Academiae Medicinae Sinicae",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12569667/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:52:45+00:00"
+ }
+}

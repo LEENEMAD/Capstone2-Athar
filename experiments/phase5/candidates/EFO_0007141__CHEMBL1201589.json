@@ -1,0 +1,165 @@
+{
+ "candidate_id": "EFO_0007141__CHEMBL1201589",
+ "disease_id": "EFO_0007141",
+ "disease_name": "allergic conjunctivitis",
+ "drug_id": "CHEMBL1201589",
+ "drug_name": "omalizumab",
+ "explanation": "Given the favorable effect of omalizumab on allergic conjunctivitis symptoms and its use in refractory cases, omalizumab may be worth investigating for patients with severe or refractory allergic conjunctivitis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "omalizumab",
+   "object": "allergic conjunctivitis",
+   "text": "Omalizumab therapy for asthma had a favorable effect on the patients' allergic conjunctivitis symptoms and decreased parameters related to ocular disease severity, improved quality of life and increased %FEV1 values.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FEV1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "omalizumab",
+   "object": "allergic conjunctivitis",
+   "text": "Case reports present promising data on the systemic off-label use of biologicals, such as dupilumab or omalizumab, in refractory VKC or atopic keratoconjunctivitis (AKC).",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: AKC, VKC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "omalizumab",
+   "object": "allergic conjunctivitis",
+   "text": "Given the favorable effect of omalizumab on allergic conjunctivitis symptoms and its use in refractory cases, omalizumab may be worth investigating for patients with severe or refractory allergic conjunctivitis.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 34426862",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34426862",
+    "quote": "Omalizumab therapy for asthma had a favorable effect on the patients' allergic conjunctivitis symptoms and decreased parameters related to ocular disease severity, improved quality of life and increased %FEV1values.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34426862",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Omalizumab therapy for asthma had a favorable effect on the patients' allergic conjunctivitis symptoms and decreased parameters related to ocular disease severity, improved quality of life and increased %FEV1values."
+     },
+     {
+      "id": "P2",
+      "pmid": "38363381",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In addition, case reports present promising data on the systemic off-label use of biologicals, such as dupilumab or omalizumab, in refractory VKC or atopic keratoconjunctivitis (AKC)."
+     },
+     {
+      "id": "P3",
+      "pmid": "40174899",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: benefit in PMID 34426862; limited in PMID 38363381"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34426862",
+   "title": "Effects of omalizumab on allergic conjunctivitis.",
+   "journal": "International ophthalmology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34426862/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38363381",
+   "title": "[New and future treatment approaches for allergic conjunctivitis].",
+   "journal": "Die Ophthalmologie",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38363381/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40174899",
+   "title": "Contact Urticaria and Related Conditions: Clinical Review.",
+   "journal": "Contact dermatitis",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40174899/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 3,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T04:20:24+00:00"
+ }
+}

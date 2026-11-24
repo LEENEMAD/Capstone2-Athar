@@ -1,0 +1,184 @@
+{
+ "candidate_id": "EFO_0004992__CHEMBL1200735",
+ "disease_id": "EFO_0004992",
+ "disease_name": "Otitis media",
+ "drug_id": "CHEMBL1200735",
+ "drug_name": "moxifloxacin",
+ "explanation": "Moxifloxacin was effective in treating a brain abscess secondary to otitis media with Ureaplasma parvum in a patient with granulomatosis with polyangiitis. Moxifloxacin may be effective in treating otitis media, especially in cases involving Ureaplasma parvum or in immunocompromised patients.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "moxifloxacin",
+   "object": "otitis media",
+   "text": "Moxifloxacin was effective in treating a brain abscess secondary to otitis media with Ureaplasma parvum in a patient with granulomatosis with polyangiitis.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36580229",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36580229",
+    "quote": "The patient finally improved under antibiotic therapy with moxifloxacin and doxycycline.",
+    "detail": "The abstract directly states the patient improved under moxifloxacin therapy."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "moxifloxacin",
+   "object": "otitis media",
+   "text": "Moxifloxacin was part of the standard antibiotic therapy for a patient with otitis media and mastoiditis.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "36580229",
+    "quote": "",
+    "detail": "The abstract does not mention otitis media or mastoiditis."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "moxifloxacin",
+   "object": "otitis media",
+   "text": "Moxifloxacin may be effective in treating otitis media, especially in cases involving Ureaplasma parvum or in immunocompromised patients.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 36580229",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "36580229",
+    "quote": "The patient finally improved under antibiotic therapy with moxifloxacin and doxycycline.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "14726904",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41726690",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "32210362",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "36580229",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The patient finally improved under antibiotic therapy with moxifloxacin and doxycycline."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 36580229"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "14726904",
+   "title": "Antimicrobial treatment guidelines for acute bacterial rhinosinusitis.",
+   "journal": "Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14726904/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41726690",
+   "title": "Nanowire-Mediated Eradication of Polymicrobial Biofilms.",
+   "journal": "ACS omega",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41726690/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32210362",
+   "title": "Exploring metabolic adaptation of Streptococcus pneumoniae to antibiotics.",
+   "journal": "The Journal of antibiotics",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32210362/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36580229",
+   "title": "Brain abscess with Ureaplasma parvum in a patient with granulomatosis with polyangiitis.",
+   "journal": "Infection",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36580229/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:29:37+00:00"
+ }
+}

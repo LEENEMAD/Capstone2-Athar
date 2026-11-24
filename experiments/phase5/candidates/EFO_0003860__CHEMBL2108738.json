@@ -1,0 +1,186 @@
+{
+ "candidate_id": "EFO_0003860__CHEMBL2108738",
+ "disease_id": "EFO_0003860",
+ "disease_name": "pancreatic neoplasm",
+ "drug_id": "CHEMBL2108738",
+ "drug_name": "nivolumab",
+ "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with pancreatic neoplasm. The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "nivolumab",
+   "object": "PDCD1",
+   "text": "Nivolumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "pancreatic neoplasm",
+   "text": "PDCD1 is associated with pancreatic neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "nivolumab",
+   "object": "PDCD1",
+   "text": "The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "matches a mechanism whose source text is incomplete",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35107396",
+    "quote": "",
+    "detail": "The abstract does not discuss the mechanism of nivolumab or PD-1 inhibition."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "nivolumab",
+   "object": "pancreatic neoplasm",
+   "text": "Nivolumab may be effective in treating pancreatic neoplasm as it targets the PD-1 pathway, which is involved in the growth, migration, and invasion of pancreatic ductal adenocarcinoma cells.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "nivolumab",
+   "object": "pancreatic neoplasm",
+   "text": "Nivolumab may be effective in treating pancreatic neoplasm by targeting the PD-1 pathway, which regulates growth, migration, and invasion of pancreatic ductal adenocarcinoma cells.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35804822",
+   "title": "Endogenous Pancreatic Cancer Cell PD-1 Activates MET and Induces Epithelial-Mesenchymal Transition to Promote Cancer Progression.",
+   "journal": "Cancers",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35804822/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35107396",
+   "title": "Adverse cutaneous toxicities by PD-1/PD-L1 immune checkpoint inhibitors: pathogenesis, treatment, and surveillance.",
+   "journal": "Cutaneous and ocular toxicology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35107396/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:41:08+00:00"
+ }
+}

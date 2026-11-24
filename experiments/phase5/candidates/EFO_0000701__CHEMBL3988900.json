@@ -1,0 +1,200 @@
+{
+ "candidate_id": "EFO_0000701__CHEMBL3988900",
+ "disease_id": "EFO_0000701",
+ "disease_name": "skin disease",
+ "drug_id": "CHEMBL3988900",
+ "drug_name": "zinc oxide",
+ "explanation": "Zinc oxide nanoparticles were prepared and used in a semi-solid gel formulation for the treatment of skin diseases, specifically Malassezia infections. Zinc oxide nanoparticles were shown to have strong anti-fungal activity against Malassezia, a common cause of skin diseases. Given zinc oxide's demonstrated anti-fungal activity and its use in treating various skin conditions, zinc oxide may be effective in treating other types of skin diseases beyond Malassezia infections and psoriasis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "zinc oxide",
+   "object": "skin disease",
+   "text": "Zinc oxide nanoparticles were prepared and used in a semi-solid gel formulation for the treatment of skin diseases, specifically Malassezia infections.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30964020",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30964020",
+    "quote": "The veterinary clinical studies indicated that the prepared gel is highly suitable for treatment of Malassezia.",
+    "detail": "The abstract directly states the suitability of the gel for treating Malassezia infections."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "zinc oxide",
+   "object": "skin disease",
+   "text": "Zinc oxide nanoparticles were shown to have strong anti-fungal activity against Malassezia, a common cause of skin diseases.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30964020",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30964020",
+    "quote": "The anti-fungal studies indicated that the prepared nanoparticles exhibit strong anti-fungal activity and the minimum concentration needed is 10 mg/ml.",
+    "detail": "The abstract directly states the strong anti-fungal activity of the nanoparticles against the specified fungus."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "zinc oxide",
+   "object": "skin disease",
+   "text": "Given zinc oxide's demonstrated anti-fungal activity and its use in treating various skin conditions, zinc oxide may be effective in treating other types of skin diseases beyond Malassezia infections and psoriasis.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 36888703",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "36888703",
+    "quote": "This research leads to a highly effective strategy for acne treatment through the interface engineering of ultrasound response.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36888703",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This research leads to a highly effective strategy for acne treatment through the interface engineering of ultrasound response."
+     },
+     {
+      "id": "P2",
+      "pmid": "19967332",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "30128258",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "42349732",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30964020",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 36888703"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36888703",
+   "title": "Ultrasound-triggered interfacial engineering-based microneedle for bacterial infection acne treatment.",
+   "journal": "Science advances",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36888703/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19967332",
+   "title": "[Topical therapy of perianal eczema].",
+   "journal": "Der Hautarzt; Zeitschrift fur Dermatologie, Venerologie, und verwandte Gebiete",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19967332/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30128258",
+   "title": "Single-Step Selective Laser Writing of Flexible Photodetectors for Wearable Optoelectronics.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30128258/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42349732",
+   "title": "A light-controlled hydrogel for regulating oxidative stress in the treatment of psoriasis.",
+   "journal": "International journal of pharmaceutics",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42349732/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30964020",
+   "title": "Ketoconazole-conjugated ZnO nanoparticles based semi-solid formulation and study their impacts on skin disease.",
+   "journal": "IET nanobiotechnology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30964020/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:40:27+00:00"
+ }
+}

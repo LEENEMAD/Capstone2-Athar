@@ -1,0 +1,210 @@
+{
+ "candidate_id": "EFO_0003047__CHEMBL1201564",
+ "disease_id": "EFO_0003047",
+ "disease_name": "hepatitis C virus infection",
+ "drug_id": "CHEMBL1201564",
+ "drug_name": "interferon gamma-1b",
+ "explanation": "Interferon gamma-1b activates IFNGR1. Interferon gamma-1b activates IFNGR2. IFNGR1 is associated with hepatitis C virus infection. IFNGR2 is associated with hepatitis C virus infection. Interferon gamma-1b may be a potential treatment for keloids, which are associated with IFNGR1.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "interferon gamma-1b",
+   "object": "IFNGR1",
+   "text": "Interferon gamma-1b activates IFNGR1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist IFNGR1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist IFNGR1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "interferon gamma-1b",
+   "object": "IFNGR2",
+   "text": "Interferon gamma-1b activates IFNGR2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist IFNGR2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist IFNGR2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "IFNGR1",
+   "object": "hepatitis C virus infection",
+   "text": "IFNGR1 is associated with hepatitis C virus infection.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: IFNGR1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: IFNGR1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "IFNGR2",
+   "object": "hepatitis C virus infection",
+   "text": "IFNGR2 is associated with hepatitis C virus infection.",
+   "evidence": [
+    "G2",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: IFNGR2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: IFNGR2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "interferon gamma-1b",
+   "object": "IFNGR1",
+   "text": "Interferon gamma-1b may be a potential treatment for keloids, which are associated with IFNGR1.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 40827246",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40827246",
+    "quote": "Interferon gamma-1b targeting IFNGR1 might be a potential strategy for the treatment of keloids, and this discovery opened up a new direction for the treatment of keloids.",
+    "detail": "states that interferon gamma-1b targeting IFNGR1 might be a potential strategy for keloid treatment"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "interferon gamma-1b",
+   "object": "hepatitis C virus infection",
+   "text": "Interferon gamma-1b may be effective in treating hepatitis C virus infection by modulating IFNGR1 and IFNGR2.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30949319",
+   "title": "A gene variation of Interferon Gamma Receptor-I promoter (rs1327474A>G) and chronic hepatitis C virus infection.",
+   "journal": "Gastroenterology and hepatology from bed to bench",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30949319/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41757584",
+   "title": "Association of IFN-\u03b3 and IFN-\u03b3 Receptor-1 Genes Polymorphisms with Hepatitis C Virus Infection Chronicity and Severity in Pakistani Patients.",
+   "journal": "Viral immunology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41757584/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40827246",
+   "title": "Ubiquitin-related Protein IFNGR1 as Causal Factor and Drug Target for Keloids: A Mendelian Randomization Analysis.",
+   "journal": "Plastic and reconstructive surgery. Global open",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40827246/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:52:03+00:00"
+ }
+}

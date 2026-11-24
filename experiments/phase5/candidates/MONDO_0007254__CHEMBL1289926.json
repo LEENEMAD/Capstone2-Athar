@@ -1,0 +1,307 @@
+{
+ "candidate_id": "MONDO_0007254__CHEMBL1289926",
+ "disease_id": "MONDO_0007254",
+ "disease_name": "breast cancer",
+ "drug_id": "CHEMBL1289926",
+ "drug_name": "axitinib",
+ "explanation": "Axitinib inhibits KDR. Axitinib inhibits FLT4. KDR is associated with breast cancer. FLT4 is associated with breast cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "axitinib",
+   "object": "KDR",
+   "text": "Axitinib inhibits KDR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "axitinib",
+   "object": "FLT4",
+   "text": "Axitinib inhibits FLT4.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FLT4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FLT4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "breast cancer",
+   "text": "KDR is associated with breast cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "FLT4",
+   "object": "breast cancer",
+   "text": "FLT4 is associated with breast cancer.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: FLT4 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FLT4 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "axitinib",
+   "object": "FOSL2 and Wnt5a",
+   "text": "Axitinib may inhibit FOSL2 and Wnt5a, which are critical for VEGF-independent angiogenesis in breast cancer-associated fibroblasts.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FOSL2, VEGF",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "axitinib",
+   "object": "breast cancer",
+   "text": "Axitinib may inhibit angiogenesis and tumor growth in breast cancer by targeting KDR, FLT4, and potentially FOSL2 and Wnt5a.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FOSL2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33754039",
+   "title": "FOSL2 promotes VEGF-independent angiogenesis by transcriptionnally activating Wnt5a in breast cancer-associated fibroblasts.",
+   "journal": "Theranostics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33754039/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18985183",
+   "title": "Gateways to clinical trials.",
+   "journal": "Methods and findings in experimental and clinical pharmacology",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18985183/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36685928",
+   "title": "Prognostic implication and immunotherapy response prediction of a ubiquitination-related gene signature in breast cancer.",
+   "journal": "Frontiers in genetics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36685928/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "31318171",
+   "title": "What is normal? Apelin and VEGFA, drivers of tumor vessel abnormality.",
+   "journal": "EMBO molecular medicine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31318171/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38658232",
+   "title": "Profile of adverse drug reactions reported via the Continuum+ platform: Results from three-year regional follow-up.",
+   "journal": "Therapie",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38658232/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37120792",
+   "title": "Association between vascular ultrasound features and DNA sequencing in breast cancer: a preliminary study.",
+   "journal": "Discover oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37120792/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38007774",
+   "title": "Molecular Mechanism Analysis of Protopine Against Triple Negative Breast Cancer.",
+   "journal": "Studies in health technology and informatics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38007774/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31571972",
+   "title": "Personalized treatment options for thyroid cancer: current perspectives.",
+   "journal": "Pharmacogenomics and personalized medicine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31571972/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30194077",
+   "title": "Copy Number Alterations in Tumor Genomes Deleting Antineoplastic Drug Targets Partially Compensated by Complementary Amplifications.",
+   "journal": "Cancer genomics & proteomics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30194077/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "33369669",
+   "title": "Differences in Genomic Alterations Between Brain Metastases and Primary Tumors.",
+   "journal": "Neurosurgery",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33369669/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38970069",
+   "title": "Molecular alterations and prognosis of breast cancer with cutaneous metastasis.",
+   "journal": "Diagnostic pathology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38970069/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "33277378",
+   "title": "Histone chaperone APLF level dictates the implantation of mouse embryos.",
+   "journal": "Journal of cell science",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33277378/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:06:36+00:00"
+ }
+}

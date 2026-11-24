@@ -1,0 +1,288 @@
+{
+ "candidate_id": "EFO_0004264__CHEMBL23",
+ "disease_id": "EFO_0004264",
+ "disease_name": "vascular disease",
+ "drug_id": "CHEMBL23",
+ "drug_name": "diltiazem",
+ "explanation": "Diltiazem acts as a blocker of CACNA1D, a calcium voltage-gated channel subunit. Diltiazem acts as a blocker of CACNA1C, a calcium voltage-gated channel subunit. CACNA1D is associated with vascular disease with an evidence score of 0.79. Diltiazem has been used to treat patients with Raynaud's phenomenon, a condition associated with vascular disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "diltiazem",
+   "object": "CACNA1D",
+   "text": "Diltiazem acts as a blocker of CACNA1D, a calcium voltage-gated channel subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1D [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1D [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "diltiazem",
+   "object": "CACNA1C",
+   "text": "Diltiazem acts as a blocker of CACNA1C, a calcium voltage-gated channel subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1C [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1C [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CACNA1D",
+   "object": "vascular disease",
+   "text": "CACNA1D is associated with vascular disease with an evidence score of 0.79.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA1D associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1D associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "diltiazem",
+   "object": "vascular disease",
+   "text": "Diltiazem has been used to treat patients with Raynaud's phenomenon, a condition associated with vascular disease.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 3881908",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "3881908",
+    "quote": "Raynaud's phenomenon: pathophysiologic features and treatment with calcium-channel blockers.",
+    "detail": "abstract states the claim's content directly"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "diltiazem",
+   "object": "vascular disease",
+   "text": "Given diltiazem's mechanism as a blocker of CACNA1D and CACNA1C, and its use in treating vascular-related conditions like Raynaud's phenomenon, diltiazem may be worth investigating for vascular disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 3881908)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "3881908",
+    "quote": "Low doses of verapamil were ineffective but both diltiazem and nifedipine produced subjective improvement in 60 to 90% of cases.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "9131913",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "33729854",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29196781",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "3881908",
+      "finding": "negative",
+      "verdict": "partially_supports",
+      "quote": "Low doses of verapamil were ineffective but both diltiazem and nifedipine produced subjective improvement in 60 to 90% of cases."
+     },
+     {
+      "id": "P5",
+      "pmid": "15538107",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Further lowering of albuminuria may be achieved by adding either a nondihydropyridine calcium antagonist such as verapamil or diltiazem, or aldosterone receptor blockers."
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 3881908; limited in PMID 15538107"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "9131913",
+   "title": "[Nicardipine-induced gingival hyperplasia].",
+   "journal": "Neurologia (Barcelona, Spain)",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9131913/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33729854",
+   "title": "Diltiazem Does Not Prevent Postoperative Atrial Fibrillation After Thoracoscopic Lobectomy.",
+   "journal": "Innovations (Philadelphia, Pa.)",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33729854/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29196781",
+   "title": "Acute Pulmonary Vasodilator Testing and Long-Term Clinical Course in Segmental Pulmonary Vascular Disease.",
+   "journal": "Pediatric cardiology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29196781/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "3881908",
+   "title": "Raynaud's phenomenon: pathophysiologic features and treatment with calcium-channel blockers.",
+   "journal": "The American journal of cardiology",
+   "year": 1985,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3881908/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "15538107",
+   "title": "Implications of albuminuria on kidney disease progression.",
+   "journal": "Journal of clinical hypertension (Greenwich, Conn.)",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15538107/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "26024096",
+   "title": "Genetic dissection of horizontal cell inhibitory signaling in mice in complete darkness in vivo.",
+   "journal": "Investigative ophthalmology & visual science",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26024096/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "26476274",
+   "title": "Calcium channel genes associated with bipolar disorder modulate lithium's amplification of circadian rhythms.",
+   "journal": "Neuropharmacology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26476274/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39091742",
+   "title": "DREAMER: Exploring Common Mechanisms of Adverse Drug Reactions and Disease Phenotypes through Network-Based Analysis.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39091742/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "19215628",
+   "title": "Extracting a needle from a haystack: reanalysis of whole genome data reveals a readily translatable finding.",
+   "journal": "Psychological medicine",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19215628/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:52:53+00:00"
+ }
+}

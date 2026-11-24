@@ -1,0 +1,231 @@
+{
+ "candidate_id": "MONDO_0001187__CHEMBL105",
+ "disease_id": "MONDO_0001187",
+ "disease_name": "urinary bladder cancer",
+ "drug_id": "CHEMBL105",
+ "drug_name": "mitomycin",
+ "explanation": "Mitomycin activates POR (cytochrome p450 oxidoreductase). POR is associated with urinary bladder cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "mitomycin",
+   "object": "POR",
+   "text": "Mitomycin activates POR (cytochrome p450 oxidoreductase).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme POR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme POR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "POR",
+   "object": "urinary bladder cancer",
+   "text": "POR is associated with urinary bladder cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: POR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "mitomycin",
+   "object": "interleukin-6",
+   "text": "Mitomycin C is associated with upregulated interleukin-6 levels in urinary bladder cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37312727",
+    "quote": "",
+    "detail": "abstract does not mention mitomycin C's association with upregulated interleukin-6 levels in urinary bladder cancer"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "mitomycin",
+   "object": "IGF-1R",
+   "text": "Mitomycin C sensitizes urinary bladder cancer cells to IGF-1R blockage.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IGF-1R",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "mitomycin",
+   "object": "urinary bladder cancer",
+   "text": "Mitomycin C may be effective in treating urinary bladder cancer by targeting IGF-1R signaling and reducing interleukin-6 levels.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IGF-1R",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37312727",
+   "title": "Systemic Interleukin-6 Response after Intravesical Instillation of Bacillus Calmette-Gu\u00e9rin and Mitomycin C in Superficial Bladder Cancer.",
+   "journal": "Archives of Razi Institute",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37312727/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "11453542",
+   "title": "Blockage of IGF-1R signaling sensitizes urinary bladder cancer cells to mitomycin-mediated cytotoxicity.",
+   "journal": "Cell research",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11453542/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40102068",
+   "title": "Assessing the clinical efficacy of neoadjuvant intravesical Mitomycin C in na\u00efve non-muscle invasive urinary bladder cancer: A systematic review and meta-analysis.",
+   "journal": "Current problems in cancer",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40102068/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15606333",
+   "title": "Advances in intravesical therapy of urinary bladder cancer.",
+   "journal": "Expert review of anticancer therapy",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15606333/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "27596297",
+   "title": "Comparison of the combination therapy of bacillus Calmette-Gu\u00e9rin and mitomycin C with the monotherapy for non-muscle-invasive bladder cancer: a meta-analysis.",
+   "journal": "Neoplasma",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27596297/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "522865",
+   "title": "DNA crosslinking, sister-chromatid exchange and specific-locus mutations.",
+   "journal": "Mutation research",
+   "year": 1979,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/522865/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "19509245",
+   "title": "Roles of DNA repair and reductase activity in the cytotoxicity of the hypoxia-activated dinitrobenzamide mustard PR-104A.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19509245/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:03:46+00:00"
+ }
+}

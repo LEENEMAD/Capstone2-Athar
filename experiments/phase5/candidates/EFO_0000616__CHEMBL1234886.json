@@ -1,0 +1,345 @@
+{
+ "candidate_id": "EFO_0000616__CHEMBL1234886",
+ "disease_id": "EFO_0000616",
+ "disease_name": "neoplasm",
+ "drug_id": "CHEMBL1234886",
+ "drug_name": "oxygen",
+ "explanation": "Oxygen targets MT-CO1. Oxygen targets NOX1. MT-CO1 is associated with neoplasm. NOX1 is associated with neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "oxygen",
+   "object": "MT-CO1",
+   "text": "Oxygen targets MT-CO1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MT-CO1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MT-CO1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "oxygen",
+   "object": "NOX1",
+   "text": "Oxygen targets NOX1.",
+   "evidence": [
+    "G5"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target NOX1 [G5]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target NOX1 [G5]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "MT-CO1",
+   "object": "neoplasm",
+   "text": "MT-CO1 is associated with neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MT-CO1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MT-CO1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "NOX1",
+   "object": "neoplasm",
+   "text": "NOX1 is associated with neoplasm.",
+   "evidence": [
+    "G5"
+   ],
+   "status": "supported",
+   "reason": "graph: NOX1 associated with disease [G5]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NOX1 associated with disease [G5]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "oxygen",
+   "object": "neoplasm",
+   "text": "Oxygen is associated with neoplasm in various contexts, including pediatric limb length inequality and neurological symptoms in COVID-19 patients.",
+   "evidence": [
+    "P1",
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: COVID-19",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "oxygen",
+   "object": "neoplasm",
+   "text": "Oxygen may be investigated for its role in neoplasm through its interaction with mitochondrial genes and oxidative stress pathways.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34809790",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35203956",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29066502",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38801772",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28292946",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34809790",
+   "title": "Assessment of Pediatric Limb Length Inequality.",
+   "journal": "Clinics in podiatric medicine and surgery",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34809790/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35203956",
+   "title": "Neurological Prognostic Factors in Hospitalized Patients with COVID-19.",
+   "journal": "Brain sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35203956/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29066502",
+   "title": "ROS-induced near-homozygous genomes in thyroid cancer.",
+   "journal": "Endocrine-related cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29066502/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38801772",
+   "title": "A Versatile Cryomicroneedle Patch for Traceable Photodynamic Therapy.",
+   "journal": "Advanced materials (Deerfield Beach, Fla.)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38801772/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28292946",
+   "title": "NOX2-dependent immunosuppression in chronic myelomonocytic leukemia.",
+   "journal": "Journal of leukocyte biology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28292946/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30728892",
+   "title": "A Nonsense Mitochondrial DNA Mutation Associates with Dysfunction of HIF1\u03b1 in a Von Hippel-Lindau Renal Oncocytoma.",
+   "journal": "Oxidative medicine and cellular longevity",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30728892/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41867887",
+   "title": "Metabolic pathways and chemotherapy resistance in acute myeloid leukemia (AML): Insights into Enoyl-CoA hydratase domain-containing protein 3 (ECHDC3) as a potential therapeutic target.",
+   "journal": "Cancer pathogenesis and therapy",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41867887/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37055935",
+   "title": "Copper metabolism in cell death and autophagy.",
+   "journal": "Autophagy",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37055935/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "23223015",
+   "title": "Mitochondrial antibiograms in personalized medicine.",
+   "journal": "Human molecular genetics",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23223015/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "22818854",
+   "title": "Discovery of serum biomarkers implicated in the onset and progression of serous ovarian cancer in a rat model using iTRAQ technique.",
+   "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22818854/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "32939577",
+   "title": "Digital PCR-based plasma cell-free DNA mutation analysis for early-stage pancreatic tumor diagnosis and surveillance.",
+   "journal": "Journal of gastroenterology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32939577/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "29741264",
+   "title": "Genetic basis of congenital erythrocytosis.",
+   "journal": "International journal of laboratory hematology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29741264/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:49:34+00:00"
+ }
+}

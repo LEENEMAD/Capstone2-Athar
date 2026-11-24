@@ -1,0 +1,241 @@
+{
+ "candidate_id": "EFO_0000565__CHEMBL18442",
+ "disease_id": "EFO_0000565",
+ "disease_name": "leukemia",
+ "drug_id": "CHEMBL18442",
+ "drug_name": "plerixafor",
+ "explanation": "Plerixafor is a partial agonist of CXCR4. CXCR4 is associated with leukemia. Plerixafor has been suggested as a therapeutic target for acute myeloid leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "plerixafor",
+   "object": "CXCR4",
+   "text": "Plerixafor is a partial agonist of CXCR4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug partial agonist CXCR4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug partial agonist CXCR4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CXCR4",
+   "object": "leukemia",
+   "text": "CXCR4 is associated with leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CXCR4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CXCR4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "plerixafor",
+   "object": "CXCR4",
+   "text": "The mechanism of action of plerixafor involves disrupting the CXCR4/CXCL12 axis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CXCL12",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "plerixafor",
+   "object": "leukemia",
+   "text": "Plerixafor has been suggested as a therapeutic target for acute myeloid leukemia.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39261603",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39261603",
+    "quote": "Finally, this paper extensively discusses drugs that specifically target the CXCL12-CXCR4 axis, including plerixafor/AMD3100, ulocuplumab, peptide E5, and motixafortide, shedding light on their potential therapeutic value in the treatment of AML.",
+    "detail": "The abstract explicitly mentions plerixafor as a drug targeting the CXCL12-CXCR4 axis with potential therapeutic value in AML."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "plerixafor",
+   "object": "leukemia",
+   "text": "Plerixafor may be worth investigating for its potential in treating acute myeloid leukemia due to its role in disrupting the CXCR4/CXCL12 axis and its association with leukemia.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CXCL12",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33080779",
+   "title": "Hyperleukocytosis and Leukostasis in Acute Myeloid Leukemia: Can a Better Understanding of the Underlying Molecular Pathophysiology Lead to Novel Treatments?",
+   "journal": "Cells",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33080779/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28916148",
+   "title": "Chemokine receptor - Directed imaging and therapy.",
+   "journal": "Methods (San Diego, Calif.)",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28916148/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34657533",
+   "title": "Current status of drug repositioning in hematology.",
+   "journal": "Expert review of hematology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34657533/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37871305",
+   "title": "Gata2 noncoding genetic variation as a determinant of hematopoietic stem/progenitor cell mobilization efficiency.",
+   "journal": "Blood advances",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37871305/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39261603",
+   "title": "CXCR4 as a therapeutic target in acute myeloid leukemia.",
+   "journal": "Leukemia",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39261603/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37497001",
+   "title": "CXCL12-CXCR4/CXCR7 Axis in Cancer: from Mechanisms to Clinical Applications.",
+   "journal": "International journal of biological sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37497001/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37290799",
+   "title": "Theranostics in Hematooncology.",
+   "journal": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37290799/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "41740078",
+   "title": "WBC Growth Factors: ASCO Guideline Update.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41740078/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:38:38+00:00"
+ }
+}

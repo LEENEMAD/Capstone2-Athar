@@ -1,0 +1,167 @@
+{
+ "candidate_id": "MONDO_0044881__CHEMBL1619",
+ "disease_id": "MONDO_0044881",
+ "disease_name": "hematopoietic and lymphoid cell neoplasm",
+ "drug_id": "CHEMBL1619",
+ "drug_name": "cladribine",
+ "explanation": "Cladribine targets POLE (DNA polymerase epsilon, catalytic subunit). POLE is associated with hematopoietic and lymphoid cell neoplasm. Cladribine targets POLA1 (DNA polymerase alpha 1, catalytic subunit).",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cladribine",
+   "object": "POLE",
+   "text": "Cladribine targets POLE (DNA polymerase epsilon, catalytic subunit).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target POLE [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target POLE [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "POLE",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "POLE is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: POLE associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLE associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "cladribine",
+   "object": "POLA1",
+   "text": "Cladribine targets POLA1 (DNA polymerase alpha 1, catalytic subunit).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target POLA1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target POLA1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "cladribine",
+   "object": "POLE mutations",
+   "text": "Cladribine binding affinity is affected by POLE mutations, particularly the P286R variant.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: P286R",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "cladribine",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "Cladribine may be effective in treating hematopoietic and lymphoid cell neoplasm by targeting POLE mutations, especially the P286R variant.",
+   "evidence": [
+    "P1",
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: P286R",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36314330",
+   "title": "An in silico analysis of the impact of POLE mutations on cladribine docking.",
+   "journal": "European review for medical and pharmacological sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36314330/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:51:54+00:00"
+ }
+}

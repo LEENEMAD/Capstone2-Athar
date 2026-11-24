@@ -1,0 +1,219 @@
+{
+ "candidate_id": "EFO_0003931__CHEMBL384467",
+ "disease_id": "EFO_0003931",
+ "disease_name": "bone fracture",
+ "drug_id": "CHEMBL384467",
+ "drug_name": "dexamethasone",
+ "explanation": "Dexamethasone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with bone fracture. Dexamethasone can cause bone fracture, as evidenced by its association with osteonecrosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dexamethasone",
+   "object": "NR3C1",
+   "text": "Dexamethasone acts as an agonist on the NR3C1 gene.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "bone fracture",
+   "text": "The NR3C1 gene is associated with bone fracture.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "dexamethasone",
+   "object": "AEBP1",
+   "text": "AEBP1 is involved in restoring osteoblastic differentiation under dexamethasone treatment by activating the PI3K/AKT pathway.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: AEBP1, AKT, PI3K",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "dexamethasone",
+   "object": "bone fracture",
+   "text": "Dexamethasone can cause bone fracture, as evidenced by its association with osteonecrosis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 20947430",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "20947430",
+    "quote": "dexamethasone caused more adverse effects, including infection, bone fracture, osteonecrosis, mood and behaviour problems, and myopathy.",
+    "detail": "directly states the association between dexamethasone and bone fracture"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "dexamethasone",
+   "object": "bone fracture",
+   "text": "Dexamethasone may be worth investigating for bone fracture due to its association with NR3C1 and AEBP1 pathways, and its known effects on bone health.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: AEBP1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39358837",
+   "title": "AEBP1 restores osteoblastic differentiation under dexamethasone treatment by activating PI3K/AKT signalling.",
+   "journal": "Clinical and experimental pharmacology & physiology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39358837/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "20947430",
+   "title": "Glucocorticoid use in acute lymphoblastic leukaemia.",
+   "journal": "The Lancet. Oncology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20947430/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36374260",
+   "title": "Management of Chronic Nasal Pain Developing After Rhinoseptoplasty or Nasal Trauma.",
+   "journal": "Facial plastic surgery & aesthetic medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36374260/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41353981",
+   "title": "A hierarchical dexamethasone-loaded zeolitic imidazolate framework-8 hybrid coating on biodegradable ZnCu alloys for coordinated immuno-angiogenic-osteogenic and antibacterial regulation in inflammation-impaired fracture healing.",
+   "journal": "Biomaterials",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41353981/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40503003",
+   "title": "Perioperative dexamethasone: Effects on length of stay, perioperative outcomes, and safety in isolated lower extremity long bone fracture fixation.",
+   "journal": "Journal of clinical orthopaedics and trauma",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40503003/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "29685454",
+   "title": "Pathophysiology of Glucocorticoid Signaling.",
+   "journal": "Annales d'endocrinologie",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29685454/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:53:18+00:00"
+ }
+}

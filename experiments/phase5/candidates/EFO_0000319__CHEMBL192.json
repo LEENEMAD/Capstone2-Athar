@@ -1,0 +1,305 @@
+{
+ "candidate_id": "EFO_0000319__CHEMBL192",
+ "disease_id": "EFO_0000319",
+ "disease_name": "cardiovascular disease",
+ "drug_id": "CHEMBL192",
+ "drug_name": "sildenafil",
+ "explanation": "Sildenafil inhibits PDE5A. PDE5A is associated with cardiovascular disease. Sildenafil was associated with significantly reduced risks of all-cause mortality, myocardial infarction, stroke, venous thromboembolism, and dementia in men with erectile dysfunction. Sildenafil may be worth investigating for its potential to reduce cardiovascular risks in men with erectile dysfunction.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "sildenafil",
+   "object": "PDE5A",
+   "text": "Sildenafil inhibits PDE5A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDE5A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDE5A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDE5A",
+   "object": "cardiovascular disease",
+   "text": "PDE5A is associated with cardiovascular disease.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: PDE5A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDE5A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "sildenafil",
+   "object": "cardiovascular disease",
+   "text": "Sildenafil was associated with significantly reduced risks of all-cause mortality, myocardial infarction, stroke, venous thromboembolism, and dementia in men with erectile dysfunction.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39532245",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39532245",
+    "quote": "Tadalafil and sildenafil were associated with significantly reduced risks of all-cause mortality (RR 0.66/0.76), myocardial infarction (0.73/0.83), stroke (0.66/0.78), venous thromboembolism (0.79/0.80), and dementia (0.68/0.75) in erectile dysfunction patients, with tadalafil showing more significant benefits.",
+    "detail": "The abstract directly states the reduced risks of all-cause mortality, myocardial infarction, stroke, venous thromboembolism, and dementia associated with sildenafil use in men with erectile dysfunction."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "sildenafil",
+   "object": "cardiovascular disease",
+   "text": "Sildenafil is contraindicated in those taking organic nitrates and should be used with caution in patients with active coronary ischemia and heart failure.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: should be used",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "sildenafil",
+   "object": "cardiovascular disease",
+   "text": "Sildenafil may be worth investigating for its potential to reduce cardiovascular risks in men with erectile dysfunction.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 10684547",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10684547",
+    "quote": "When used with discretion, sildenafil is safe, effective, and has the potential to greatly enhance quality of life in the relatively large proportion of the population with heart disease.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39532245",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Erectile dysfunction and lower urinary tract symptoms, from benign prostatic hyperplasia and bladder neck obstructions, are prevalent in men and associated with an increased risk of cardiovascular diseases."
+     },
+     {
+      "id": "P2",
+      "pmid": "21711956",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "10684547",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "When used with discretion, sildenafil is safe, effective, and has the potential to greatly enhance quality of life in the relatively large proportion of the population with heart disease."
+     },
+     {
+      "id": "P4",
+      "pmid": "10503571",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 10684547; limited in PMID 39532245"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39532245",
+   "title": "Benefits of Tadalafil and Sildenafil on Mortality, Cardiovascular Disease, and Dementia.",
+   "journal": "The American journal of medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39532245/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "21711956",
+   "title": "Erectile dysfunction.",
+   "journal": "BMJ clinical evidence",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21711956/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "10684547",
+   "title": "Viagra and Cardiovascular Disease.",
+   "journal": "Journal of cardiovascular pharmacology and therapeutics",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10684547/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "10503571",
+   "title": "Cardiovascular effects of sildenafil citrate and recommendations for its use.",
+   "journal": "The American journal of cardiology",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10503571/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30767749",
+   "title": "Hetero-Tricyclic Lead Scaffold as Novel PDE5A Inhibitor for Antihypertensive Activity: In Silico Docking Studies.",
+   "journal": "Current computer-aided drug design",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30767749/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "25799991",
+   "title": "Phosphodiesterase 9A controls nitric-oxide-independent cGMP and hypertrophic heart disease.",
+   "journal": "Nature",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25799991/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31053768",
+   "title": "Effect of a phosphodiesterase-5A (PDE5A) gene polymorphism on response to sildenafil therapy in canine pulmonary hypertension.",
+   "journal": "Scientific reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31053768/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27529513",
+   "title": "Use of sildenafil or other phosphodiesterase inhibitors and risk of melanoma.",
+   "journal": "British journal of cancer",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27529513/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35284238",
+   "title": "Relationship between miR-203a inhibition and oil-induced toxicity in early life stage zebrafish (Danio rerio).",
+   "journal": "Toxicology reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35284238/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38350962",
+   "title": "Cone photoreceptor phosphodiesterase PDE6H inhibition regulates cancer cell growth and metabolism, replicating the dark retina response.",
+   "journal": "Cancer & metabolism",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38350962/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "30243637",
+   "title": "Genome-wide association study of milk fatty acid composition in Italian Simmental and Italian Holstein cows using single nucleotide polymorphism arrays.",
+   "journal": "Journal of dairy science",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30243637/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T23:08:03+00:00"
+ }
+}

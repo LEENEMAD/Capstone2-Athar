@@ -1,0 +1,208 @@
+{
+ "candidate_id": "MONDO_0044881__CHEMBL671",
+ "disease_id": "MONDO_0044881",
+ "disease_name": "hematopoietic and lymphoid cell neoplasm",
+ "drug_id": "CHEMBL671",
+ "drug_name": "thiotepa",
+ "explanation": "Thiotepa is an enzyme of CYP2B6. Thiotepa is an enzyme of CYP3A4. CYP2B6 is associated with hematopoietic and lymphoid cell neoplasm. CYP3A4 is associated with hematopoietic and lymphoid cell neoplasm. Thiotepa inhibits primaquine hemotoxicity, as primaquine hemotoxicity was significantly inhibited by thiotepa.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "thiotepa",
+   "object": "CYP2B6",
+   "text": "Thiotepa is an enzyme of CYP2B6.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP2B6 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP2B6 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "thiotepa",
+   "object": "CYP3A4",
+   "text": "Thiotepa is an enzyme of CYP3A4.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CYP2B6",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "CYP2B6 is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP2B6 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP2B6 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "CYP3A4",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "CYP3A4 is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A4 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A4 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "thiotepa",
+   "object": "inhibits primaquine hemotoxicity",
+   "text": "Thiotepa inhibits primaquine hemotoxicity, as primaquine hemotoxicity was significantly inhibited by thiotepa.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 19616568",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "19616568",
+    "quote": "significant inhibition of primaquine hemotoxicity by the selective CYP inhibitors, namely thiotepa (CYP2B6)",
+    "detail": "Directly states that thiotepa inhibits primaquine hemotoxicity."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "thiotepa",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "Thiotepa may be worth investigating for hematopoietic and lymphoid cell neoplasm due to its association with CYP2B6 and CYP3A4, which are involved in hemotoxicity.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "19616568",
+   "title": "Cytochrome P(450)-dependent toxic effects of primaquine on human erythrocytes.",
+   "journal": "Toxicology and applied pharmacology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19616568/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "20459744",
+   "title": "Cyclophosphamide-metabolizing enzyme polymorphisms and survival outcomes after adjuvant chemotherapy for node-positive breast cancer: a retrospective cohort study.",
+   "journal": "Breast cancer research : BCR",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20459744/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23550066",
+   "title": "The CYP2B6*6 allele significantly alters the N-demethylation of ketamine enantiomers in vitro.",
+   "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23550066/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:55:11+00:00"
+ }
+}

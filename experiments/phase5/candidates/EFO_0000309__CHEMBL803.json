@@ -1,0 +1,288 @@
+{
+ "candidate_id": "EFO_0000309__CHEMBL803",
+ "disease_id": "EFO_0000309",
+ "disease_name": "Burkitts lymphoma",
+ "drug_id": "CHEMBL803",
+ "drug_name": "cytarabine",
+ "explanation": "Cytarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. Cytarabine inhibits POLE3, a DNA polymerase epsilon 3, accessory subunit. POLE is associated with Burkitts lymphoma. Liposomal cytarabine is effective and tolerable in the treatment of central nervous system relapse of Burkitt's lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cytarabine",
+   "object": "POLE",
+   "text": "Cytarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLE [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLE [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "cytarabine",
+   "object": "POLE3",
+   "text": "Cytarabine inhibits POLE3, a DNA polymerase epsilon 3, accessory subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLE3 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLE3 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "POLE",
+   "object": "Burkitts lymphoma",
+   "text": "POLE is associated with Burkitts lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: POLE associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLE associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "cytarabine",
+   "object": "effective in treating central nervous system relapse of Burkitts lymphoma",
+   "text": "Liposomal cytarabine is effective and tolerable in the treatment of central nervous system relapse of Burkitt's lymphoma.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 20952517",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "20952517",
+    "quote": "Complete cytological remission as best response after two cycles of liposomal cytarabine was confirmed in 74% of the patients: 86% of those with acute lymphoblastic leukemia and 40% of those with Burkitt's lymphoma/leukemia)",
+    "detail": "The abstract reports a response rate in Burkitt's lymphoma, but not in central nervous system relapse specifically."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "cytarabine",
+   "object": "Burkitts lymphoma",
+   "text": "Cytarabine may be effective in treating Burkitts lymphoma by targeting DNA polymerase genes associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32391636",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35568724",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29157092",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "20952517",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "3491184",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32391636",
+   "title": "Molecular mechanism of c-Myc and PRPS1/2 against thiopurine resistance in Burkitt's lymphoma.",
+   "journal": "Journal of cellular and molecular medicine",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32391636/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35568724",
+   "title": "Primary intradural extramedullary spinal Burkitt's lymphoma mimicking a nerve sheath tumor: a case report.",
+   "journal": "Spinal cord series and cases",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35568724/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29157092",
+   "title": "Single agent and synergistic combinatorial efficacy of first-in-class small molecule imipridone ONC201 in hematological malignancies.",
+   "journal": "Cell cycle (Georgetown, Tex.)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29157092/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "20952517",
+   "title": "Liposomal cytarabine is effective and tolerable in the treatment of central nervous system relapse of acute lymphoblastic leukemia and very aggressive lymphoma.",
+   "journal": "Haematologica",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20952517/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "3491184",
+   "title": "Results of treatment of advanced-stage Burkitt's lymphoma and B cell (SIg+) acute lymphoblastic leukemia with high-dose fractionated cyclophosphamide and coordinated high-dose methotrexate and cytarabine.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 1986,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3491184/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37137346",
+   "title": "Community detection in Epstein-Barr virus associated carcinomas and role of tyrosine kinase in etiological mechanisms for oncogenesis.",
+   "journal": "Microbial pathogenesis",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37137346/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "16523591",
+   "title": "Tumor necrosis factor-alpha and CD40L modulate cell surface morphology and induce aggregation in Ramos Burkitt's lymphoma cells.",
+   "journal": "Leukemia & lymphoma",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16523591/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29559562",
+   "title": "Adjuvant Treatment for POLE Proofreading Domain-Mutant Cancers: Sensitivity to Radiotherapy, Chemotherapy, and Nucleoside Analogues.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29559562/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "22568881",
+   "title": "Renal infarction due to polyarteritis nodosa in a patient with angioimmunoblastic T-cell lymphoma: a case report and a brief review of the literature.",
+   "journal": "Diagnostic pathology",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22568881/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:13:53+00:00"
+ }
+}

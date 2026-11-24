@@ -1,0 +1,167 @@
+{
+ "candidate_id": "EFO_1000637__CHEMBL1042",
+ "disease_id": "EFO_1000637",
+ "disease_name": "acute respiratory distress syndrome",
+ "drug_id": "CHEMBL1042",
+ "drug_name": "cholecalciferol",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cholecalciferol",
+   "object": "acute respiratory distress syndrome",
+   "text": "Cholecalciferol may reduce the risk of acute respiratory distress syndrome (ARDS) and severe COVID-19, with possible beneficial effects on the need for mechanical ventilation and/or intensive care unit (ICU) admission, as well as deaths in the course of the disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: COVID-19, ICU",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cholecalciferol",
+   "object": "acute respiratory distress syndrome",
+   "text": "Cholecalciferol may reduce the risk of acute respiratory distress syndrome (ARDS) by decreasing the cytokine/chemokine storm, regulating the renin-angiotensin-bradykinin system (RAAS), modulating neutrophil activity and maintaining the integrity of the pulmonary epithelial barrier, stimulating epithelial repair, and directly and indirectly decreasing the increased coagulability and prothrombotic tendency associated with severe COVID-19 and its complications.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: COVID-19, RAAS",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cholecalciferol",
+   "object": "acute respiratory distress syndrome",
+   "text": "Cholecalciferol may be effective in reducing the incidence and severity of acute respiratory distress syndrome (ARDS) in patients with coronavirus disease 2019 (COVID-19).",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: COVID-19",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35807895",
+   "title": "Vitamin D Endocrine System and COVID-19: Treatment with Calcifediol.",
+   "journal": "Nutrients",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35807895/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34944659",
+   "title": "Current Overview on Therapeutic Potential of Vitamin D in Inflammatory Lung Diseases.",
+   "journal": "Biomedicines",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34944659/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33537824",
+   "title": "Potential immunomodulatory effects of vitamin D in the prevention of severe coronavirus disease 2019: An ally for Latin America (Review).",
+   "journal": "International journal of molecular medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33537824/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32565398",
+   "title": "Effects of Micronutrients or Conditional Amino Acids on COVID-19-Related Outcomes: An Evidence Analysis Center Scoping Review.",
+   "journal": "Journal of the Academy of Nutrition and Dietetics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32565398/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32535032",
+   "title": "Vitamin D receptor stimulation to reduce acute respiratory distress syndrome (ARDS) in patients with coronavirus SARS-CoV-2 infections: Revised Ms SBMB 2020_166.",
+   "journal": "The Journal of steroid biochemistry and molecular biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32535032/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:03:24+00:00"
+ }
+}

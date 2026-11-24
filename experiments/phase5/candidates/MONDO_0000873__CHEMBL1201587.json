@@ -1,0 +1,148 @@
+{
+ "candidate_id": "MONDO_0000873__CHEMBL1201587",
+ "disease_id": "MONDO_0000873",
+ "disease_name": "lymphoblastic lymphoma",
+ "drug_id": "CHEMBL1201587",
+ "drug_name": "alemtuzumab",
+ "explanation": "Alemtuzumab was used in the treatment of T-cell acute lymphoblastic lymphoma. Alemtuzumab in combination with hyperCVAD regimen achieved complete remission in 69% of patients with T-cell acute lymphoblastic lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "T-cell acute lymphoblastic lymphoma",
+   "text": "Alemtuzumab was used in the treatment of T-cell acute lymphoblastic lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 22942563",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22942563",
+    "quote": "We report our experience in using six cycles of hyperCVAD in combination with alemtuzumab for the treatment of aggressive T-cell and NK/T-cell neoplasms.",
+    "detail": "The abstract directly states the use of alemtuzumab in the treatment of T-cell acute lymphoblastic lymphoma."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "T-cell acute lymphoblastic lymphoma",
+   "text": "Alemtuzumab in combination with hyperCVAD regimen achieved complete remission in 69% of patients with T-cell acute lymphoblastic lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 22942563",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22942563",
+    "quote": "A total of nine patients (69%) responded to the regimen, with seven achieved complete remission and two achieved partial remission.",
+    "detail": "matches claim"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "alemtuzumab",
+   "object": "lymphoblastic lymphoma",
+   "text": "Alemtuzumab may be worth investigating for lymphoblastic lymphoma due to its efficacy in treating related T-cell malignancies.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 23211022)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "23211022",
+    "quote": "The patient failed to respond to standard ALL induction chemotherapy, but achieved complete remission following treatment with a fludarabine and alemtuzumab-based regimen.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "23211022",
+      "finding": "negative",
+      "verdict": "partially_supports",
+      "quote": "The patient failed to respond to standard ALL induction chemotherapy, but achieved complete remission following treatment with a fludarabine and alemtuzumab-based regimen."
+     },
+     {
+      "id": "P2",
+      "pmid": "22942563",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "We report our experience in using six cycles of hyperCVAD in combination with alemtuzumab for the treatment of aggressive T-cell and NK/T-cell neoplasms."
+     }
+    ],
+    "detail": "2 direct studies judged separately: negative in PMID 23211022; limited in PMID 22942563"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "23211022",
+   "title": "Pediatric T-cell prolymphocytic leukemia with an isolated 12(p13) deletion and aberrant CD117 expression.",
+   "journal": "Experimental hematology & oncology",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23211022/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "22942563",
+   "title": "The Outcome of HyperCVAD Combined with Alemtuzumab for the Treatment of Aggressive T-Cell and NK-Cell Neoplasms.",
+   "journal": "Indian journal of hematology & blood transfusion : an official journal of Indian Society of Hematology and Blood Transfusion",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22942563/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:59:04+00:00"
+ }
+}

@@ -1,0 +1,277 @@
+{
+ "candidate_id": "EFO_1000318__CHEMBL501867",
+ "disease_id": "EFO_1000318",
+ "disease_name": "Langerhans Cell Histiocytosis",
+ "drug_id": "CHEMBL501867",
+ "drug_name": "vincristine",
+ "explanation": "Vincristine inhibits TUBB1. Vincristine inhibits TUBB2A. TUBB1 is associated with Langerhans Cell Histiocytosis. Vincristine may be effective in treating Langerhans Cell Histiocytosis due to its tubulin-inhibiting mechanism and its use in clinical cases.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "vincristine",
+   "object": "TUBB1",
+   "text": "Vincristine inhibits TUBB1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "vincristine",
+   "object": "TUBB2A",
+   "text": "Vincristine inhibits TUBB2A.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB2A [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB2A [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TUBB1",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "TUBB1 is associated with Langerhans Cell Histiocytosis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "vincristine",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Vincristine was used in the treatment of congenital Langerhans Cell Histiocytosis with cutaneous and hematopoietic involvement, leading to remission.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38387093",
+    "quote": "",
+    "detail": "No mention of vincristine or its use in the treatment of congenital Langerhans Cell Histiocytosis."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "vincristine",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Vincristine may be effective in treating Langerhans Cell Histiocytosis due to its tubulin-inhibiting mechanism and its use in clinical cases.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 42137968",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "42137968",
+    "quote": "Postoperative chemotherapy with vincristine or vindesine was administered.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38387093",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41462262",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "42137968",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Postoperative chemotherapy with vincristine or vindesine was administered."
+     },
+     {
+      "id": "P4",
+      "pmid": "27330759",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In the present case report, a patient was diagnosed with HD following chemotherapy for LCH. As LCH was diagnosed, the patient was treated with a combination of various chemotherapeutic agents in two cycles of cyclophosphamide, vincristine, and prednisolone (COP), and eight cycles of cyclophosphamide, doxorubicin, vincristine, and prednisolone (CHOP)."
+     },
+     {
+      "id": "P5",
+      "pmid": "31096509",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The patient was treated with prednisone combined with vincristine after operation."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 42137968, 27330759, 31096509"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38387093",
+   "title": "Treatment of congenital Langerhans cell histiocytosis with cobimetinib.",
+   "journal": "Pediatric dermatology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38387093/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41462262",
+   "title": "Langerhans cell histiocytosis manifesting at birth: a neonatal case with BRAF V600E mutation.",
+   "journal": "Diagnostic pathology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41462262/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42137968",
+   "title": "Primary Langerhans Cell Histiocytosis of the Maxilla: Case Report.",
+   "journal": "Ear, nose, & throat journal",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42137968/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27330759",
+   "title": "A case of Langerhans' cell histiocytosis following Hodgkin's disease.",
+   "journal": "Molecular and clinical oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27330759/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31096509",
+   "title": "Cervical langerhans cell histiocytosis mimicking cervical tuberculosis: A Case report.",
+   "journal": "Medicine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31096509/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30723315",
+   "title": "Variants in vincristine pharmacodynamic genes involved in neurotoxicity at induction phase in the therapy of pediatric acute lymphoblastic leukemia.",
+   "journal": "The pharmacogenomics journal",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30723315/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25084203",
+   "title": "Polymorphisms of the vincristine pathway and response to treatment in children with childhood acute lymphoblastic leukemia.",
+   "journal": "Pharmacogenomics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25084203/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "25689802",
+   "title": "Modeling chemotherapeutic neurotoxicity with human induced pluripotent stem cell-derived neuronal cells.",
+   "journal": "PloS one",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25689802/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:34:45+00:00"
+ }
+}

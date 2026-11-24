@@ -1,0 +1,279 @@
+{
+ "candidate_id": "EFO_0003931__CHEMBL79",
+ "disease_id": "EFO_0003931",
+ "disease_name": "bone fracture",
+ "drug_id": "CHEMBL79",
+ "drug_name": "lidocaine",
+ "explanation": "Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 4 (SCN4A). Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 2 (SCN2A). Lidocaine was compared to pethidine for pain management in femoral bone fracture patients, showing a reduction in pain levels after one hour. Given lidocaine's role as a sodium channel blocker and its efficacy in managing pain in bone fracture-related conditions, it may be worth investigating lidocaine for its potential in managing bone fracture pain and recovery.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lidocaine",
+   "object": "SCN4A",
+   "text": "Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 4 (SCN4A).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker SCN4A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker SCN4A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lidocaine",
+   "object": "SCN2A",
+   "text": "Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 2 (SCN2A).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker SCN2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker SCN2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "lidocaine",
+   "object": "bone fracture",
+   "text": "Lidocaine was used in a study to manage chronic nasal pain developing after rhinoseptoplasty or nasal trauma, with some patients showing pain relief.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "36374260",
+    "quote": "",
+    "detail": "The abstract does not mention lidocaine being used for chronic nasal pain after rhinoseptoplasty or nasal trauma, nor does it report any pain relief in such patients."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "lidocaine",
+   "object": "bone fracture",
+   "text": "Lidocaine was compared to pethidine for pain management in femoral bone fracture patients, showing a reduction in pain levels after one hour.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39044154",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39044154",
+    "quote": "The administration of intravenous lidocaine is beneficial for managing pain in femoral bone fractures, suggesting that lidocaine could be a potent alternative to opioids.",
+    "detail": "Abstract states the benefit of lidocaine for pain management in femoral bone fractures."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "lidocaine",
+   "object": "bone fracture",
+   "text": "Given lidocaine's role as a sodium channel blocker and its efficacy in managing pain in bone fracture-related conditions, it may be worth investigating lidocaine for its potential in managing bone fracture pain and recovery.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 36374260",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "36374260",
+    "quote": "The combination of a gabapentinoid drug and local nerve block with lidocaine plus dexamethasone improved CNP in 68% of patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36374260",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The combination of a gabapentinoid drug and local nerve block with lidocaine plus dexamethasone improved CNP in 68% of patients."
+     },
+     {
+      "id": "P2",
+      "pmid": "39044154",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The administration of intravenous lidocaine is beneficial for managing pain in femoral bone fractures, suggesting that lidocaine could be a potent alternative to opioids."
+     },
+     {
+      "id": "P3",
+      "pmid": "30625820",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "39768821",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "15885976",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 36374260, 39044154"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36374260",
+   "title": "Management of Chronic Nasal Pain Developing After Rhinoseptoplasty or Nasal Trauma.",
+   "journal": "Facial plastic surgery & aesthetic medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36374260/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39044154",
+   "title": "Comparing intravenous lidocaine and pethidine for pain management in emergency department patients with femoral bone fracture: a randomized controlled trial.",
+   "journal": "BMC anesthesiology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39044154/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30625820",
+   "title": "Cardiomyopathy after local infiltration or application of epinephrine for plastic surgery under general anesthesia : Two cases report.",
+   "journal": "Korean journal of anesthesiology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30625820/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39768821",
+   "title": "Comparison of the Effects of Lidocaine Versus Magnesium Infusion on Quality of Recovery After Nasal Bone Fracture Surgery.",
+   "journal": "Medicina (Kaunas, Lithuania)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39768821/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "15885976",
+   "title": "[Fascia iliaca block for femoral bone fractures in prehospital medicine].",
+   "journal": "Annales francaises d'anesthesie et de reanimation",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15885976/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30042735",
+   "title": "Rare Copy Number Variants in Array-Based Comparative Genomic Hybridization in Early-Onset Skeletal Fragility.",
+   "journal": "Frontiers in endocrinology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30042735/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40808385",
+   "title": "Voltage-gated sodium channels in the nervous system: Molecular physiology to therapeutic interventions.",
+   "journal": "Neural regeneration research",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40808385/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27867041",
+   "title": "Infantile Epileptic Encephalopathy Associated With SCN2A Mutation Responsive to Oral Mexiletine.",
+   "journal": "Pediatric neurology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27867041/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:46:52+00:00"
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "candidate_id": "EFO_1001512__CHEMBL428647",
+ "disease_id": "EFO_1001512",
+ "disease_name": "endometrial carcinoma",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": "Paclitaxel inhibits TUBB (tubulin beta class I), which is associated with endometrial carcinoma. Paclitaxel inhibits TUBB1 (tubulin beta 1 class VI), which is associated with endometrial carcinoma. CYP19A1 (cytochrome P450 family 19 subfamily A member 1) is associated with endometrial carcinoma. Paclitaxel may be effective in treating endometrial carcinoma due to its inhibition of tubulin and association with key genes involved in the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB",
+   "text": "Paclitaxel inhibits TUBB (tubulin beta class I), which is associated with endometrial carcinoma.",
+   "evidence": [
+    "G4"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB [G4]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB [G4]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB1",
+   "text": "Paclitaxel inhibits TUBB1 (tubulin beta 1 class VI), which is associated with endometrial carcinoma.",
+   "evidence": [
+    "G5"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB1 [G5]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB1 [G5]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CYP19A1",
+   "object": "endometrial carcinoma",
+   "text": "CYP19A1 (cytochrome P450 family 19 subfamily A member 1) is associated with endometrial carcinoma.",
+   "evidence": [
+    "G1",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP19A1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP19A1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "chemotherapy for endometrial cancer",
+   "text": "Paclitaxel is used in the chemotherapy for advanced or recurrent endometrial cancer, as evidenced by the AtTEnd trial.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39102832",
+    "quote": "",
+    "detail": "The abstract does not mention paclitaxel or AtTEnd trial results for paclitaxel."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "endometrial carcinoma",
+   "text": "Paclitaxel may be effective in treating endometrial carcinoma due to its inhibition of tubulin and association with key genes involved in the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 36585027",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "36585027",
+    "quote": "Palliative chemotherapy is recommended in the metastatic or recurrent setting, with carboplatin/paclitaxel doublet being the first-line regimen.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39983761",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30995174",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36585027",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Palliative chemotherapy is recommended in the metastatic or recurrent setting, with carboplatin/paclitaxel doublet being the first-line regimen."
+     },
+     {
+      "id": "P4",
+      "pmid": "39700442",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39102832",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 36585027"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39983761",
+   "title": "[Endometrial cancer].",
+   "journal": "Deutsche medizinische Wochenschrift (1946)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39983761/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30995174",
+   "title": "Phase III Trial: Adjuvant Pelvic Radiation Therapy Versus Vaginal Brachytherapy Plus Paclitaxel/Carboplatin in High-Intermediate and High-Risk Early Stage Endometrial Cancer.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30995174/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36585027",
+   "title": "Endometrial carcinosarcoma.",
+   "journal": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36585027/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39700442",
+   "title": "Long-Term Follow-Up and Overall Survival in NRG258, a Randomized Phase III Trial of Chemoradiation Versus Chemotherapy for Locally Advanced Endometrial Carcinoma.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39700442/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39102832",
+   "title": "Atezolizumab and chemotherapy for advanced or recurrent endometrial cancer (AtTEnd): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+   "journal": "The Lancet. Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39102832/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39717045",
+   "title": "Exploring the potential role of ENPP2 in polycystic ovary syndrome and endometrial cancer through bioinformatic analysis.",
+   "journal": "PeerJ",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39717045/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "29182028",
+   "title": "Altered expression of lysophosphatidic acid receptors, in association with the synthesis of estrogens and androgens in type 1 endometrial cancer biology.",
+   "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29182028/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39872045",
+   "title": "Effects of acteoside from Cistanche tubulosa on the plasma metabolome of cancer-related fatigue mice inoculated with colon cancer cells.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39872045/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41175304",
+   "title": "Novel molecular biomarkers associated with Taxane-induced toxicities in women with breast cancer from the Brazilian Amazon.",
+   "journal": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41175304/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36049440",
+   "title": "COX2 Effects on endometrial carcinomas progression.",
+   "journal": "Pathology, research and practice",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36049440/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "25611264",
+   "title": "Prognostic biomarkers in endometrial adenocarcinoma.",
+   "journal": "Romanian journal of morphology and embryology = Revue roumaine de morphologie et embryologie",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25611264/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "30879165",
+   "title": "Improved in vivo targeting of BCL-2 phenotypic conversion through hollow gold nanoshell delivery.",
+   "journal": "Apoptosis : an international journal on programmed cell death",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30879165/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:41:44+00:00"
+ }
+}

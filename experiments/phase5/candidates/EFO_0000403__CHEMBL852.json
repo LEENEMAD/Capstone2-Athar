@@ -1,0 +1,184 @@
+{
+ "candidate_id": "EFO_0000403__CHEMBL852",
+ "disease_id": "EFO_0000403",
+ "disease_name": "diffuse large B-cell lymphoma",
+ "drug_id": "CHEMBL852",
+ "drug_name": "melphalan",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Melphalan has been used in the standard initial therapy for elderly diffuse large B-cell lymphoma, often in combination with rituximab and CHOP.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CHOP",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Melphalan is part of the standard treatment for multiple myeloma and has been used in autologous stem cell transplantation for diffuse large B-cell lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 37932468",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "37932468",
+    "quote": "In conclusion, the CEAC regimen seems to be a suitable alternative to the BEAM regimen for ASCT in DLBCL patients.",
+    "detail": "The abstract suggests CEAC is a suitable alternative to BEAM, contradicting the claim that melphalan is part of the standard treatment for DLBCL."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "melphalan",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Given its established use in combination therapies for diffuse large B-cell lymphoma and its role in multiple myeloma treatment, melphalan warrants further investigation for its potential as a monotherapy or in combination regimens for this disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "17353625",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37932468",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24075060",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35582014",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "17353625",
+   "title": "[Hematological malignancies].",
+   "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17353625/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37932468",
+   "title": "CEAC (oral semustine, etoposide, cytarabine and cyclophosphamide) vs BEAM (carmustine, etoposide, cytarabine, and melphalan) conditioning regimen of autologous stem cell transplantation for diffuse large B-cell lymphoma: a post-hoc, propensity score-matched, cohort study in Chinese patients.",
+   "journal": "Annals of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37932468/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24075060",
+   "title": "Peripheral T-cell lymphoma: the role of hematopoietic stem cell transplantation.",
+   "journal": "Critical reviews in oncology/hematology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24075060/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35582014",
+   "title": "A bendamustine resistance gene signature in diffuse large B-cell lymphoma and multiple myeloma.",
+   "journal": "Cancer drug resistance (Alhambra, Calif.)",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35582014/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T00:34:14+00:00"
+ }
+}

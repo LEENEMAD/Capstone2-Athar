@@ -1,0 +1,257 @@
+{
+ "candidate_id": "MONDO_0018906__CHEMBL1201129",
+ "disease_id": "MONDO_0018906",
+ "disease_name": "follicular lymphoma",
+ "drug_id": "CHEMBL1201129",
+ "drug_name": "decitabine",
+ "explanation": "Decitabine inhibits DNMT3A. Decitabine inhibits DNMT1. DNMT3A is associated with follicular lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "decitabine",
+   "object": "DNMT3A",
+   "text": "Decitabine inhibits DNMT3A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT3A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT3A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "decitabine",
+   "object": "DNMT1",
+   "text": "Decitabine inhibits DNMT1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "DNMT3A",
+   "object": "follicular lymphoma",
+   "text": "DNMT3A is associated with follicular lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: DNMT3A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DNMT3A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "improves outcomes in lymphoma",
+   "text": "Decitabine, when combined with venetoclax, yields superior tumor regression and survival in mouse models of acute myeloid leukemia.",
+   "evidence": [
+    "P7"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "34790902",
+    "quote": "",
+    "detail": "abstract does not mention venetoclax or combination therapy"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "decitabine",
+   "object": "follicular lymphoma",
+   "text": "Decitabine may be effective in treating follicular lymphoma by targeting DNMT1 and DNMT3A, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30037885",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "34590470",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30037885",
+   "title": "BCL-2 inhibition in AML: an unexpected bonus?",
+   "journal": "Blood",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30037885/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34590470",
+   "title": "Methylation alterations and advance of treatment in lymphoma.",
+   "journal": "Frontiers in bioscience (Landmark edition)",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34590470/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42256545",
+   "title": "Clonal hematopoiesis dynamics influences long-term outcomes of follicular lymphoma: Results from FIL FOLL12 trial.",
+   "journal": "HemaSphere",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42256545/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37551557",
+   "title": "Composite B-cell and T-cell lymphomas: clinical, pathological, and molecular features of three cases and literature review.",
+   "journal": "Journal of Zhejiang University. Science. B",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37551557/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38450850",
+   "title": "Chronic myelomonocytic leukemia: 2024 update on diagnosis, risk stratification and management.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38450850/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36257233",
+   "title": "Different expression of DNMT1, PCNA, MCM2, CDT1, EZH2, GMNN and EP300 genes in lymphomagenesis of low vs. high grade lymphoma.",
+   "journal": "Pathology, research and practice",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36257233/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34790902",
+   "title": "Discovery of a first-in-class reversible DNMT1-selective inhibitor with improved tolerability and efficacy in acute myeloid leukemia.",
+   "journal": "Nature cancer",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34790902/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37341641",
+   "title": "A Metabolically Optimized, Noncytotoxic Low-Dose Weekly Decitabine/Venetoclax in MDS and AML.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37341641/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:22:35+00:00"
+ }
+}

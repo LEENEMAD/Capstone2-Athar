@@ -1,0 +1,310 @@
+{
+ "candidate_id": "EFO_0000637__CHEMBL1637",
+ "disease_id": "EFO_0000637",
+ "disease_name": "osteosarcoma",
+ "drug_id": "CHEMBL1637",
+ "drug_name": "gemcitabine",
+ "explanation": "Gemcitabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. Gemcitabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit. POLE is associated with osteosarcoma. Aerosolized gemcitabine therapy is feasible and safe for treating lung metastases of osteosarcoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "POLE",
+   "text": "Gemcitabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLE [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLE [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "POLD1",
+   "text": "Gemcitabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLD1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLD1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "POLE",
+   "object": "osteosarcoma",
+   "text": "POLE is associated with osteosarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: POLE associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLE associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "gemcitabine",
+   "object": "aerosol therapy",
+   "text": "Aerosolized gemcitabine therapy is feasible and safe for treating lung metastases of osteosarcoma.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32483731",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32483731",
+    "quote": "In this chapter, we describe different chemotherapeutic agents delivered by inhalation to treat lung diseases with an emphasis on an ongoing study of aerosolized gemcitabine for patients with solid tumors and lung metastases developed at the MD Anderson Cancer Center that uses a convenient approach to track patient lung health with the ultimate goal of implementing this therapy at home.",
+    "detail": "describes ongoing study of aerosolized gemcitabine for lung metastases of solid tumors"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "gemcitabine",
+   "object": "osteosarcoma",
+   "text": "Gemcitabine may be effective in treating osteosarcoma by targeting DNA polymerase and potentially reducing autophagy, as suggested by preclinical studies.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33880674",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "24924173",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39360936",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32483729",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "32483731",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33880674",
+   "title": "Update on Osteosarcoma.",
+   "journal": "Current oncology reports",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33880674/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "24924173",
+   "title": "Autophagy in osteosarcoma.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24924173/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39360936",
+   "title": "Phase II Trial of Gemcitabine and Nab-Paclitaxel for Recurrent Osteosarcoma with Serial Monitoring Using Liquid Biopsy: A Report from the National Pediatric Cancer Foundation.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39360936/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32483729",
+   "title": "Radiopharmaceuticals for Treatment of Osteosarcoma.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32483729/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32483731",
+   "title": "Aerosolized Chemotherapy for Osteosarcoma.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32483731/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36062609",
+   "title": "Multimodal evaluation of osteosarcoma choroidal metastasis.",
+   "journal": "European journal of ophthalmology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36062609/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39033963",
+   "title": "Genomic Insights Into High-Grade Infarct-Associated Bone Sarcomas.",
+   "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39033963/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39632053",
+   "title": "[Renal Pelvic Cancer with Inferior Vena Cava Tumor Thrombus: A Case Report].",
+   "journal": "Hinyokika kiyo. Acta urologica Japonica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39632053/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41794844",
+   "title": "DNA Repair gene alterations and efficacy from gemcitabine and nab-paclitaxel with/without durvalumab and tremelimumab in metastatic pancreatic ductal adenocarcinoma.",
+   "journal": "Nature communications",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41794844/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "31750734",
+   "title": "Inactivating Mutations in Exonuclease and Polymerase Domains in DNA Polymerase Delta Alter Sensitivities to Inhibitors of dNTP Synthesis.",
+   "journal": "DNA and cell biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31750734/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38627379",
+   "title": "POLE2 promotes osteosarcoma progression by enhancing the stability of CD44.",
+   "journal": "Cell death discovery",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38627379/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:37:02+00:00"
+ }
+}

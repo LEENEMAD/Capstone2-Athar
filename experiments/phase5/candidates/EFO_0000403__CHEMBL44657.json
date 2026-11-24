@@ -1,0 +1,369 @@
+{
+ "candidate_id": "EFO_0000403__CHEMBL44657",
+ "disease_id": "EFO_0000403",
+ "disease_name": "diffuse large B-cell lymphoma",
+ "drug_id": "CHEMBL44657",
+ "drug_name": "etoposide",
+ "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). Etoposide inhibits TOP2B (DNA topoisomerase II beta). TOP2A is associated with diffuse large B-cell lymphoma. TOP2B is associated with diffuse large B-cell lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "TOP2A",
+   "text": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "TOP2B",
+   "text": "Etoposide inhibits TOP2B (DNA topoisomerase II beta).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2B [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2B [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "TOP2A is associated with diffuse large B-cell lymphoma.",
+   "evidence": [
+    "G1",
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "TOP2B",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "TOP2B is associated with diffuse large B-cell lymphoma.",
+   "evidence": [
+    "G2",
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2B associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2B associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Dose-adjusted EPOCH-R (etoposide, prednisone, vincristine, cyclophosphamide, doxorubicin, and rituximab) was evaluated in a prospective, multicentre, single-arm phase 2 study for untreated aggressive diffuse large B-cell lymphoma with MYC rearrangement.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: EPOCH-R, MYC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "The more intensive, infusional DA-EPOCH-R was more toxic and did not improve progression-free survival or overall survival compared with R-CHOP in a phase III intergroup trial.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CHOP, DA, EPOCH-R",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "etoposide",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Etoposide, by inhibiting TOP2A and TOP2B, may be worth investigating for its potential in treating diffuse large B-cell lymphoma, especially in combination with other therapies.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 30939090)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "30939090",
+    "quote": "In the 50303 study population, the more intensive, infusional DA-EPOCH-R was more toxic and did not improve PFS or OS compared with R-CHOP.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30501868",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30939090",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "In the 50303 study population, the more intensive, infusional DA-EPOCH-R was more toxic and did not improve PFS or OS compared with R-CHOP."
+     },
+     {
+      "id": "P3",
+      "pmid": "20660832",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Responding patients received high-dose chemotherapy and ASCT."
+     },
+     {
+      "id": "P4",
+      "pmid": "23574119",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "33513372",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 30939090; limited in PMID 20660832"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30501868",
+   "title": "Dose-adjusted EPOCH-R (etoposide, prednisone, vincristine, cyclophosphamide, doxorubicin, and rituximab) in untreated aggressive diffuse large B-cell lymphoma with MYC rearrangement: a prospective, multicentre, single-arm phase 2 study.",
+   "journal": "The Lancet. Haematology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30501868/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30939090",
+   "title": "Dose-Adjusted EPOCH-R Compared With R-CHOP as Frontline Therapy for Diffuse Large B-Cell Lymphoma: Clinical Outcomes of the Phase III Intergroup Trial Alliance/CALGB 50303.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30939090/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20660832",
+   "title": "Salvage regimens with autologous transplantation for relapsed large B-cell lymphoma in the rituximab era.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20660832/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "23574119",
+   "title": "Dose-adjusted EPOCH-rituximab therapy in primary mediastinal B-cell lymphoma.",
+   "journal": "The New England journal of medicine",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23574119/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "33513372",
+   "title": "MATRix-RICE therapy and autologous haematopoietic stem-cell transplantation in diffuse large B-cell lymphoma with secondary CNS involvement (MARIETTA): an international, single-arm, phase 2 trial.",
+   "journal": "The Lancet. Haematology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33513372/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40282476",
+   "title": "MicroRNAs in Diffuse Large B-Cell Lymphoma (DLBCL): Biomarkers with Prognostic Potential.",
+   "journal": "Cancers",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40282476/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25931012",
+   "title": "Lack of topoisomerase copy number changes in patients with de novo and relapsed diffuse large B-cell lymphoma.",
+   "journal": "Experimental hematology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25931012/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "24336569",
+   "title": "Genetic screens in human cells using the CRISPR-Cas9 system.",
+   "journal": "Science (New York, N.Y.)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24336569/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "40990248",
+   "title": "ATRX cooperates with TOP2B for replication fork stability and DNA damage response through G-quadruplex regulation.",
+   "journal": "Nucleic acids research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40990248/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "25945730",
+   "title": "Differential Targeting of Human Topoisomerase II Isoforms with Small Molecules.",
+   "journal": "Journal of medicinal chemistry",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25945730/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "40033497",
+   "title": "Agaricus blazei Murill Extract (FA-2-b-\u03b2) Induces Ferroptosis in Diffuse Large B-Cell Lymphoma via the Nrf2/HO-1 Pathway.",
+   "journal": "Combinatorial chemistry & high throughput screening",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40033497/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.571,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T00:23:32+00:00"
+ }
+}

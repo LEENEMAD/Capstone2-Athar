@@ -1,0 +1,241 @@
+{
+ "candidate_id": "EFO_0000637__CHEMBL1201583",
+ "disease_id": "EFO_0000637",
+ "disease_name": "osteosarcoma",
+ "drug_id": "CHEMBL1201583",
+ "drug_name": "bevacizumab",
+ "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with osteosarcoma. Bevacizumab did not provide survival benefit in children with relapsed or refractory solid tumors, including osteosarcoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "bevacizumab",
+   "object": "VEGFA",
+   "text": "Bevacizumab inhibits VEGFA.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor VEGFA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor VEGFA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "VEGFA",
+   "object": "osteosarcoma",
+   "text": "VEGFA is associated with osteosarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: VEGFA associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: VEGFA associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "bevacizumab",
+   "object": "osteosarcoma",
+   "text": "Bevacizumab did not provide survival benefit in children with relapsed or refractory solid tumors, including osteosarcoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36861699",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36861699",
+    "quote": "Our study revealed that adding antiangiogenic agent bevacizumab to cytotoxic chemotherapy provided no survival benefit in children with relapsed or refractory solid tumors.",
+    "detail": "states no survival benefit directly"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "bevacizumab",
+   "object": "osteosarcoma",
+   "text": "Bevacizumab attenuates osteosarcoma angiogenesis by suppressing MIAT encapsulated by serum-derived extracellular vesicles and facilitating miR-613-mediated GPR158 inhibition.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GPR158, MIAT",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "bevacizumab",
+   "object": "osteosarcoma",
+   "text": "Bevacizumab may be effective in targeting angiogenesis in osteosarcoma by modulating the expression of GPR158 through miR-613.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GPR158",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32400254",
+   "title": "Maintenance therapy and drug holiday in sarcoma patients: systematic review.",
+   "journal": "Acta oncologica (Stockholm, Sweden)",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32400254/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36861699",
+   "title": "Bevacizumab-containing regimens for children with relapsed or refractory tumors.",
+   "journal": "Indian journal of cancer",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36861699/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33330082",
+   "title": "Anti-Angiogenic Agents in Management of Sarcoma Patients: Overview of Published Trials.",
+   "journal": "Frontiers in oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33330082/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41827826",
+   "title": "Vasculogenic Mimicry: A Potential Therapeutic Target for Chondrosarcoma Therapy.",
+   "journal": "Cells",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41827826/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35347106",
+   "title": "Bevacizumab attenuates osteosarcoma angiogenesis by suppressing MIAT encapsulated by serum-derived extracellular vesicles and facilitating miR-613-mediated GPR158 inhibition.",
+   "journal": "Cell death & disease",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35347106/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34367994",
+   "title": "Single-Cell Transcriptomics Reveals the Complexity of the Tumor Microenvironment of Treatment-Naive Osteosarcoma.",
+   "journal": "Frontiers in oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34367994/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31669178",
+   "title": "RUNX2 (6p21.1) amplification in osteosarcoma.",
+   "journal": "Human pathology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31669178/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "26775688",
+   "title": "Ten years of anti-vascular endothelial growth factor therapy.",
+   "journal": "Nature reviews. Drug discovery",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26775688/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:26:09+00:00"
+ }
+}

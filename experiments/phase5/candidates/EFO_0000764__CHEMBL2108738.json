@@ -1,0 +1,290 @@
+{
+ "candidate_id": "EFO_0000764__CHEMBL2108738",
+ "disease_id": "EFO_0000764",
+ "disease_name": "HIV infection",
+ "drug_id": "CHEMBL2108738",
+ "drug_name": "nivolumab",
+ "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with HIV infection.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "nivolumab",
+   "object": "PDCD1",
+   "text": "Nivolumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "HIV infection",
+   "text": "PDCD1 is associated with HIV infection.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "nivolumab",
+   "object": "HIV infection",
+   "text": "Nivolumab is safe and effective in HIV-infected patients with non-small-cell lung cancer.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: safe and effective",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "nivolumab",
+   "object": "HIV infection",
+   "text": "Nivolumab is safe and effective in HIV-infected patients with cancers, with some patients achieving complete responses.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: safe and effective",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "nivolumab",
+   "object": "HIV infection",
+   "text": "Nivolumab may be effective in treating HIV-associated cancers due to its mechanism of action on PDCD1.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27461275",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "42955180",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "30730549",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "29631035",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30020193",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27461275",
+   "title": "Melanoma and immunotherapy bridge 2015 : Naples, Italy. 1-5 December 2015.",
+   "journal": "Journal of translational medicine",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27461275/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42955180",
+   "title": "Advanced Anal Squamous Cell Carcinoma in the Chemoimmunotherapy Era: Retifanlimab, Nivolumab, and a Practical Framework for Treatment Selection.",
+   "journal": "Journal of gastrointestinal cancer",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42955180/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30730549",
+   "title": "Safety and Efficacy of Immune Checkpoint Inhibitor Therapy in Patients With HIV Infection and Advanced-Stage Cancer: A Systematic Review.",
+   "journal": "JAMA oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30730549/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29631035",
+   "title": "Safety and Efficacy of PD-1 Inhibitors Among HIV-Positive Patients With Non-Small Cell Lung Cancer.",
+   "journal": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29631035/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30020193",
+   "title": "Nivolumab Treatment for Cancers in the HIV-infected Population.",
+   "journal": "Journal of immunotherapy (Hagerstown, Md. : 1997)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30020193/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32278215",
+   "title": "Immune checkpoint inhibitors in special populations. A focus on advanced lung cancer patients.",
+   "journal": "Lung cancer (Amsterdam, Netherlands)",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32278215/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30446984",
+   "title": "Cancer immunotherapy of patients with HIV infection.",
+   "journal": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30446984/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35107396",
+   "title": "Adverse cutaneous toxicities by PD-1/PD-L1 immune checkpoint inhibitors: pathogenesis, treatment, and surveillance.",
+   "journal": "Cutaneous and ocular toxicology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35107396/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:37:46+00:00"
+ }
+}

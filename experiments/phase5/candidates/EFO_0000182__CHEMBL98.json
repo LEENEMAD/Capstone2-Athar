@@ -1,0 +1,322 @@
+{
+ "candidate_id": "EFO_0000182__CHEMBL98",
+ "disease_id": "EFO_0000182",
+ "disease_name": "hepatocellular carcinoma",
+ "drug_id": "CHEMBL98",
+ "drug_name": "vorinostat",
+ "explanation": "Vorinostat inhibits HDAC2. Vorinostat inhibits HDAC6. HDAC2 is associated with hepatocellular carcinoma. Vorinostat combined with oxaliplatin exhibits synergistic effects in hepatocellular carcinoma cells. Combining vorinostat with other drugs that target hypoxia or HDAC2 expression may enhance its therapeutic efficacy in hepatocellular carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "vorinostat",
+   "object": "HDAC2",
+   "text": "Vorinostat inhibits HDAC2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "vorinostat",
+   "object": "HDAC6",
+   "text": "Vorinostat inhibits HDAC6.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC6 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC6 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "HDAC2",
+   "object": "hepatocellular carcinoma",
+   "text": "HDAC2 is associated with hepatocellular carcinoma.",
+   "evidence": [
+    "G1",
+    "G4"
+   ],
+   "status": "supported",
+   "reason": "graph: HDAC2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HDAC2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "vorinostat",
+   "object": "combination therapy",
+   "text": "Vorinostat combined with oxaliplatin exhibits synergistic effects in hepatocellular carcinoma cells.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29239146",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29239146",
+    "quote": "We found that vorinostat and oxaliplatin inhibited the proliferation of SMMC7721, BEL7402, and HepG2 cells.",
+    "detail": "The abstract directly states the synergistic effect of vorinostat and oxaliplatin on hepatocellular carcinoma cells."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "vorinostat",
+   "object": "hepatocellular carcinoma",
+   "text": "Combining vorinostat with other drugs that target hypoxia or HDAC2 expression may enhance its therapeutic efficacy in hepatocellular carcinoma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 29505792",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "29505792",
+    "quote": "Furthermore, evodiamine plus vorinostat accelerated the degradation of HIF-1\u03b1 in HCC cells under hypoxia.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29505792",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Furthermore, evodiamine plus vorinostat accelerated the degradation of HIF-1\u03b1 in HCC cells under hypoxia."
+     },
+     {
+      "id": "P2",
+      "pmid": "31305287",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29239146",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "We found that vorinostat and oxaliplatin inhibited the proliferation of SMMC7721, BEL7402, and HepG2 cells."
+     },
+     {
+      "id": "P4",
+      "pmid": "31186678",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39251845",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 29505792, 29239146"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29505792",
+   "title": "Evodiamine induces apoptosis and promotes hepatocellular carcinoma cell death induced by vorinostat via downregulating HIF-1\u03b1 under hypoxia.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29505792/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31305287",
+   "title": "Phase I Study of Sorafenib and Vorinostat in Advanced Hepatocellular Carcinoma.",
+   "journal": "American journal of clinical oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31305287/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29239146",
+   "title": "Vorinostat enhances the anticancer effect of oxaliplatin on hepatocellular carcinoma cells.",
+   "journal": "Cancer medicine",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29239146/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "31186678",
+   "title": "BAY 87-2243 sensitizes hepatocellular carcinoma Hep3B cells to histone deacetylase inhibitors treatment via GSK-3\u03b2 activation.",
+   "journal": "Experimental and therapeutic medicine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31186678/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39251845",
+   "title": "Elevated choline drives KLF5-dominated transcriptional reprogramming to facilitate liver cancer progression.",
+   "journal": "Oncogene",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39251845/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33209977",
+   "title": "Erratum: LukS-PV Inhibits Hepatocellular Carcinoma Progression by Downregulating HDAC2 Expression.",
+   "journal": "Molecular therapy oncolytics",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33209977/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41366455",
+   "title": "HDAC2-mediated chromatin remodeling drives hepatocellular carcinoma progression: an integrative analysis of computational pathology and multi-transcriptomics.",
+   "journal": "Journal of translational medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41366455/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37560925",
+   "title": "Recent histone deacetylase inhibitors in cancer therapy.",
+   "journal": "Cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37560925/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32367603",
+   "title": "Histone Deacetylase 2 (HDAC2) Inhibitors Containing Boron.",
+   "journal": "Chembiochem : a European journal of chemical biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32367603/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "33794741",
+   "title": "The m\u00e9nage \u00e0 trois of autophagy, lipid droplets and liver disease.",
+   "journal": "Autophagy",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33794741/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "35676659",
+   "title": "LukS-PV inhibits hepatocellular carcinoma cells migration by downregulating HDAC6 expression.",
+   "journal": "BMC cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35676659/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "29945795",
+   "title": "Merging of ruxolitinib and vorinostat leads to highly potent inhibitors of JAK2 and histone deacetylase 6 (HDAC6).",
+   "journal": "Bioorganic & medicinal chemistry letters",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29945795/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 5 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T19:30:21+00:00"
+ }
+}

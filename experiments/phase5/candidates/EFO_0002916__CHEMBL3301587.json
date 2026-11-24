@@ -1,0 +1,231 @@
+{
+ "candidate_id": "EFO_0002916__CHEMBL3301587",
+ "disease_id": "EFO_0002916",
+ "disease_name": "esophageal carcinoma",
+ "drug_id": "CHEMBL3301587",
+ "drug_name": "durvalumab",
+ "explanation": "Durvalumab inhibits CD274. CD274 is associated with esophageal carcinoma. Durvalumab combined with chemotherapy achieved promising results in a recent Phase 3 study for esophageal cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "durvalumab",
+   "object": "CD274",
+   "text": "Durvalumab inhibits CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "esophageal carcinoma",
+   "text": "CD274 is associated with esophageal carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "durvalumab",
+   "object": "esophageal carcinoma",
+   "text": "Durvalumab is used in the treatment of locally advanced esophageal cancer, both adenocarcinoma and squamous cell carcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "28271259",
+    "quote": "",
+    "detail": "abstract does not mention durvalumab use in locally advanced esophageal cancer"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "durvalumab",
+   "object": "esophageal carcinoma",
+   "text": "Durvalumab combined with chemotherapy achieved promising results in a recent Phase 3 study for esophageal cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36878227",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36878227",
+    "quote": "Durvalumab and CTx achieved promising results in a recent Phase 3 study.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "durvalumab",
+   "object": "esophageal carcinoma",
+   "text": "Given the association of CD274 with esophageal carcinoma and the promising results of durvalumab in treating this disease, further investigation of durvalumab as a therapeutic option for esophageal carcinoma is warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "28271259",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36878227",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34435015",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "28271259",
+   "title": "Neoadjuvant Treatment for Locally Invasive Esophageal Cancer.",
+   "journal": "World journal of surgery",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28271259/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36878227",
+   "title": "[Immunotherapy in Hepatogastroenterology - update 2022: efficacy and immune-related adverse events].",
+   "journal": "Deutsche medizinische Wochenschrift (1946)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36878227/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34435015",
+   "title": "Primary small cell esophageal carcinoma, chemotherapy sequential immunotherapy: A case report.",
+   "journal": "World journal of clinical cases",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34435015/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33833994",
+   "title": "Analysis of the PD-1 Ligands Among Gastrointestinal Cancer Patients: Focus on Cancer Immunity.",
+   "journal": "Frontiers in oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33833994/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37430006",
+   "title": "Construction and validation of a gene expression classifier to predict immunotherapy response in primary triple-negative breast cancer.",
+   "journal": "Communications medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37430006/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:53:55+00:00"
+ }
+}

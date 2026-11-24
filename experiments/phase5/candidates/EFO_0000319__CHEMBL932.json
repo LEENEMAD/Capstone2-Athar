@@ -1,0 +1,322 @@
+{
+ "candidate_id": "EFO_0000319__CHEMBL932",
+ "disease_id": "EFO_0000319",
+ "disease_name": "cardiovascular disease",
+ "drug_id": "CHEMBL932",
+ "drug_name": "dipyridamole",
+ "explanation": "Dipyridamole inhibits PDE3A. Dipyridamole inhibits PDE5A. PDE3A is associated with cardiovascular disease. Dipyridamole is used as an antiplatelet therapy for cardiovascular disease, and its addition to aspirin further reduces the risk of cardiovascular events in patients with acute coronary syndromes and those who undergo percutaneous coronary intervention.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dipyridamole",
+   "object": "PDE3A",
+   "text": "Dipyridamole inhibits PDE3A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDE3A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDE3A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "dipyridamole",
+   "object": "PDE5A",
+   "text": "Dipyridamole inhibits PDE5A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDE5A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDE5A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "PDE3A",
+   "object": "cardiovascular disease",
+   "text": "PDE3A is associated with cardiovascular disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDE3A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDE3A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "dipyridamole",
+   "object": "cardiovascular disease",
+   "text": "Dipyridamole is used as an antiplatelet therapy for cardiovascular disease, and its addition to aspirin further reduces the risk of cardiovascular events in patients with acute coronary syndromes and those who undergo percutaneous coronary intervention.",
+   "evidence": [
+    "P1",
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 12765506",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "12765506",
+    "quote": "Addition of dipyridamole to aspirin seems to be more effective than aspirin alone for preventing recurrent stroke, but its overall effect in preventing serious vascular events in patients with ischaemic stroke and transient ischaemic attack has not been determined.",
+    "detail": "The abstract mentions that dipyridamole with aspirin is more effective for preventing recurrent stroke, but does not support the claim about reducing the risk of cardiovascular events in acute coronary syndromes and percutaneous coronary intervention."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "dipyridamole",
+   "object": "cardiovascular disease",
+   "text": "Given dipyridamole's inhibition of PDE3A and PDE5A, and their association with cardiovascular disease, dipyridamole may be effective in treating or preventing cardiovascular disease by modulating cyclic nucleotide levels and related signaling pathways.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "18957959",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12765506",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36696191",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "37612381",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "37288658",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "18957959",
+   "title": "Platelet ADP-receptor antagonists for cardiovascular disease: past, present and future.",
+   "journal": "Nature clinical practice. Cardiovascular medicine",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18957959/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12765506",
+   "title": "Antiplatelet drugs.",
+   "journal": "The Medical journal of Australia",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12765506/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36696191",
+   "title": "Targeting thromboinflammation in antiphospholipid syndrome.",
+   "journal": "Journal of thrombosis and haemostasis : JTH",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36696191/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37612381",
+   "title": "Diagnosis of cardiovascular disease in patients with chronic kidney disease.",
+   "journal": "Nature reviews. Nephrology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37612381/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37288658",
+   "title": "Targeting myocardial equilibrative nucleoside transporter ENT1 provides cardioprotection by enhancing myeloid Adora2b signaling.",
+   "journal": "JCI insight",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37288658/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32474671",
+   "title": "Identification of pleiotropic genes between risk factors of stroke by multivariate metaCCA analysis.",
+   "journal": "Molecular genetics and genomics : MGG",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32474671/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28755400",
+   "title": "Mapping the in vitro interactome of cardiac sodium (Na+ )-calcium (Ca2+ ) exchanger 1 (NCX1).",
+   "journal": "Proteomics",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28755400/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "15265792",
+   "title": "Protein kinase A mediates inhibition of the thrombin-induced platelet shape change by nitric oxide.",
+   "journal": "Blood",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15265792/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "18234184",
+   "title": "PDE4 and PDE5 regulate cyclic nucleotides relaxing effects in human umbilical arteries.",
+   "journal": "European journal of pharmacology",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18234184/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "30767749",
+   "title": "Hetero-Tricyclic Lead Scaffold as Novel PDE5A Inhibitor for Antihypertensive Activity: In Silico Docking Studies.",
+   "journal": "Current computer-aided drug design",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30767749/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "25799991",
+   "title": "Phosphodiesterase 9A controls nitric-oxide-independent cGMP and hypertrophic heart disease.",
+   "journal": "Nature",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25799991/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "9624146",
+   "title": "Isolation and characterization of PDE9A, a novel human cGMP-specific phosphodiesterase.",
+   "journal": "The Journal of biological chemistry",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9624146/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:59:00+00:00"
+ }
+}

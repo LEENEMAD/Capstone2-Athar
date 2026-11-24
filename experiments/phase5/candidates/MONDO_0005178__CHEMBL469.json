@@ -1,0 +1,270 @@
+{
+ "candidate_id": "MONDO_0005178__CHEMBL469",
+ "disease_id": "MONDO_0005178",
+ "disease_name": "osteoarthritis",
+ "drug_id": "CHEMBL469",
+ "drug_name": "ketorolac",
+ "explanation": "Ketorolac inhibits PTGS2, which is associated with osteoarthritis. Ketorolac inhibits PTGS1, which is associated with osteoarthritis. Ketorolac has strong anti-inflammatory and analgesic potency for treating inflammatory pain, including osteoarthritis. Given its inhibition of PTGS2 and PTGS1, ketorolac may be effective for treating osteoarthritis by reducing inflammation and pain.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ketorolac",
+   "object": "PTGS2",
+   "text": "Ketorolac inhibits PTGS2, which is associated with osteoarthritis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ketorolac",
+   "object": "PTGS1",
+   "text": "Ketorolac inhibits PTGS1, which is associated with osteoarthritis.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "ketorolac",
+   "object": "reduces perioperative blood loss",
+   "text": "Ketorolac reduces perioperative blood loss during total knee arthroplasty.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "36504009",
+    "quote": "",
+    "detail": "The abstract does not mention ketorolac."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ketorolac",
+   "object": "reduces inflammation and pain",
+   "text": "Ketorolac has strong anti-inflammatory and analgesic potency for treating inflammatory pain, including osteoarthritis.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37242647",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37242647",
+    "quote": "Ketorolac tromethamine is considered to be an NSAID with strong anti-inflammatory and analgesic potency, however, traditional applications, such as oral administration and injections, often induce high systemic exposure, leading to adverse events such as gastric ulceration and bleeding.",
+    "detail": "abstract states the claim's content directly"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ketorolac",
+   "object": "may be effective for treating osteoarthritis",
+   "text": "Given its inhibition of PTGS2 and PTGS1, ketorolac may be effective for treating osteoarthritis by reducing inflammation and pain.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 38609144",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "38609144",
+    "quote": "However, more evidence is required to better understand the effects ketorolac has on the human body during inflammatory processes.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38609144",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "However, more evidence is required to better understand the effects ketorolac has on the human body during inflammatory processes."
+     },
+     {
+      "id": "P2",
+      "pmid": "35404445",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36504009",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "37242647",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 38609144"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38609144",
+   "title": "Ketorolac Injections for Musculoskeletal Conditions: A Narrative Review.",
+   "journal": "Clinical medicine & research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38609144/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35404445",
+   "title": "Ketorolac tromethamine represses senescence in aging articular chondrocytes.",
+   "journal": "Bioscience, biotechnology, and biochemistry",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35404445/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36504009",
+   "title": "Preoperative administration of local infiltration anaesthesia decreases perioperative blood loss during total knee arthroplasty - a randomised controlled trial.",
+   "journal": "Journal of experimental orthopaedics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36504009/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37242647",
+   "title": "Topical Delivery of Ketorolac Tromethamine via Cataplasm for Inflammatory Pain Therapy.",
+   "journal": "Pharmaceutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37242647/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38395992",
+   "title": "Piezo1 expression in chondrocytes controls endochondral ossification and osteoarthritis development.",
+   "journal": "Bone research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38395992/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "20090528",
+   "title": "The genetic epidemiology of osteoarthritis.",
+   "journal": "Current opinion in rheumatology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20090528/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36836601",
+   "title": "Identification of Immune-Related Risk Genes in Osteoarthritis Based on Bioinformatics Analysis and Machine Learning.",
+   "journal": "Journal of personalized medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36836601/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30548602",
+   "title": "Naproxen attenuates osteoarthritis progression through inhibiting the expression of prostaglandinl-endoperoxide synthase 1.",
+   "journal": "Journal of cellular physiology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30548602/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:59:55+00:00"
+ }
+}

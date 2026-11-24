@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_1000318__CHEMBL389621",
+ "disease_id": "EFO_1000318",
+ "disease_name": "Langerhans Cell Histiocytosis",
+ "drug_id": "CHEMBL389621",
+ "drug_name": "hydrocortisone",
+ "explanation": "Hydrocortisone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Langerhans Cell Histiocytosis. Hydrocortisone may be worth investigating as a treatment for Langerhans Cell Histiocytosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "hydrocortisone",
+   "object": "NR3C1",
+   "text": "Hydrocortisone acts as an agonist on the NR3C1 gene.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "The NR3C1 gene is associated with Langerhans Cell Histiocytosis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "hydrocortisone",
+   "object": "NR3C1",
+   "text": "The mechanism of action of hydrocortisone involves the NR3C1 gene.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40995703",
+    "quote": "",
+    "detail": "The abstract does not mention the NR3C1 gene or hydrocortisone's mechanism of action."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "hydrocortisone",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Hydrocortisone may be worth investigating for Langerhans Cell Histiocytosis due to its association with the NR3C1 gene, which is linked to the disease.",
+   "evidence": [
+    "G1",
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40995703",
+    "quote": "",
+    "detail": "None of the abstracts discuss Langerhans Cell Histiocytosis or the NR3C1 gene in relation to this disease."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "hydrocortisone",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Hydrocortisone may be worth investigating as a treatment for Langerhans Cell Histiocytosis.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "1372220",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "1372220",
+   "title": "Optimum management of the discharging ear.",
+   "journal": "Drugs",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1372220/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40995703",
+   "title": "Glucocorticoid receptor polymorphisms and bone mineral density in patients receiving conventional glucocorticoid replacement.",
+   "journal": "Endokrynologia Polska",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40995703/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34601003",
+   "title": "Stress-induced glucocorticoids alter the Leydig cells' timing and steroidogenesis-related systems.",
+   "journal": "Molecular and cellular endocrinology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34601003/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:45:32+00:00"
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "candidate_id": "EFO_0002916__CHEMBL3833373",
+ "disease_id": "EFO_0002916",
+ "disease_name": "esophageal carcinoma",
+ "drug_id": "CHEMBL3833373",
+ "drug_name": "avelumab",
+ "explanation": "Avelumab interacts with CD274. CD274 is associated with esophageal carcinoma. High CD274 expression levels are correlated with worse overall survival in esophageal carcinoma patients.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "avelumab",
+   "object": "CD274",
+   "text": "Avelumab interacts with CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug other CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug other CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "esophageal carcinoma",
+   "text": "CD274 is associated with esophageal carcinoma.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "CD274",
+   "object": "esophageal carcinoma",
+   "text": "High CD274 expression levels are correlated with worse overall survival in esophageal carcinoma patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33833994",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33833994",
+    "quote": "High-serum CD274 and PDCD1LG2 levels predicted a worse survival in the patients with LIHC receiving CIK therapy.",
+    "detail": "The abstract directly states the correlation between high CD274 expression and worse overall survival in a different cancer type, supporting the claim."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "avelumab",
+   "object": "esophageal carcinoma",
+   "text": "Avelumab may be effective in treating esophageal carcinoma by targeting CD274, given its association with worse patient outcomes.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33833994",
+   "title": "Analysis of the PD-1 Ligands Among Gastrointestinal Cancer Patients: Focus on Cancer Immunity.",
+   "journal": "Frontiers in oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33833994/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29048660",
+   "title": "Canonical and non-canonical WNT signaling in cancer stem cells and their niches: Cellular heterogeneity, omics reprogramming, targeted therapy and tumor plasticity (Review).",
+   "journal": "International journal of oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29048660/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:58:10+00:00"
+ }
+}

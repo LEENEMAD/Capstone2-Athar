@@ -1,0 +1,312 @@
+{
+ "candidate_id": "EFO_0008528__CHEMBL521686",
+ "disease_id": "EFO_0008528",
+ "disease_name": "urothelial carcinoma",
+ "drug_id": "CHEMBL521686",
+ "drug_name": "olaparib",
+ "explanation": "Olaparib inhibits PARP1. Olaparib inhibits PARP2. PARP1 is associated with urothelial carcinoma. Olaparib may be effective in treating urothelial carcinoma, especially in tumors with homologous recombination repair deficiencies.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "olaparib",
+   "object": "PARP1",
+   "text": "Olaparib inhibits PARP1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PARP1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PARP1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "olaparib",
+   "object": "PARP2",
+   "text": "Olaparib inhibits PARP2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PARP2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PARP2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "PARP1",
+   "object": "urothelial carcinoma",
+   "text": "PARP1 is associated with urothelial carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PARP1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PARP1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "olaparib",
+   "object": "urothelial carcinoma",
+   "text": "Olaparib has shown anti-tumor activity after chemotherapy in urothelial carcinoma tumors with mutations in DNA repair genes.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40488739",
+    "quote": "",
+    "detail": "abstract does not provide evidence of olaparib's anti-tumor activity in urothelial carcinoma with DNA repair gene mutations"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "olaparib",
+   "object": "urothelial carcinoma",
+   "text": "In the tumor organoids without BRCA1/2 genes mutation, olaparib showed an antitumor activity dose-response effect.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: BRCA1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "olaparib",
+   "object": "urothelial carcinoma",
+   "text": "Olaparib may be effective in treating urothelial carcinoma, especially in tumors with homologous recombination repair deficiencies.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 37507072",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37507072",
+    "quote": "Olaparib showed an antitumor activity dose-response effect in the tumor organoids without BRCA1/2 genes mutation.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35944490",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "32948345",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "40488739",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In the field of genitourinary (GU) cancer, PARPis, such as olaparib, rucaparib, and talazoparib, are approved by the Food and Drug Administration in metastatic prostate cancer patients with BRCA1/2 mutations, sometimes in combination with other agents (e.g., olaparib plus abiraterone acetate, or talazoparib plus enzalutamide)."
+     },
+     {
+      "id": "P4",
+      "pmid": "37507072",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Olaparib showed an antitumor activity dose-response effect in the tumor organoids without BRCA1/2 genes mutation."
+     },
+     {
+      "id": "P5",
+      "pmid": "41216708",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 37507072; limited in PMID 40488739"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35944490",
+   "title": "DNA-Damage-Repair Gene Alterations in Genitourinary Malignancies.",
+   "journal": "European surgical research. Europaische chirurgische Forschung. Recherches chirurgicales europeennes",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35944490/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32948345",
+   "title": "Advances in urologic oncology \"OncoForum\": The best of 2019.",
+   "journal": "Actas urologicas espanolas",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32948345/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40488739",
+   "title": "PARP Inhibitors in Genitourinary Cancer: A New Paradigm Beyond Prostate Cancer.",
+   "journal": "International journal of urology : official journal of the Japanese Urological Association",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40488739/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37507072",
+   "title": "Dynamic viral integration patterns actively participate in the progression of BK polyomavirus-associated diseases after renal transplantation.",
+   "journal": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37507072/",
+   "matched": [
+    "drug_disease",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41216708",
+   "title": "Improving PARP inhibitor efficacy in bladder cancer without genetic BRCAness by combination with PLX51107.",
+   "journal": "Molecular oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41216708/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32172801",
+   "title": "Targets for Therapy of Bladder Cancer.",
+   "journal": "Seminars in nuclear medicine",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32172801/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30069770",
+   "title": "Olaparib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069770/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37057596",
+   "title": "BRCAness, Homologous Recombination Deficiencies, and Synthetic Lethality.",
+   "journal": "Cancer research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37057596/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "23118055",
+   "title": "Trapping of PARP1 and PARP2 by Clinical PARP Inhibitors.",
+   "journal": "Cancer research",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23118055/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T04:44:35+00:00"
+ }
+}

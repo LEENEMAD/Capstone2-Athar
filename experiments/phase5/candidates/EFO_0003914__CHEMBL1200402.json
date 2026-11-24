@@ -1,0 +1,302 @@
+{
+ "candidate_id": "EFO_0003914__CHEMBL1200402",
+ "disease_id": "EFO_0003914",
+ "disease_name": "atherosclerosis",
+ "drug_id": "CHEMBL1200402",
+ "drug_name": "amlodipine",
+ "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit. CACNA1C is associated with atherosclerosis. Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings. Combining amlodipine with statins may have an additive or synergic effect on inhibiting the progression of established coronary atherosclerosis. Amlodipine may be worth investigating for its potential to inhibit the progression of atherosclerosis by targeting CACNA1C and other calcium voltage-gated channels.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "amlodipine",
+   "object": "CACNA1C",
+   "text": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1C [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1C [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "amlodipine",
+   "object": "CACNA1S",
+   "text": "Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1S [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1S [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CACNA1C",
+   "object": "atherosclerosis",
+   "text": "CACNA1C is associated with atherosclerosis.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA1C associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1C associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "amlodipine",
+   "object": "atherosclerosis",
+   "text": "Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 17319103",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17319103",
+    "quote": "Preclinical and preliminary clinical findings suggest lercanidipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy.",
+    "detail": "The abstract directly states the beneficial effects on atherosclerosis and left ventricular hypertrophy."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "amlodipine",
+   "object": "atherosclerosis",
+   "text": "Combining amlodipine with statins may have an additive or synergic effect on inhibiting the progression of established coronary atherosclerosis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 14996641",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "14996641",
+    "quote": "However, because the mechanisms of action of lipid-lowering drugs and CCBs, and their role in preventing the progression of atherosclerosis differ, it is conceivable to conclude that these two classes may have an additive or synergic effect, not only on new lesion formation but also on inhibiting the progression of established coronary atherosclerosis.",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "amlodipine",
+   "object": "atherosclerosis",
+   "text": "Amlodipine may be worth investigating for its potential to inhibit the progression of atherosclerosis by targeting CACNA1C and other calcium voltage-gated channels.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 14996641",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "14996641",
+    "quote": "Therefore, research has been initiated focusing on the antioxidant and anti-inflammatory properties of CCBs and statins, beyond their primary effect, in order to evaluate the possible additive effects of combined treatment of CCBs with statins as antiatherosclerotic therapy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "17319103",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "14996641",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Therefore, research has been initiated focusing on the antioxidant and anti-inflammatory properties of CCBs and statins, beyond their primary effect, in order to evaluate the possible additive effects of combined treatment of CCBs with statins as antiatherosclerotic therapy."
+     },
+     {
+      "id": "P3",
+      "pmid": "14689111",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "CCBs improve endothelial function, may positively influence atherosclerosis in carotid arteries, reduce left ventricular hypertrophy, and hypertrophy of the resistance vessels, and improve arterial compliance."
+     },
+     {
+      "id": "P4",
+      "pmid": "28608026",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 14996641, 14689111"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "17319103",
+   "title": "Lercanidipine in hypertension.",
+   "journal": "Vascular health and risk management",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17319103/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "14996641",
+   "title": "Amlodipine and atorvastatin in atherosclerosis: a review of the potential of combination therapy.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14996641/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "14689111",
+   "title": "[Differential therapy with calcium antagonists].",
+   "journal": "Herz",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14689111/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28608026",
+   "title": "Monotherapy and Dual Combination Therapies Based on Olmesartan: A Comprehensive Strategy to Improve Blood Pressure Control.",
+   "journal": "High blood pressure & cardiovascular prevention : the official journal of the Italian Society of Hypertension",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28608026/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "42159526",
+   "title": "Population-Based Analysis of Rare Genetic Variants in Sudden Cardiac Arrest.",
+   "journal": "JACC. Clinical electrophysiology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42159526/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39936145",
+   "title": "Genetic Causes of Sudden Cardiac Arrest in the Community.",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39936145/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41630730",
+   "title": "Systemic gene expression mapping of voltage-gated calcium channel \u03b11-subunits in cats.",
+   "journal": "Open veterinary journal",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41630730/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39492848",
+   "title": "Pharmacogenomic Study of Selected Genes Affecting Amlodipine Blood Pressure Response in Patients with Hypertension.",
+   "journal": "Pharmacogenomics and personalized medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39492848/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32127022",
+   "title": "miR-544 promotes maturity and antioxidation of stem cell-derived endothelial like cells by regulating the YY1/TET2 signalling axis.",
+   "journal": "Cell communication and signaling : CCS",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32127022/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.917,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:10:58+00:00"
+ }
+}

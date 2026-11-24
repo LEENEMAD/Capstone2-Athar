@@ -1,0 +1,321 @@
+{
+ "candidate_id": "MONDO_0001056__CHEMBL939",
+ "disease_id": "MONDO_0001056",
+ "disease_name": "gastric cancer",
+ "drug_id": "CHEMBL939",
+ "drug_name": "gefitinib",
+ "explanation": "Gefitinib inhibits EGFR. EGFR is associated with gastric cancer. Gefitinib has been studied in gastric cancer, with evidence of its use in patients with EGFR mutations. Gefitinib resistance can arise through on-target mutations and activation of bypass signaling pathways.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "gefitinib",
+   "object": "EGFR",
+   "text": "Gefitinib inhibits EGFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor EGFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor EGFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "EGFR",
+   "object": "gastric cancer",
+   "text": "EGFR is associated with gastric cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: EGFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: EGFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "gefitinib",
+   "object": "EGFR",
+   "text": "Gefitinib has been studied in gastric cancer, with evidence of its use in patients with EGFR mutations.",
+   "evidence": [
+    "P9"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30069771",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30069771",
+    "quote": "In the subgroup of patients with EGFR mutation the effect of gefitinib on PFS was notably, PFS HR 0.48; 95% CI: 0.36-0.64, p < 0.001) and the objective response rate (RR) was 71.2% with gefitinib versus 47.3% with chemotherapy.",
+    "detail": "Abstract reports evidence of gefitinib's use in patients with EGFR mutations in gastric cancer."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "gefitinib",
+   "object": "resistance",
+   "text": "Gefitinib resistance can arise through on-target mutations and activation of bypass signaling pathways.",
+   "evidence": [
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 40675056",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40675056",
+    "quote": "drug resistance inevitably arises through on-target mutations, activation of bypass signaling pathways, and disruptions in receptor trafficking and degradation.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "gefitinib",
+   "object": "gastric cancer",
+   "text": "Gefitinib may be effective in gastric cancer patients with EGFR mutations, but further studies are needed to explore its efficacy in a broader patient population.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "41382223",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "33364187",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35547772",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "37081794",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "35266116",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41382223",
+   "title": "CircZFAND6 suppresses gastric cancer metastasis and reduces resistance to TKI therapy.",
+   "journal": "Molecular cancer",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41382223/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33364187",
+   "title": "Targeting EGFR in Esophagogastric Cancer.",
+   "journal": "Frontiers in oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33364187/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35547772",
+   "title": "Enhanced ASGR2 by microplastic exposure leads to resistance to therapy in gastric cancer.",
+   "journal": "Theranostics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35547772/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37081794",
+   "title": "Synthesis and anti-tumor activity of asiatic acid derivatives targeting VEGFR.",
+   "journal": "Journal of Asian natural products research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37081794/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35266116",
+   "title": "MET-Targeted Therapies and Clinical Outcomes: A Systematic Literature Review.",
+   "journal": "Molecular diagnosis & therapy",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35266116/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40675056",
+   "title": "Cracking the EGFR code: Cancer biology, resistance mechanisms, and future therapeutic frontiers.",
+   "journal": "Pharmacological reviews",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40675056/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "35298827",
+   "title": "Sugemalimab: First Approval.",
+   "journal": "Drugs",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35298827/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "15118073",
+   "title": "Activating mutations in the epidermal growth factor receptor underlying responsiveness of non-small-cell lung cancer to gefitinib.",
+   "journal": "The New England journal of medicine",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15118073/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30069771",
+   "title": "Gefitinib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069771/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39629124",
+   "title": "BATF2 inhibits the stem cell-like properties and chemoresistance of gastric cancer cells through PTEN/AKT/\u03b2-catenin pathway.",
+   "journal": "Theranostics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39629124/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "36416404",
+   "title": "Macrophage-derived exosomes regulate gastric cancer cell oxaliplatin resistance by wrapping circ 0008253.",
+   "journal": "Cell cycle (Georgetown, Tex.)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36416404/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "36613925",
+   "title": "Single-Cell Transcriptomics Unveils the Dedifferentiation Mechanism of Lung Adenocarcinoma Stem Cells.",
+   "journal": "International journal of molecular sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36613925/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T08:20:55+00:00"
+ }
+}

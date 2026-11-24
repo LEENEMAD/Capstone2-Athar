@@ -1,0 +1,321 @@
+{
+ "candidate_id": "MONDO_0005180__CHEMBL109",
+ "disease_id": "MONDO_0005180",
+ "disease_name": "Parkinson disease",
+ "drug_id": "CHEMBL109",
+ "drug_name": "valproic acid",
+ "explanation": "Valproic acid targets SCN8A, a sodium voltage-gated channel alpha subunit. SCN8A is associated with Parkinson disease. Valproic acid is under development for the potential treatment of Parkinson's disease. Valproic acid can cause parkinsonian symptoms, which may persist after drug withdrawal.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "valproic acid",
+   "object": "SCN8A",
+   "text": "Valproic acid targets SCN8A, a sodium voltage-gated channel alpha subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target SCN8A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target SCN8A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "SCN8A",
+   "object": "Parkinson disease",
+   "text": "SCN8A is associated with Parkinson disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: SCN8A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SCN8A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "valproic acid",
+   "object": "Parkinson disease",
+   "text": "Valproic acid is under development for the potential treatment of Parkinson's disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 14619409",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "14619409",
+    "quote": "ONO-2506 is an enantiomeric, three carbon atom homolog of valproic acid under development by ONO Pharmaceutical for the potential treatment of stroke, as well as Alzheimer's and Parkinson's disease.",
+    "detail": "directly states valproic acid derivative under development for Parkinson's disease"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "valproic acid",
+   "object": "Parkinson disease",
+   "text": "Valproic acid can cause parkinsonian symptoms, which may persist after drug withdrawal.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15199676",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15199676",
+    "quote": "The main criterium for imputability is chronological, regression of symptoms being observed in 40-74% of cases, after a mean delay of 3 months from cessation of treatment. However, 15% of cases persist after drug withdrawal, leading to a diagnosis of underlying idiopathic Parkinson's disease.",
+    "detail": "The abstract directly states that 15% of cases persist after drug withdrawal, supporting the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "valproic acid",
+   "object": "Parkinson disease",
+   "text": "Valproic acid may be worth investigating for its potential to treat Parkinson disease by modulating sodium voltage-gated channels associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "14619409",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "15199676",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36677060",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "28847275",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30680679",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "14619409",
+   "title": "ONO-2506. Ono.",
+   "journal": "Current opinion in investigational drugs (London, England : 2000)",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14619409/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "15199676",
+   "title": "[Drug-induced parkinson syndromes].",
+   "journal": "Therapie",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15199676/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36677060",
+   "title": "Therapeutic and Toxic Effects of Valproic Acid Metabolites.",
+   "journal": "Metabolites",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36677060/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28847275",
+   "title": "Pharmacologic Considerations during the Preoperative Evaluation of Neurologic Patients.",
+   "journal": "Current clinical pharmacology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28847275/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30680679",
+   "title": "Pharmacological Management of Dementia with Lewy Bodies.",
+   "journal": "Drugs & aging",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30680679/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41017705",
+   "title": "Structure and function of voltage-gated sodium channel Nav1.6: Involvement in the pathological process of neural injury.",
+   "journal": "Neural regeneration research",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41017705/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40592862",
+   "title": "Using network toxicology and molecular docking to identify core targets and pathways underlying tacrolimus-induced tremor in organ transplant recipients.",
+   "journal": "Scientific reports",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40592862/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35787526",
+   "title": "Population pharmacokinetics of oxcarbazepine 10-monohydroxy derivative in Chinese adult epileptic patients.",
+   "journal": "European journal of hospital pharmacy : science and practice",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35787526/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "38436508",
+   "title": "Emergence of lingual dystonia and strabismus in early-onset SCN8A self-limiting familial infantile epilepsy.",
+   "journal": "Epileptic disorders : international epilepsy journal with videotape",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38436508/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "40034086",
+   "title": "Dravet syndrome: From neurodevelopmental to neurodegenerative disease?",
+   "journal": "Epilepsia",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40034086/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "33109474",
+   "title": "Parkinsonism in children: Clinical classification and etiological spectrum.",
+   "journal": "Parkinsonism & related disorders",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33109474/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "36368227",
+   "title": "Dravet syndrome: Advances in etiology, clinical presentation, and treatment.",
+   "journal": "Epilepsy research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36368227/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T12:52:56+00:00"
+ }
+}

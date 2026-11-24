@@ -1,0 +1,299 @@
+{
+ "candidate_id": "EFO_0002617__CHEMBL1642",
+ "disease_id": "EFO_0002617",
+ "disease_name": "metastatic melanoma",
+ "drug_id": "CHEMBL1642",
+ "drug_name": "imatinib",
+ "explanation": "Imatinib inhibits KIT, a proto-oncogene associated with metastatic melanoma. Imatinib inhibits PDGFRB, a gene associated with metastatic melanoma. Imatinib has been tested for the efficacy and toxicities in metastatic melanoma patients, suggesting that it may increase the progression-free survival and overall survival in selected melanoma patients harboring mutations in c-kit gene. Imatinib may be effective in treating metastatic melanoma patients with KIT mutations, given its inhibition of KIT and other related genes.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "imatinib",
+   "object": "KIT",
+   "text": "Imatinib inhibits KIT, a proto-oncogene associated with metastatic melanoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KIT [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KIT [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "imatinib",
+   "object": "PDGFRB",
+   "text": "Imatinib inhibits PDGFRB, a gene associated with metastatic melanoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDGFRB [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDGFRB [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "imatinib",
+   "object": "metastatic melanoma",
+   "text": "Imatinib has been tested for the efficacy and toxicities in metastatic melanoma patients, suggesting that it may increase the progression-free survival and overall survival in selected melanoma patients harboring mutations in c-kit gene.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 23299198",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23299198",
+    "quote": "Imatinib, a selective inhibitor targeting Abl as well as c-kit and the platelet-derived growth factor receptor, has been tested for the efficacy and toxicities in metastatic melanoma patients, suggesting that imatinib may increase the progression-free survival and overall survival in selected melanoma patients harboring mutations in c-kit gene.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "imatinib",
+   "object": "metastatic melanoma",
+   "text": "Imatinib may be effective in treating metastatic melanoma patients with KIT mutations, given its inhibition of KIT and other related genes.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 23299198",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23299198",
+    "quote": "Imatinib is effective and well tolerated in the treatment of metastatic melanoma patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "24432031",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "21193120",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "23299198",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Imatinib is effective and well tolerated in the treatment of metastatic melanoma patients."
+     },
+     {
+      "id": "P4",
+      "pmid": "30055408",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "22425393",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 23299198"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24432031",
+   "title": "Metastatic melanoma - a review of current and future drugs.",
+   "journal": "Drugs in context",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24432031/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "21193120",
+   "title": "[What's new in dermatological treatments?].",
+   "journal": "Annales de dermatologie et de venereologie",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21193120/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23299198",
+   "title": "C-kit-mutated melanomas: the Chinese experience.",
+   "journal": "Current opinion in oncology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23299198/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "30055408",
+   "title": "Inhibition of ER stress-related IRE1\u03b1/CREB/NLRP1 pathway promotes the apoptosis of human chronic myelogenous leukemia cell.",
+   "journal": "Molecular immunology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30055408/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "22425393",
+   "title": "[Dermatologic adverse events of the new targeted anticancer therapies used in oncodermatology].",
+   "journal": "Annales de chirurgie plastique et esthetique",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22425393/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "22394203",
+   "title": "Sorafenib in melanoma.",
+   "journal": "Expert opinion on investigational drugs",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22394203/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "24468268",
+   "title": "Oncogenes in melanoma: an update.",
+   "journal": "European journal of cell biology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24468268/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32578014",
+   "title": "Ripretinib: First Approval.",
+   "journal": "Drugs",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32578014/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "14515284",
+   "title": "Gastrointestinal stromal tumours.",
+   "journal": "The British journal of surgery",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14515284/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38184610",
+   "title": "Comprehensive genomic profiling on metastatic Melanoma: results from a network screening from 7 Italian Cancer Centres.",
+   "journal": "Journal of translational medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38184610/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "30662871",
+   "title": "The Prognostic Significance of Low-Frequency Somatic Mutations in Metastatic Cutaneous Melanoma.",
+   "journal": "Frontiers in oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30662871/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38551368",
+   "title": "World Health Organization and International Consensus Classification of eosinophilic disorders: 2024 update on diagnosis, risk stratification, and management.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38551368/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 4 of 6 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:29:41+00:00"
+ }
+}

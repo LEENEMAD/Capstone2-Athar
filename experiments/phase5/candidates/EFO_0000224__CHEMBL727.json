@@ -1,0 +1,154 @@
+{
+ "candidate_id": "EFO_0000224__CHEMBL727",
+ "disease_id": "EFO_0000224",
+ "disease_name": "acute promyelocytic leukemia",
+ "drug_id": "CHEMBL727",
+ "drug_name": "thioguanine",
+ "explanation": "Thioguanine was used in the L-12 protocol for treating acute nonlymphocytic leukemia. Thioguanine was used in combination with other drugs for treating acute promyelocytic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "thioguanine",
+   "object": "acute nonlymphocytic leukemia",
+   "text": "Thioguanine was used in the L-12 protocol for treating acute nonlymphocytic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 6170414",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "6170414",
+    "quote": "Fifty-one adult patients with acute nonlymphocytic leukemia (excluding acute promyelocytic leukemia) were treated on the L-12 protocol. The L-12 differed from the preceding L-6 in that 2,2-anhydro-1-B-D-arabinofuranosyl-5-fluorocytosine (AAFC), replaced arabinosylcytosine (ara-C) together with 6-thioguanine (TG) for remission induction.",
+    "detail": "The abstract directly states that thioguanine was used in the L-12 protocol for treating acute nonlymphocytic leukemia."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "thioguanine",
+   "object": "acute promyelocytic leukemia",
+   "text": "Thioguanine was used in combination with other drugs for treating acute promyelocytic leukemia.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 2930837",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2930837",
+    "quote": "Fifty-seven adult patients with acute promyelocytic leukemia (APL) were treated between 1974 and 1984 with daunorubicin (DNR) or 4-(9-acridinylamino)methanesulfan-m-anisidide (AMSA) in combination with arabinosylcytosine (Ara-C) and 6-thioguanine (TG); they also received prophylactic heparin.",
+    "detail": "The abstract directly states the use of thioguanine in combination with other drugs for treating acute promyelocytic leukemia."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "thioguanine",
+   "object": "acute promyelocytic leukemia",
+   "text": "Thioguanine may be effective in treating acute promyelocytic leukemia due to its ability to induce differentiation in HL-60 cells.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HL-60",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "6170414",
+   "title": "Treatment of acute nonlymphocytic leukemia in adults: response to 2,2-anhydro-1-B-D-arabinofuranosyl-5-fluorocytosine and thioguanine on the L-12 protocol.",
+   "journal": "Cancer",
+   "year": 1981,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6170414/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "6589043",
+   "title": "Altered 5-phosphoribosyl 1-pyrophosphate amidotransferase activity in 6-thioguanine-resistant HL-60 human acute promyelocytic leukemia cells.",
+   "journal": "Cancer research",
+   "year": 1984,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6589043/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "2930837",
+   "title": "Acute promyelocytic leukemia: treatment results during a decade at Memorial Hospital.",
+   "journal": "Blood",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2930837/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "6593322",
+   "title": "Characterization of the metabolic forms of 6-thioguanine responsible for cytotoxicity and induction of differentiation of HL-60 acute promyelocytic leukemia cells.",
+   "journal": "Journal of cellular physiology",
+   "year": 1984,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6593322/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:51:17+00:00"
+ }
+}

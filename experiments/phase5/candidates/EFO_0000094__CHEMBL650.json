@@ -1,0 +1,256 @@
+{
+ "candidate_id": "EFO_0000094__CHEMBL650",
+ "disease_id": "EFO_0000094",
+ "disease_name": "B-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL650",
+ "drug_name": "methylprednisolone",
+ "explanation": "methylprednisolone acts as an agonist on NR3C1. NR3C1 is associated with B-cell acute lymphoblastic leukemia. The mechanism of action of methylprednisolone involves NR3C1.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methylprednisolone",
+   "object": "NR3C1",
+   "text": "methylprednisolone acts as an agonist on NR3C1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "NR3C1 is associated with B-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P3",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "methylprednisolone",
+   "object": "NR3C1",
+   "text": "The mechanism of action of methylprednisolone involves NR3C1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 25601472",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25601472",
+    "quote": "Glucocorticoids (GCs) exert their effects through regulation of gene expression after activation in the cytoplasm of the glucocorticoid receptor (GR) encoded by NR3C1 gene.",
+    "detail": "The abstract directly states the mechanism of action involving NR3C1."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "methylprednisolone",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Methylprednisolone was used in a patient with B-cell acute lymphoblastic leukemia who developed refractory grade 4 cytokine release syndrome following CAR T-cell therapy.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CAR",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "methylprednisolone",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Methylprednisolone may be worth investigating for its potential in treating B-cell acute lymphoblastic leukemia, given its association with NR3C1 and its use in managing cytokine release syndrome in patients with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35015687",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35719984",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37622457",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35015687",
+   "title": "Potential Role of IFN\u03b3 Inhibition in Refractory Cytokine Release Syndrome Associated with CAR T-cell Therapy.",
+   "journal": "Blood cancer discovery",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35015687/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35719984",
+   "title": "Case Report: Chimeric Antigen Receptor T Cells Induced Late Severe Cytokine Release Syndrome.",
+   "journal": "Frontiers in oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35719984/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37622457",
+   "title": "Ileus induced by the combination of vinca alkaloids and posaconazole in a patient with acute lymphoblastic leukemia: a case report and literature review.",
+   "journal": "The Journal of international medical research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37622457/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39093982",
+   "title": "NG2 is a target gene of MLL-AF4 and underlies glucocorticoid resistance in MLLr B-ALL by regulating NR3C1 expression.",
+   "journal": "Blood",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39093982/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38909867",
+   "title": "Investigation on the mechanism of androsta-4,6,8,14-tetraene-3,11,16-trione against acute lymphoblastic leukemia.",
+   "journal": "The Journal of steroid biochemistry and molecular biology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38909867/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35488449",
+   "title": "ABCB1 gene polymorphisms impact the effect of high-dose intravenous methylprednisolone therapy on optic neuritis associated with AQP4-IgG-positive neuromyelitis optica spectrum disorder.",
+   "journal": "Journal of clinical pharmacy and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35488449/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25601472",
+   "title": "Long noncoding RNA GAS5: a novel marker involved in glucocorticoid response.",
+   "journal": "Current molecular medicine",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25601472/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T18:30:30+00:00"
+ }
+}

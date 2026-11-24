@@ -1,0 +1,339 @@
+{
+ "candidate_id": "EFO_0003777__CHEMBL477",
+ "disease_id": "EFO_0003777",
+ "disease_name": "heart disease",
+ "drug_id": "CHEMBL477",
+ "drug_name": "adenosine",
+ "explanation": "Adenosine acts as an agonist on ADORA1. Adenosine acts as an agonist on ADORA2A. ADORA1 is associated with heart disease. ADORA2A is associated with heart disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "adenosine",
+   "object": "ADORA1",
+   "text": "Adenosine acts as an agonist on ADORA1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADORA1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADORA1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "adenosine",
+   "object": "ADORA2A",
+   "text": "Adenosine acts as an agonist on ADORA2A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADORA2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADORA2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "ADORA1",
+   "object": "heart disease",
+   "text": "ADORA1 is associated with heart disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ADORA1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADORA1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "ADORA2A",
+   "object": "heart disease",
+   "text": "ADORA2A is associated with heart disease.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: ADORA2A associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADORA2A associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "adenosine",
+   "object": "heart disease",
+   "text": "Adenosine may be used as a diagnostic aid to identify dysrhythmias, including ventricular tachycardia (VT), in patients with wide QRS tachycardias.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: QRS, VT",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "adenosine",
+   "object": "heart disease",
+   "text": "Inhibiting ADORA2A may be a therapeutic approach to treat subretinal fibrosis associated with neovascular age-related macular degeneration, which can contribute to heart disease through shared mechanisms.",
+   "evidence": [
+    "P12"
+   ],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37259860",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "22834678",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24502571",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "7588195",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37259860",
+   "title": "Coronary Microvascular Disease in Contemporary Clinical Practice.",
+   "journal": "Circulation. Cardiovascular interventions",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37259860/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "22834678",
+   "title": "Drug-induced atrial fibrillation.",
+   "journal": "Drugs",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22834678/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24502571",
+   "title": "Opioid-induced cardioprotection.",
+   "journal": "Current pharmaceutical design",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24502571/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "7588195",
+   "title": "Wide complex tachycardia.",
+   "journal": "Emergency medicine clinics of North America",
+   "year": 1995,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7588195/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "27091178",
+   "title": "Sex-Specific Genetic Variants are Associated With Coronary Endothelial Dysfunction.",
+   "journal": "Journal of the American Heart Association",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27091178/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "11513347",
+   "title": "Encephalopathy with staphylococcal endocarditis: multiple neuropathological findings.",
+   "journal": "The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11513347/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32183950",
+   "title": "ADORA1 Inhibition Promotes Tumor Immune Evasion by Regulating the ATF3-PD-L1 Axis.",
+   "journal": "Cancer cell",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32183950/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38508143",
+   "title": "Activation of hepatic adenosine A1 receptor ameliorates MASH via inhibiting SREBPs maturation.",
+   "journal": "Cell reports. Medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38508143/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "23341106",
+   "title": "Alterations in cardiac DNA methylation in human dilated cardiomyopathy.",
+   "journal": "EMBO molecular medicine",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23341106/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "29396305",
+   "title": "Disconnect Between Genes Associated With Ischemic Heart Disease and Targets of Ischemic Heart Disease Treatments.",
+   "journal": "EBioMedicine",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29396305/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "35386701",
+   "title": "Adenosine-A2A Receptor Pathway in Cancer Immunotherapy.",
+   "journal": "Frontiers in immunology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35386701/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38446902",
+   "title": "Inactivation of adenosine receptor 2A suppresses endothelial-to-mesenchymal transition and inhibits subretinal fibrosis in mice.",
+   "journal": "Science translational medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38446902/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:53:15+00:00"
+ }
+}

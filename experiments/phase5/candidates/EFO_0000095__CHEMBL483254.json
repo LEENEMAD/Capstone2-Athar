@@ -1,0 +1,307 @@
+{
+ "candidate_id": "EFO_0000095__CHEMBL483254",
+ "disease_id": "EFO_0000095",
+ "disease_name": "chronic lymphocytic leukemia",
+ "drug_id": "CHEMBL483254",
+ "drug_name": "panobinostat",
+ "explanation": "Panobinostat inhibits HDAC1. Panobinostat inhibits HDAC6. HDAC1 is associated with chronic lymphocytic leukemia. Panobinostat was identified as a potential drug for further investigation in chronic lymphocytic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "panobinostat",
+   "object": "HDAC1",
+   "text": "Panobinostat inhibits HDAC1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "panobinostat",
+   "object": "HDAC6",
+   "text": "Panobinostat inhibits HDAC6.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC6 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC6 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "HDAC1",
+   "object": "chronic lymphocytic leukemia",
+   "text": "HDAC1 is associated with chronic lymphocytic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HDAC1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HDAC1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "panobinostat",
+   "object": "chronic lymphocytic leukemia",
+   "text": "Panobinostat was identified as a potential drug for further investigation in chronic lymphocytic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39202022",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39202022",
+    "quote": "We identified three existing drugs-Bosutinib, Vorinostat, and Panobinostat-for potential further investigation in drug repurposing in CLL.",
+    "detail": "Directly states Panobinostat as a potential drug for further investigation in CLL."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "panobinostat",
+   "object": "chronic lymphocytic leukemia",
+   "text": "Panobinostat may be effective in treating chronic lymphocytic leukemia by targeting HDAC1 and HDAC6, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39202022",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "27126835",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25636517",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39202022",
+   "title": "Integrative Analysis of Multi-Omics Data to Identify Deregulated Molecular Pathways and Druggable Targets in Chronic Lymphocytic Leukemia.",
+   "journal": "Journal of personalized medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39202022/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27126835",
+   "title": "Specialty pharmacy for hematologic malignancies.",
+   "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27126835/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25636517",
+   "title": "The STAT3 inhibitor WP1066 reverses the resistance of chronic lymphocytic leukemia cells to histone deacetylase inhibitors induced by interleukin-6.",
+   "journal": "Cancer letters",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25636517/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "22237050",
+   "title": "Histone deacetylase in chronic lymphocytic leukemia.",
+   "journal": "Oncology",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22237050/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "27756747",
+   "title": "Targeting BTK through microRNA in chronic lymphocytic leukemia.",
+   "journal": "Blood",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27756747/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37560925",
+   "title": "Recent histone deacetylase inhibitors in cancer therapy.",
+   "journal": "Cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37560925/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32013816",
+   "title": "Romidepsin (FK228), A Histone Deacetylase Inhibitor and its Analogues in Cancer Chemotherapy.",
+   "journal": "Current medicinal chemistry",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32013816/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30425065",
+   "title": "Silencing of HDAC6 as a therapeutic target in chronic lymphocytic leukemia.",
+   "journal": "Blood advances",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30425065/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "27454933",
+   "title": "Histone deacetylase 6 structure and molecular basis of catalysis and inhibition.",
+   "journal": "Nature chemical biology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27454933/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "37528157",
+   "title": "HDAC1 and HDAC6 are essential for driving growth in IDH1 mutant glioma.",
+   "journal": "Scientific reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37528157/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "32107550",
+   "title": "HDAC3 functions as a positive regulator in Notch signal transduction.",
+   "journal": "Nucleic acids research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32107550/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "39261475",
+   "title": "Phosphatase LHPP confers prostate cancer ferroptosis activation by modulating the AKT-SKP2-ACSL4 pathway.",
+   "journal": "Cell death & disease",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39261475/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T18:46:21+00:00"
+ }
+}

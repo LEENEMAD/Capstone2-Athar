@@ -1,0 +1,200 @@
+{
+ "candidate_id": "EFO_0003106__CHEMBL474579",
+ "disease_id": "EFO_0003106",
+ "disease_name": "pneumonia",
+ "drug_id": "CHEMBL474579",
+ "drug_name": "cefotetan",
+ "explanation": "Cefotetan alone is as effective as triple antibiotics for prophylaxis in primary colorectal cancer patients undergoing elective surgery. Cefotetan may be effective in treating pneumonia, given its efficacy in surgical prophylaxis and its activity against gram-negative rods.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cefotetan",
+   "object": "pneumonia",
+   "text": "Cefotetan alone is as effective as triple antibiotics for prophylaxis in primary colorectal cancer patients undergoing elective surgery.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 20191043",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "20191043",
+    "quote": "Cefotetan alone is as effective as triple antibiotics for prophylaxis in primary colorectal cancer patients undergoing elective surgery.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cefotetan",
+   "object": "pneumonia",
+   "text": "In the cefotetan group, there were 3 cases of superficial surgical site infections. In the cefazolin group, there were 2 superficial surgical site infections-1 pneumonia and 1 rhinosinusitis.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "10367869",
+    "quote": "",
+    "detail": "The abstract does not report the specific number of superficial surgical site infections in each group as claimed."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cefotetan",
+   "object": "pneumonia",
+   "text": "Cefotetan may be effective in treating pneumonia, given its efficacy in surgical prophylaxis and its activity against gram-negative rods.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 10678787",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "10678787",
+    "quote": "Second generation cephalosporins (e.g. cefoxitin and cefotetan) remain useful in surgical prophylaxis and treatment of mild community-acquired pneumonia, but limitations in their spectra and antimicrobial resistance restrict their utility in more serious infections.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "23178141",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "10678787",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Second generation cephalosporins (e.g. cefoxitin and cefotetan) remain useful in surgical prophylaxis and treatment of mild community-acquired pneumonia, but limitations in their spectra and antimicrobial resistance restrict their utility in more serious infections."
+     },
+     {
+      "id": "P3",
+      "pmid": "10367869",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25526426",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "20191043",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 10678787"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "23178141",
+   "title": "[Extended-spectrum beta-lactamase producing-enterobacteriaceae].",
+   "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23178141/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "10678787",
+   "title": "New advances in the use of antimicrobial agents in surgery: intra-abdominal infections.",
+   "journal": "Journal of chemotherapy (Florence, Italy)",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10678787/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "10367869",
+   "title": "Prophylactic antibiotics for elective laparoscopic cholecystectomy: are they necessary?",
+   "journal": "Archives of surgery (Chicago, Ill. : 1960)",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10367869/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25526426",
+   "title": "Antibiotic regimens for management of intra-amniotic infection.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25526426/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "20191043",
+   "title": "Cefotetan versus conventional triple antibiotic prophylaxis in elective colorectal cancer surgery.",
+   "journal": "Journal of Korean medical science",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20191043/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:05:47+00:00"
+ }
+}

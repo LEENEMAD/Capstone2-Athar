@@ -1,0 +1,232 @@
+{
+ "candidate_id": "EFO_1000318__CHEMBL44657",
+ "disease_id": "EFO_1000318",
+ "disease_name": "Langerhans Cell Histiocytosis",
+ "drug_id": "CHEMBL44657",
+ "drug_name": "etoposide",
+ "explanation": "Etoposide inhibits PTGS2. Etoposide inhibits PTGS1. PTGS2 is associated with Langerhans Cell Histiocytosis. PTGS1 is associated with Langerhans Cell Histiocytosis. Etoposide is the most effective monochemotherapy for resistant single system Langerhans Cell Histiocytosis. Langerhans Cell Histiocytosis is associated with a high prevalence of hematologic and solid malignancies, possibly due to treatment with etoposide. Etoposide may be worth investigating for Langerhans Cell Histiocytosis due to its association with PTGS2 and PTGS1, and its effectiveness as a monochemotherapy.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "PTGS2",
+   "text": "Etoposide inhibits PTGS2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme PTGS2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme PTGS2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "PTGS1",
+   "text": "Etoposide inhibits PTGS1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme PTGS1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme PTGS1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "PTGS2",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "PTGS2 is associated with Langerhans Cell Histiocytosis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PTGS2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PTGS2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "PTGS1",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "PTGS1 is associated with Langerhans Cell Histiocytosis.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: PTGS1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PTGS1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Etoposide is the most effective monochemotherapy for resistant single system Langerhans Cell Histiocytosis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 11903153",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11903153",
+    "quote": "etoposide is the most effective monochemotherapy.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Langerhans Cell Histiocytosis is associated with a high prevalence of hematologic and solid malignancies, possibly due to treatment with etoposide.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30597769",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30597769",
+    "quote": "Langerhans cell histiocytosis (LCH) is a rare disorder of histiocyte proliferation. Previous case studies suggest a higher prevalence of hematologic and solid malignancies among LCH patients, possibly due to treatment with tumorigenic agents such as etoposide.",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "etoposide",
+   "object": "Langerhans Cell Histiocytosis",
+   "text": "Etoposide may be worth investigating for Langerhans Cell Histiocytosis due to its association with PTGS2 and PTGS1, and its effectiveness as a monochemotherapy.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 11903153",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11903153",
+    "quote": "etoposide is the most effective monochemotherapy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11903153",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "etoposide is the most effective monochemotherapy."
+     },
+     {
+      "id": "P2",
+      "pmid": "30597769",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: benefit in PMID 11903153"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11903153",
+   "title": "Langerhans cell histiocytosis.",
+   "journal": "The Australasian journal of dermatology",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11903153/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30597769",
+   "title": "Langerhans cell histiocytosis in adults is associated with a high prevalence of hematologic and solid malignancies.",
+   "journal": "Cancer medicine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30597769/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:30:53+00:00"
+ }
+}

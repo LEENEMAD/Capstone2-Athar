@@ -1,0 +1,321 @@
+{
+ "candidate_id": "EFO_0000544__CHEMBL650",
+ "disease_id": "EFO_0000544",
+ "disease_name": "infection",
+ "drug_id": "CHEMBL650",
+ "drug_name": "methylprednisolone",
+ "explanation": "Methylprednisolone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with infection. Methylprednisolone is used as first-line therapy for acute disseminated encephalomyelitis, which is often associated with infection. Methylprednisolone significantly improves the recovery of peripheral vestibular function in patients with vestibular neuritis, which is assumed to be caused by a reactivation of herpes simplex virus type 1 infection. Given methylprednisolone's role in modulating the glucocorticoid receptor (NR3C1) and its use in treating infections, it may be worth investigating its potential as an adjunct therapy for managing infections by modulating the immune response.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methylprednisolone",
+   "object": "NR3C1",
+   "text": "Methylprednisolone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "infection",
+   "text": "NR3C1 is associated with infection.",
+   "evidence": [
+    "G1",
+    "P1",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "methylprednisolone",
+   "object": "infection",
+   "text": "Methylprednisolone is used as first-line therapy for acute disseminated encephalomyelitis, which is often associated with infection.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34006677",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34006677",
+    "quote": "First-line therapy for the disease is intravenous administration of high-dose methylprednisolone, and the long-term prognosis of ADEM is generally favorable.",
+    "detail": "Directly states the use of methylprednisolone as first-line therapy for ADEM, which is often associated with infection."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "methylprednisolone",
+   "object": "infection",
+   "text": "Methylprednisolone significantly improves the recovery of peripheral vestibular function in patients with vestibular neuritis, which is assumed to be caused by a reactivation of herpes simplex virus type 1 infection.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18492446",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18492446",
+    "quote": "Methylprednisolone significantly improves the recovery of peripheral vestibular function in patients with vestibular neuritis.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "methylprednisolone",
+   "object": "infection",
+   "text": "Given methylprednisolone's role in modulating the glucocorticoid receptor (NR3C1) and its use in treating infections, it may be worth investigating its potential as an adjunct therapy for managing infections by modulating the immune response.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 16263054",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16263054",
+    "quote": "However, there are clinical and magnetic resonance imaging features that allow differentiation between PIEM/ADEM and a relapsing disease such as multiple sclerosis. Some patients improve spontaneously; most improve with methylprednisolone.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34006677",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "18492446",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "23505282",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The patient responded well to intravenous methylprednisolone reflected both clinically and by his acute phase response."
+     },
+     {
+      "id": "P4",
+      "pmid": "17426195",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Treated patients had a lower rate of infections (p = 0.0002)"
+     },
+     {
+      "id": "P5",
+      "pmid": "16263054",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "However, there are clinical and magnetic resonance imaging features that allow differentiation between PIEM/ADEM and a relapsing disease such as multiple sclerosis. Some patients improve spontaneously; most improve with methylprednisolone."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 16263054; limited in PMID 23505282, 17426195"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34006677",
+   "title": "[Acute Disseminated Encephalomyelitis].",
+   "journal": "Brain and nerve = Shinkei kenkyu no shinpo",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34006677/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18492446",
+   "title": "[Vestibular neuritis].",
+   "journal": "Ugeskrift for laeger",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18492446/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23505282",
+   "title": "Pustular vasculitis.",
+   "journal": "BMJ case reports",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23505282/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "17426195",
+   "title": "Methylprednisolone infusion in early severe ARDS: results of a randomized controlled trial.",
+   "journal": "Chest",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17426195/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "16263054",
+   "title": "Post-infectious encephalomyelitis.",
+   "journal": "Current neurology and neuroscience reports",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16263054/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37899449",
+   "title": "Genome-wide neonatal epigenetic changes associated with maternal exposure to the COVID-19 pandemic.",
+   "journal": "BMC medical genomics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37899449/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39212406",
+   "title": "Glucocorticoid-mediated Suppression of Effector Programming Assists the Memory Transition of Virus-specific CD8+ T Cells.",
+   "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39212406/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35488449",
+   "title": "ABCB1 gene polymorphisms impact the effect of high-dose intravenous methylprednisolone therapy on optic neuritis associated with AQP4-IgG-positive neuromyelitis optica spectrum disorder.",
+   "journal": "Journal of clinical pharmacy and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35488449/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "25601472",
+   "title": "Long noncoding RNA GAS5: a novel marker involved in glucocorticoid response.",
+   "journal": "Current molecular medicine",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25601472/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "12086554",
+   "title": "Kaletra (lopinavir/ritonavir).",
+   "journal": "The Annals of pharmacotherapy",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12086554/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "24252529",
+   "title": "[Pharmacokinetic interactions].",
+   "journal": "Enfermedades infecciosas y microbiologia clinica",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24252529/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "32986876",
+   "title": "Clinical significance of personalized tacrolimus dosing by adjusting to donor CYP3A-status in liver transplant recipients.",
+   "journal": "British journal of clinical pharmacology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32986876/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T23:11:38+00:00"
+ }
+}

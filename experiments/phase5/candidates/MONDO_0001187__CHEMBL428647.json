@@ -1,0 +1,326 @@
+{
+ "candidate_id": "MONDO_0001187__CHEMBL428647",
+ "disease_id": "MONDO_0001187",
+ "disease_name": "urinary bladder cancer",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": "Paclitaxel inhibits TUBB3, a tubulin beta 3 class III. Paclitaxel inhibits TUBB6, a tubulin beta 6 class V. TUBB3 is associated with urinary bladder cancer. Paclitaxel has been used as an alternative to cisplatin in selected patients with urinary bladder cancer, showing feasibility and mild toxicity. Paclitaxel is a promising agent for simultaneous radiochemotherapy protocols in urinary bladder cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB3",
+   "text": "Paclitaxel inhibits TUBB3, a tubulin beta 3 class III.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB6",
+   "text": "Paclitaxel inhibits TUBB6, a tubulin beta 6 class V.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB6 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB6 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TUBB3",
+   "object": "urinary bladder cancer",
+   "text": "TUBB3 is associated with urinary bladder cancer.",
+   "evidence": [
+    "G1",
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "urinary bladder cancer",
+   "text": "Paclitaxel has been used as an alternative to cisplatin in selected patients with urinary bladder cancer, showing feasibility and mild toxicity.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 10554638",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10554638",
+    "quote": "Paclitaxel was given twice weekly in a daily dosage of 25 through 35 mg/m2 as 1-hour-infusion.",
+    "detail": "The abstract reports feasibility and mild toxicity of paclitaxel as an alternative to cisplatin in urinary bladder cancer."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "urinary bladder cancer",
+   "text": "Paclitaxel is a promising agent for simultaneous radiochemotherapy protocols in urinary bladder cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 10554638",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10554638",
+    "quote": "This report suggests that paclitaxel is a promising agent for simultaneous radiochemotherapy protocols.",
+    "detail": "The abstract directly states the claim."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "urinary bladder cancer",
+   "text": "Paclitaxel may be effective in treating urinary bladder cancer by targeting tubulin beta isoforms associated with aggressive tumor features and genetic instability.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31242517",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "10554638",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "38289576",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "19466948",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31242517",
+   "title": "[50 years of systemic therapy of urinary bladder cancer].",
+   "journal": "Aktuelle Urologie",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31242517/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "10554638",
+   "title": "Preliminary results of simultaneous radiochemotherapy with paclitaxel for urinary bladder cancer.",
+   "journal": "Strahlentherapie und Onkologie : Organ der Deutschen Rontgengesellschaft ... [et al]",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10554638/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38289576",
+   "title": "Intratumoral Injection of Large Surface Area Microparticle Taxanes in Carcinomas Increases Immune Effector Cell Concentrations, Checkpoint Expression, and Synergy with Checkpoint Inhibitors: A Review of Preclinical and Clinical Studies.",
+   "journal": "Oncology and therapy",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38289576/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "19466948",
+   "title": "Protodynamic therapy for bladder cancer: in vitro results of a novel treatment concept.",
+   "journal": "BJU international",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19466948/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41019978",
+   "title": "Distinct adaptive strategies to cisplatin, vinblastine and gemcitabine in a panel of chemoresistant bladder cancer cell lines.",
+   "journal": "Cancer drug resistance (Alhambra, Calif.)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41019978/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28025079",
+   "title": "\u03b2III-tubulin overexpression is linked to aggressive tumor features and genetic instability in urinary bladder cancer.",
+   "journal": "Human pathology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28025079/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25416788",
+   "title": "Mechanisms of resistance to cabazitaxel.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25416788/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39915011",
+   "title": "RNF31 induces paclitaxel resistance by sustaining ALYREF cytoplasmic-nuclear shuttling in human triple-negative breast cancer.",
+   "journal": "Clinical and translational medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39915011/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30126203",
+   "title": "Genetics and Expression Profile of the Tubulin Gene Superfamily in Breast Cancer Subtypes and Its Relation to Taxane Resistance.",
+   "journal": "Cancers",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30126203/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "24173717",
+   "title": "A cellular genome-wide association study reveals human variation in microtubule stability and a role in inflammatory cell death.",
+   "journal": "Molecular biology of the cell",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24173717/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "28620450",
+   "title": "Predicting Outcomes of Hormone and Chemotherapy in the Molecular Taxonomy of Breast Cancer International Consortium (METABRIC) Study by Biochemically-inspired Machine Learning.",
+   "journal": "F1000Research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28620450/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T08:53:14+00:00"
+ }
+}

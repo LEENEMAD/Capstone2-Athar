@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0002609__CHEMBL1201576",
+ "disease_id": "EFO_0002609",
+ "disease_name": "juvenile idiopathic arthritis",
+ "drug_id": "CHEMBL1201576",
+ "drug_name": "rituximab",
+ "explanation": "Rituximab is considered a treatment option for refractory cases of juvenile idiopathic arthritis-associated uveitis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "rituximab",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Rituximab has been shown to be effective for the treatment of juvenile idiopathic arthritis-associated uveitis.",
+   "evidence": [
+    "P1",
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "31555262",
+    "quote": "",
+    "detail": "The abstract does not mention any efficacy of rituximab for juvenile idiopathic arthritis-associated uveitis."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "rituximab",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Rituximab is considered a treatment option for refractory cases of juvenile idiopathic arthritis-associated uveitis.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28812127",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28812127",
+    "quote": "In respect to bDMARDs, the highest evidence exists for treatment with adalimumab; however, depending on the clinical course of disease, other bDMARDs, such as infliximab, golimumab, tocilizumab, abatacept or rituximab may also have a beneficial effect.",
+    "detail": "The abstract mentions rituximab as a potential beneficial treatment for JIA-associated uveitis."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "rituximab",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Given its efficacy in treating uveitis associated with juvenile idiopathic arthritis, rituximab may be effective in managing the disease itself.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31555262",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "26599495",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "26968522",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "28812127",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "27306623",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31555262",
+   "title": "Systematic Review of Safety and Efficacy of Rituximab in Treating Immune-Mediated Disorders.",
+   "journal": "Frontiers in immunology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31555262/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26599495",
+   "title": "Managing juvenile idiopathic arthritis-associated uveitis.",
+   "journal": "Survey of ophthalmology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26599495/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26968522",
+   "title": "Biologic agents in juvenile spondyloarthropathies.",
+   "journal": "Pediatric rheumatology online journal",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26968522/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28812127",
+   "title": "[Uveitis in juvenile idiopathic arthritis].",
+   "journal": "Zeitschrift fur Rheumatologie",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28812127/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "27306623",
+   "title": "Biologics in Pediatric Rheumatology: Quo Vadis?",
+   "journal": "Current rheumatology reports",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27306623/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:42:25+00:00"
+ }
+}

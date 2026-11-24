@@ -1,0 +1,321 @@
+{
+ "candidate_id": "EFO_0000182__CHEMBL1200480",
+ "disease_id": "EFO_0000182",
+ "disease_name": "hepatocellular carcinoma",
+ "drug_id": "CHEMBL1200480",
+ "drug_name": "octreotide",
+ "explanation": "Octreotide acts as an agonist on SSTR2. Octreotide acts as an agonist on SSTR5. SSTR2 is associated with hepatocellular carcinoma. Octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma. Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells. Octreotide may be effective in treating hepatocellular carcinoma by targeting somatostatin receptors, particularly SSTR2 and SSTR5, leading to cell cycle arrest and apoptosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "octreotide",
+   "object": "SSTR2",
+   "text": "Octreotide acts as an agonist on SSTR2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist SSTR2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist SSTR2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "octreotide",
+   "object": "SSTR5",
+   "text": "Octreotide acts as an agonist on SSTR5.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist SSTR5 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist SSTR5 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "SSTR2",
+   "object": "hepatocellular carcinoma",
+   "text": "SSTR2 is associated with hepatocellular carcinoma.",
+   "evidence": [
+    "G1",
+    "P1",
+    "P6"
+   ],
+   "status": "supported",
+   "reason": "graph: SSTR2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SSTR2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "octreotide",
+   "object": "hepatocellular carcinoma",
+   "text": "Octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 17023953",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17023953",
+    "quote": "In a preliminary study, however, octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma.",
+    "detail": "directly states improved survival and quality of life"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "octreotide",
+   "object": "hepatocellular carcinoma",
+   "text": "Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15456543",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15456543",
+    "quote": "Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "octreotide",
+   "object": "hepatocellular carcinoma",
+   "text": "Octreotide may be effective in treating hepatocellular carcinoma by targeting somatostatin receptors, particularly SSTR2 and SSTR5, leading to cell cycle arrest and apoptosis.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 19590186",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "19590186",
+    "quote": "Short-term OCT treatment could lead to SSTR2 desensitization, resulting in a reduced inhibitory effect on HCC by OCT. However, long-term OCT treatment effectively inhibited the development and growth of HCC probably via resensitization and upregulation of SSTR2.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25336571",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "19590186",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Short-term OCT treatment could lead to SSTR2 desensitization, resulting in a reduced inhibitory effect on HCC by OCT. However, long-term OCT treatment effectively inhibited the development and growth of HCC probably via resensitization and upregulation of SSTR2."
+     },
+     {
+      "id": "P3",
+      "pmid": "17023953",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In a preliminary study, however, octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma."
+     },
+     {
+      "id": "P4",
+      "pmid": "15456543",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells."
+     },
+     {
+      "id": "P5",
+      "pmid": "29990987",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 19590186, 17023953, 15456543"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25336571",
+   "title": "Somatostatin receptor expression in hepatocellular carcinoma: prognostic and therapeutic considerations.",
+   "journal": "Endocrine-related cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25336571/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19590186",
+   "title": "Mechanisms and influence of octreotide-induced regulation of somatostatin receptor 2 on hepatocellular carcinoma.",
+   "journal": "Chemotherapy",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19590186/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17023953",
+   "title": "Hepatocellular carcinoma.",
+   "journal": "Current opinion in gastroenterology",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17023953/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15456543",
+   "title": "Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells.",
+   "journal": "Acta pharmacologica Sinica",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15456543/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "29990987",
+   "title": "Somatostatin Octapeptide Inhibits Cell Invasion and Metastasis in Hepatocellular Carcinoma Through PEBP1.",
+   "journal": "Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29990987/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41002582",
+   "title": "Somatostatin Receptor 2 Overexpression in Hepatocellular Carcinoma: Implications for Cancer Biology and Therapeutic Applications.",
+   "journal": "Current oncology (Toronto, Ont.)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41002582/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39857944",
+   "title": "SSTR2-Targeted Theranostics in Hepatocellular Carcinoma.",
+   "journal": "Cancers",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39857944/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39116368",
+   "title": "Structure and Function of Somatostatin and Its Receptors in Endocrinology.",
+   "journal": "Endocrine reviews",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39116368/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24634938",
+   "title": "Somatostatin receptor 1 (SSTR1) and somatostatin receptor 5 (SSTR5)expression in hepatocellular carcinoma.",
+   "journal": "Hepato-gastroenterology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24634938/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "27391928",
+   "title": "Somatostatin receptors in resected hepatocellular carcinoma: status and correlation with markers of poor prognosis.",
+   "journal": "Histopathology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27391928/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.917,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T19:47:28+00:00"
+ }
+}
