@@ -461,6 +461,27 @@ This work should be kept as part of the project history and dataset-selection ju
 ---
 
 
+# Phase 5: Explanations and Claim Validation
+
+Code in `src/phase5/`, full guide in `src/phase5/README.md`.
+
+For each Phase 4 candidate, a language model writes the explanation as short
+claims that cite graph facts and PubMed abstracts. Every claim is then checked
+against the knowledge graph (deterministic) and the literature (a judge whose
+quotes are verified in code), and marked supported, partially supported or
+unsupported. Only supported and partially supported claims form the explanation
+shown to the user; a High/Medium/Low confidence indicator summarises the evidence.
+Prompt-injection defenses and the two security experiments from Section 1.5.4
+(injection attack success rate, false-acceptance audit) are included.
+
+```bash
+python -m src.phase5.run --disease EFO_0000514 --limit 3   # pilot
+python -m src.phase5.run --all
+python -m pytest tests/test_phase5.py -q
+```
+
+Output: `experiments/phase5/athar_phase5.json` (copy to `ATHAR-web/backend/data/`).
+
 # Web Interface and API (ATHAR-web)
 
 Built by Rama Al-Shomali. Lives in `ATHAR-web/`.
@@ -488,8 +509,9 @@ runs or retrains the model.
 3. **Candidate details**: each shared gene shown as Drug → Gene ← Disease, with
    evidence score, supporting records, mechanism of action, sources and limitations.
 
-Written explanations, claim validation and literature have reserved sections and
-will be filled in Phase 5.
+When `athar_phase5.json` is present, the candidate page also shows the written
+explanation, every claim with its validation status and evidence quote, the
+literature, and the overall confidence indicator.
 
 ## API
 

@@ -45,6 +45,8 @@ class CandidateSummary(BaseModel):
     training_indications: int
     shared_gene_paths: int
     warnings: list[CandidateWarning]
+    confidence_level: str | None = None
+    literature_evidence: str | None = None
 
 
 class PredictionResponse(BaseModel):
@@ -70,20 +72,32 @@ class GeneEvidence(BaseModel):
     relation_conflict: bool
 
 
-# Kept for Phase 5 (claim validation and literature). Empty until then.
+# Phase 5: claim validation and literature.
 class Claim(BaseModel):
     id: str
     text: str
+    type: str
     status: ValidationStatus
     evidence_ids: list[str]
+    reason: str
+    quote: str | None = None
+    quote_pmid: str | None = None
 
 
 class LiteratureEvidence(BaseModel):
     id: str
+    pmid: str
     title: str
     source: str
-    year: int
+    year: int | None = None
     url: str
+
+
+class Confidence(BaseModel):
+    level: str
+    points: int
+    support_ratio: float
+    components: dict[str, int]
 
 
 class CandidateDetail(CandidateSummary):
@@ -94,3 +108,7 @@ class CandidateDetail(CandidateSummary):
     explanation: str | None = None
     claims: list[Claim] = []
     literature: list[LiteratureEvidence] = []
+    confidence: Confidence | None = None
+    phase5_status: str | None = None
+    phase5_notes: list[str] = []
+    generated_by: str | None = None

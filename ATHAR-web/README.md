@@ -7,6 +7,7 @@ with the team's real outputs:
 | --- | --- |
 | Phase 3 (locked final blend) | `experiments/blends/rankings/selected_diseases.csv` |
 | Phase 4 (explanations) | `experiments/explanations/athar_explanations.json` |
+| Phase 5 (optional) | `experiments/phase5/athar_phase5.json` |
 
 Copies of both live in `backend/data/`. The backend only **reads** them; it never
 runs or retrains the model.
@@ -18,6 +19,15 @@ its own: the two data files it needs are copied into `backend/data/`.
 
 When the team updates Phase 3 or 4, copy the new files over those two, or set
 `ATHAR_ROOT` to the ATHAR repository path to read them from there directly.
+
+## Phase 5 results
+
+After running Phase 5 (`src/phase5/README.md`), copy
+`experiments/phase5/athar_phase5.json` into `backend/data/` and restart the API.
+The candidate page then shows the written explanation, each claim with its
+validation status and quote, the literature and the confidence indicator, and
+the results table shows each candidate's confidence. Without the file, those
+sections say Phase 5 has not been run yet.
 
 ## Run the API
 
@@ -57,7 +67,7 @@ Notes on the data:
   inside one disease list. `relative_score` (0–1) is for drawing bars only.
 - Only the 100 diseases in `selected_diseases.csv` are served. Ranking any other
   disease needs the processed graph files, which are not in the repository.
-- `explanation`, `claims` and `literature` stay empty until Phase 5.
+- `explanation`, `claims`, `literature` and `confidence` are filled from `athar_phase5.json` when present.
 - Phase 4 saved `mechanisms_of_action` and the source columns as printed Polars
   Series text, and long mechanisms are cut off with "…". The backend cleans the
   format; the cut-off text has to be fixed in `export_explanations.py`.
@@ -70,5 +80,5 @@ Notes on the data:
 - `nosniff`, `X-Frame-Options: DENY`, `no-referrer` headers on every response.
 - Frontend dependencies are pinned to exact versions.
 - Still to do before deployment: authentication and authorization, rate limiting,
-  audit logging, and prompt-injection defenses when Phase 5 connects literature
-  and a language model.
+  audit logging, and usage limits on anything that triggers Phase 5 model calls
+  (the prompt-injection defenses themselves live in `src/phase5/guards.py`).

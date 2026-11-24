@@ -3,6 +3,7 @@
 Nothing here runs the model. By default it reads copies kept in backend/data/:
   athar_explanations.json   <- ATHAR repo: experiments/explanations/
   selected_diseases.csv     <- ATHAR repo: experiments/blends/rankings/
+  athar_phase5.json         <- ATHAR repo: experiments/phase5/   (optional)
 
 To read straight from the team repository instead, set ATHAR_ROOT to its path.
 """
@@ -38,15 +39,45 @@ CANDIDATE_SEP = "__"
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 
 
-def data_paths() -> tuple[Path, Path]:
+def data_paths() -> tuple[Path, Path, Path]:
     env = os.environ.get("ATHAR_ROOT")
     if env:
         root = Path(env).resolve()
         return (
             root / "experiments/explanations/athar_explanations.json",
             root / RANKINGS_DIR / "selected_diseases.csv",
+            root / "experiments/phase5/athar_phase5.json",
         )
-    return DATA_DIR / "athar_explanations.json", DATA_DIR / "selected_diseases.csv"
+    return (DATA_DIR / "athar_explanations.json", DATA_DIR / "selected_diseases.csv",
+            DATA_DIR / "athar_phase5.json")
+
+
+def _phase5_view(rec: dict) -> dict:
+    """Shape one Phase 5 record for the API."""
+    claims = []
+    for c in rec.get("claims") or []:
+        lit = c.get("literature_check") or {}
+        claims.append({
+            "id": c["id"], "text": c["text"], "type": c.get("type", ""),
+            "status": c["status"], "evidence_ids": c.get("evidence") or [],
+            "reason": c.get("reason", ""),
+            "quote": lit.get("quote") or None, "quote_pmid": lit.get("pmid") or None,
+        })
+    literature = [{
+        "id": p["id"], "pmid": p["pmid"], "title": p.get("title") or "",
+        "source": p.get("journal") or "PubMed", "year": p.get("year"), "url": p.get("url") or "",
+    } for p in rec.get("literature") or []]
+    meta = rec.get("meta") or {}
+    return {
+        "explanation": rec.get("explanation"),
+        "claims": claims,
+        "literature": literature,
+        "confidence": rec.get("confidence"),
+        "literature_evidence": rec.get("literature_evidence"),
+        "phase5_status": rec.get("status"),
+        "phase5_notes": rec.get("notes") or [],
+        "generated_by": f"{meta.get('provider')}:{meta.get('model')}" if meta.get("model") else None,
+    }
 
 
 def _parse_series_text(value):
@@ -80,8 +111,13 @@ def _relation_label(value: str | None) -> str:
 
 
 class AtharRepository:
-    def __init__(self):
-        explanations_path, diseases_path = data_paths()
+    def __init__(self, phase5_path: Path | None = None):
+        explanations_path, diseases_path, default_phase5 = data_paths()
+        phase5_path = phase5_path or default_phase5
+        self._phase5 = {}
+        if phase5_path.exists():
+            with phase5_path.open(encoding="utf-8") as f:
+                self._phase5 = {r["candidate_id"]: r for r in json.load(f)}
         with explanations_path.open(encoding="utf-8") as f:
             records = json.load(f)
         with diseases_path.open(encoding="utf-8", newline="") as f:
@@ -171,6 +207,10 @@ class AtharRepository:
             "training_indications": r["training_indications"],
             "shared_gene_paths": r["shared_gene_paths"],
             "warnings": self._warnings(r),
+            "confidence_level": ((self._phase5.get(self.candidate_id(r["disease_id"], r["drug_id"])) or {})
+                                 .get("confidence") or {}).get("level"),
+            "literature_evidence": (self._phase5.get(self.candidate_id(r["disease_id"], r["drug_id"])) or {})
+                                   .get("literature_evidence"),
         }
 
     def _score_range(self, disease_id: str) -> tuple[float, float]:
@@ -215,11 +255,14 @@ class AtharRepository:
             "evidence": evidence,
             "limitation": r.get("limitation", ""),
             "research_warning": RESEARCH_WARNING,
-            # Placeholders for Phase 5 (LLM explanation, claim validation, literature).
-            "explanation": None,
-            "claims": [],
-            "literature": [],
+            # Phase 5 (written explanation, claim validation, literature), when available.
+            "explanation": None, "claims": [], "literature": [], "confidence": None,
+            "literature_evidence": None,
+            "phase5_status": None, "phase5_notes": [], "generated_by": None,
         })
+        phase5 = self._phase5.get(detail["id"])
+        if phase5:
+            detail.update(_phase5_view(phase5))
         return detail
 
 
