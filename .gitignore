@@ -15,3 +15,31 @@ experiments/runs/*/*_ranks.parquet
 
 # Phase 5: PubMed cache stays local
 experiments/phase5/cache/
+
+# Temporary output and backups
+ATHAR_patch_backups/
+ATHAR_finish_patch/
+ATHAR-web/backend/data/backups/
+
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / React
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases and user data
+*.sqlite
+*.sqlite3
+*.db

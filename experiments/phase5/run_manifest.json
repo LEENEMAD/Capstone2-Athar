@@ -1,5 +1,5 @@
 {
- "model": "ollama:qwen2.5:7b",
+ "model": "ollama:qwen2.5:3b",
  "prompt_version": "d155df6d1bf8",
  "defenses": {
   "sanitize": true,

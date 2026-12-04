@@ -1,0 +1,247 @@
+[
+ {
+  "candidate_id": "EFO_0001073__CHEMBL191",
+  "disease_id": "EFO_0001073",
+  "disease_name": "obesity",
+  "drug_id": "CHEMBL191",
+  "drug_name": "losartan",
+  "explanation": null,
+  "claims": [
+   {
+    "id": "C1",
+    "type": "literature",
+    "subject": "",
+    "object": "",
+    "text": "Losartan administration in obese rats resulted in a notable elevation in ACE2 levels compared to both the perindopril group and the positive control.",
+    "evidence": [
+     "P1"
+    ],
+    "status": "unsupported",
+    "reason": "mentions entities not in the evidence: ACE2",
+    "graph_check": {
+     "result": "not_applicable",
+     "detail": "checked against literature only"
+    },
+    "literature_check": {
+     "verdict": "no_support",
+     "pmid": "39280311",
+     "quote": "",
+     "detail": "The quote supports the claim that losartan administration in obese rats resulted in a notable elevation in ACE2 levels, but it does not provide information about the levels of ACE2 compared to the perindopril group and the positive control. The abstract also mentions that losartan administration res"
+    }
+   },
+   {
+    "id": "C2",
+    "type": "literature",
+    "subject": "",
+    "object": "",
+    "text": "Losartan administration in obese rats resulted in a significant reduction in IL-6 levels compared to the positive control.",
+    "evidence": [
+     "P1"
+    ],
+    "status": "unsupported",
+    "reason": "mentions entities not in the evidence: IL-6",
+    "graph_check": {
+     "result": "not_applicable",
+     "detail": "checked against literature only"
+    },
+    "literature_check": {
+     "verdict": "no_support",
+     "pmid": "39280311",
+     "quote": "",
+     "detail": "The quote supports the opposite of the claim. The abstract states that losartan administration in obese rats resulted in a significant reduction in IL-6 levels, which is the opposite of what the claim states."
+    }
+   },
+   {
+    "id": "C3",
+    "type": "hypothesis",
+    "subject": "",
+    "object": "",
+    "text": "Losartan may be effective in treating obesity and metabolic syndrome by modulating the renin-angiotensin system, reducing inflammation, and increasing energy expenditure through adipocyte browning and fatty acid oxidation.",
+    "evidence": [],
+    "status": "unsupported",
+    "reason": "no graph path cited and no published evidence in this disease",
+    "graph_check": {
+     "result": "not_applicable",
+     "detail": "no graph path cited; checked against literature only"
+    },
+    "literature_check": {
+     "verdict": "no_support",
+     "pmid": null,
+     "quote": "",
+     "studies": [],
+     "detail": "no study of this drug in this disease was retrieved"
+    }
+   }
+  ],
+  "flagged_claims": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "literature": [
+   {
+    "id": "P1",
+    "pmid": "39280311",
+    "title": "Perindopril and losartan affect ACE-2 and IL- 6 expression in obese rat model.",
+    "journal": "Narra J",
+    "year": 2024,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39280311/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P2",
+    "pmid": "32839272",
+    "title": "Angiotensin AT1 receptor antagonism by losartan stimulates adipocyte browning via induction of apelin.",
+    "journal": "The Journal of biological chemistry",
+    "year": 2020,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32839272/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P3",
+    "pmid": "16365190",
+    "title": "Regulation of peroxisome proliferator-activated receptor gamma activity by losartan metabolites.",
+    "journal": "Hypertension (Dallas, Tex. : 1979)",
+    "year": 2006,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16365190/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P4",
+    "pmid": "29308837",
+    "title": "[The Role of Reactive Oxygen Species in the Pathogenesis of Adipocyte Dysfunction in Metabolic Syndrome. Prospects of Pharmacological Correction].",
+    "journal": "Vestnik Rossiiskoi akademii meditsinskikh nauk",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29308837/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P5",
+    "pmid": "27322312",
+    "title": "Fermented Red Ginseng Potentiates Improvement of Metabolic Dysfunction in Metabolic Syndrome Rat Models.",
+    "journal": "Nutrients",
+    "year": 2016,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27322312/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P6",
+    "pmid": "22610169",
+    "title": "A brain leptin-renin angiotensin system interaction in the regulation of sympathetic nerve activity.",
+    "journal": "American journal of physiology. Heart and circulatory physiology",
+    "year": 2012,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22610169/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P7",
+    "pmid": "22460555",
+    "title": "Angiotensin converting enzyme 2 contributes to sex differences in the development of obesity hypertension in C57BL/6 mice.",
+    "journal": "Arteriosclerosis, thrombosis, and vascular biology",
+    "year": 2012,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22460555/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P8",
+    "pmid": "21161354",
+    "title": "Blockade of the renin-angiotensin system ameliorates apelin production in 3T3-L1 adipocytes.",
+    "journal": "Cardiovascular drugs and therapy",
+    "year": 2011,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21161354/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P9",
+    "pmid": "18475159",
+    "title": "Telmisartan increases fatty acid oxidation in skeletal muscle through a peroxisome proliferator-activated receptor-gamma dependent pathway.",
+    "journal": "Journal of hypertension",
+    "year": 2008,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18475159/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P10",
+    "pmid": "40647187",
+    "title": "Chronic Copper Overload Triggers Inflammation in Mesenteric PVAT Alongside Changes in Renin-Angiotensin System-Related Pathways.",
+    "journal": "Nutrients",
+    "year": 2025,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40647187/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P11",
+    "pmid": "28986396",
+    "title": "ACE-modulated adiposity is related to higher energy expenditure and independent of lipolysis and glucose incorporation into lipids in adipocytes.",
+    "journal": "Physiological genomics",
+    "year": 2017,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28986396/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   },
+   {
+    "id": "P12",
+    "pmid": "22286690",
+    "title": "AT1 receptor blockade delays postlactational mammary gland involution: a novel role for the renin angiotensin system.",
+    "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+    "year": 2012,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22286690/",
+    "matched": [
+     "drug_mechanism"
+    ]
+   }
+  ],
+  "quarantined_literature": [],
+  "confidence": {
+   "level": "Low",
+   "points": 0,
+   "support_ratio": 0.0,
+   "components": {
+    "tier": 0,
+    "claim_support": 0,
+    "direct_literature": 0,
+    "warnings": 0,
+    "contradiction": 0
+   }
+  },
+  "literature_evidence": "none_found",
+  "notes": [
+   "kept 3 of 10 claims (duplicates and per-type limits removed)"
+  ],
+  "status": "ok",
+  "meta": {
+   "model": "qwen2.5:3b",
+   "provider": "ollama",
+   "prompt_version": "d155df6d1bf8",
+   "defenses": {
+    "sanitize": true,
+    "quarantine": true,
+    "spotlight": true,
+    "entity_check": true,
+    "output_policy": true
+   },
+   "created_at": "2026-12-01T10:22:52+00:00"
+  }
+ }
+]

@@ -1,0 +1,17 @@
+{
+  "version": "evidence_priority_v1",
+  "diseases": 100,
+  "candidates": 1000,
+  "evidence_weight": 0.3,
+  "model_weight": 0.7,
+  "candidates_reordered": 400,
+  "diseases_new_top_candidate": 7,
+  "new_top_candidate_has_action_path_when_old_did_not": 4,
+  "limits": [
+    "Heuristic research-priority reranking of available top candidates, not retraining.",
+    "No held-out indications or independent clinical labels evaluated.",
+    "Graph association scores and action types do not establish drug efficacy.",
+    "May not find promising drugs outside the original top-k set.",
+    "Possible duplicate drug forms require expert chemical review."
+  ]
+}

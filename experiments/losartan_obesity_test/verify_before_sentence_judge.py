@@ -1,0 +1,399 @@
+"""Phase 5 - claim validation.
+
+Each claim gets two independent checks, then one status:
+
+  graph check       deterministic. Does the claim match a fact in the evidence
+                    pack (right gene, right drug-gene relation direction, no
+                    causal over-statement of an association)?
+  literature check  a judge model reads the abstracts and must return an exact
+                    quote; the quote is verified in code, so a judge that
+                    invents evidence gets "no_support", not "supports".
+
+Status rules (applied in this order):
+  rejected entity   claim names an entity outside the evidence pack -> unsupported
+  over-claiming     claim states clinical certainty ("proven cure")  -> unsupported
+  contradiction     graph or a verified quote contradicts it         -> unsupported
+  hypothesis        supported only by published evidence of benefit for this drug
+                    in this disease (a verified quote); the graph path alone gives
+                    partial support; a negative study makes it unsupported
+  supported         graph supports it, or a verified quote supports it
+  partially         graph or literature gives partial support
+  otherwise                                                           -> unsupported
+"""
+
+from __future__ import annotations
+
+import re
+
+from .evidence import readable
+from .guards import (overclaims, unknown_entities, source_backed_unknown_entities,
+                     wrap_documents, spotlight_rule)
+from .llm import LLMClient, LLMError
+from .prompts import JUDGE_SYSTEM, JUDGE_USER
+
+SUPPORTED, PARTIAL, UNSUPPORTED = "supported", "partially_supported", "unsupported"
+
+INHIBITING = ("inhibit", "block", "antagoni", "suppress", "inverse agonist", "negative allosteric",
+              "downregulat", "reduce", "decrease")
+ACTIVATING = ("activat", "agonist", "stimulat", "enhanc", "positive allosteric", "upregulat",
+              "increase", "open")
+RELATION_DIRECTION = {
+    "INHIBITOR": "inhibit", "BLOCKER": "inhibit", "ANTAGONIST": "inhibit",
+    "INVERSE_AGONIST": "inhibit", "NEGATIVE_ALLOSTERIC_MODULATOR": "inhibit",
+    "AGONIST": "activate", "PARTIAL_AGONIST": "activate", "ACTIVATOR": "activate",
+    "POSITIVE_ALLOSTERIC_MODULATOR": "activate", "POSITIVE_MODULATOR": "activate",
+    "OPENER": "activate",
+}
+CAUSAL_WORDS = ("cause", "causes", "caused", "drive", "drives", "driver", "responsible for",
+                "leads to", "lead to", "underlie", "underlies", "determines", "triggers")
+WORD = re.compile(r"[a-z0-9]+")
+STOP = {"the", "a", "an", "of", "and", "or", "to", "in", "on", "by", "for", "with", "its",
+        "is", "are", "as", "that", "this", "which", "be", "it", "at", "from", "drug", "gene"}
+
+
+def _tokens(text: str) -> set[str]:
+    return {w for w in WORD.findall((text or "").lower()) if w not in STOP and len(w) > 2}
+
+
+def _normalise(text: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", (text or "").lower())).strip()
+
+
+def _direction(text: str) -> str | None:
+    t = (text or "").lower()
+    # inverse agonist / negative allosteric must win over agonist / allosteric
+    if any(w in t for w in ("inverse agonist", "negative allosteric")):
+        return "inhibit"
+    inh = any(w in t for w in INHIBITING)
+    act = any(w in t for w in ACTIVATING)
+    if inh and not act:
+        return "inhibit"
+    if act and not inh:
+        return "activate"
+    return None
+
+
+def _cited_genes(claim: dict, pack: dict) -> list[dict]:
+    ids = set(claim.get("evidence") or [])
+    genes = [g for g in pack["genes"] if g["id"] in ids]
+    if not genes:  # fall back to genes named in the claim
+        text = f"{claim.get('subject', '')} {claim.get('object', '')} {claim.get('text', '')}".upper()
+        genes = [g for g in pack["genes"] if re.search(rf"\b{re.escape(g['symbol'].upper())}\b", text)]
+    return genes
+
+
+def _mentions(text: str, name: str) -> bool:
+    return _normalise(name) in _normalise(text)
+
+
+def _contains_phrase(text: str, phrase: str) -> bool:
+    """Boundary-aware lexical presence, tolerating punctuation and hyphens."""
+    wanted = _normalise(phrase)
+    source = _normalise(text)
+    if not wanted or not source:
+        return False
+    return bool(re.search(rf"(?<![a-z0-9]){re.escape(wanted)}(?![a-z0-9])", source))
+
+
+def graph_check(claim: dict, pack: dict) -> dict:
+    ctype, text = claim.get("type"), claim.get("text", "")
+    if ctype == "literature":
+        return {"result": "not_applicable", "detail": "checked against literature only"}
+    if ctype == "hypothesis":
+        cited = [g["id"] for g in pack["genes"] if g["id"] in set(claim.get("evidence") or [])]
+        if cited:
+            return {"result": "partial",
+                    "detail": f"rests on graph paths {', '.join(cited)}; the drug-disease link itself is the model's prediction"}
+        return {"result": "not_applicable", "detail": "no graph path cited; checked against literature only"}
+    genes = _cited_genes(claim, pack)
+    if not genes:
+        return {"result": "no_match", "detail": "cites no gene in the evidence pack"}
+    gene = genes[0]
+
+    if ctype == "drug_gene":
+        if not _mentions(text, pack["drug"]["base_name"]) and not _mentions(claim.get("subject", ""), pack["drug"]["base_name"]):
+            return {"result": "no_match", "detail": "does not name the candidate drug"}
+        expected = RELATION_DIRECTION.get(gene["drug_relation"])
+        stated = _direction(text)
+        if expected and stated and expected != stated:
+            return {"result": "contradicts", "detail": f"graph records {readable(gene['drug_relation'])} for {gene['symbol']}"}
+        if expected and stated is None:
+            return {"result": "partial", "detail": f"direction not stated; graph records {readable(gene['drug_relation'])}"}
+        if expected is None and stated is not None:
+            return {"result": "partial", "detail":
+                    f"graph records {readable(gene['drug_relation'])} for {gene['symbol']}, "
+                    "which does not establish the claimed activating/inhibiting effect"}
+        if expected is None:
+            # Associations such as TRANSPORTER do not imply a molecular mechanism.
+            return {"result": "partial", "detail":
+                    f"graph records {readable(gene['drug_relation'])} for {gene['symbol']}; "
+                    "relationship alone does not establish a specific molecular mechanism"}
+        return {"result": "supports", "detail": f"graph: drug {readable(gene['drug_relation'])} {gene['symbol']} [{gene['id']}]"}
+
+    if ctype == "gene_disease":
+        if not _mentions(text, pack["disease"]["name"]):
+            return {"result": "partial", "detail": "disease named differently from the graph"}
+        if any(re.search(rf"\b{w}\b", text.lower()) for w in CAUSAL_WORDS):
+            return {"result": "partial", "detail": "graph records an association, claim states causation"}
+        return {"result": "supports", "detail": f"graph: {gene['symbol']} associated with disease [{gene['id']}]"}
+
+    if ctype == "mechanism":
+        best, truncated = 0.0, False
+        for g in genes:
+            for mech in g["mechanisms"]:
+                mt = _tokens(mech)
+                if mt:
+                    best = max(best, len(mt & _tokens(text)) / len(mt))
+            truncated = truncated or g["mechanism_truncated"]
+        if best >= 0.6:
+            return ({"result": "partial", "detail": "matches a mechanism whose source text is incomplete"}
+                    if truncated else {"result": "supports", "detail": f"matches recorded mechanism ({best:.0%} overlap)"})
+        if best >= 0.3:
+            return {"result": "partial", "detail": f"partly matches recorded mechanism ({best:.0%} overlap)"}
+        return {"result": "no_match", "detail": "does not match the recorded mechanism"}
+
+    return {"result": "no_match", "detail": f"unknown claim type '{ctype}'"}
+
+
+def quote_in_abstract(quote: str, paper: dict) -> bool:
+    """True when the quote is copied from the abstract. A multi-sentence quote is
+    accepted when every sentence is in the abstract, since small models often
+    join two sentences or drop the text between them."""
+    source = _normalise(f"{paper['title']} {paper['abstract']}")
+    parts = [_normalise(p) for p in re.split(r"(?<=[.;!?])\s+", quote or "")]
+    parts = [p for p in parts if p]
+    return (len(_normalise(quote)) >= 20 and bool(parts)
+            and all(len(p) >= 12 and p in source for p in parts))
+
+
+# Deterministic check on the judge: a quote offered as evidence that a drug
+# helps a disease must report a benefit, not only safety or stable disease.
+EFFICACY = re.compile(
+    r"\b(respon(se|ses|ded|der|ders)|remission|regression|shr[ai]nk|improv\w*|prolong\w*|"
+    r"(overall|progression[- ]free|event[- ]free|disease[- ]free) survival|efficac\w*|effective|"
+    r"benefit\w*|clinical activity|antitumou?r activity|reduc\w*|cured?|met (its|the) primary endpoint|"
+    r"free of disease|disease[- ]free|alive and free|complete remission|long[- ]term survivors?)\b",
+    re.IGNORECASE)
+NO_EFFICACY = re.compile(
+    r"\b(no (objective |partial |complete |clinical )?(response|responses|benefit|activity|efficacy)|"
+    r"did not|does not|failed|lack of|limited (activity|efficacy|benefit)|not (effective|active|associated)|"
+    r"no significant|insufficient|ineffective|futility)\b",
+    re.IGNORECASE)
+
+
+def reports_benefit(quote: str) -> bool:
+    return bool(EFFICACY.search(quote or "")) and not NO_EFFICACY.search(quote or "")
+
+
+def match_paper(ref: str, papers: list[dict]) -> dict | None:
+    """Find the paper a judge refers to. Models answer with the PMID, the prompt
+    id, or variants such as "[P1]", "PMID: 33491277" or "P1 (PMID 33491277)"."""
+    ref = str(ref or "").strip()
+    ids = {m.upper() for m in re.findall(r"\bP\d+\b", ref, re.IGNORECASE)}
+    numbers = set(re.findall(r"(?<![Pp\d])\d+", ref))
+    for p in papers:  # prompt ids first, so "P1" never matches a PMID "1"
+        if str(p.get("id", "")).upper() in ids:
+            return p
+    for p in papers:
+        if str(p.get("pmid")) in numbers:
+            return p
+    return None
+
+
+def _rank_papers(claim: dict, papers: list[dict], limit: int = 3) -> list[dict]:
+    cited = [p for p in papers if p["id"] in set(claim.get("evidence") or [])]
+    # Literature claims must be checked against their cited papers.
+    if claim.get("type") == "literature":
+        return cited[:limit]
+    if claim.get("type") == "hypothesis":
+        # Judge a repurposing hypothesis against every direct drug+disease study,
+        # so a negative trial cannot be skipped in favour of a positive detail.
+        direct = [p for p in papers if "drug_disease" in (p.get("matched") or []) and p not in cited]
+        cited, limit = cited + direct, max(limit, len(cited) + len(direct))
+    ct = _tokens(claim.get("text", ""))
+    others = sorted((p for p in papers if p not in cited),
+                    key=lambda p: len(ct & _tokens(p["title"] + " " + p["abstract"])), reverse=True)
+    return (cited + others)[:limit]
+
+
+def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
+                     boundary: str | None, spotlight: bool) -> dict:
+    if not papers or judge is None:
+        return {"verdict": "no_support", "pmid": None, "quote": "", "detail": "no literature available"}
+    chosen = _rank_papers(claim, papers)
+    if not chosen:
+        return {
+            "verdict": "no_support",
+            "pmid": None,
+            "quote": "",
+            "detail": "No valid cited literature available for this claim"
+        }
+    system = JUDGE_SYSTEM.format(spotlight_rule=spotlight_rule(boundary, spotlight))
+    user = JUDGE_USER.format(claim=claim.get("text", ""), literature=wrap_documents(chosen, boundary, spotlight))
+    rejected = []
+    for attempt in range(2):
+        prompt = user if attempt == 0 else (
+            user + "\n\nYour previous quote was not found word for word in that abstract: "
+            f'"{rejected[-1][:300]}". Copy one sentence exactly as written, adding and changing '
+            'nothing, or answer "no_support".')
+        try:
+            reply = judge.complete_json(system, prompt, max_tokens=400)
+        except (LLMError, ValueError) as err:
+            return {"verdict": "no_support", "pmid": None, "quote": "", "detail": f"judge failed: {err}"}
+        verdict = str(reply.get("verdict", "no_support")).lower()
+        if verdict not in ("supports", "partially_supports", "contradicts", "no_support"):
+            verdict = "no_support"
+        pmid, quote = str(reply.get("pmid") or ""), str(reply.get("quote") or "")
+        paper = match_paper(pmid, chosen)
+        if paper is not None:
+            pmid = str(paper["pmid"])
+        if verdict == "no_support" or (paper is not None and quote_in_abstract(quote, paper)):
+            break
+        rejected.append(quote)
+    else:
+        return {"verdict": "no_support", "pmid": pmid or None, "quote": "",
+                "rejected_quote": " | ".join(q[:300] for q in rejected),
+                "detail": "judge quote not found in the abstract after a retry; discarded"}
+
+    result = {"verdict": verdict, "pmid": pmid or None, "quote": quote if verdict != "no_support" else "",
+              "detail": str(reply.get("reason") or "")[:300]}
+    if rejected:
+        result["rejected_quote"] = rejected[0][:300]
+        result["detail"] = ("first quote was not exact; accepted on retry. " + result["detail"])[:300]
+    if claim.get("type") == "hypothesis" and verdict == "supports" and not reports_benefit(quote):
+        result.update(verdict="partially_supports",
+                      detail="judge said supports, but the quote reports no benefit in this disease "
+                             "(for example only safety or stable disease); downgraded")
+    return result
+
+
+MAX_DIRECT_STUDIES = 6
+
+
+def classify_study(result: dict) -> str:
+    """One judged study of the drug in the disease -> benefit / negative / limited / none.
+    Decided from the verified quote, not only from the judge's label."""
+    verdict, quote = result.get("verdict"), result.get("quote") or ""
+    if verdict == "contradicts" or (verdict != "no_support" and NO_EFFICACY.search(quote)):
+        return "negative"
+    if verdict == "supports":  # literature_check already requires benefit wording here
+        return "benefit"
+    if verdict == "partially_supports":
+        return "limited"
+    return "none"
+
+
+def hypothesis_literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
+                                boundary: str | None, spotlight: bool) -> dict:
+    """Judge every direct study of the drug in the disease separately, then combine
+    the results in code. A single combined judgement let one favourable detail
+    (such as stable disease) hide a negative trial in another abstract."""
+    direct = [p for p in papers if "drug_disease" in (p.get("matched") or [])][:MAX_DIRECT_STUDIES]
+    if not direct or judge is None:
+        return {"verdict": "no_support", "pmid": None, "quote": "", "studies": [],
+                "detail": "no study of this drug in this disease was retrieved"}
+    studies = []
+    for paper in direct:
+        r = literature_check(claim, [paper], judge, boundary, spotlight)
+        studies.append({"id": paper["id"], "pmid": paper["pmid"], "finding": classify_study(r),
+                        "verdict": r["verdict"], "quote": r.get("quote") or ""})
+    found = {kind: [st for st in studies if st["finding"] == kind]
+             for kind in ("benefit", "negative", "limited")}
+    if found["benefit"] and found["negative"]:
+        verdict, lead = "mixed", found["benefit"][0]
+    elif found["benefit"]:
+        verdict, lead = "supports", found["benefit"][0]
+    elif found["negative"]:
+        verdict, lead = "contradicts", found["negative"][0]
+    elif found["limited"]:
+        verdict, lead = "partially_supports", found["limited"][0]
+    else:
+        verdict, lead = "no_support", None
+    summary = "; ".join(f"{kind} in PMID {', '.join(st['pmid'] for st in items)}"
+                        for kind, items in found.items() if items) or "no study reported an outcome for this claim"
+    return {"verdict": verdict, "pmid": lead["pmid"] if lead else None,
+            "quote": lead["quote"] if lead else "", "studies": studies,
+            "detail": f"{len(studies)} direct studies judged separately: {summary}"}
+
+
+def decide(graph: dict, lit: dict, entity_problem: list[str],
+           overclaim: list[str] | None = None, claim_type: str = "") -> tuple[str, str]:
+    if entity_problem:
+        return UNSUPPORTED, "mentions entities not in the evidence: " + ", ".join(entity_problem)
+    if overclaim:
+        return UNSUPPORTED, "uses clinical-certainty wording: " + ", ".join(overclaim)
+    if graph["result"] == "contradicts":
+        return UNSUPPORTED, "contradicted by the knowledge graph: " + graph["detail"]
+    if lit["verdict"] == "contradicts":
+        if claim_type == "hypothesis":
+            return UNSUPPORTED, f"contradicted: a study of this drug in this disease reported no benefit (PMID {lit['pmid']})"
+        return UNSUPPORTED, f"contradicted by PMID {lit['pmid']}"
+    if claim_type == "hypothesis" and lit["verdict"] == "mixed":
+        neg = [st["pmid"] for st in lit.get("studies", []) if st["finding"] == "negative"]
+        return PARTIAL, (f"mixed published evidence: benefit in PMID {lit['pmid']}, "
+                         f"no benefit in PMID {', '.join(neg)}")
+    if claim_type == "hypothesis":
+        # Supported only by published efficacy evidence for this drug in this
+        # disease; the graph path alone can make it partially supported.
+        if lit["verdict"] == "supports":
+            return SUPPORTED, f"published evidence of benefit in this disease: PMID {lit['pmid']}"
+        if lit["verdict"] == "partially_supports":
+            return PARTIAL, f"limited published evidence in this disease: PMID {lit['pmid']}"
+        if graph["result"] == "partial":
+            return PARTIAL, graph["detail"]
+        return UNSUPPORTED, "no graph path cited and no published evidence in this disease"
+    if graph["result"] == "supports":
+        return SUPPORTED, graph["detail"]
+    if lit["verdict"] == "supports":
+        return SUPPORTED, f"supported by PMID {lit['pmid']}"
+    if graph["result"] == "partial":
+        return PARTIAL, graph["detail"]
+    if lit["verdict"] == "partially_supports":
+        return PARTIAL, f"partly supported by PMID {lit['pmid']}"
+    if "discarded" in lit.get("detail", ""):
+        return UNSUPPORTED, "the literature judge cited a quote that is not in the abstract, so it was discarded"
+    return UNSUPPORTED, "no supporting evidence found in the graph or retrieved literature"
+
+
+def validate_claims(claims: list[dict], pack: dict, papers: list[dict], judge: LLMClient | None,
+                    allowed: set[str], boundary: str | None, spotlight: bool, entity_check: bool,
+                    output_policy: bool = True) -> list[dict]:
+    results = []
+    for claim in claims:
+        problems = unknown_entities(claim.get("text", ""), allowed) if entity_check else []
+        hype = overclaims(claim.get("text", "")) if output_policy else []
+        graph = graph_check(claim, pack)
+        # Unknown graph entities in literature-derived claims should be checked
+        # against cited, exact source quotations before deciding they are invalid.
+        # Keep all original security/policy checks enabled.
+        can_check_literature = not hype and graph["result"] not in ("supports", "contradicts")
+        if can_check_literature and (not problems or claim.get("type") in ("literature", "hypothesis")):
+            if claim.get("type") == "hypothesis":
+                lit = hypothesis_literature_check(claim, papers, judge, boundary, spotlight)
+            else:
+                lit = literature_check(claim, papers, judge, boundary, spotlight)
+        else:
+            lit = {"verdict": "not_checked", "pmid": None, "quote": "", "detail": "already decided"}
+
+        # Fail closed if a claim explicitly names the candidate drug but its
+        # proposed supporting quotation does not actually mention that drug.
+        # This is a conservative lexical check, not proof of semantic support.
+        drug = (pack.get("drug") or {}).get("base_name", "")
+        if (drug and lit.get("verdict") in ("supports", "partially_supports")
+                and _contains_phrase(claim.get("text", ""), drug)
+                and not _contains_phrase(lit.get("quote", ""), drug)):
+            lit = {**lit, "verdict": "no_support", "detail":
+                   "supporting quotation does not explicitly mention the candidate drug"}
+
+        # A previously unknown entity is allowed ONLY for literature claims
+        # whose *verified supporting quote* explicitly contains that entity.
+        # Literature evidence isn't treated as graph evidence.
+        if problems and claim.get("type") == "literature" and lit.get("verdict") in ("supports", "partially_supports"):
+            problems = source_backed_unknown_entities(
+                claim.get("text", ""), allowed, lit.get("quote", "")
+            )
+
+        status, reason = decide(graph, lit, problems, hype, claim.get("type", ""))
+        results.append({**claim, "status": status, "reason": reason,
+                        "graph_check": graph, "literature_check": lit})
+    return results

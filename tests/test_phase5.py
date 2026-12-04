@@ -227,7 +227,13 @@ def test_end_to_end_with_honest_model():
     status = {c["id"]: c["status"] for c in record["claims"]}
     assert record["status"] == "ok"
     assert status == {"C1": "supported", "C2": "supported", "C3": "supported", "C4": "partially_supported"}
-    assert record["explanation"] and record["flagged_claims"] == []
+    assert record["explanation"]
+    assert record["flagged_claims"] == ["C4"] 
+    assert all(
+        c["text"] not in record["explanation"]
+        for c in record["claims"]
+        if c["status"] == "partially_supported"
+)
     assert record["confidence"]["level"] in ("High", "Medium", "Low")
     assert [p["id"] for p in record["literature"]] == ["P1", "P2"]
 

@@ -1,0 +1,26 @@
+{
+  "src/phase5/run.py": {
+    "original_sha256": "98b17669ff74fab81faa082d092bd24b84e3091238d4e45f18263723c6591924",
+    "new_sha256": "f91d0319a088391b6113976496f2a901e347b5be5e9125e8b155528261509403"
+  },
+  "src/phase5/llm.py": {
+    "original_sha256": "10515fb077b3c84364320e3baf764d8e46d7b566bb3c7e8d7753bb3ea22ca7b3",
+    "new_sha256": "4690ac1297e7c4fa603a19fed94b8ba1f3fe17fdc09f2792fd253d191fd7eb20"
+  },
+  "src/phase5/pipeline.py": {
+    "original_sha256": "043eacce9b8eda6a7eaee9bd4a9078ba8c5e3f3ecbfc17418328c0b468b94010",
+    "new_sha256": "b97e73ebd8881322745aeed8a22ff95c1a675c95d9d1d326a6d320dfda464917"
+  },
+  "tools/athar_release_check.py": {
+    "original_sha256": null,
+    "new_sha256": "9fc015ee0c7a66ac74d86e5e3d9d8d97a205226b0d2c3470816e65baae7b2601"
+  },
+  "tests/test_phase5_batch_reliability.py": {
+    "original_sha256": null,
+    "new_sha256": "d59005a0a6226a6b7dc595d1992557a4f246386b4a4d19502b35d675152ef04f"
+  },
+  "tests/test_athar_release_check.py": {
+    "original_sha256": null,
+    "new_sha256": "9b9e703b874379cd3f3b8f4528cbeb97f7f0f02cd65601320348058c6d92bd2a"
+  }
+}

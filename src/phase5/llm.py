@@ -45,6 +45,11 @@ class LLMError(RuntimeError):
     pass
 
 
+class LLMTimeoutError(LLMError):
+    """The provider did not return before the configured request deadline."""
+    pass
+
+
 class LLMClient:
     name = "base"
     model = ""
@@ -107,7 +112,13 @@ def _post(url: str, headers: dict, body: dict, timeout: int = 120) -> dict:
                 continue
             detail = err.read().decode(errors="replace")[:300]
             raise LLMError(f"HTTP {err.code} from model provider: {detail}") from None
+        except TimeoutError as err:
+            # Timeouts may surface as raw TimeoutError instead of URLError.
+            # Do not retry a stalled 7B generation for another full timeout.
+            raise LLMTimeoutError(f"model request timed out after {timeout}s: {err}") from None
         except urllib.error.URLError as err:
+            if isinstance(getattr(err, "reason", None), TimeoutError):
+                raise LLMTimeoutError(f"model request timed out after {timeout}s: {err.reason}") from None
             if attempt < 4:
                 time.sleep(2 ** attempt)
                 continue
@@ -175,7 +186,7 @@ class OllamaClient(LLMClient):
              "options": {"temperature": 0, "num_ctx": self.num_ctx, "num_predict": max_tokens},
              "messages": [{"role": "system", "content": system},
                           {"role": "user", "content": user}]},
-            timeout=600,
+            timeout=int(os.environ.get("OLLAMA_TIMEOUT_SECONDS", "600")),
         )
         return (reply.get("message") or {}).get("content", "")
 

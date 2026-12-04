@@ -1,0 +1,28 @@
+.athar-compare { margin: 1.5rem 0; padding: 1.4rem; border: 1px solid #d5dce6; border-radius: 16px; background: var(--surface, #fff); color: inherit; }
+.athar-compare-heading { display: flex; align-items: start; justify-content: space-between; gap: 1rem; }
+.athar-compare-heading h2 { margin: 0 0 .3rem; font-size: 1.25rem; }
+.athar-compare-heading p { margin: 0 0 1rem; opacity: .8; }
+.athar-compare-count { white-space: nowrap; font-size: .85rem; opacity: .8; }
+.athar-compare-selectors { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .55rem; }
+.athar-compare-choice { display: flex; align-items: center; gap: .6rem; padding: .65rem .75rem; border: 1px solid #d5dce6; border-radius: 9px; cursor: pointer; }
+.athar-compare-choice:has(input:checked) { border-color: #467ba7; background: rgba(70,123,167,.08); }
+.athar-compare-choice:has(input:disabled) { opacity: .55; cursor: not-allowed; }
+.athar-compare-choice input { accent-color: #34668f; flex: none; }
+.athar-compare-choice small { opacity: .65; }
+.athar-compare-actions { display: flex; gap: .65rem; flex-wrap: wrap; margin-top: 1rem; }
+.athar-compare-actions button { border: 1px solid #34668f; border-radius: 8px; padding: .65rem 1rem; background: #34668f; color: #fff; cursor: pointer; font: inherit; }
+.athar-compare-actions button:disabled { opacity: .5; cursor: not-allowed; }
+.athar-compare-actions .athar-compare-clear { background: transparent; color: inherit; border-color: #a5afbc; }
+.athar-compare-output { margin-top: 1.25rem; }
+.athar-compare-scroll { overflow-x: auto; border: 1px solid #d5dce6; border-radius: 10px; }
+.athar-compare-scroll table { width: 100%; border-collapse: collapse; min-width: 600px; text-align: left; }
+.athar-compare-scroll th, .athar-compare-scroll td { padding: .7rem .85rem; vertical-align: top; border-bottom: 1px solid #e5e9ef; overflow-wrap: anywhere; }
+.athar-compare-scroll th { min-width: 155px; }
+.athar-compare-scroll td { min-width: 170px; }
+.athar-compare-scroll thead { background: rgba(127,127,127,.08); }
+.athar-compare-scroll tbody tr:last-child th, .athar-compare-scroll tbody tr:last-child td { border-bottom: 0; }
+.athar-compare-overlap { margin-top: 1rem; padding: .9rem 1rem; border-radius: 9px; background: rgba(127,127,127,.07); }
+.athar-compare-overlap p, .athar-compare-note { margin: .45rem 0 0; }
+.athar-compare-note { font-size: .87rem; opacity: .8; }
+.athar-compare-error { color: #b91c1c; }
+@media (max-width: 600px) { .athar-compare { padding: 1rem; } .athar-compare-heading { display: block; } .athar-compare-count { display: block; margin-bottom: .8rem; } }

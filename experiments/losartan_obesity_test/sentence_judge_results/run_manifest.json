@@ -1,0 +1,28 @@
+{
+ "model": "ollama:qwen2.5:3b",
+ "prompt_version": "54d06a659616",
+ "defenses": {
+  "sanitize": true,
+  "quarantine": true,
+  "spotlight": true,
+  "entity_check": true,
+  "output_policy": true
+ },
+ "input": "experiments\\losartan_obesity_test\\input.json",
+ "candidates": 1,
+ "status": {
+  "ok": 1
+ },
+ "claims": {
+  "partially_supported": 1,
+  "supported": 3,
+  "unsupported": 1
+ },
+ "confidence": {
+  "Low": 1
+ },
+ "literature_evidence": {
+  "none_found": 1
+ },
+ "quarantined_papers": 0
+}

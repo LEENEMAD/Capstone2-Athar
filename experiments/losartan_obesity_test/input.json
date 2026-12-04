@@ -1,0 +1,54 @@
+[
+  {
+    "disease_id": "EFO_0001073",
+    "disease_name": "obesity",
+    "confidence_tier": "C",
+    "drug_id": "CHEMBL191",
+    "drug_name": "LOSARTAN",
+    "prediction_rank": 48,
+    "rank_all": 178,
+    "model_score": 1.3343618426288815,
+    "training_indications": 41,
+    "indication_history_warning": null,
+    "possible_duplicate_form": false,
+    "duplicate_review_warning": null,
+    "shared_gene_paths": 2,
+    "evidence": [
+      {
+        "gene_id": "ENSG00000197891",
+        "gene_symbol": "SLC22A12",
+        "gene_name": "solute carrier family 22 member 12",
+        "drug_gene_relation": "DRUG_GENE::TRANSPORTER",
+        "disease_gene_relation": "DISEASE_GENE::ASSOCIATED_WITH",
+        "disease_gene_evidence_score": 0.29394001168796563,
+        "disease_gene_evidence_count": 3,
+        "mechanisms_of_action": null,
+        "drug_direct_sources": [
+          "DRUG_BANK"
+        ],
+        "disease_direct_sources": [
+          "OPEN_TARGETS"
+        ],
+        "relation_conflict": false
+      },
+      {
+        "gene_id": "ENSG00000197901",
+        "gene_symbol": "SLC22A6",
+        "gene_name": "solute carrier family 22 member 6",
+        "drug_gene_relation": "DRUG_GENE::TRANSPORTER",
+        "disease_gene_relation": "DISEASE_GENE::ASSOCIATED_WITH",
+        "disease_gene_evidence_score": 0.26794539464640876,
+        "disease_gene_evidence_count": 2,
+        "mechanisms_of_action": null,
+        "drug_direct_sources": [
+          "DRUG_BANK"
+        ],
+        "disease_direct_sources": [
+          "OPEN_TARGETS"
+        ],
+        "relation_conflict": false
+      }
+    ],
+    "limitation": "Shared-gene paths provide biological context, not proof of clinical effectiveness. Model scores are not probabilities. This is a research hypothesis."
+  }
+]

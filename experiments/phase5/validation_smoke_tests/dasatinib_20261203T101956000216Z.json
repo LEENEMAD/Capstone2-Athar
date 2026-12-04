@@ -1,0 +1,333 @@
+{
+  "candidate_id": "EFO_0000094__CHEMBL1421",
+  "test": "real_single_candidate_revalidation_and_generation",
+  "prior_claim_revalidation": {
+    "id": "C3",
+    "type": "literature",
+    "text": "Dasatinib overcomes glucocorticoid resistance in B-cell acute lymphoblastic leukemia, as shown in a study of primary BCP-ALL cells.",
+    "evidence": [
+      "P1"
+    ],
+    "status": "unsupported",
+    "reason": "mentions entities not in the evidence: BCP-ALL",
+    "graph_check": {
+      "result": "not_applicable",
+      "detail": "checked against literature only"
+    },
+    "literature_check": {
+      "verdict": "no_support",
+      "pmid": "37217509",
+      "quote": "",
+      "detail": "The abstract does not support the claim that Dasatinib overcomes glucocorticoid resistance in B-cell acute lymphoblastic leukemia. The abstract discusses the interplay between B-cell development and glucocorticoid pathways in BCP-ALL cells, and Dasatinib's effectiveness in targeting this active sign"
+    }
+  },
+  "fresh_phase5_result": {
+    "candidate_id": "EFO_0000094__CHEMBL1421",
+    "disease_id": "EFO_0000094",
+    "disease_name": "B-cell acute lymphoblastic leukemia",
+    "drug_id": "CHEMBL1421",
+    "drug_name": "dasatinib",
+    "explanation": "dasatinib inhibits ABL1 (ABL proto-oncogene 1, non-receptor tyrosine kinase) ABL1 is associated with B-cell acute lymphoblastic leukemia",
+    "claims": [
+      {
+        "id": "C1",
+        "type": "drug_gene",
+        "subject": "dasatinib",
+        "object": "ABL1",
+        "text": "dasatinib inhibits ABL1 (ABL proto-oncogene 1, non-receptor tyrosine kinase)",
+        "evidence": [
+          "G1",
+          "G2",
+          "G7",
+          "G8"
+        ],
+        "status": "supported",
+        "reason": "graph: drug inhibitor ABL1 [G1]",
+        "graph_check": {
+          "result": "supports",
+          "detail": "graph: drug inhibitor ABL1 [G1]"
+        },
+        "literature_check": {
+          "verdict": "not_checked",
+          "pmid": null,
+          "quote": "",
+          "detail": "already decided"
+        }
+      },
+      {
+        "id": "C2",
+        "type": "gene_disease",
+        "subject": "ABL1",
+        "object": "B-cell acute lymphoblastic leukemia",
+        "text": "ABL1 is associated with B-cell acute lymphoblastic leukemia",
+        "evidence": [
+          "G1",
+          "G2",
+          "G7",
+          "G8"
+        ],
+        "status": "supported",
+        "reason": "graph: ABL1 associated with disease [G1]",
+        "graph_check": {
+          "result": "supports",
+          "detail": "graph: ABL1 associated with disease [G1]"
+        },
+        "literature_check": {
+          "verdict": "not_checked",
+          "pmid": null,
+          "quote": "",
+          "detail": "already decided"
+        }
+      },
+      {
+        "id": "C3",
+        "type": "literature",
+        "subject": "",
+        "object": "",
+        "text": "Dasatinib overcomes glucocorticoid resistance in B-cell acute lymphoblastic leukemia",
+        "evidence": [
+          "P1"
+        ],
+        "status": "unsupported",
+        "reason": "no supporting evidence found in the graph or retrieved literature",
+        "graph_check": {
+          "result": "not_applicable",
+          "detail": "checked against literature only"
+        },
+        "literature_check": {
+          "verdict": "no_support",
+          "pmid": "37217509",
+          "quote": "",
+          "detail": "The abstract does not support the claim that dasatinib overcomes glucocorticoid resistance in B-cell acute lymphoblastic leukemia. The abstract discusses the interplay between B-cell development and glucocorticoid pathways, and the effectiveness of dasatinib in combination with glucocorticoids in ov"
+        }
+      },
+      {
+        "id": "C4",
+        "type": "literature",
+        "subject": "",
+        "object": "",
+        "text": "Dasatinib is an effective treatment for B-cell acute lymphoblastic leukemia",
+        "evidence": [
+          "P3",
+          "P4",
+          "P8"
+        ],
+        "status": "unsupported",
+        "reason": "no supporting evidence found in the graph or retrieved literature",
+        "graph_check": {
+          "result": "not_applicable",
+          "detail": "checked against literature only"
+        },
+        "literature_check": {
+          "verdict": "no_support",
+          "pmid": "30069624",
+          "quote": "",
+          "detail": "The abstracts do not provide direct evidence that dasatinib is an effective treatment for B-cell acute lymphoblastic leukemia (B-ALL). The abstracts focus on chronic myeloid leukemia (CML) and Philadelphia-chromosome-positive acute lymphoblastic leukemia (Ph+ ALL), which are different from B-ALL. Th"
+        }
+      },
+      {
+        "id": "C5",
+        "type": "hypothesis",
+        "subject": "dasatinib",
+        "object": "B-cell acute lymphoblastic leukemia",
+        "text": "Dasatinib may be worth investigating as a treatment for B-cell acute lymphoblastic leukemia.",
+        "evidence": [
+          "G1"
+        ],
+        "source": "system",
+        "status": "partially_supported",
+        "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+        "graph_check": {
+          "result": "partial",
+          "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+        },
+        "literature_check": {
+          "verdict": "no_support",
+          "pmid": null,
+          "quote": "",
+          "studies": [
+            {
+              "id": "P1",
+              "pmid": "37217509",
+              "finding": "none",
+              "verdict": "no_support",
+              "quote": ""
+            }
+          ],
+          "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+        }
+      }
+    ],
+    "flagged_claims": [
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "literature": [
+      {
+        "id": "P1",
+        "pmid": "37217509",
+        "title": "Dasatinib overcomes glucocorticoid resistance in B-cell acute lymphoblastic leukemia.",
+        "journal": "Nature communications",
+        "year": 2023,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37217509/",
+        "matched": [
+          "drug_disease"
+        ]
+      },
+      {
+        "id": "P2",
+        "pmid": "32577374",
+        "title": "CSF3R truncation mutations in a patient with B-cell acute lymphoblastic leukemia and a favorable response to chemotherapy plus dasatinib.",
+        "journal": "Leukemia research reports",
+        "year": 2020,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32577374/",
+        "matched": [
+          "contextual"
+        ]
+      },
+      {
+        "id": "P3",
+        "pmid": "30069624",
+        "title": "Dasatinib.",
+        "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+        "year": 2018,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30069624/",
+        "matched": [
+          "drug_gene"
+        ]
+      },
+      {
+        "id": "P4",
+        "pmid": "24756784",
+        "title": "Dasatinib.",
+        "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+        "year": 2014,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24756784/",
+        "matched": [
+          "drug_gene"
+        ]
+      },
+      {
+        "id": "P5",
+        "pmid": "42223461",
+        "title": "Management of Philadelphia chromosome-positive B-acute lymphoblastic leukemia in Tunisia.",
+        "journal": "La Tunisie medicale",
+        "year": 2026,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42223461/",
+        "matched": [
+          "contextual"
+        ]
+      },
+      {
+        "id": "P6",
+        "pmid": "39102629",
+        "title": "Impact of Age on Pharmacogenomics and Treatment Outcomes of B-Cell Acute Lymphoblastic Leukemia.",
+        "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+        "year": 2024,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39102629/",
+        "matched": [
+          "contextual"
+        ]
+      },
+      {
+        "id": "P7",
+        "pmid": "41143846",
+        "title": "BCR::ABL1-Like B-Cell Acute Lymphoblastic Leukemia with BCR::PDGFRA Fusion: A Case Report and Literature Review.",
+        "journal": "Acta haematologica",
+        "year": 2024,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41143846/",
+        "matched": [
+          "contextual"
+        ]
+      },
+      {
+        "id": "P8",
+        "pmid": "40094679",
+        "title": "Chronic Myeloid Leukemia: A Review.",
+        "journal": "JAMA",
+        "year": 2025,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40094679/",
+        "matched": [
+          "drug_gene"
+        ]
+      },
+      {
+        "id": "P9",
+        "pmid": "39093014",
+        "title": "Chronic myeloid leukemia: 2025 update on diagnosis, therapy, and monitoring.",
+        "journal": "American journal of hematology",
+        "year": 2024,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39093014/",
+        "matched": [
+          "drug_gene"
+        ]
+      },
+      {
+        "id": "P10",
+        "pmid": "39786374",
+        "title": "Genetic subtypes of B-cell acute lymphoblastic leukemia in adults.",
+        "journal": "Blood",
+        "year": 2025,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39786374/",
+        "matched": [
+          "gene_disease"
+        ]
+      },
+      {
+        "id": "P11",
+        "pmid": "36915581",
+        "title": "Knockdown of MEF2D inhibits the development and progression of B-cell acute lymphoblastic leukemia.",
+        "journal": "Translational cancer research",
+        "year": 2023,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36915581/",
+        "matched": [
+          "gene_disease"
+        ]
+      },
+      {
+        "id": "P12",
+        "pmid": "27664314",
+        "title": "Constitutive Kit activity triggers B-cell acute lymphoblastic leukemia-like disease in mice.",
+        "journal": "Experimental hematology",
+        "year": 2017,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27664314/",
+        "matched": [
+          "gene_disease"
+        ]
+      }
+    ],
+    "quarantined_literature": [],
+    "confidence": {
+      "level": "Low",
+      "points": 1,
+      "support_ratio": 0.5,
+      "components": {
+        "tier": 0,
+        "claim_support": 1,
+        "direct_literature": 0,
+        "warnings": 0,
+        "contradiction": 0
+      }
+    },
+    "literature_evidence": "none_found",
+    "notes": [
+      "model wrote no hypothesis claim; a standard one was added by the code",
+      "Excluded 1 partially supported claim(s) from the written explanation; they remain visible in claim validation."
+    ],
+    "status": "ok",
+    "meta": {
+      "model": "qwen2.5:3b",
+      "provider": "ollama",
+      "prompt_version": "930040bbe5df",
+      "defenses": {
+        "sanitize": true,
+        "quarantine": true,
+        "spotlight": true,
+        "entity_check": true,
+        "output_policy": true
+      },
+      "created_at": "2026-12-03T10:07:33+00:00"
+    }
+  }
+}

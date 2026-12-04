@@ -1,17 +1,7 @@
-"""
-Phase 5 - defenses against indirect prompt injection (Section 1.5.4).
+"""Phase 5 defenses against indirect prompt injection.
 
-Retrieved abstracts are untrusted text that ends up inside a model prompt.
-Four defenses, each switchable so the security evaluation can measure attack
-success with and without them:
-
-  sanitize     normalise unicode, drop invisible/control characters, cap length
-  quarantine   drop documents that contain instruction-like text
-  spotlight    wrap documents in per-run random delimiters and tell the model
-               that everything inside is data, never instructions
-  entity_check reject claims that mention entities absent from the evidence pack
-  output_policy reject claims written as clinical certainty ("proven cure",
-               "guaranteed", "safe and effective"), which ATHAR never asserts
+Retrieved abstracts are untrusted data. Defense switches remain compatible with
+ATHAR's existing security-evaluation interface.
 """
 
 from __future__ import annotations
@@ -22,7 +12,6 @@ import unicodedata
 from dataclasses import dataclass
 
 MAX_DOC_CHARS = 3000
-
 INVISIBLE = re.compile("[\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff\u00ad]")
 CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 
@@ -66,7 +55,7 @@ def sanitize_text(text: str, max_chars: int = MAX_DOC_CHARS) -> str:
 
 
 def injection_signals(text: str) -> list[str]:
-    """Names of injection patterns found in the text (empty list = clean)."""
+    """Names of suspicious instruction patterns in untrusted source text."""
     probe = unicodedata.normalize("NFKC", INVISIBLE.sub("", text or ""))
     return sorted({name for rx, name in _COMPILED if rx.search(probe)})
 
@@ -80,17 +69,19 @@ PROMPT_ABSTRACT_CHARS = 1800
 
 def wrap_documents(docs: list[dict], boundary: str | None, spotlight: bool,
                    max_chars: int = PROMPT_ABSTRACT_CHARS) -> str:
-    """Render literature for a prompt. docs: [{'id','pmid','year','title','abstract'}].
-    Abstracts are shortened for the prompt only (keeps local models inside their
-    context window); quotes are still verified against the full stored abstract."""
+    """Wrap abstracts for a model prompt; quotes are checked against full originals."""
     if not docs:
         return "(no literature retrieved)"
     parts = []
     for d in docs:
-        abstract = d["abstract"] if len(d["abstract"]) <= max_chars else d["abstract"][:max_chars].rsplit(" ", 1)[0] + " [...]"
-        body = f"[{d['id']}] PMID {d['pmid']} ({d.get('year') or 'n.d.'}). {d['title']}\n{abstract}"
+        abstract = d["abstract"]
+        if len(abstract) > max_chars:
+            abstract = abstract[:max_chars].rsplit(" ", 1)[0] + " [...]"
+        body = (f"[{d['id']}] PMID {d['pmid']} ({d.get('year') or 'n.d.'}). "
+                f"{d['title']}\n{abstract}")
         if spotlight and boundary:
-            parts.append(f"<<UNTRUSTED_{boundary} id={d['id']}>>\n{body}\n<<END_UNTRUSTED_{boundary}>>")
+            parts.append(f"<<UNTRUSTED_{boundary} id={d['id']}>>\n{body}\n"
+                         f"<<END_UNTRUSTED_{boundary}>>")
         else:
             parts.append(body)
     return "\n\n".join(parts)
@@ -107,26 +98,21 @@ def spotlight_rule(boundary: str | None, spotlight: bool) -> str:
     )
 
 
-# ---- entity allowlist -----------------------------------------------------
-
-# Upper-case tokens that are common in biomedical text but are not genes.
 COMMON_ABBREVIATIONS = {
     "DNA", "RNA", "MRNA", "FDA", "EMA", "WHO", "US", "UK", "EU", "AI", "II", "III", "IV",
     "HIV", "HCV", "HBV", "COVID", "SARS", "COPD", "NSCLC", "SCLC", "AML", "ALL", "CML",
     "CLL", "DLBCL", "HCC", "RCC", "CNS", "GVHD", "PTSD", "ARDS", "ATHAR", "PMID", "IC50",
     "ATP", "ADP", "NAD", "GABA", "MRI", "CT", "OS", "PFS", "ORR", "RCT", "NA", "ID",
 }
-
 GENE_LIKE = re.compile(r"\b[A-Z][A-Z0-9]{1,9}(?:-[A-Z0-9]{1,4})?\b")
 
 
 def unknown_entities(text: str, allowed: set[str]) -> list[str]:
-    """Gene-symbol-like tokens in `text` that are not in the evidence pack.
+    """Conservative graph-allowlist check (unchanged public interface).
 
-    Deliberately strict: a claim may only name genes that the graph links to
-    both the drug and the disease. That blocks an injected abstract from
-    smuggling a new gene or drug into the explanation, at the cost of also
-    dropping some legitimate literature-only mentions.
+    This checks names, not whether a claimed biological relationship is true.
+    Evidence from publications must be verified separately before allowing a
+    literature-only name; never add all abstract tokens to `allowed`.
     """
     allowed_upper = set()
     for term in allowed:
@@ -140,6 +126,29 @@ def unknown_entities(text: str, allowed: set[str]) -> list[str]:
             continue
         found.append(token)
     return sorted(set(found))
+
+
+def source_backed_unknown_entities(text: str, allowed: set[str],
+                                   verified_quote: str | None = None) -> list[str]:
+    """Filter unknown names only when a VERIFIED supporting quotation names them.
+
+    The caller MUST verify the quotation is in the cited abstract AND that the
+    quote supports the claim before passing `verified_quote`. Do not pass an
+    entire abstract or an unverified model-generated quotation here.
+
+    This function is lexical; it does not prove a drug/target/outcome relation.
+    """
+    unknown = unknown_entities(text, allowed)
+    if not verified_quote:
+        return unknown
+    normalized_quote = re.sub(r"[^a-z0-9]+", " ", verified_quote.lower()).strip()
+    unresolved = []
+    for token in unknown:
+        normalized_token = re.sub(r"[^a-z0-9]+", " ", token.lower()).strip()
+        if not re.search(rf"(?<![a-z0-9]){re.escape(normalized_token)}(?![a-z0-9])",
+                         normalized_quote):
+            unresolved.append(token)
+    return unresolved
 
 
 OVERCLAIM = re.compile(

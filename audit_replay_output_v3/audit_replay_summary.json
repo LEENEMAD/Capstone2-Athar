@@ -1,0 +1,196 @@
+{
+  "method": "offline_saved_judgment_deterministic_replay_v3",
+  "disclaimer": "NOT a fresh validator evaluation. Reuses old LLM decisions and selected quotes. Does not reevaluate prompt changes, source retrieval, original quote-to-abstract matching, or generated claims. Sample is conditional on original acceptance.",
+  "audited": 60,
+  "originally_accepted": 60,
+  "labelled_incorrect_original": 14,
+  "labelled_correct_original": 46,
+  "original_sample_incorrect_fraction": 0.2333,
+  "provisional_ai_labels": 9,
+  "reviewer_settled_rows": 51,
+  "reviewer_settled_incorrect": 12,
+  "replay_downgraded": 15,
+  "replay_downgraded_incorrect": 6,
+  "replay_downgraded_correct": 9,
+  "replay_incorrect_still_accepted": 8,
+  "replay_correct_still_accepted": 37,
+  "incorrect_still_in_written_explanation_under_legacy_policy": 12,
+  "correct_still_in_written_explanation_under_legacy_policy": 41,
+  "incorrect_in_written_explanation_if_supported_only_policy": 8,
+  "correct_in_written_explanation_if_supported_only_policy": 37,
+  "replay_status_counts": {
+    "supported": 45,
+    "partially_supported": 8,
+    "unsupported": 7
+  },
+  "guard_flag_counts": {
+    "missing_drug_in_quote": 7,
+    "combination": 2,
+    "context": 1,
+    "endpoint": 1
+  },
+  "by_type": {
+    "drug_gene": {
+      "audited": 21,
+      "originally_incorrect": 0,
+      "replay_downgraded": 4,
+      "replay_wrong_claims_downgraded": 0,
+      "replay_correct_claims_downgraded": 4
+    },
+    "gene_disease": {
+      "audited": 14,
+      "originally_incorrect": 5,
+      "replay_downgraded": 0,
+      "replay_wrong_claims_downgraded": 0,
+      "replay_correct_claims_downgraded": 0
+    },
+    "hypothesis": {
+      "audited": 5,
+      "originally_incorrect": 3,
+      "replay_downgraded": 2,
+      "replay_wrong_claims_downgraded": 1,
+      "replay_correct_claims_downgraded": 1
+    },
+    "literature": {
+      "audited": 19,
+      "originally_incorrect": 6,
+      "replay_downgraded": 9,
+      "replay_wrong_claims_downgraded": 5,
+      "replay_correct_claims_downgraded": 4
+    },
+    "mechanism": {
+      "audited": 1,
+      "originally_incorrect": 0,
+      "replay_downgraded": 0,
+      "replay_wrong_claims_downgraded": 0,
+      "replay_correct_claims_downgraded": 0
+    }
+  },
+  "examples_downgraded": [
+    {
+      "candidate_id": "EFO_0000537__CHEMBL573",
+      "claim_id": "C1",
+      "label": "correct",
+      "status": "partially_supported",
+      "flags": "",
+      "reason": "graph records transporter for SLC16A1; relationship alone does not establish a specific molecular mechanism"
+    },
+    {
+      "candidate_id": "EFO_0000501__CHEMBL98",
+      "claim_id": "C4",
+      "label": "correct",
+      "status": "unsupported",
+      "flags": "missing_drug_in_quote",
+      "reason": "no supporting evidence found in the graph or retrieved literature"
+    },
+    {
+      "candidate_id": "EFO_0000403__CHEMBL428647",
+      "claim_id": "C5",
+      "label": "incorrect",
+      "status": "partially_supported",
+      "flags": "combination",
+      "reason": "limited published evidence in this disease: PMID 35263200"
+    },
+    {
+      "candidate_id": "EFO_0004992__CHEMBL443",
+      "claim_id": "C1",
+      "label": "incorrect",
+      "status": "unsupported",
+      "flags": "missing_drug_in_quote",
+      "reason": "no supporting evidence found in the graph or retrieved literature"
+    },
+    {
+      "candidate_id": "EFO_0000209__CHEMBL1201836",
+      "claim_id": "C1",
+      "label": "correct",
+      "status": "partially_supported",
+      "flags": "",
+      "reason": "graph records binding agent for MS4A1; relationship alone does not establish a specific molecular mechanism"
+    },
+    {
+      "candidate_id": "EFO_0000464__CHEMBL2010601",
+      "claim_id": "C2",
+      "label": "correct",
+      "status": "unsupported",
+      "flags": "missing_drug_in_quote",
+      "reason": "no supporting evidence found in the graph or retrieved literature"
+    },
+    {
+      "candidate_id": "EFO_0000673__CHEMBL3833373",
+      "claim_id": "C3",
+      "label": "incorrect",
+      "status": "unsupported",
+      "flags": "missing_drug_in_quote",
+      "reason": "no supporting evidence found in the graph or retrieved literature"
+    },
+    {
+      "candidate_id": "EFO_1001512__CHEMBL3545252",
+      "claim_id": "C5",
+      "label": "correct",
+      "status": "unsupported",
+      "flags": "missing_drug_in_quote",
+      "reason": "no graph path cited and no published evidence in this disease"
+    },
+    {
+      "candidate_id": "EFO_0000637__CHEMBL1637",
+      "claim_id": "C4",
+      "label": "incorrect",
+      "status": "partially_supported",
+      "flags": "context",
+      "reason": "partly supported by PMID 32483731"
+    },
+    {
+      "candidate_id": "EFO_0000681__CHEMBL1024",
+      "claim_id": "C4",
+      "label": "incorrect",
+      "status": "partially_supported",
+      "flags": "combination",
+      "reason": "partly supported by PMID 1795011"
+    },
+    {
+      "candidate_id": "MONDO_0100096__CHEMBL1434",
+      "claim_id": "C2",
+      "label": "correct",
+      "status": "partially_supported",
+      "flags": "",
+      "reason": "graph records target for MMP9; relationship alone does not establish a specific molecular mechanism"
+    },
+    {
+      "candidate_id": "EFO_0003756__CHEMBL196",
+      "claim_id": "C1",
+      "label": "correct",
+      "status": "partially_supported",
+      "flags": "",
+      "reason": "graph records target for TMLHE; relationship alone does not establish a specific molecular mechanism"
+    },
+    {
+      "candidate_id": "EFO_0000464__CHEMBL1201335",
+      "claim_id": "C3",
+      "label": "correct",
+      "status": "unsupported",
+      "flags": "missing_drug_in_quote",
+      "reason": "no supporting evidence found in the graph or retrieved literature"
+    },
+    {
+      "candidate_id": "MONDO_0001187__CHEMBL1201752",
+      "claim_id": "C4",
+      "label": "incorrect",
+      "status": "partially_supported",
+      "flags": "endpoint",
+      "reason": "partly supported by PMID 35149854"
+    },
+    {
+      "candidate_id": "MONDO_0005041__CHEMBL1691",
+      "claim_id": "C3",
+      "label": "correct",
+      "status": "unsupported",
+      "flags": "missing_drug_in_quote",
+      "reason": "no supporting evidence found in the graph or retrieved literature"
+    }
+  ],
+  "inputs": {
+    "audit_review\\audit_sample.csv": "7cde2e585d55942c78f5db354f434bf00ead9e0a61d3a50daad0925c3ad9aa26",
+    "ATHAR-web\\backend\\data\\athar_explanations.json": "4370c24a445a1053a1a0a76b20681196c2e731b87ff9ea36f1e62c812fdc0776",
+    "ATHAR-web\\backend\\data\\athar_phase5.json": "f179ca59836539e55d518cc6dcc55589db25468c535d40c9a9ecc3268904ee1a"
+  }
+}

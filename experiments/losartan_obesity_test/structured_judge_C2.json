@@ -1,0 +1,10 @@
+{
+  "drug_match": true,
+  "population_match": true,
+  "outcome_match": true,
+  "direction_match": true,
+  "verdict": "no_support",
+  "pmid": "39280311",
+  "quote": "",
+  "reason": "The proposed supporting quotation could not be verified against the abstract."
+}

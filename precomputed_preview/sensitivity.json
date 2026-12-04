@@ -1,0 +1,8 @@
+{
+  "top1_changes_by_evidence_weight": {
+    "0.15": 3,
+    "0.3": 7,
+    "0.45": 18
+  },
+  "warning": "Sensitivity describes how ranking changes when weights change; it is NOT an accuracy result."
+}

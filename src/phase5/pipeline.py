@@ -2,8 +2,8 @@
 Phase 5 - one candidate, end to end:
 
   evidence pack -> literature (retrieve, sanitize, quarantine) -> claims from the
-  language model -> validate every claim -> keep supported / partially supported
-  claims as the explanation, flag the rest -> confidence indicator
+  language model -> validate every claim -> put only supported claims in
+  the explanation; retain partial/unsupported claims for review -> confidence
 """
 
 from __future__ import annotations
@@ -13,11 +13,20 @@ from datetime import datetime, timezone
 from .confidence import confidence
 from .evidence import allowed_terms, build_evidence_pack, pack_as_prompt_text
 from .guards import Defenses, injection_signals, new_boundary, sanitize_text, spotlight_rule, wrap_documents
-from .llm import LLMClient, LLMError
+from .llm import LLMClient, LLMError, LLMTimeoutError
 from .prompts import CLAIM_TYPES, GENERATION_SYSTEM, GENERATION_USER, prompt_version
 from .verify import PARTIAL, SUPPORTED, validate_claims
 
 MAX_CLAIMS = 7
+
+
+def explanation_from_claims(claims: list[dict]) -> str | None:
+    """Return only claims that received full automated support.
+
+    PARTIAL and UNSUPPORTED claims stay in the detailed claim record.
+    'supported' remains an automated judgement, not clinical validation.
+    """
+    return " ".join(c["text"] for c in claims if c.get("status") == SUPPORTED) or None
 
 
 def prepare_literature(papers: list[dict], defenses: Defenses) -> tuple[list[dict], list[dict]]:
@@ -136,6 +145,10 @@ def generate_claims(llm: LLMClient, pack: dict, papers: list[dict], boundary: st
             user + f"\n\nYour previous reply could not be used ({last_error}). Reply with the JSON object only.")
         try:
             return clean_claims(llm.complete_json(system, prompt), valid_ids)
+        except LLMTimeoutError:
+            # A timeout is a capacity/availability problem, not malformed JSON.
+            # Retrying it here would double a ten-minute wait for no benefit.
+            raise
         except (LLMError, ValueError) as err:
             last_error = str(err)[:200]
     raise LLMError(f"no usable claims after 2 attempts: {last_error}")
@@ -181,10 +194,17 @@ def run_candidate(candidate: dict, llm: LLMClient | None, papers: list[dict],
 
     checked = validate_claims(claims, pack, kept, judge, allowed_terms(pack),
                               boundary, defenses.spotlight, defenses.entity_check, defenses.output_policy)
-    good = [c for c in checked if c["status"] in (SUPPORTED, PARTIAL)]
+    # A partial finding may be useful for researchers, but must not be
+    # published unchanged as if the full sentence passed validation.
     record["claims"] = checked
-    record["flagged_claims"] = [c["id"] for c in checked if c not in good]
-    record["explanation"] = " ".join(c["text"] for c in good) or None
+    record["flagged_claims"] = [c["id"] for c in checked if c["status"] != SUPPORTED]
+    record["explanation"] = explanation_from_claims(checked)
+    excluded = sum(c["status"] == PARTIAL for c in checked)
+    if excluded:
+        record["notes"].append(
+            f"Excluded {excluded} partially supported claim(s) from the written explanation; "
+            "they remain visible in claim validation."
+        )
     record["confidence"] = confidence(pack, checked)
     record["literature_evidence"] = literature_evidence(checked)
     return record

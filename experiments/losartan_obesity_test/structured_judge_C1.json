@@ -1,0 +1,10 @@
+{
+  "drug_match": true,
+  "population_match": true,
+  "outcome_match": true,
+  "direction_match": true,
+  "verdict": "supports",
+  "pmid": "39280311",
+  "quote": "Losartan administration in obese rats resulted in a notable elevation in ACE2 levels compared to both the perindopril group (losartan vs perindopril, p=0.011) and the positive control (p=0.004).",
+  "reason": "The quote directly supports the claim with the exact wording provided in the claim."
+}
