@@ -420,6 +420,92 @@ def test_hypothesis_mixed_and_benefit_and_limited():
     assert literature_evidence([{"type": "hypothesis", "literature_check": mixed}]) == "mixed"
 
 
+# --- Deterministic checks added after the first claim audit ---------------
+
+def _paper(pmid, title, abstract, pid="P1", matched=("drug_disease",)):
+    return {"id": pid, "pmid": pmid, "title": title, "abstract": abstract, "year": 2020,
+            "journal": "Test Journal", "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+            "matched": list(matched)}
+
+
+def test_weak_gene_disease_link_is_only_partial_support():
+    """A gene-disease edge carried by one or two records must not give full support."""
+    strong = {"disease_evidence_score": 0.51, "disease_evidence_count": 99}
+    assert verify.weak_gene_disease(strong) is None
+    assert "record" in verify.weak_gene_disease(
+        {"disease_evidence_score": 0.38, "disease_evidence_count": 2})
+    assert "score" in verify.weak_gene_disease(
+        {"disease_evidence_score": 0.07, "disease_evidence_count": 35})
+
+    cand = pick()
+    pack = evidence.build_evidence_pack(cand)
+    gene = pack["genes"][0]
+    claim = {"type": "gene_disease", "subject": gene["symbol"], "object": pack["disease"]["name"],
+             "text": f"{gene['symbol']} is associated with {pack['disease']['name']}.",
+             "evidence": [gene["id"]]}
+    gene["disease_evidence_score"], gene["disease_evidence_count"] = 0.50, 99
+    assert verify.graph_check(claim, pack)["result"] == "supports"
+    gene["disease_evidence_count"] = 1
+    thin = verify.graph_check(claim, pack)
+    assert thin["result"] == "partial" and "record" in thin["detail"]
+
+
+def test_combination_result_is_not_credited_to_one_drug():
+    """'ixabepilone + bevacizumab' must not fully support a claim about ixabepilone."""
+    combo = _paper("1", "Ixabepilone plus bevacizumab in ovarian cancer",
+                   "Participants received ixabepilone + bevacizumab every 28 days. "
+                   "Bevacizumab significantly improved PFS.")
+    assert verify.combination_evidence("Bevacizumab significantly improved PFS.", combo, "ixabepilone")
+    product = _paper("2", "Real-world outcomes",
+                     "Trials with elexacaftor/tezacaftor/ivacaftor showed improvements in emphysema extent.")
+    assert "combination product" in verify.combination_evidence("", product, "ivacaftor")
+    # A comparison is not a combination: "atenolol/propranolol compared with ..."
+    comparison = _paper("3", "Beta-blockers",
+                        "A higher risk was seen with atenolol/propranolol compared with other drug classes.")
+    assert verify.combination_evidence("", comparison, "atenolol") is None
+    # Single-drug result stays clean
+    single = _paper("4", "Capmatinib in NSCLC",
+                    "Capmatinib, a selective inhibitor of the MET receptor, has shown activity.")
+    assert verify.combination_evidence("Capmatinib has shown activity.", single, "capmatinib") is None
+
+
+def test_off_target_quote_is_discarded():
+    """A true sentence that names neither subject nor object is not evidence."""
+    # With no subject or object recorded there is nothing to check, so the
+    # verdict is left alone rather than discarded.
+    assert verify.quote_addresses_claim({"text": "Drug X was tolerated."}, "Drug X was tolerated.")
+    claim = {"type": "literature", "subject": "vorinostat", "object": "HDAC6",
+             "text": "Vorinostat is a potent inhibitor of HDAC6."}
+    assert not verify.quote_addresses_claim(
+        claim, "Inhibition of more than one pathway in a cancer cell could result in better therapies.")
+    assert verify.quote_addresses_claim(claim, "Pan-HDAC inhibitor vorinostat was linked to ruxolitinib.")
+    multi = {"type": "literature", "subject": "avelumab", "object": "prostate adenocarcinoma",
+             "text": "Avelumab shows promise in prostate adenocarcinoma."}
+    assert verify.quote_addresses_claim(multi, "Outcomes in prostate adenocarcinoma have improved.")
+
+
+def test_claim_figures_must_appear_in_the_abstract():
+    paper = _paper("5", "Response rates", "The objective response rate was 24.1% in this cohort.")
+    assert verify.numbers_in_source("Response rate of 24.1%.", paper) is None
+    assert "58.6%" in verify.numbers_in_source("Response rates of 24.1% and 58.6%.", paper)
+
+
+def test_audit_checks_run_inside_the_literature_judge():
+    """End to end: the judge says supports, the combination check downgrades it."""
+    paper = _paper("6", "Ifosfamide combination therapy",
+                   "Among 29 patients treated by interferon alpha 2b in combination with vindesine "
+                   "and ifosfamide, we observed an objective response rate of 24.1%.")
+    claim = {"id": "C1", "type": "literature", "subject": "ifosfamide", "object": "renal cell carcinoma",
+             "text": "Ifosfamide has shown efficacy, with an objective response rate of 24.1%.",
+             "evidence": ["P1"]}
+    quote = "Among 29 patients treated by interferon alpha 2b in combination with vindesine and ifosfamide, we observed an objective response rate of 24.1%."
+    judge = llm.FunctionClient(lambda system, user: json.dumps(
+        {"verdict": "supports", "pmid": "6", "quote": quote, "reason": "states the rate"}))
+    out = verify.literature_check(claim, [paper], judge, None, False, "ifosfamide")
+    assert out["verdict"] == "partially_supports", out
+    assert "combination" in out["detail"]
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:
