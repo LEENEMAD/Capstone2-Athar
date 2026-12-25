@@ -1,0 +1,335 @@
+{
+ "candidate_id": "EFO_0000319__CHEMBL1200402",
+ "disease_id": "EFO_0000319",
+ "disease_name": "cardiovascular disease",
+ "drug_id": "CHEMBL1200402",
+ "drug_name": "amlodipine",
+ "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1D, a calcium voltage-gated channel subunit. CACNA1C is associated with cardiovascular disease with an evidence score of 0.90.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "amlodipine",
+   "object": "CACNA1C",
+   "text": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1C [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1C [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "amlodipine",
+   "object": "CACNA1D",
+   "text": "Amlodipine blocks CACNA1D, a calcium voltage-gated channel subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1D [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1D [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CACNA1C",
+   "object": "cardiovascular disease",
+   "text": "CACNA1C is associated with cardiovascular disease with an evidence score of 0.90.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA1C associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1C associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "amlodipine",
+   "object": "cardiovascular disease",
+   "text": "Amlodipine is a first-line drug therapy for hypertension and has been shown to lower the risk of cardiovascular disease events.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "36346411",
+    "quote": "",
+    "rejected_quote": "First-line drug therapy for hypertension consists of a thiazide or thiazide-like diuretic such as hydrochlorothiazide or chlorthalidone, an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker such as enalapril or candesartan, and a calcium channel blocker such as amlodipine and s | First-line drug therapy for hypertension consists of a thiazide or thiazide-like diuretic such as hydrochlorothiazide or chlorthalidone, an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker such as enalapril or candesartan, and a calcium channel blocker such as amlodipine and s",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "amlodipine",
+   "object": "cardiovascular disease",
+   "text": "Amlodipine was found to have similar efficacy in reducing the risk of cardiovascular disease events as other first-line antihypertensive medications in the ALLHAT trial.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ALLHAT",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "amlodipine",
+   "object": "cardiovascular disease",
+   "text": "Given the association of CACNA1C and CACNA1D with cardiovascular disease and the efficacy of amlodipine in lowering blood pressure, amlodipine may be effective in reducing the risk of cardiovascular disease events in patients with hypertension.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36346411",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12479763",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "26912544",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "27984005",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28559399",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36346411",
+   "title": "Treatment of Hypertension: A Review.",
+   "journal": "JAMA",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36346411/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12479763",
+   "title": "Major outcomes in high-risk hypertensive patients randomized to angiotensin-converting enzyme inhibitor or calcium channel blocker vs diuretic: The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT).",
+   "journal": "JAMA",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12479763/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26912544",
+   "title": "Visit-to-Visit Variability of BP and CKD Outcomes: Results from the ALLHAT.",
+   "journal": "Clinical journal of the American Society of Nephrology : CJASN",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26912544/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27984005",
+   "title": "Treatment-Resistant Hypertension and Outcomes Based on Randomized Treatment Group in ALLHAT.",
+   "journal": "The American journal of medicine",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27984005/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28559399",
+   "title": "Heterogeneity in Early Responses in ALLHAT (Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial).",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28559399/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "20031608",
+   "title": "CACNA1C gene polymorphisms, cardiovascular disease outcomes, and treatment response.",
+   "journal": "Circulation. Cardiovascular genetics",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20031608/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31997405",
+   "title": "Targeting microglia L-type voltage-dependent calcium channels for the treatment of central nervous system disorders.",
+   "journal": "Journal of neuroscience research",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31997405/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "41630730",
+   "title": "Systemic gene expression mapping of voltage-gated calcium channel \u03b11-subunits in cats.",
+   "journal": "Open veterinary journal",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41630730/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "39492848",
+   "title": "Pharmacogenomic Study of Selected Genes Affecting Amlodipine Blood Pressure Response in Patients with Hypertension.",
+   "journal": "Pharmacogenomics and personalized medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39492848/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "33800142",
+   "title": "Unravelling the Genetic Basis of Primary Aldosteronism.",
+   "journal": "Nutrients",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33800142/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "30739536",
+   "title": "Genetic Characteristics of Aldosterone-Producing Adenomas in Blacks.",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30739536/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T22:35:22+00:00"
+ }
+}

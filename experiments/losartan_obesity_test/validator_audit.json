@@ -1,0 +1,46 @@
+[
+  {
+    "claim_id": "C1",
+    "original_status": "supported",
+    "experimental_graph": "partial",
+    "literature_audit": null,
+    "flags": [
+      "graph_mechanism_overstatement"
+    ],
+    "review_required": true
+  },
+  {
+    "claim_id": "C2",
+    "original_status": "partially_supported",
+    "experimental_graph": "not_applicable",
+    "literature_audit": {
+      "result": "needs_review",
+      "reason": "The verified quotation does not explicitly mention losartan. Drug-specific support has not been established."
+    },
+    "flags": [
+      "drug_identity_not_established"
+    ],
+    "review_required": true
+  },
+  {
+    "claim_id": "C3",
+    "original_status": "unsupported",
+    "experimental_graph": "not_applicable",
+    "literature_audit": null,
+    "flags": [],
+    "review_required": false
+  },
+  {
+    "claim_id": "C4",
+    "original_status": "partially_supported",
+    "experimental_graph": "not_applicable",
+    "literature_audit": {
+      "result": "needs_review",
+      "reason": "The verified quotation does not explicitly mention losartan. Drug-specific support has not been established."
+    },
+    "flags": [
+      "drug_identity_not_established"
+    ],
+    "review_required": true
+  }
+]

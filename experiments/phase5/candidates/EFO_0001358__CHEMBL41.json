@@ -1,0 +1,313 @@
+{
+ "candidate_id": "EFO_0001358__CHEMBL41",
+ "disease_id": "EFO_0001358",
+ "disease_name": "post-traumatic stress disorder",
+ "drug_id": "CHEMBL41",
+ "drug_name": "fluoxetine",
+ "explanation": "Fluoxetine inhibits SLC6A4, a gene associated with post-traumatic stress disorder. Fluoxetine targets HTR2C, a gene associated with post-traumatic stress disorder. Fluoxetine is used for the treatment of post-traumatic stress disorder, as reported in a review of PTSD treatments. Fluoxetine has small but statistically significant evidence for reducing PTSD symptoms, according to a systematic review.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "fluoxetine",
+   "object": "SLC6A4",
+   "text": "Fluoxetine inhibits SLC6A4, a gene associated with post-traumatic stress disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC6A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC6A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "fluoxetine",
+   "object": "HTR2C",
+   "text": "Fluoxetine targets HTR2C, a gene associated with post-traumatic stress disorder.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target HTR2C [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target HTR2C [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "fluoxetine",
+   "object": "post-traumatic stress disorder",
+   "text": "Fluoxetine is used for the treatment of post-traumatic stress disorder, as reported in a review of PTSD treatments.",
+   "evidence": [
+    "P1",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34036925",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34036925",
+    "quote": "Various drugs which are used for the treatment of PTSD include selective serotonin reuptake inhibitors (SSRIs) (citalopram, fluvoxamine, fluoxetine, etc.);",
+    "detail": "The abstract directly states that fluoxetine is used for the treatment of PTSD."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "fluoxetine",
+   "object": "post-traumatic stress disorder",
+   "text": "Fluoxetine has small but statistically significant evidence for reducing PTSD symptoms, according to a systematic review.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34992738",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34992738",
+    "quote": "For individual monotherapy agents compared to placebo in two or more studies, we found small statistically significant evidence for the antidepressants fluoxetine, paroxetine, sertraline, venlafaxine and the antipsychotic quetiapine.",
+    "detail": "The abstract directly states the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "fluoxetine",
+   "object": "post-traumatic stress disorder",
+   "text": "Fluoxetine may be effective in treating post-traumatic stress disorder due to its action on serotonin transporter and 5-hydroxytryptamine receptors.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 34036925",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "34036925",
+    "quote": "Various drugs which are used for the treatment of PTSD include selective serotonin reuptake inhibitors (SSRIs) (citalopram, fluvoxamine, fluoxetine, etc.);",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34036925",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Various drugs which are used for the treatment of PTSD include selective serotonin reuptake inhibitors (SSRIs) (citalopram, fluvoxamine, fluoxetine, etc.);"
+     },
+     {
+      "id": "P2",
+      "pmid": "34992738",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "For individual monotherapy agents compared to placebo in two or more studies, we found small statistically significant evidence for the antidepressants fluoxetine, paroxetine, sertraline, venlafaxine and the antipsychotic quetiapine."
+     },
+     {
+      "id": "P3",
+      "pmid": "38993656",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "21718580",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "32345407",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Fluoxetine, paroxetine, sertraline and venlafaxine are the best-evidenced drugs, with lower-level evidence for other medications."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 34036925, 34992738, 32345407"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34036925",
+   "title": "A Review on Post-traumatic Stress Disorder (PTSD): Symptoms, Therapies and Recent Case Studies.",
+   "journal": "Current molecular pharmacology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34036925/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34992738",
+   "title": "Pharmacological therapy for post-traumatic stress disorder: a systematic review and meta-analysis of monotherapy, augmentation and head-to-head approaches.",
+   "journal": "European journal of psychotraumatology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34992738/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38993656",
+   "title": "The Black Book of Psychotropic Dosing and Monitoring.",
+   "journal": "Psychopharmacology bulletin",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38993656/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "21718580",
+   "title": "Post-traumatic stress disorder.",
+   "journal": "BMJ clinical evidence",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21718580/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32345407",
+   "title": "Evidence-based prescribing for post-traumatic stress disorder.",
+   "journal": "The British journal of psychiatry : the journal of mental science",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32345407/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41070359",
+   "title": "Epigenetic modifications and transgenerational inheritance in women victims of violence (EWVV).",
+   "journal": "Environmental epigenetics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41070359/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25057194",
+   "title": "Additive gene-environment effects on hippocampal structure in healthy humans.",
+   "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25057194/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37032427",
+   "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37032427/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32017826",
+   "title": "Epigenetic mechanisms of stress and depression.",
+   "journal": "Psychiatria polska",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32017826/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "40645072",
+   "title": "Anxiolytic effects of corilagin by targeting Htr2c through activation of the TrkB/CREB/BDNF pathway.",
+   "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40645072/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "28965935",
+   "title": "Dysregulation of autism-associated synaptic proteins by psychoactive pharmaceuticals at environmental concentrations.",
+   "journal": "Neuroscience letters",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28965935/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T18:57:31+00:00"
+ }
+}

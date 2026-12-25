@@ -1,0 +1,306 @@
+{
+ "candidate_id": "EFO_0000637__CHEMBL428647",
+ "disease_id": "EFO_0000637",
+ "disease_name": "osteosarcoma",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": "Paclitaxel inhibits TUBB1, a gene associated with osteosarcoma. Paclitaxel inhibits TUBB, a gene associated with osteosarcoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB1",
+   "text": "Paclitaxel inhibits TUBB1, a gene associated with osteosarcoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "TUBB",
+   "text": "Paclitaxel inhibits TUBB, a gene associated with osteosarcoma.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "osteosarcoma",
+   "text": "Paclitaxel has preclinical activity against osteosarcoma and is potentially less myelosuppressive than docetaxel.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 39360936",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39360936",
+    "quote": "Nab-paclitaxel has preclinical activity against osteosarcoma and is potentially less myelosuppressive than docetaxel.",
+    "detail": "Abstract mentions preclinical activity and potential myelosuppression, but does not report clinical activity."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "osteosarcoma",
+   "text": "Paclitaxel, by inhibiting tubulin genes and showing preclinical activity, may be effective in treating osteosarcoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 25880868; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25880868",
+    "quote": "The results clearly showed that combinational drugs remarkably improved the therapeutic index of chemotherapeutic drugs.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39360936",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "38385075",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "15387981",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25236161",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "25880868",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "The results clearly showed that combinational drugs remarkably improved the therapeutic index of chemotherapeutic drugs."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 25880868"
+   },
+   "recheck": {
+    "off_target_quote": "The results clearly showed that combinational drugs remarkably improved the therapeutic index of chemotherapeutic drugs."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39360936",
+   "title": "Phase II Trial of Gemcitabine and Nab-Paclitaxel for Recurrent Osteosarcoma with Serial Monitoring Using Liquid Biopsy: A Report from the National Pediatric Cancer Foundation.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39360936/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38385075",
+   "title": "PSME2 offers value as a biomarker of M1 macrophage infiltration in pan-cancer and inhibits osteosarcoma malignant phenotypes.",
+   "journal": "International journal of biological sciences",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38385075/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "15387981",
+   "title": "[Neoadjuvant chemotherapy for osteosarcoma].",
+   "journal": "Zhonghua yi xue za zhi",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15387981/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25236161",
+   "title": "A-770041 reverses paclitaxel and doxorubicin resistance in osteosarcoma cells.",
+   "journal": "BMC cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25236161/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25880868",
+   "title": "Paclitaxel and etoposide co-loaded polymeric nanoparticles for the effective combination therapy against human osteosarcoma.",
+   "journal": "Journal of nanobiotechnology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25880868/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "27287205",
+   "title": "Identification of genetic variants in pharmacokinetic genes associated with Ewing Sarcoma treatment outcome.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27287205/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41566036",
+   "title": "Drug-drug interactions with pioglitazone, losartan, and midazolam and anti-tumor efficacy and safety study of TAS-115 in patients with solid tumors.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41566036/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "28224612",
+   "title": "Clopidogrel-Paclitaxel Drug-Drug Interaction: A Pharmacoepidemiologic Study.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28224612/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30091920",
+   "title": "Discovery of a Potent and Selective Steroidal Glucocorticoid Receptor Antagonist (ORIC-101).",
+   "journal": "Journal of medicinal chemistry",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30091920/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "35388751",
+   "title": "ADAM19 and TUBB1 Correlate with Tumor Infiltrating Immune Cells and Predicts Prognosis in Osteosarcoma.",
+   "journal": "Combinatorial chemistry & high throughput screening",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35388751/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "32892537",
+   "title": "Identification of novel TUBB1 variants in patients with macrothrombocytopenia.",
+   "journal": "Turkish journal of medical sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32892537/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "31044156",
+   "title": "Resistance to paclitaxel is associated with a variant of the gene BCL2 in multiple tumor types.",
+   "journal": "NPJ precision oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31044156/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.625,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 4 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:29:41+00:00"
+ }
+}

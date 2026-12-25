@@ -1,0 +1,208 @@
+{
+ "candidate_id": "MONDO_0004986__CHEMBL3707227",
+ "disease_id": "MONDO_0004986",
+ "disease_name": "urinary bladder carcinoma",
+ "drug_id": "CHEMBL3707227",
+ "drug_name": "atezolizumab",
+ "explanation": "Atezolizumab inhibits CD274. CD274 is associated with urinary bladder carcinoma. Atezolizumab was well-tolerated in clinical trials with 66% of treatment-related toxicities including 12% (cohort 1) and 7% (cohort 2) of grade 3-4 adverse events.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atezolizumab",
+   "object": "CD274",
+   "text": "Atezolizumab inhibits CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "urinary bladder carcinoma",
+   "text": "CD274 is associated with urinary bladder carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "atezolizumab",
+   "object": "urinary bladder carcinoma",
+   "text": "Atezolizumab has been approved as a second-line therapy for urothelial carcinoma and showed response rates of 23% and 15% in clinical trials.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 29290331; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29290331",
+    "quote": "Response rate was 23% and median overall survival 15.9 months.",
+    "detail": "The abstract directly states the response rate and median overall survival for the first cohort of the IMVIGOR 210 phase II trial, which aligns with the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Response rate was 23% and median overall survival 15.9 months."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "atezolizumab",
+   "object": "urinary bladder carcinoma",
+   "text": "Atezolizumab was well-tolerated in clinical trials with 66% of treatment-related toxicities including 12% (cohort 1) and 7% (cohort 2) of grade 3-4 adverse events.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29290331",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29290331",
+    "quote": "Atezolizumab was well-tolerated in both cohorts with 66% of treatment-related toxicities including 12% (cohort 1) and 7% (cohort 2) of grade 3-4 adverse events.",
+    "detail": "exact match"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "atezolizumab",
+   "object": "urinary bladder carcinoma",
+   "text": "Atezolizumab may be effective in treating urinary bladder carcinoma due to its high response rates and approval as a second-line therapy.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 29290331; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29290331",
+    "quote": "Response rate was 23% and median overall survival 15.9 months.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29290331",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Response rate was 23% and median overall survival 15.9 months."
+     },
+     {
+      "id": "P2",
+      "pmid": "37800294",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: benefit in PMID 29290331"
+   },
+   "recheck": {
+    "off_target_quote": "Response rate was 23% and median overall survival 15.9 months."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29290331",
+   "title": "[Atezolizumab (Tecentriq\u00ae): Activity, indication and modality of use in advanced or metastatic urinary bladder carcinoma].",
+   "journal": "Bulletin du cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29290331/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37800294",
+   "title": "A Case of Immune Thrombocytopenia Occurring after Radiotherapy plus Atezolizumab Treatment for Bladder Cancer.",
+   "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37800294/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27412122",
+   "title": "Atezolizumab: First Global Approval.",
+   "journal": "Drugs",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27412122/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:15:48+00:00"
+ }
+}

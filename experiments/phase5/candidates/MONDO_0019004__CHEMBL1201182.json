@@ -1,0 +1,148 @@
+{
+ "candidate_id": "MONDO_0019004__CHEMBL1201182",
+ "disease_id": "MONDO_0019004",
+ "disease_name": "kidney Wilms tumor",
+ "drug_id": "CHEMBL1201182",
+ "drug_name": "temsirolimus",
+ "explanation": "Temsirolimus targets MTOR. Temsirolimus is an inhibitor of mTOR.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "temsirolimus",
+   "object": "MTOR",
+   "text": "Temsirolimus targets MTOR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MTOR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MTOR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MTOR",
+   "object": "kidney Wilms tumor",
+   "text": "MTOR is associated with kidney Wilms tumor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: MTOR associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MTOR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "temsirolimus",
+   "object": "mTOR inhibitors",
+   "text": "Temsirolimus is an inhibitor of mTOR.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 21147869",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "21147869",
+    "quote": "Inhibitors of mammalian target of rapamycin (mTOR) have been approved for the treatment of renal cell carcinoma and appear to have a role in the treatment of other malignancies.",
+    "detail": "Directly states that temsirolimus is an inhibitor of mTOR."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "temsirolimus",
+   "object": "kidney Wilms tumor",
+   "text": "Temsirolimus may be worth investigating for kidney Wilms tumor due to its targeting of MTOR, which is associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "21147869",
+   "title": "Inhibitors of mTOR.",
+   "journal": "The oncologist",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21147869/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.625,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:33:10+00:00"
+ }
+}

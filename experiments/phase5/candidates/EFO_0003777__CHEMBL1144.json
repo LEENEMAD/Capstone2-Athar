@@ -1,0 +1,339 @@
+{
+ "candidate_id": "EFO_0003777__CHEMBL1144",
+ "disease_id": "EFO_0003777",
+ "disease_name": "heart disease",
+ "drug_id": "CHEMBL1144",
+ "drug_name": "pravastatin",
+ "explanation": "Pravastatin inhibits HMGCR, a gene associated with heart disease. Pravastatin may be effective in reducing the risk of heart disease by inhibiting HMGCR, a gene associated with heart disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pravastatin",
+   "object": "HMGCR",
+   "text": "Pravastatin inhibits HMGCR, a gene associated with heart disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HMGCR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HMGCR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HMGCR",
+   "object": "heart disease",
+   "text": "HMGCR is associated with heart disease.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: HMGCR associated with disease [G1]; downgraded on recheck: evidence score 0.10 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HMGCR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.10 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pravastatin",
+   "object": "reduces risk of coronary heart disease",
+   "text": "Pravastatin reduced the risk of coronary heart disease by 31% in the West of Scotland Coronary Prevention Study.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 7566020; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "7566020",
+    "quote": "Lowering the blood cholesterol level may reduce the risk of coronary heart disease.",
+    "detail": "first quote was not exact; accepted on retry. directly states the claim's content",
+    "rejected_quote": "There were 248 definite coronary events (specified as nonfatal myocardial infarction or death from coronary heart disease) in the placebo group, and 174 in the pravastatin group (relative reduction in risk with pravastatin, 31 percent; 95 percent confidence interval, 17 to 43 percent; P < 0.001)."
+   },
+   "recheck": {
+    "off_target_quote": "Lowering the blood cholesterol level may reduce the risk of coronary heart disease."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pravastatin",
+   "object": "reduces risk of coronary heart disease",
+   "text": "Pravastatin reduced the risk of coronary heart disease by 24% in the PROSPER trial.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PROSPER",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pravastatin",
+   "object": "heart disease",
+   "text": "Pravastatin may be effective in reducing the risk of heart disease by inhibiting HMGCR, a gene associated with heart disease.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 7566020",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "7566020",
+    "quote": "Lowering the blood cholesterol level may reduce the risk of coronary heart disease.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "7566020",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Lowering the blood cholesterol level may reduce the risk of coronary heart disease."
+     },
+     {
+      "id": "P2",
+      "pmid": "12457784",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Pravastatin given for 3 years reduced the risk of coronary disease in elderly individuals."
+     },
+     {
+      "id": "P3",
+      "pmid": "40529509",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "15022003",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Statins have proven their therapeutical value for a wide range of patients with coronary heart disease."
+     },
+     {
+      "id": "P5",
+      "pmid": "14996776",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Statin drugs reduce both atherogenic lipoproteins and cardiovascular morbidity and mortality."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 7566020, 12457784, 14996776; limited in PMID 15022003"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "7566020",
+   "title": "Prevention of coronary heart disease with pravastatin in men with hypercholesterolemia. West of Scotland Coronary Prevention Study Group.",
+   "journal": "The New England journal of medicine",
+   "year": 1995,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7566020/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12457784",
+   "title": "Pravastatin in elderly individuals at risk of vascular disease (PROSPER): a randomised controlled trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12457784/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40529509",
+   "title": "A Meta-Analysis of the Incidence of Adverse Reactions of Statins in Various Diseases.",
+   "journal": "Cardiovascular therapeutics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40529509/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15022003",
+   "title": "[Statins-a panacea?].",
+   "journal": "Zeitschrift fur Kardiologie",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15022003/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "14996776",
+   "title": "Effect of intensive compared with moderate lipid-lowering therapy on progression of coronary atherosclerosis: a randomized controlled trial.",
+   "journal": "JAMA",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14996776/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38621217",
+   "title": "\u03b2-Estradiol Supplementation Regulates Cholesterol Synthesis Independent of Unsaturated Fat Consumption in Adult Zebrafish.",
+   "journal": "Zebrafish",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38621217/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40105833",
+   "title": "Joint Associations of APOC3 and LDL-C-Lowering Variants With the Risk of Coronary Heart Disease.",
+   "journal": "JAMA cardiology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40105833/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34425670",
+   "title": "A Novel Splice Site Variant in the LDLRAP1 Gene Causes Familial Hypercholesterolemia.",
+   "journal": "Iranian biomedical journal",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34425670/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "15616150",
+   "title": "Differential interaction of 3-hydroxy-3-methylglutaryl-coa reductase inhibitors with ABCB1, ABCC2, and OATP1B1.",
+   "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15616150/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "42835306",
+   "title": "Pharmacogenetics in pediatric cardiology.",
+   "journal": "Frontiers in pediatrics",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42835306/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "31436349",
+   "title": "Pharmacogenetics of statins treatment: Efficacy and safety.",
+   "journal": "Journal of clinical pharmacy and therapeutics",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31436349/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "35152405",
+   "title": "The Clinical Pharmacogenetics Implementation Consortium Guideline for SLCO1B1, ABCG2, and CYP2C9 genotypes and Statin-Associated Musculoskeletal Symptoms.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35152405/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:11:31+00:00"
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "candidate_id": "EFO_0004992__CHEMBL454446",
+ "disease_id": "EFO_0004992",
+ "disease_name": "Otitis media",
+ "drug_id": "CHEMBL454446",
+ "drug_name": "cefditoren pivoxil",
+ "explanation": "Cefditoren pivoxil had high antibacterial activities against Streptococcus pneumoniae, Haemophilus influenzae, and other common causative organisms of otitis media. Cefditoren pivoxil may be effective in treating otitis media caused by both benzylpenicillin-sensitive and -insensitive Streptococcus pneumoniae.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cefditoren pivoxil",
+   "object": "otitis media",
+   "text": "Cefditoren pivoxil was effective in treating otitis media in children with an efficacy rate of 100%.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "8371494",
+    "quote": "",
+    "detail": "The abstract does not mention otitis media in children or an efficacy rate of 100%."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cefditoren pivoxil",
+   "object": "otitis media",
+   "text": "Cefditoren pivoxil had high antibacterial activities against Streptococcus pneumoniae, Haemophilus influenzae, and other common causative organisms of otitis media.",
+   "evidence": [
+    "P3",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 17724158",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17724158",
+    "quote": "Cefditoren is the active form of cefditoren pivoxil, an oral cephalosporin antibiotic used for the treatment of respiratory tract infections and otitis media caused by bacteria such as Streptococcus pneumoniae, Haemophilus influenzae, Streptococcus pyogenes, Klebsiella pneumoniae, and methicillin-susceptible strains of Staphylococcus aureus.",
+    "detail": "states the antibacterial activities of cefditoren pivoxil against the specified bacteria"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cefditoren pivoxil",
+   "object": "otitis media",
+   "text": "Cefditoren pivoxil may be effective in treating otitis media caused by both benzylpenicillin-sensitive and -insensitive Streptococcus pneumoniae.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 8786629",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "8786629",
+    "quote": "[Efficacy of cefditoren pivoxil in the treatment of acute otitis media due to benzylpenicillin-insensitive Streptococcus pneumoniae].",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "8371494",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "8371496",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "17724158",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "20976878",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "8786629",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "[Efficacy of cefditoren pivoxil in the treatment of acute otitis media due to benzylpenicillin-insensitive Streptococcus pneumoniae]."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 8786629"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "8371494",
+   "title": "[Pharmacokinetic, bacteriological and clinical studies on cefditoren pivoxil in children].",
+   "journal": "The Japanese journal of antibiotics",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8371494/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "8371496",
+   "title": "[Bacteriological, pharmacokinetic and clinical studies of cefditoren pivoxil in the pediatric field].",
+   "journal": "The Japanese journal of antibiotics",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8371496/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17724158",
+   "title": "Crystal structure of cefditoren complexed with Streptococcus pneumoniae penicillin-binding protein 2X: structural basis for its high antimicrobial activity.",
+   "journal": "Antimicrobial agents and chemotherapy",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17724158/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "20976878",
+   "title": "[Evaluation of the safety and efficacy of cefditoren pivoxil fine granules for pediatric use in pediatric patients with acute otitis media].",
+   "journal": "The Japanese journal of antibiotics",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20976878/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "8786629",
+   "title": "[Efficacy of cefditoren pivoxil in the treatment of acute otitis media due to benzylpenicillin-insensitive Streptococcus pneumoniae].",
+   "journal": "The Japanese journal of antibiotics",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8786629/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:43:39+00:00"
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0000464__CHEMBL600",
+ "disease_id": "EFO_0000464",
+ "disease_name": "emphysema",
+ "drug_id": "CHEMBL600",
+ "drug_name": "acetylcysteine",
+ "explanation": "Acetylcysteine attenuates pulmonary emphysema and alveolar septal cell apoptosis in smoking-induced COPD in rats. Acetylcysteine protects from lung emphysema but concomitantly induces the development of lung adenocarcinoma in mice.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "acetylcysteine",
+   "object": "emphysema",
+   "text": "Acetylcysteine attenuates pulmonary emphysema and alveolar septal cell apoptosis in smoking-induced COPD in rats.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 19341424",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "19341424",
+    "quote": "NAC attenuates lung damage, pulmonary emphysema and alveolar septal cell apoptosis by partly reversing the decrease in VEGF secretion and VEGFR2 protein expression in smoking-induced COPD in rats.",
+    "detail": "Directly states the claim's content."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "acetylcysteine",
+   "object": "emphysema",
+   "text": "Acetylcysteine protects from lung emphysema but concomitantly induces the development of lung adenocarcinoma in mice.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 31578304",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31578304",
+    "quote": "NAC treatment decreased lung oxidative damage and cell senescence and protected from lung emphysema but concomitantly induced the development of lung adenocarcinoma in 50% of JunD-deficient mice and 10% of aged control mice.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "acetylcysteine",
+   "object": "emphysema",
+   "text": "Acetylcysteine may be effective in treating emphysema by reducing inflammation and emphysema-related cell apoptosis, but its use should be carefully monitored for potential carcinogenic effects.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 31578304)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "31578304",
+    "quote": "NAC treatment decreased lung oxidative damage and cell senescence and protected from lung emphysema but concomitantly induced the development of lung adenocarcinoma in 50% of JunD-deficient mice and 10% of aged control mice.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31578304",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "NAC treatment decreased lung oxidative damage and cell senescence and protected from lung emphysema but concomitantly induced the development of lung adenocarcinoma in 50% of JunD-deficient mice and 10% of aged control mice."
+     },
+     {
+      "id": "P2",
+      "pmid": "32336666",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34044325",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "34218218",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "19341424",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "NAC attenuates lung damage, pulmonary emphysema and alveolar septal cell apoptosis by partly reversing the decrease in VEGF secretion and VEGFR2 protein expression in smoking-induced COPD in rats."
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 31578304; limited in PMID 19341424"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31578304",
+   "title": "The antioxidant N-acetylcysteine protects from lung emphysema but induces lung adenocarcinoma in mice.",
+   "journal": "JCI insight",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31578304/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32336666",
+   "title": "Oxidative stress-based therapeutics in COPD.",
+   "journal": "Redox biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32336666/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34044325",
+   "title": "S-Allylmercapto-N-acetylcysteine ameliorates elastase-induced chronic obstructive pulmonary disease in mice via regulating autophagy.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34044325/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34218218",
+   "title": "Preliminary therapeutic and mechanistic evaluation of S-allylmercapto-N-acetylcysteine in the treatment of pulmonary emphysema.",
+   "journal": "International immunopharmacology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34218218/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19341424",
+   "title": "Oral N-acetylcysteine attenuates pulmonary emphysema and alveolar septal cell apoptosis in smoking-induced COPD in rats.",
+   "journal": "Respirology (Carlton, Vic.)",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19341424/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:06:35+00:00"
+ }
+}

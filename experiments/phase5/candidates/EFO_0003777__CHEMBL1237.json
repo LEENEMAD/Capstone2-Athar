@@ -1,0 +1,278 @@
+{
+ "candidate_id": "EFO_0003777__CHEMBL1237",
+ "disease_id": "EFO_0003777",
+ "disease_name": "heart disease",
+ "drug_id": "CHEMBL1237",
+ "drug_name": "lisinopril",
+ "explanation": "Lisinopril inhibits ACE (angiotensin I converting enzyme). ACE is associated with heart disease. Lisinopril may be effective in treating heart disease by inhibiting ACE and potentially reducing myofibroblast differentiation, which could help in managing conditions like rheumatic heart disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lisinopril",
+   "object": "ACE",
+   "text": "Lisinopril inhibits ACE (angiotensin I converting enzyme).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor ACE [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor ACE [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ACE",
+   "object": "heart disease",
+   "text": "ACE is associated with heart disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ACE associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ACE associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "lisinopril",
+   "object": "heart disease",
+   "text": "Lisinopril was compared to chlorthalidone and amlodipine in the ALLHAT trial, showing no significant difference in the primary outcome of combined fatal CHD and nonfatal myocardial infarction.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ALLHAT, CHD",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "lisinopril",
+   "object": "heart disease",
+   "text": "Lisinopril was found to inhibit TGF-\u03b21-induced myofibroblast differentiation in rabbit valve interstitial cells, suggesting potential for mitigating RHD progression.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: RHD, TGF",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "lisinopril",
+   "object": "heart disease",
+   "text": "Lisinopril may be effective in treating heart disease by inhibiting ACE and potentially reducing myofibroblast differentiation, which could help in managing conditions like rheumatic heart disease.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 40454360",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40454360",
+    "quote": "Lisinopril demonstrates a significant ability to inhibit TGF-\u03b21-induced myofibroblast differentiation in rabbit valve interstitial cells, with the 100 \u03bcM dose proving most effective.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "12479763",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12045387",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25618859",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40454360",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Lisinopril demonstrates a significant ability to inhibit TGF-\u03b21-induced myofibroblast differentiation in rabbit valve interstitial cells, with the 100 \u03bcM dose proving most effective."
+     },
+     {
+      "id": "P5",
+      "pmid": "12740004",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 40454360"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "12479763",
+   "title": "Major outcomes in high-risk hypertensive patients randomized to angiotensin-converting enzyme inhibitor or calcium channel blocker vs diuretic: The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT).",
+   "journal": "JAMA",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12479763/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12045387",
+   "title": "Doxazosin and congestive heart failure.",
+   "journal": "Congestive heart failure (Greenwich, Conn.)",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12045387/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25618859",
+   "title": "[Role of antihypertensive drugs in the treatment of migraine].",
+   "journal": "Orvosi hetilap",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25618859/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40454360",
+   "title": "Efficacy of the Optimal Dosage of Lisinopril in Inhibiting Myofibroblast Differentiation for Attenuating Rheumatic Heart Disease Progression: An in Vitro Study.",
+   "journal": "The journal of Tehran Heart Center",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40454360/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "12740004",
+   "title": "ACE inhibitors versus diuretics: ALLHAT versus ANBP2.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12740004/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31592122",
+   "title": "Radiation-induced heart disease: a review of classification, mechanism and prevention.",
+   "journal": "International journal of biological sciences",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31592122/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "33507655",
+   "title": "[Cardiology].",
+   "journal": "Revue medicale suisse",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33507655/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34305563",
+   "title": "Bioinformatic Analysis of the Proteome in Exosomes Derived From Plasma: Exosomes Involved in Cholesterol Metabolism Process of Patients With Spinal Cord Injury in the Acute Phase.",
+   "journal": "Frontiers in neuroinformatics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34305563/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:58:32+00:00"
+ }
+}

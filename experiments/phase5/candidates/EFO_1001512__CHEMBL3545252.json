@@ -1,0 +1,271 @@
+{
+ "candidate_id": "EFO_1001512__CHEMBL3545252",
+ "disease_id": "EFO_1001512",
+ "disease_name": "endometrial carcinoma",
+ "drug_id": "CHEMBL3545252",
+ "drug_name": "docetaxel",
+ "explanation": "Docetaxel inhibits TUBB6, which is associated with endometrial carcinoma. Docetaxel inhibits TUBB, which is associated with endometrial carcinoma. The mechanism of action of docetaxel is as a tubulin inhibitor. Docetaxel, targeting TUBB and TUBB6, may be effective in treating endometrial carcinoma due to its tubulin inhibitory mechanism.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "docetaxel",
+   "object": "TUBB6",
+   "text": "Docetaxel inhibits TUBB6, which is associated with endometrial carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB6 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB6 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "docetaxel",
+   "object": "TUBB",
+   "text": "Docetaxel inhibits TUBB, which is associated with endometrial carcinoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "docetaxel",
+   "object": "TUBB",
+   "text": "The mechanism of action of docetaxel is as a tubulin inhibitor.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "docetaxel",
+   "object": "endometrial carcinoma",
+   "text": "Docetaxel was used in a study comparing treatments for endometrial carcinoma, showing a response rate of 50% in endometrial carcinoma patients.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 29894072; downgraded on recheck: the figure '50%' does not appear in the cited abstract",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29894072",
+    "quote": "Response rate was 55.0% in the ovarian carcinoma group, and average PFS was 8.7 months. In the endometrial carcinoma group, response rate was 50.0% and average PFS was 32.0 months.",
+    "detail": "The abstract directly states the response rate of 50% in endometrial carcinoma patients."
+   },
+   "recheck": {
+    "numbers_in_source": "the figure '50%' does not appear in the cited abstract"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "docetaxel",
+   "object": "endometrial carcinoma",
+   "text": "Docetaxel, targeting TUBB and TUBB6, may be effective in treating endometrial carcinoma due to its tubulin inhibitory mechanism.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 29894072",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29894072",
+    "quote": "Response rate was 55.0% in the ovarian carcinoma group, and average PFS was 8.7 months. In the endometrial carcinoma group, response rate was 50.0% and average PFS was 32.0 months.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39756856",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "11847007",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "42091066",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "29894072",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Response rate was 55.0% in the ovarian carcinoma group, and average PFS was 8.7 months. In the endometrial carcinoma group, response rate was 50.0% and average PFS was 32.0 months."
+     },
+     {
+      "id": "P5",
+      "pmid": "20696677",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The taxane plus platinum combination therapies could be candidates in further phase III trials for endometrial carcinoma."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 29894072; limited in PMID 20696677"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39756856",
+   "title": "Treatment for low-grade and high-grade endometrial carcinoma after recurrence/relapse before the molecular targeted therapy era: A retrospective, propensity score-matched cohort study.",
+   "journal": "The journal of obstetrics and gynaecology research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39756856/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "11847007",
+   "title": "Docetaxel versus paclitaxel for antiangiogenesis.",
+   "journal": "Journal of hematotherapy & stem cell research",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11847007/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42091066",
+   "title": "Illustrating the \"Quiet Genome\" Concept of SMARCA4 -Deficient Uterine Sarcoma Via Whole-Exome Sequencing: A Highly Aggressive Case in a Young Woman.",
+   "journal": "International journal of gynecological pathology : official journal of the International Society of Gynecological Pathologists",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42091066/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29894072",
+   "title": "Biweekly administration of docetaxel and carboplatin for advanced or recurrent endometrial and ovarian carcinomas.",
+   "journal": "European journal of gynaecological oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29894072/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "20696677",
+   "title": "Randomized phase II study comparing docetaxel plus cisplatin, docetaxel plus carboplatin, and paclitaxel plus carboplatin in patients with advanced or recurrent endometrial carcinoma: a Japanese Gynecologic Oncology Group study (JGOG2041).",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20696677/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36191981",
+   "title": "\u03b2-Tubulin Isoforms Related to Docetaxel Sensitivity in 2D and 3D Cultured TNBC Cell Lines.",
+   "journal": "Anticancer research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36191981/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "19468031",
+   "title": "Class III beta-tubulin, but not ERCC1, is a strong predictive and prognostic marker in locally advanced head and neck squamous cell carcinoma.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19468031/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T07:03:18+00:00"
+ }
+}

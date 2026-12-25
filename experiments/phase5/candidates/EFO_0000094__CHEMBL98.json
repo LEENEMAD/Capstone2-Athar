@@ -1,0 +1,149 @@
+{
+ "candidate_id": "EFO_0000094__CHEMBL98",
+ "disease_id": "EFO_0000094",
+ "disease_name": "B-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL98",
+ "drug_name": "vorinostat",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "vorinostat",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Vorinostat exhibits anti-leukemic effects and reduced the disease burden in pre-clinical models of MYB-TYK2-rearranged B-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: MYB-TYK2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "vorinostat",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Vorinostat increased apoptosis in primary pediatric B-ALL cells in vitro when combined with mTOR kinase inhibitors.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 25576920; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25576920",
+    "quote": "The combination of TOR-KIs with the clinically approved HDAC inhibitor vorinostat increased apoptosis in primary pediatric B-ALL cells in vitro.",
+    "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "vorinostat",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Given vorinostat's demonstrated efficacy against MYB-TYK2-rearranged B-cell acute lymphoblastic leukemia and its cytotoxicity against T-ALL cells, further investigation is warranted to explore its potential as a therapeutic agent for B-cell acute lymphoblastic leukemia.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: MYB-TYK2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35022522",
+   "title": "Exploring the oncogenic and therapeutic target potential of the MYB-TYK2 fusion gene in B-cell acute lymphoblastic leukemia.",
+   "journal": "Cancer gene therapy",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35022522/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25576920",
+   "title": "mTOR kinase inhibitors synergize with histone deacetylase inhibitors to kill B-cell acute lymphoblastic leukemia cells.",
+   "journal": "Oncotarget",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25576920/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36060800",
+   "title": "Adipocyte-mediated epigenomic instability in human T-ALL cells is cytotoxic and phenocopied by epigenetic-modifying drugs.",
+   "journal": "Frontiers in cell and developmental biology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36060800/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T18:27:42+00:00"
+ }
+}

@@ -1,0 +1,310 @@
+{
+ "candidate_id": "EFO_0000546__CHEMBL1536",
+ "disease_id": "EFO_0000546",
+ "disease_name": "injury",
+ "drug_id": "CHEMBL1536",
+ "drug_name": "ergocalciferol",
+ "explanation": "Ergocalciferol targets CACNA2D1, which is associated with injury. Ergocalciferol is an agonist of VDR, which is associated with injury. CACNA2D1 is associated with injury.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ergocalciferol",
+   "object": "CACNA2D1",
+   "text": "Ergocalciferol targets CACNA2D1, which is associated with injury.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target CACNA2D1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target CACNA2D1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ergocalciferol",
+   "object": "VDR",
+   "text": "Ergocalciferol is an agonist of VDR, which is associated with injury.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist VDR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist VDR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CACNA2D1",
+   "object": "injury",
+   "text": "CACNA2D1 is associated with injury.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA2D1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA2D1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ergocalciferol",
+   "object": "injury",
+   "text": "Ergocalciferol significantly increased axogenesis and axon diameter, improved sensory neuron responses, and induced a fast-to-slow fiber type transition in a rat model of peripheral nerve injury.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 18986226; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18986226",
+    "quote": "We observed that vitamin D2 significantly (i) increased axogenesis and axon diameter; (ii) improved the responses of sensory neurons to metabolites such as KCl and lactic acid; and (iii) induced a fast-to-slow fiber type transition of the Tibialis anterior muscle.",
+    "detail": "The abstract directly states the effects on axogenesis, axon diameter, sensory neuron responses, and fiber type transition."
+   },
+   "recheck": {
+    "off_target_quote": "We observed that vitamin D2 significantly (i) increased axogenesis and axon diameter; (ii) improved the responses of sensory neurons to metabolites such as KCl and lactic acid; and (iii) induced a fast-to-slow fiber type transition of the Tibialis anterior muscle."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ergocalciferol",
+   "object": "injury",
+   "text": "Ergocalciferol may be effective in promoting axon regeneration and functional recovery in injury.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 18986226",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "18986226",
+    "quote": "We observed that vitamin D2 significantly (i) increased axogenesis and axon diameter; (ii) improved the responses of sensory neurons to metabolites such as KCl and lactic acid; and (iii) induced a fast-to-slow fiber type transition of the Tibialis anterior muscle.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "18986226",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "We observed that vitamin D2 significantly (i) increased axogenesis and axon diameter; (ii) improved the responses of sensory neurons to metabolites such as KCl and lactic acid; and (iii) induced a fast-to-slow fiber type transition of the Tibialis anterior muscle."
+     },
+     {
+      "id": "P2",
+      "pmid": "29466806",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24948020",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In a first series of experiments, we used a rat model of peripheral nerve trauma to demonstrate the therapeutic efficiency of vitamin D."
+     },
+     {
+      "id": "P4",
+      "pmid": "27253482",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 18986226, 24948020"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "18986226",
+   "title": "Vitamin D2 potentiates axon regeneration.",
+   "journal": "Journal of neurotrauma",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18986226/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29466806",
+   "title": "Vitamin D and Its Role in Neonatal Hypoxic-Ischemic Brain Injury.",
+   "journal": "Neonatology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29466806/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24948020",
+   "title": "[Repairing the spinal cord with vitamin D: a promising strategy].",
+   "journal": "Biologie aujourd'hui",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24948020/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27253482",
+   "title": "Do 25-Hydroxyvitamin D Levels Correlate With Fracture Complications?",
+   "journal": "Journal of orthopaedic trauma",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27253482/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38124193",
+   "title": "Constitutive KCC2 Cell- and Synapse-Specifically Regulates NMDA Receptor Activity in the Spinal Cord.",
+   "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38124193/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38495825",
+   "title": "Exercise training affects calcium ion transport by downregulating the CACNA2D1 protein to reduce hypertension-induced myocardial injury in mice.",
+   "journal": "iScience",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38495825/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34432556",
+   "title": "Vitamin D-VDR (vitamin D receptor) regulates defective autophagy in renal tubular epithelial cell in streptozotocin-induced diabetic mice via the AMPK pathway.",
+   "journal": "Autophagy",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34432556/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "36890539",
+   "title": "Microglia/macrophages require vitamin D signaling to restrain neuroinflammation and brain injury in a murine ischemic stroke model.",
+   "journal": "Journal of neuroinflammation",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36890539/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24529992",
+   "title": "Vitamin D metabolism, mechanism of action, and clinical applications.",
+   "journal": "Chemistry & biology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24529992/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38365463",
+   "title": "Vitamin D deficiency or resistance and hypophosphatemia.",
+   "journal": "Best practice & research. Clinical endocrinology & metabolism",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38365463/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38615700",
+   "title": "Study on analgesic effect of Shentong Zhuyu Decoction in neuropathic pain rats by network pharmacology and RNA-Seq.",
+   "journal": "Journal of ethnopharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38615700/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T07:53:58+00:00"
+ }
+}

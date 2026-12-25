@@ -1,0 +1,139 @@
+{
+ "candidate_id": "EFO_0002916__CHEMBL2108658",
+ "disease_id": "EFO_0002916",
+ "disease_name": "esophageal carcinoma",
+ "drug_id": "CHEMBL2108658",
+ "drug_name": "tremelimumab",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "...",
+   "object": "CTLA4",
+   "text": "...",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not name the candidate drug"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "The provided abstracts do not support, contradict, or provide evidence for the claim regarding immune checkpoint inhibitors or their effects on cancer patients. The abstracts focus on the efficacy, adverse effects, and timing of administration of immune checkpoint inhibitors, but do not address the "
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "tremelimumab",
+   "object": "esophageal carcinoma",
+   "text": "Tremelimumab may be worth investigating as a treatment for esophageal carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39447408",
+   "title": "A comprehensive review of immune checkpoint inhibitors for cancer treatment.",
+   "journal": "International immunopharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39447408/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30242316",
+   "title": "Fatal Toxic Effects Associated With Immune Checkpoint Inhibitors: A Systematic Review and Meta-analysis.",
+   "journal": "JAMA oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30242316/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38232612",
+   "title": "Effect of immunotherapy-infusion time of day on survival of patients with advanced cancers: a study-level meta-analysis.",
+   "journal": "ESMO open",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38232612/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27050369",
+   "title": "Cytotoxic T lymphocyte antigen-4 expression in esophageal carcinoma: implications for prognosis.",
+   "journal": "Oncotarget",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27050369/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 1 of 4 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T19:50:57+00:00"
+ }
+}

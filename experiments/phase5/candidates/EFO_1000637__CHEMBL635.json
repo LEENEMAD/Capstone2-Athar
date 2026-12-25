@@ -1,0 +1,323 @@
+{
+ "candidate_id": "EFO_1000637__CHEMBL635",
+ "disease_id": "EFO_1000637",
+ "disease_name": "acute respiratory distress syndrome",
+ "drug_id": "CHEMBL635",
+ "drug_name": "prednisone",
+ "explanation": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with acute respiratory distress syndrome with an evidence score of 0.41. Prednisone leads to broad suppression of the adrenal axis within 3 hours and down-regulation of inflammatory serum proteins.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "prednisone",
+   "object": "NR3C1",
+   "text": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "acute respiratory distress syndrome",
+   "text": "NR3C1 is associated with acute respiratory distress syndrome with an evidence score of 0.41.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "prednisone",
+   "object": "acute respiratory distress syndrome",
+   "text": "Low-dose, short-course corticosteroids probably reduce short-term mortality in severe pneumonia or acute respiratory distress syndrome (ARDS).",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "41325621",
+    "quote": "",
+    "rejected_quote": "Low-dose, short-course corticosteroids probably reduce short-term mortality in severe pneumonia (15 studies, 2445 participants; risk ratio [RR], 0.73 [95% CI, 0.57 to 0.93]; I 2 = 14%; moderate certainty) and ARDS (5 studies, 1014 participants; RR, 0.77 [CI, 0.61 to 0.99]; I 2 = 23%; moderate certai | Low-dose, short-course corticosteroids probably reduce short-term mortality in severe pneumonia (15 studies, 2445 participants; risk ratio [RR], 0.73 [95% CI, 0.57 to 0.93]; I 2 = 14%; moderate certainty) and ARDS (5 studies, 1014 participants; RR, 0.77 [CI, 0.61 to 0.99]; I 2 = 23%; moderate certai",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "prednisone",
+   "object": "acute respiratory distress syndrome",
+   "text": "Prednisone leads to broad suppression of the adrenal axis within 3 hours and down-regulation of inflammatory serum proteins.",
+   "evidence": [
+    "P9"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35026285",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35026285",
+    "quote": "A single low dose of prednisone leads to broad suppression of the adrenal axis within 3 h, and down-regulation of inflammatory serum [...]",
+    "detail": "The abstract directly supports the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "prednisone",
+   "object": "acute respiratory distress syndrome",
+   "text": "Given prednisone's interaction with NR3C1 and its ability to reduce mortality and down-regulate inflammation, prednisone may be worth investigating for acute respiratory distress syndrome.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "41325621",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36589322",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37559053",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38161571",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "35580327",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41325621",
+   "title": "Systemic Corticosteroids, Mortality, and Infections in Pneumonia and Acute Respiratory Distress Syndrome : A Systematic Review and Meta-analysis.",
+   "journal": "Annals of internal medicine",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41325621/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36589322",
+   "title": "Optic neuropathies post-Covid 19 - review.",
+   "journal": "Romanian journal of ophthalmology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36589322/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37559053",
+   "title": "Molecular mechanisms and treatment responses of pulmonary fibrosis in severe COVID-19.",
+   "journal": "Respiratory research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37559053/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38161571",
+   "title": "Gradually Progressive Interstitial Pneumonia Following COVID-19 in an Older Patient: A Case Report.",
+   "journal": "Cureus",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38161571/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35580327",
+   "title": "Safety and efficacy of a dose-dense short-term therapy in patients with MYC-translocated aggressive lymphoma.",
+   "journal": "Blood advances",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35580327/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33723251",
+   "title": "Plasma IL-6 levels following corticosteroid therapy as an indicator of ICU length of stay in critically ill COVID-19 patients.",
+   "journal": "Cell death discovery",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33723251/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36460583",
+   "title": "SFTPB (rs11130866) and NR3C1 (rs41423247) gene variants as potential clinical biomarkers for personalized treatment strategy selection in patients with severe COVID-19 pneumonia.",
+   "journal": "Respiratory investigation",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36460583/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38572553",
+   "title": "CD9 shapes glucocorticoid sensitivity in pediatric B-cell precursor acute lymphoblastic leukemia.",
+   "journal": "Haematologica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38572553/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35026285",
+   "title": "Acute serum protein and cytokine response of single dose of prednisone in adult volunteers.",
+   "journal": "Steroids",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35026285/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38607390",
+   "title": "Albumin: a comprehensive review and practical guideline for clinical use.",
+   "journal": "European journal of clinical pharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38607390/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "33977080",
+   "title": "Nanomedicine for acute respiratory distress syndrome: The latest application, targeting strategy, and rational design.",
+   "journal": "Acta pharmaceutica Sinica. B",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33977080/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "35239032",
+   "title": "Furosemide and albumin for the treatment of nephrotic edema: a systematic review.",
+   "journal": "Pediatric nephrology (Berlin, Germany)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35239032/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:54:09+00:00"
+ }
+}

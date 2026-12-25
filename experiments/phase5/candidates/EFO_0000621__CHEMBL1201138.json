@@ -1,0 +1,206 @@
+{
+ "candidate_id": "EFO_0000621__CHEMBL1201138",
+ "disease_id": "EFO_0000621",
+ "disease_name": "neuroblastoma",
+ "drug_id": "CHEMBL1201138",
+ "drug_name": "leucovorin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "leucovorin",
+   "object": "chemotherapy",
+   "text": "Leucovorin was used in combination with other drugs as part of a chemotherapy regimen (PFML) in the treatment of olfactory neuroblastoma.",
+   "evidence": [
+    "P1",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PFML",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "leucovorin",
+   "object": "chemotherapy",
+   "text": "Leucovorin was used in combination with 5-fluorouracil, methotrexate, and cisplatin (PFML) in the treatment of olfactory neuroblastoma.",
+   "evidence": [
+    "P1",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PFML",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "leucovorin",
+   "object": "neuroblastoma",
+   "text": "Given its use in combination with other drugs in the treatment of olfactory neuroblastoma, leucovorin may be worth investigating for neuroblastoma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 8677908",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "8677908",
+    "quote": "Chemotherapy was given to two patients: one remission was obtained by methotrexate with leucovorin rescue and doxorubicin for residual disease after radiotherapy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "22593448",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "32731241",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "41178923",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24764664",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "8677908",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Chemotherapy was given to two patients: one remission was obtained by methotrexate with leucovorin rescue and doxorubicin for residual disease after radiotherapy."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 8677908"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "22593448",
+   "title": "Olfactory neuroblastoma: 15 years of experience.",
+   "journal": "Anticancer research",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22593448/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32731241",
+   "title": "The Evolving Role of Systemic Therapy in the Primary Treatment of Sinonasal Cancer.",
+   "journal": "Advances in oto-rhino-laryngology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32731241/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41178923",
+   "title": "Sidedness matters: Colon cancer outcomes in low-resource settings.",
+   "journal": "World journal of clinical oncology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41178923/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24764664",
+   "title": "Anti-EGFR and anti-VEGF agents: important targeted therapies of colorectal liver metastases.",
+   "journal": "World journal of gastroenterology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24764664/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "8677908",
+   "title": "Treatment of olfactory neuroblastoma. A report of 11 cases.",
+   "journal": "American journal of clinical oncology",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8677908/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:10:52+00:00"
+ }
+}

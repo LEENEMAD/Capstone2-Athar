@@ -1,0 +1,206 @@
+{
+ "candidate_id": "EFO_0000771__CHEMBL1200735",
+ "disease_id": "EFO_0000771",
+ "disease_name": "bacterial disease",
+ "drug_id": "CHEMBL1200735",
+ "drug_name": "moxifloxacin",
+ "explanation": "Moxifloxacin can be efficiently used topically in the management of burn wound infections.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "moxifloxacin",
+   "object": "treatment",
+   "text": "Moxifloxacin is recommended in patients with epididymo-orchitis probably due to non-gonococcal organisms.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 34009058; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34009058",
+    "quote": "Ofloxacin or doxycycline is recommended in patients with epididymo-orchitis probably due to non-gonococcal organisms (e.g. negative microscopy for gram-negative intracellular diplococci or no risk factors for gonorrhoea identified).",
+    "detail": "The abstract directly states the recommendation for moxifloxacin in patients with epididymo-orchitis due to non-gonococcal organisms."
+   },
+   "recheck": {
+    "off_target_quote": "Ofloxacin or doxycycline is recommended in patients with epididymo-orchitis probably due to non-gonococcal organisms (e.g. negative microscopy for gram-negative intracellular diplococci or no risk factors for gonorrhoea identified)."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "moxifloxacin",
+   "object": "treatment",
+   "text": "Moxifloxacin can be efficiently used topically in the management of burn wound infections.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 31897806",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31897806",
+    "quote": "Our results show that moxifloxacin can be efficiently used topically in the management of burn wound infections along with other antibacterial agents.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "moxifloxacin",
+   "object": "bacterial disease",
+   "text": "Given its efficacy against non-gonococcal organisms and its role in treating M. genitalium infections, moxifloxacin may be worth investigating for bacterial diseases beyond its current use.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 24052013)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "24052013",
+    "quote": "We describe the first reported cases of clinical and microbiological moxifloxacin treatment failure.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34009058",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31897806",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Our results show that moxifloxacin can be efficiently used topically in the management of burn wound infections along with other antibacterial agents."
+     },
+     {
+      "id": "P3",
+      "pmid": "41873436",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24052013",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "We describe the first reported cases of clinical and microbiological moxifloxacin treatment failure."
+     },
+     {
+      "id": "P5",
+      "pmid": "39911544",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 24052013; limited in PMID 31897806"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34009058",
+   "title": "United Kingdom British association for sexual health and HIV national guideline for the management of epididymo-orchitis, 2020.",
+   "journal": "International journal of STD & AIDS",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34009058/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31897806",
+   "title": "Development of Chitosan-Based Hydrogel Containing Antibiofilm Agents for the Treatment of Staphylococcus aureus-Infected Burn Wound in Mice.",
+   "journal": "AAPS PharmSciTech",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31897806/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41873436",
+   "title": "Key findings from the 2024 Mycoplasma genitalium Antimicrobial Resistance Surveillance (MARS) programme.",
+   "journal": "International journal of STD & AIDS",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41873436/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24052013",
+   "title": "Failure of moxifloxacin treatment in Mycoplasma genitalium infections due to macrolide and fluoroquinolone resistance.",
+   "journal": "International journal of STD & AIDS",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24052013/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39911544",
+   "title": "Quinoline analogs: multifaceted heterocyclic compounds with varied synthetic strategies and potent antitubercular properties.",
+   "journal": "RSC advances",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39911544/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T14:09:12+00:00"
+ }
+}

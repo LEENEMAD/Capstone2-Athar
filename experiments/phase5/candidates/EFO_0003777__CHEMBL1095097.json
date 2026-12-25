@@ -1,0 +1,327 @@
+{
+ "candidate_id": "EFO_0003777__CHEMBL1095097",
+ "disease_id": "EFO_0003777",
+ "disease_name": "heart disease",
+ "drug_id": "CHEMBL1095097",
+ "drug_name": "eplerenone",
+ "explanation": "Eplerenone antagonizes the mineralocorticoid receptor NR3C2. NR3C2 is associated with heart disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "eplerenone",
+   "object": "NR3C2",
+   "text": "Eplerenone antagonizes the mineralocorticoid receptor NR3C2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist NR3C2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist NR3C2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C2",
+   "object": "heart disease",
+   "text": "NR3C2 is associated with heart disease.",
+   "evidence": [
+    "G1",
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "eplerenone",
+   "object": "heart disease",
+   "text": "Eplerenone is strongly recommended in the treatment of patients with chronic heart failure with reduced left ventricular ejection fraction.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38742248",
+    "quote": "",
+    "detail": "no mention of eplerenone or its recommendation for chronic heart failure with reduced left ventricular ejection fraction"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "eplerenone",
+   "object": "heart disease",
+   "text": "Eplerenone reduces the incidence of sudden death in patients with heart failure.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "23888997",
+    "quote": "",
+    "rejected_quote": "A highly beneficial effect of MR antagonism, namely a decrease in the incidence of sudden death, observed in the Randomized Aldactone Evaluation Study (RALES) and Eplerenone Post-Acute Myocardial Infarction Heart Failure Efficacy and Survival Study (EPHESUS) studies. | A highly beneficial effect of MR antagonism, namely a decrease in the incidence of sudden death, observed in the Randomized Aldactone Evaluation Study (RALES) and Eplerenone Post-Acute Myocardial Infarction Heart Failure Efficacy and Survival Study (EPHESUS) studies.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "eplerenone",
+   "object": "heart disease",
+   "text": "Eplerenone may be effective in treating heart failure with preserved ejection fraction due to its ability to antagonize the mineralocorticoid receptor NR3C2.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 25707577",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "25707577",
+    "quote": "Studies have shown association between MR activation and the development of myocardial fibrosis, coronary artery disease, metabolic syndrome, and cerebrovascular diseases.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38742248",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "19018735",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25016402",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "23888997",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "25707577",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Studies have shown association between MR activation and the development of myocardial fibrosis, coronary artery disease, metabolic syndrome, and cerebrovascular diseases."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 25707577"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38742248",
+   "title": "Finerenone in patients with heart failure with mildly reduced or preserved ejection fraction: Rationale and design of the FINEARTS-HF trial.",
+   "journal": "European journal of heart failure",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38742248/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19018735",
+   "title": "[Cardiorenal syndrome].",
+   "journal": "Nefrologia : publicacion oficial de la Sociedad Espanola Nefrologia",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19018735/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25016402",
+   "title": "Aldosterone and volume management in hypertensive heart disease.",
+   "journal": "Seminars in nephrology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25016402/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "23888997",
+   "title": "Mineralocorticoid receptor and cardiac arrhythmia.",
+   "journal": "Clinical and experimental pharmacology & physiology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23888997/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25707577",
+   "title": "Emerging cardiovascular indications of mineralocorticoid receptor antagonists.",
+   "journal": "Trends in endocrinology and metabolism: TEM",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25707577/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28865712",
+   "title": "MicroRNA-31 promotes adverse cardiac remodeling and dysfunction in ischemic heart disease.",
+   "journal": "Journal of molecular and cellular cardiology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28865712/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "24225222",
+   "title": "Genome wide analysis reveals single nucleotide polymorphisms associated with fatness and putative novel copy number variants in three pig breeds.",
+   "journal": "BMC genomics",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24225222/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40080998",
+   "title": "Mineralocorticoid receptor antagonism improves corneal integrity in a rat model of limbal stem cell deficiency.",
+   "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40080998/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41005568",
+   "title": "Mineralocorticoid receptor inhibition in parietal epithelial cells prevents focal segmental glomerulosclerosis and crescentic glomerulonephritis.",
+   "journal": "Kidney international",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41005568/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "18292466",
+   "title": "A lifetime of aldosterone excess: long-term consequences of altered regulation of aldosterone production for cardiovascular function.",
+   "journal": "Endocrine reviews",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18292466/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "26608562",
+   "title": "Clinical implications of nonsarcomeric gene polymorphisms in hypertrophic cardiomyopathy.",
+   "journal": "European journal of clinical investigation",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26608562/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "39656736",
+   "title": "Aldosterone Synthase Inhibitors: A Revival for Treatment of Renal and Cardiovascular Diseases.",
+   "journal": "The Journal of clinical endocrinology and metabolism",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39656736/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:19:26+00:00"
+ }
+}

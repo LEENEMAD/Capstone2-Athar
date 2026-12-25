@@ -1,0 +1,253 @@
+{
+ "candidate_id": "MONDO_0005090__CHEMBL573",
+ "disease_id": "MONDO_0005090",
+ "disease_name": "schizophrenia",
+ "drug_id": "CHEMBL573",
+ "drug_name": "niacin",
+ "explanation": "Niacin is an enzyme of CYP2D6. CYP2D6 is associated with schizophrenia. Niacin is a nutritional component that may be beneficial for mental health, which includes schizophrenia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "niacin",
+   "object": "CYP2D6",
+   "text": "Niacin is an enzyme of CYP2D6.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP2D6 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP2D6 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP2D6",
+   "object": "schizophrenia",
+   "text": "CYP2D6 is associated with schizophrenia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP2D6 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP2D6 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "niacin",
+   "object": "schizophrenia",
+   "text": "Niacin is a nutritional component that may be beneficial for mental health, which includes schizophrenia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 27482518",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27482518",
+    "quote": "Lists of suggested nutritional components that may be beneficial for mental health are omega-3 fatty acids, phospholipids, cholesterol, niacin, folate, vitamin B6, and vitamin B12.",
+    "detail": "mentions niacin as a potential benefit for mental health"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "niacin",
+   "object": "schizophrenia",
+   "text": "Niacin may affect visual perception, which is altered in schizophrenia.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39499526",
+    "quote": "",
+    "detail": "The abstract does not mention niacin or its effects on visual perception in schizophrenia."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "niacin",
+   "object": "schizophrenia",
+   "text": "Given niacin's association with CYP2D6 and its effects on visual perception, niacin may be worth investigating for schizophrenia.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36077360",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "27482518",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39499526",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36077360",
+   "title": "The Role of Tryptophan Metabolites in Neuropsychiatric Disorders.",
+   "journal": "International journal of molecular sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36077360/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27482518",
+   "title": "Nutritional Factors Affecting Mental Health.",
+   "journal": "Clinical nutrition research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27482518/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39499526",
+   "title": "Enhanced visual contrast suppression during peak psilocybin effects: Psychophysical results from a pilot randomized controlled trial.",
+   "journal": "Journal of vision",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39499526/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38993656",
+   "title": "The Black Book of Psychotropic Dosing and Monitoring.",
+   "journal": "Psychopharmacology bulletin",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38993656/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "27793422",
+   "title": "[Therapeutic drug monitoring of olanzapine].",
+   "journal": "Therapie",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27793422/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41120033",
+   "title": "Placental omics and neuropsychiatric outcomes: A systematic review of longitudinal human studies.",
+   "journal": "Neuroscience and biobehavioral reviews",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41120033/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37763159",
+   "title": "Indicators of HSV1 Infection, ECM-Receptor Interaction, and Chromatin Modulation in a Nuclear Family with Schizophrenia.",
+   "journal": "Journal of personalized medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37763159/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:51:29+00:00"
+ }
+}

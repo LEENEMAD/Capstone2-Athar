@@ -1,0 +1,289 @@
+{
+ "candidate_id": "EFO_0000403__CHEMBL2141296",
+ "disease_id": "EFO_0000403",
+ "disease_name": "diffuse large B-cell lymphoma",
+ "drug_id": "CHEMBL2141296",
+ "drug_name": "ixazomib",
+ "explanation": "Ixazomib inhibits PSMB5, a proteasome subunit. Ixazomib is a 26S proteasome inhibitor.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ixazomib",
+   "object": "PSMB5",
+   "text": "Ixazomib inhibits PSMB5, a proteasome subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PSMB5 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PSMB5 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PSMB5",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "PSMB5 is associated with diffuse large B-cell lymphoma.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P6"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: PSMB5 associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PSMB5 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "ixazomib",
+   "object": "26S proteasome",
+   "text": "Ixazomib is a 26S proteasome inhibitor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ixazomib",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Ixazomib exhibits anti-tumor activities in diffuse large B-cell lymphoma cell lines and primary samples, and in a double hit lymphoma xenotransplant mouse model.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 29416618; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29416618",
+    "quote": "We demonstrated that ixazomib exhibited anti-tumor activities in 28 representative DLBCL cell lines, 10 primary DLBCL samples, and a DHL xenotransplant mouse model, at clinically achievable drug concentrations.",
+    "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ixazomib",
+   "object": "diffuse large B-cell lymphoma",
+   "text": "Ixazomib may be effective in treating diffuse large B-cell lymphoma, including double hit lymphoma, due to its anti-tumor activities and potential synergistic effects with other therapies.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 29416618",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "29416618",
+    "quote": "Ixazomib exhibited anti-tumor activities in 28 representative DLBCL cell lines, 10 primary DLBCL samples, and a DHL xenotransplant mouse model, at clinically achievable drug concentrations.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29416618",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Ixazomib exhibited anti-tumor activities in 28 representative DLBCL cell lines, 10 primary DLBCL samples, and a DHL xenotransplant mouse model, at clinically achievable drug concentrations."
+     },
+     {
+      "id": "P2",
+      "pmid": "31842517",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29157092",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25263936",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "34572038",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 29416618"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29416618",
+   "title": "Preclinical efficacy and biological effects of the oral proteasome inhibitor ixazomib in diffuse large B-cell lymphoma.",
+   "journal": "Oncotarget",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29416618/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31842517",
+   "title": "The Anti-CD38 Antibody Therapy in Multiple Myeloma.",
+   "journal": "Cells",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31842517/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29157092",
+   "title": "Single agent and synergistic combinatorial efficacy of first-in-class small molecule imipridone ONC201 in hematological malignancies.",
+   "journal": "Cell cycle (Georgetown, Tex.)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29157092/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25263936",
+   "title": "Bortezomib for the treatment of non-Hodgkin's lymphoma.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25263936/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34572038",
+   "title": "26S Proteasome Non-ATPase Regulatory Subunits 1 (PSMD1) and 3 (PSMD3) as Putative Targets for Cancer Prognosis and Therapy.",
+   "journal": "Cells",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34572038/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "27301795",
+   "title": "Expression of possible targets for new proteasome inhibitors in diffuse large B-cell lymphoma.",
+   "journal": "European journal of haematology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27301795/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30026573",
+   "title": "Spectrum and functional validation of PSMB5 mutations in multiple myeloma.",
+   "journal": "Leukemia",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30026573/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "42303761",
+   "title": "Automated and personalized glioblastoma tumor organoid drug screening platform exposes sensitivity to proteasome and HDAC inhibitors.",
+   "journal": "NPJ precision oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42303761/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T00:47:40+00:00"
+ }
+}

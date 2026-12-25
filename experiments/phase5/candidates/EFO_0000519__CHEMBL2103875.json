@@ -1,0 +1,315 @@
+{
+ "candidate_id": "EFO_0000519__CHEMBL2103875",
+ "disease_id": "EFO_0000519",
+ "disease_name": "glioblastoma multiforme",
+ "drug_id": "CHEMBL2103875",
+ "drug_name": "trametinib",
+ "explanation": "Trametinib inhibits MAP2K1. Trametinib inhibits MAP2K2. MAP2K1 is associated with glioblastoma multiforme.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "trametinib",
+   "object": "MAP2K1",
+   "text": "Trametinib inhibits MAP2K1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor MAP2K1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor MAP2K1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "trametinib",
+   "object": "MAP2K2",
+   "text": "Trametinib inhibits MAP2K2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor MAP2K2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor MAP2K2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "MAP2K1",
+   "object": "glioblastoma multiforme",
+   "text": "MAP2K1 is associated with glioblastoma multiforme.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MAP2K1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MAP2K1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "MAP2K2",
+   "object": "glioblastoma multiforme",
+   "text": "MAP2K2 is associated with glioblastoma multiforme.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: MAP2K2 associated with disease [G2]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MAP2K2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "trametinib",
+   "object": "demonstrated efficacy",
+   "text": "Trametinib showed prolonged response in a patient with BRAF V600E mutant epithelioid glioblastoma multiforme.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: BRAF, V600E",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "trametinib",
+   "object": "inhibition of MEK",
+   "text": "Trametinib inhibits MEK, which is downstream of BRAF.",
+   "evidence": [
+    "P1",
+    "P8"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: BRAF, MEK",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "trametinib",
+   "object": "glioblastoma multiforme",
+   "text": "Trametinib may be effective in treating glioblastoma multiforme due to its inhibition of MEK and MAP2K1/2, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: MEK",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33461766",
+   "title": "Response to BRAF and MEK1/2 inhibition in a young adult with BRAF V600E mutant epithelioid glioblastoma multiforme: A Case Report and Literature Review.",
+   "journal": "Current problems in cancer",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33461766/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31558800",
+   "title": "Identification and characterization of a BRAF fusion oncoprotein with retained autoinhibitory domains.",
+   "journal": "Oncogene",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31558800/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42073621",
+   "title": "Prognostic Role of Uric Acid-Related Gene Signatures in Glioblastoma Multiforme: Insights from Bulk RNA and Single-Cell RNA Sequencing.",
+   "journal": "Cancers",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42073621/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42195328",
+   "title": "Resveratrol as a Dual MAPK/STAT3 Inhibitor in Glioblastoma: Mutation-Dependent Therapeutic Efficacy.",
+   "journal": "Life (Basel, Switzerland)",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42195328/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "11929835",
+   "title": "Suppression of Rac activity induces apoptosis of human glioma cells but not normal human astrocytes.",
+   "journal": "Cancer research",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11929835/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35948109",
+   "title": "Combined MEK and STAT3 Inhibition Uncovers Stromal Plasticity by Enriching for Cancer-Associated Fibroblasts With Mesenchymal Stem Cell-Like Features to Overcome Immunotherapy Resistance in Pancreatic Cancer.",
+   "journal": "Gastroenterology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35948109/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40683355",
+   "title": "Trametinib treatment for early-stage extracranial arteriovenous malformations: A multicenter, prospective, single-arm pilot study.",
+   "journal": "Journal of the American Academy of Dermatology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40683355/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31082388",
+   "title": "Sequential treatment failures in response to BRAF/MEK and immune checkpoint inhibitors mediated by MAP2K2 and B2M mutations in melanoma.",
+   "journal": "Experimental and molecular pathology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31082388/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "28090569",
+   "title": "Mitogen-activated Protein Kinase Kinase Activity Maintains Acinar-to-Ductal Metaplasia and Is Required for Organ Regeneration in Pancreatitis.",
+   "journal": "Cellular and molecular gastroenterology and hepatology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28090569/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "29956478",
+   "title": "In Vitro Screening of Six Protein Kinase Inhibitors for Time-Dependent Inhibition of CYP2C8 and CYP3A4: Possible Implications with regard to Drug-Drug Interactions.",
+   "journal": "Basic & clinical pharmacology & toxicology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29956478/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T02:35:34+00:00"
+ }
+}

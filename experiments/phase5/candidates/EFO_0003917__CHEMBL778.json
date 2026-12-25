@@ -1,0 +1,131 @@
+{
+ "candidate_id": "EFO_0003917__CHEMBL778",
+ "disease_id": "EFO_0003917",
+ "disease_name": "premature birth",
+ "drug_id": "CHEMBL778",
+ "drug_name": "dexmedetomidine",
+ "explanation": "Dexmedetomidine is a potent neuroprotector that acts by stimulating the alpha(2) adrenoceptors and may be relevant to some forms of neonatal brain injury. Dexmedetomidine reduces the size of ibotenate-induced lesions in the cortex and white matter of five-day-old mice.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "dexmedetomidine",
+   "object": "premature birth",
+   "text": "Dexmedetomidine is a potent neuroprotector that acts by stimulating the alpha(2) adrenoceptors and may be relevant to some forms of neonatal brain injury.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 11753013",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11753013",
+    "quote": "Clonidine and dexmedetomidine are potent neuroprotectors that act by stimulating the alpha(2) adrenoceptors.",
+    "detail": "Directly states the claim's content."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "dexmedetomidine",
+   "object": "neonatal brain injury",
+   "text": "Dexmedetomidine reduces the size of ibotenate-induced lesions in the cortex and white matter of five-day-old mice.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 11753013",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11753013",
+    "quote": "Cortical neuron cultures exposed to 300 microm NMDA were used to evaluate the effects of clonidine or dexmedetomidine on neuronal death assessed by counting the number of pycnotic nuclei after fluorescent chromatin staining.",
+    "detail": "The abstract directly states the effects of dexmedetomidine on neuronal death in vitro."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "dexmedetomidine",
+   "object": "premature birth",
+   "text": "Dexmedetomidine may reduce brain injury in premature infants by protecting neurons from excitotoxic damage.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 11753013",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "11753013",
+    "quote": "Cortical neuron cultures exposed to 300 microm NMDA were used to evaluate the effects of clonidine or dexmedetomidine on neuronal death assessed by counting the number of pycnotic nuclei after fluorescent chromatin staining.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11753013",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Cortical neuron cultures exposed to 300 microm NMDA were used to evaluate the effects of clonidine or dexmedetomidine on neuronal death assessed by counting the number of pycnotic nuclei after fluorescent chromatin staining."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 11753013"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11753013",
+   "title": "Effects of alpha(2)-adrenoceptor agonists on perinatal excitotoxic brain injury: comparison of clonidine and dexmedetomidine.",
+   "journal": "Anesthesiology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11753013/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:36:33+00:00"
+ }
+}

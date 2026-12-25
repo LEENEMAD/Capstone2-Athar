@@ -1,0 +1,325 @@
+{
+ "candidate_id": "EFO_0001073__CHEMBL25",
+ "disease_id": "EFO_0001073",
+ "disease_name": "obesity",
+ "drug_id": "CHEMBL25",
+ "drug_name": "aspirin",
+ "explanation": "Aspirin inhibits PTGS2, a gene associated with obesity. Aspirin inhibits PTGS1, a gene associated with obesity. MAPK3 is associated with obesity.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "aspirin",
+   "object": "PTGS2",
+   "text": "Aspirin inhibits PTGS2, a gene associated with obesity.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "aspirin",
+   "object": "PTGS1",
+   "text": "Aspirin inhibits PTGS1, a gene associated with obesity.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS1 [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS1 [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "MAPK3",
+   "object": "obesity",
+   "text": "MAPK3 is associated with obesity.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MAPK3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MAPK3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "aspirin",
+   "object": "obesity",
+   "text": "Aspirin is recommended as an adjunct to therapeutic lifestyle changes for metabolic syndrome, which includes obesity.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 28587579; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28587579",
+    "quote": "Clinicians have traditionally evaluated each of the major risk factors contributing to metabolic syndrome on an individual basis.",
+    "detail": "The abstract supports the claim by recommending aspirin as an adjunct to therapeutic lifestyle changes for metabolic syndrome."
+   },
+   "recheck": {
+    "off_target_quote": "Clinicians have traditionally evaluated each of the major risk factors contributing to metabolic syndrome on an individual basis."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "aspirin",
+   "object": "obesity",
+   "text": "Aspirin may help manage obesity by inhibiting cyclooxygenase enzymes and modulating MAPK3 pathways, warranting further investigation.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "28587579",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35006660",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "42660153",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "29139042",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39834076",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "28587579",
+   "title": "Metabolic Syndrome.",
+   "journal": "Journal of cardiovascular pharmacology and therapeutics",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28587579/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35006660",
+   "title": "Stroke: Primary Prevention.",
+   "journal": "FP essentials",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35006660/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42660153",
+   "title": "Pre-eclampsia.",
+   "journal": "Lancet (London, England)",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42660153/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29139042",
+   "title": "Obesity and Altered Aspirin Pharmacology.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29139042/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39834076",
+   "title": "Risk factors for hepatocellular carcinoma: an umbrella review of systematic review and meta-analysis.",
+   "journal": "Annals of medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39834076/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38246999",
+   "title": "Integrating network pharmacology and animal experimental validation to investigate the action mechanism of oleanolic acid in obesity.",
+   "journal": "Journal of translational medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38246999/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38961451",
+   "title": "Experimental investigation for nonalcoholic fatty pancreas management using probiotics.",
+   "journal": "Diabetology & metabolic syndrome",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38961451/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39695129",
+   "title": "Oleanolic acid combined with aspirin plays antitumor roles in colorectal cancer via the Akt/NF\u03baB/I\u03baB\u03b1/COX2 pathway.",
+   "journal": "Cell death discovery",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39695129/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "23027623",
+   "title": "MAP kinase genes and colon and rectal cancer.",
+   "journal": "Carcinogenesis",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23027623/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38331933",
+   "title": "Glucocorticoids increase adiposity by stimulating Kr\u00fcppel-like factor 9 expression in macrophages.",
+   "journal": "Nature communications",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38331933/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39652583",
+   "title": "Targeting Arachidonic Acid Metabolism Enhances Immunotherapy Efficacy in ARID1A-Deficient Colorectal Cancer.",
+   "journal": "Cancer research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39652583/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "20214591",
+   "title": "Pharmacogenomics in aspirin intolerance.",
+   "journal": "Current drug metabolism",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20214591/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T14:14:25+00:00"
+ }
+}

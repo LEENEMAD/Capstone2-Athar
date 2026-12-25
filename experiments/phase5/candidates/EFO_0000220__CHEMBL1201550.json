@@ -1,0 +1,261 @@
+{
+ "candidate_id": "EFO_0000220__CHEMBL1201550",
+ "disease_id": "EFO_0000220",
+ "disease_name": "acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1201550",
+ "drug_name": "denileukin diftitox",
+ "explanation": "Denileukin diftitox inhibits EEF2. EEF2 is associated with acute lymphoblastic leukemia. Denileukin diftitox binds to IL2RA. IL2RA is associated with acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "denileukin diftitox",
+   "object": "EEF2",
+   "text": "Denileukin diftitox inhibits EEF2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor EEF2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor EEF2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "EEF2",
+   "object": "acute lymphoblastic leukemia",
+   "text": "EEF2 is associated with acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: EEF2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: EEF2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "denileukin diftitox",
+   "object": "IL2RA",
+   "text": "Denileukin diftitox binds to IL2RA.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug binding agent IL2RA [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug binding agent IL2RA [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "IL2RA",
+   "object": "acute lymphoblastic leukemia",
+   "text": "IL2RA is associated with acute lymphoblastic leukemia.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: IL2RA associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: IL2RA associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "denileukin diftitox",
+   "object": "acute lymphoblastic leukemia",
+   "text": "Denileukin diftitox has been tested in patients with chemotherapy-pretreated hematologic malignancies, including acute lymphoblastic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "19689336",
+    "quote": "",
+    "detail": "No mention of denileukin diftitox or acute lymphoblastic leukemia in the abstract."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "denileukin diftitox",
+   "object": "acute lymphoblastic leukemia",
+   "text": "Denileukin diftitox may be effective in treating acute lymphoblastic leukemia due to its mechanism of inhibiting EEF2 and binding to IL2RA, which are both associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "19689336",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "19689336",
+   "title": "Recombinant immunotoxins for the treatment of chemoresistant hematologic malignancies.",
+   "journal": "Current pharmaceutical design",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19689336/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26939705",
+   "title": "Protein Kinase Inhibitor H89 Enhances the Activity of Pseudomonas Exotoxin A-Based Immunotoxins.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26939705/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35344115",
+   "title": "Identification and validation of suitable housekeeping genes for gene expression studies in BCR-ABL1 positive B-lineage acute lymphoblastic leukemia.",
+   "journal": "Molecular biology reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35344115/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28866095",
+   "title": "Differential expression of MUC4, GPR110 and IL2RA defines two groups of CRLF2-rearranged acute lymphoblastic leukemia patients with distinct secondary lesions.",
+   "journal": "Cancer letters",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28866095/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37435033",
+   "title": "Novel RUNX1 Variation in B-cell Acute Lymphoblastic Leukemia.",
+   "journal": "Mediterranean journal of hematology and infectious diseases",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37435033/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28972016",
+   "title": "Philadelphia chromosome-like acute lymphoblastic leukemia.",
+   "journal": "Blood",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28972016/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "29296813",
+   "title": "Oncogenic role and therapeutic targeting of ABL-class and JAK-STAT activating kinase alterations in Ph-like ALL.",
+   "journal": "Blood advances",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29296813/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:11:11+00:00"
+ }
+}

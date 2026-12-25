@@ -5,3 +5,7 @@ __pycache__/
 *.py[cod]
 .env
 .vscode/
+
+# User accounts (password hashes, sessions, audit log)
+backend/data/*.db
+backend/data/*.db-journal

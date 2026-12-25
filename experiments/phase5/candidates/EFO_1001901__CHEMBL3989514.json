@@ -1,0 +1,257 @@
+{
+ "candidate_id": "EFO_1001901__CHEMBL3989514",
+ "disease_id": "EFO_1001901",
+ "disease_name": "neuroendocrine neoplasm",
+ "drug_id": "CHEMBL3989514",
+ "drug_name": "irinotecan",
+ "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with neuroendocrine neoplasm. Irinotecan is used in first-line chemotherapy for advanced gastrointestinal neuroendocrine carcinoma. Irinotecan is considered an alternative first-line regimen for advanced gastrointestinal neuroendocrine carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan inhibits TOP1 (DNA topoisomerase I).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP1",
+   "object": "neuroendocrine neoplasm",
+   "text": "TOP1 is associated with neuroendocrine neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "irinotecan",
+   "object": "chemotherapy",
+   "text": "Irinotecan is used in first-line chemotherapy for advanced gastrointestinal neuroendocrine carcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28161703",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28161703",
+    "quote": "Cisplatin combined with etoposide is the established standard regimen for advanced gastrointestinal NEC. Substituting carboplatin for cisplatin or irinotecan for etoposide is considered alternative first-line regimen.",
+    "detail": "The abstract explicitly mentions irinotecan as an alternative first-line regimen for advanced gastrointestinal NEC."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "irinotecan",
+   "object": "chemotherapy",
+   "text": "Irinotecan is considered an alternative first-line regimen for advanced gastrointestinal neuroendocrine carcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28161703",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28161703",
+    "quote": "Cisplatin combined with etoposide is the established standard regimen for advanced gastrointestinal NEC. Substituting carboplatin for cisplatin or irinotecan for etoposide is considered alternative first-line regimen.",
+    "detail": "The abstract directly states that irinotecan can be used as an alternative first-line regimen for advanced gastrointestinal NEC."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "irinotecan",
+   "object": "neuroendocrine neoplasm",
+   "text": "Irinotecan may be effective in treating neuroendocrine neoplasm due to its inhibition of TOP1, a gene associated with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39799545",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39799545",
+    "quote": "She completed 4 courses of irinotecan plus cisplatin (IP) adjuvant chemotherapy and is currently recurrence-free at postoperative year 2.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "28161703",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "34917992",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36879384",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "33362382",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39799545",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "She completed 4 courses of irinotecan plus cisplatin (IP) adjuvant chemotherapy and is currently recurrence-free at postoperative year 2."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 39799545"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "28161703",
+   "title": "Neuroendocrine Cancer, Therapeutic Strategies in G3 Cancers.",
+   "journal": "Digestion",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28161703/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34917992",
+   "title": "Response to Icotinib Plus Chemotherapy in Pulmonary Atypical Carcinoid Harboring the EGFR L858R Mutation: A Brief Report.",
+   "journal": "JTO clinical and research reports",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34917992/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36879384",
+   "title": "Advances in the Treatment of Gastroenteropancreatic Neuroendocrine Carcinomas: Are we Moving Forward?",
+   "journal": "Endocrine reviews",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36879384/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33362382",
+   "title": "Tuberous sclerosis patient with neuroendocrine carcinoma of the esophagogastric junction: A case report.",
+   "journal": "World journal of gastroenterology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33362382/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39799545",
+   "title": "Mixed neuroendocrine-non-neuroendocrine neoplasm of the colon treated with laparoscopic resection and adjuvant chemotherapy: a case report.",
+   "journal": "Clinical journal of gastroenterology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39799545/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "16990856",
+   "title": "Topoisomerase I inhibitors: camptothecins and beyond.",
+   "journal": "Nature reviews. Cancer",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16990856/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:17:00+00:00"
+ }
+}

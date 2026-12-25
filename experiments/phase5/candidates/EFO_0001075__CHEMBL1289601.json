@@ -1,0 +1,319 @@
+{
+ "candidate_id": "EFO_0001075__CHEMBL1289601",
+ "disease_id": "EFO_0001075",
+ "disease_name": "ovarian carcinoma",
+ "drug_id": "CHEMBL1289601",
+ "drug_name": "lenvatinib",
+ "explanation": "Lenvatinib targets FGFR2. Lenvatinib inhibits KDR. FGFR2 is associated with ovarian carcinoma. KDR is associated with ovarian carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lenvatinib",
+   "object": "FGFR2",
+   "text": "Lenvatinib targets FGFR2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target FGFR2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target FGFR2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lenvatinib",
+   "object": "KDR",
+   "text": "Lenvatinib inhibits KDR.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "FGFR2",
+   "object": "ovarian carcinoma",
+   "text": "FGFR2 is associated with ovarian carcinoma.",
+   "evidence": [
+    "G1",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: FGFR2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FGFR2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "ovarian carcinoma",
+   "text": "KDR is associated with ovarian carcinoma.",
+   "evidence": [
+    "G2",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "lenvatinib",
+   "object": "combination therapy",
+   "text": "Lenvatinib in combination with pembrolizumab demonstrated favorable clinical benefit in recurrent, platinum-resistant, microsatellite stable/pMMR ovarian cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 40740417; downgraded on recheck: the source describes a combination product containing this drug",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40740417",
+    "quote": "Pembrolizumab-lenvatinib therapy demonstrated favorable clinical benefit in recurrent, platinum resistant MSS/pMMR ovarian cancer, a group of patients in need of more therapeutic options.",
+    "detail": "directly states favorable clinical benefit"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "lenvatinib",
+   "object": "ovarian carcinoma",
+   "text": "Lenvatinib, by inhibiting FGFR2 and KDR, may be effective in treating ovarian carcinoma, especially in recurrent, platinum-resistant cases.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40740417",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30860683",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40740417",
+   "title": "Pembrolizumab and lenvatinib in the treatment of recurrent ovarian carcinoma: A single institution experience.",
+   "journal": "Gynecologic oncology reports",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40740417/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30860683",
+   "title": "Tyrosine kinase inhibitors vandetanib, lenvatinib and cabozantinib modulate oxidation of an anticancer agent ellipticine catalyzed by cytochromes P450 in vitro.",
+   "journal": "Neuro endocrinology letters",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30860683/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38697030",
+   "title": "Comprehensive Genomic Characterization in Ovarian Low-Grade and Chemosensitive and Chemoresistant High-Grade Serous Carcinomas.",
+   "journal": "Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38697030/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38154497",
+   "title": "Fibroblast Growth Factor Receptors and Ligands in Context of Bevacizumab Response in Ovarian Carcinoma: An Exploratory Analysis of AGO-OVAR11/ICON-7.",
+   "journal": "Laboratory investigation; a journal of technical methods and pathology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38154497/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38346946",
+   "title": "The molecular interaction pattern of lenvatinib enables inhibition of wild-type or kinase-mutated FGFR2-driven cholangiocarcinoma.",
+   "journal": "Nature communications",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38346946/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "26224133",
+   "title": "Fibroblast growth factor receptor signaling in hereditary and neoplastic disease: biologic and clinical implications.",
+   "journal": "Cancer metastasis reviews",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26224133/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39013886",
+   "title": "Immunomic longitudinal profiling of the NeoPembrOv trial identifies drivers of immunoresistance in high-grade ovarian carcinoma.",
+   "journal": "Nature communications",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39013886/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34439877",
+   "title": "GNAi2/gip2-Regulated Transcriptome and Its Therapeutic Significance in Ovarian Cancer.",
+   "journal": "Biomolecules",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34439877/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "27398740",
+   "title": "Efficacy of lenvatinib in treating thyroid cancer.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27398740/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38201446",
+   "title": "Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes.",
+   "journal": "Cancers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38201446/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39306048",
+   "title": "Discovery of novel, orally bioavailable phenylacetamide derivatives as multikinase inhibitors and in vivo efficacy study in hepatocellular carcinoma animal models.",
+   "journal": "Bioorganic & medicinal chemistry letters",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39306048/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T18:23:27+00:00"
+ }
+}

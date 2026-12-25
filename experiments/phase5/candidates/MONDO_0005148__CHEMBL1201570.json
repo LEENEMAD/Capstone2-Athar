@@ -1,0 +1,206 @@
+{
+ "candidate_id": "MONDO_0005148__CHEMBL1201570",
+ "disease_id": "MONDO_0005148",
+ "disease_name": "type 2 diabetes mellitus",
+ "drug_id": "CHEMBL1201570",
+ "drug_name": "anakinra",
+ "explanation": "Anakinra may be effective in improving glycemic control and \u03b2-cell function in type 2 diabetes mellitus by reducing systemic inflammation.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "anakinra",
+   "object": "improves glycemic control and \u03b2-cell function in T2D",
+   "text": "Anakinra had a positive effect on glycemic control and \u03b2-cell function in T2D.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: T2D",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "anakinra",
+   "object": "reduces systemic inflammation",
+   "text": "Anakinra reduced markers of systemic inflammation, including interleukin-6 and C-reactive protein.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 17429083; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17429083",
+    "quote": "and there were reductions in the ratio of proinsulin to insulin (P=0.005) and in levels of interleukin-6 (P<0.001) and C-reactive protein (P=0.002).",
+    "detail": "abstract reports reductions in interleukin-6 and C-reactive protein"
+   },
+   "recheck": {
+    "off_target_quote": "and there were reductions in the ratio of proinsulin to insulin (P=0.005) and in levels of interleukin-6 (P<0.001) and C-reactive protein (P=0.002)."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "anakinra",
+   "object": "type 2 diabetes mellitus",
+   "text": "Anakinra may be effective in improving glycemic control and \u03b2-cell function in type 2 diabetes mellitus by reducing systemic inflammation.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 17429083",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17429083",
+    "quote": "The blockade of interleukin-1 with anakinra improved glycemia and beta-cell secretory function and reduced markers of systemic inflammation.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35533739",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Anakinra and hydroxychloroquine had a positive effect on glycemic control and \u03b2-cell function in T2D."
+     },
+     {
+      "id": "P2",
+      "pmid": "39286685",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25345753",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The available data supports the concept that targeting inflammation improves insulin sensitivity and \u03b2-cell function; it also ameliorates glucose control in insulin-resistant patients with inflammatory rheumatoid diseases as well in patients with metabolic syndrome or T2DM."
+     },
+     {
+      "id": "P4",
+      "pmid": "17429083",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "The blockade of interleukin-1 with anakinra improved glycemia and beta-cell secretory function and reduced markers of systemic inflammation."
+     },
+     {
+      "id": "P5",
+      "pmid": "24918743",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Recent clinical studies suggest sustained treatment effects of interleukin-1\u03b2 (IL-1\u03b2)-blocking therapies in type 2 diabetes mellitus."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 17429083; limited in PMID 35533739, 25345753, 24918743"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35533739",
+   "title": "Immunomodulatory and immunosuppressive therapies in cardiovascular disease and type 2 diabetes mellitus: A bedside-to-bench approach.",
+   "journal": "European journal of pharmacology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35533739/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39286685",
+   "title": "Safety and Efficacy of Canakinumab for the Prevention and Control of Type 2 Diabetes Mellitus and Its Complications: A Systematic Review.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39286685/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25345753",
+   "title": "Anti-inflammatory agents to treat or prevent type 2 diabetes, metabolic syndrome and cardiovascular disease.",
+   "journal": "Expert opinion on investigational drugs",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25345753/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "17429083",
+   "title": "Interleukin-1-receptor antagonist in type 2 diabetes mellitus.",
+   "journal": "The New England journal of medicine",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17429083/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "24918743",
+   "title": "Effects of IL-1\u03b2-Blocking Therapies in Type 2 Diabetes Mellitus: A Quantitative Systems Pharmacology Modeling Approach to Explore Underlying Mechanisms.",
+   "journal": "CPT: pharmacometrics & systems pharmacology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24918743/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:31:47+00:00"
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "candidate_id": "EFO_0000373__CHEMBL1144",
+ "disease_id": "EFO_0000373",
+ "disease_name": "congestive heart failure",
+ "drug_id": "CHEMBL1144",
+ "drug_name": "pravastatin",
+ "explanation": "Pravastatin inhibits HMGCR, which is associated with congestive heart failure. HMGCR is associated with congestive heart failure. Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction and is useful for secondary prevention of myocardial infarction in Japanese patients.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pravastatin",
+   "object": "HMGCR",
+   "text": "Pravastatin inhibits HMGCR, which is associated with congestive heart failure.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HMGCR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HMGCR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HMGCR",
+   "object": "congestive heart failure",
+   "text": "HMGCR is associated with congestive heart failure.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HMGCR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HMGCR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pravastatin",
+   "object": "congestive heart failure",
+   "text": "Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction and is useful for secondary prevention of myocardial infarction in Japanese patients.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 14711183",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "14711183",
+    "quote": "Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pravastatin",
+   "object": "congestive heart failure",
+   "text": "In a large chronic heart failure cohort, there was no evidence of a treatment interaction between statin use and short-term change in aerobic capacity and quality of life with exercise training.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 27395348; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27395348",
+    "quote": "In a large chronic HF cohort, there was no evidence of a treatment interaction between statin use and short-term change in aerobic capacity and quality of life with ET.",
+    "detail": "The abstract directly states the claim."
+   },
+   "recheck": {
+    "off_target_quote": "In a large chronic HF cohort, there was no evidence of a treatment interaction between statin use and short-term change in aerobic capacity and quality of life with ET."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pravastatin",
+   "object": "congestive heart failure",
+   "text": "Pravastatin may be beneficial in managing congestive heart failure through its effects on HMGCR and other mechanisms, warranting further investigation.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27395348",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36941404",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25392071",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "18215603",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "14711183",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27395348",
+   "title": "Statins and Exercise Training Response in Heart Failure Patients: Insights From HF-ACTION.",
+   "journal": "JACC. Heart failure",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27395348/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36941404",
+   "title": "Cardiovascular disease preventive effects of aspirin combined with different statins in the United States general population.",
+   "journal": "Scientific reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36941404/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25392071",
+   "title": "Assessment of lipophilic vs. hydrophilic statin therapy in acute myocardial infarction \u2013 ALPS-AMI study.",
+   "journal": "Circulation journal : official journal of the Japanese Circulation Society",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25392071/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "18215603",
+   "title": "Class effects of statins in elderly patients with congestive heart failure: a population-based analysis.",
+   "journal": "American heart journal",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18215603/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "14711183",
+   "title": "Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction.",
+   "journal": "Japanese heart journal",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14711183/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "11592937",
+   "title": "Simvastatin reverses impaired regulation of renal oxygen consumption in congestive heart failure.",
+   "journal": "American journal of physiology. Renal physiology",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11592937/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "12124226",
+   "title": "Simvastatin restores endothelial NO-mediated vasorelaxation in large arteries after myocardial infarction.",
+   "journal": "American journal of physiology. Heart and circulatory physiology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12124226/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34425670",
+   "title": "A Novel Splice Site Variant in the LDLRAP1 Gene Causes Familial Hypercholesterolemia.",
+   "journal": "Iranian biomedical journal",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34425670/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "15616150",
+   "title": "Differential interaction of 3-hydroxy-3-methylglutaryl-coa reductase inhibitors with ABCB1, ABCC2, and OATP1B1.",
+   "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15616150/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "12811365",
+   "title": "Polymorphisms of OATP-C (SLC21A6) and OAT3 (SLC22A8) genes: consequences for pravastatin pharmacokinetics.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12811365/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "11861777",
+   "title": "Functional involvement of rat organic anion transporter 3 (rOat3; Slc22a8) in the renal uptake of organic anions.",
+   "journal": "The Journal of pharmacology and experimental therapeutics",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11861777/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "26277985",
+   "title": "Glutamate cycling may drive organic anion transport on the basal membrane of human placental syncytiotrophoblast.",
+   "journal": "The Journal of physiology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26277985/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T23:45:46+00:00"
+ }
+}

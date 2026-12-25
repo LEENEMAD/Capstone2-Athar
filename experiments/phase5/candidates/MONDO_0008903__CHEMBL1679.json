@@ -1,0 +1,211 @@
+{
+ "candidate_id": "MONDO_0008903__CHEMBL1679",
+ "disease_id": "MONDO_0008903",
+ "disease_name": "lung cancer",
+ "drug_id": "CHEMBL1679",
+ "drug_name": "leucovorin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "leucovorin",
+   "object": "lung cancer",
+   "text": "Leucovorin is used in combination with paclitaxel and 5-fluorouracil in the treatment of non-small cell lung cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 9007131; downgraded on recheck: the source describes a combination product containing this drug",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "9007131",
+    "quote": "Notable activity has been seen in patients with several neoplasms, including stages III/IV non-small cell lung cancer, small cell lung cancer, advanced breast cancer, carcinoma of unknown primary site, urothelial carcinomas, and other advanced squamous cell carcinomas.",
+    "detail": "Directly states activity in non-small cell lung cancer."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "leucovorin",
+   "object": "lung cancer",
+   "text": "Leucovorin is used in combination with edatrexate in the treatment of non-small cell lung cancer.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 8422595; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "8422595",
+    "quote": "In phase I and II trials, activity has been seen against non-small-cell lung cancer, breast cancer, non-Hodgkin's lymphoma, and cancer of the head and neck.",
+    "detail": "The abstract directly states the activity of edatrexate against non-small cell lung cancer."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "leucovorin",
+   "object": "lung cancer",
+   "text": "Leucovorin may be effective in treating lung cancer when combined with other chemotherapeutic agents due to its role in enhancing the activity of these drugs.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 9007131",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "9007131",
+    "quote": "Notable activity has been seen in patients with several neoplasms, including stages III/IV non-small cell lung cancer, small cell lung cancer, advanced breast cancer, carcinoma of unknown primary site, urothelial carcinomas, and other advanced squamous cell carcinomas.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35445479",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "9007131",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Notable activity has been seen in patients with several neoplasms, including stages III/IV non-small cell lung cancer, small cell lung cancer, advanced breast cancer, carcinoma of unknown primary site, urothelial carcinomas, and other advanced squamous cell carcinomas."
+     },
+     {
+      "id": "P3",
+      "pmid": "7973770",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "8422595",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "27217518",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 9007131"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35445479",
+   "title": "Liposomal irinotecan (Onivyde): Exemplifying the benefits of nanotherapeutic drugs.",
+   "journal": "Cancer science",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35445479/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9007131",
+   "title": "Paclitaxel via 1-hour infusion: clinical experience.",
+   "journal": "Seminars in oncology",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9007131/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "7973770",
+   "title": "Measuring quality of life: an emerging science.",
+   "journal": "Seminars in oncology",
+   "year": 1994,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7973770/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "8422595",
+   "title": "Edatrexate, an antifolate with antitumor activity: a review.",
+   "journal": "Cancer investigation",
+   "year": 1993,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8422595/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "27217518",
+   "title": "Ramucirumab: A vascular endothelial growth factor receptor-2 inhibitor with activity in several malignancies.",
+   "journal": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27217518/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:31:16+00:00"
+ }
+}

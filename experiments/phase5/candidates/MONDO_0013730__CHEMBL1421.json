@@ -1,0 +1,369 @@
+{
+ "candidate_id": "MONDO_0013730__CHEMBL1421",
+ "disease_id": "MONDO_0013730",
+ "disease_name": "graft versus host disease",
+ "drug_id": "CHEMBL1421",
+ "drug_name": "dasatinib",
+ "explanation": "Dasatinib targets BTK. Dasatinib inhibits KIT. BTK is associated with graft versus host disease. KIT is associated with graft versus host disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dasatinib",
+   "object": "BTK",
+   "text": "Dasatinib targets BTK.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target BTK [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target BTK [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "dasatinib",
+   "object": "KIT",
+   "text": "Dasatinib inhibits KIT.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KIT [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KIT [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "BTK",
+   "object": "graft versus host disease",
+   "text": "BTK is associated with graft versus host disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: BTK associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: BTK associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "KIT",
+   "object": "graft versus host disease",
+   "text": "KIT is associated with graft versus host disease.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: KIT associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KIT associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "dasatinib",
+   "object": "graft versus host disease",
+   "text": "Dasatinib is used as a component of graft-versus-host disease prophylaxis in allogeneic blood or marrow transplantation for Philadelphia chromosome-positive acute lymphoblastic leukemia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "33080006",
+    "quote": "",
+    "detail": "The abstract does not mention dasatinib being used as a component of graft-versus-host disease prophylaxis."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "dasatinib",
+   "object": "graft versus host disease",
+   "text": "Dasatinib has been shown to be effective in steroid-refractory chronic graft-versus-host disease.",
+   "evidence": [
+    "P11"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "24963404",
+    "quote": "",
+    "detail": "Abstract mentions Imatinib, not Dasatinib."
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "dasatinib",
+   "object": "graft versus host disease",
+   "text": "Dasatinib's inhibition of multiple tyrosine kinases, including BTK and KIT, suggests it may be effective in managing graft-versus-host disease by modulating immune responses and reducing inflammation.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33080006",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "39310511",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37237461",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "19995744",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28810255",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33080006",
+   "title": "Allogeneic transplantation for Ph+ acute lymphoblastic leukemia with posttransplantation cyclophosphamide.",
+   "journal": "Blood advances",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33080006/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39310511",
+   "title": "Unprecedented Megakaryocytic Blast Phase Transformation in Chronic Myeloid Leukemia After 16 Years of Tyrosine Kinase Inhibitor Therapy.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39310511/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37237461",
+   "title": "Therapeutic Potential of a Senolytic Approach in a Murine Model of Chronic GVHD.",
+   "journal": "Biology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37237461/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "19995744",
+   "title": "Tyrosine kinase inhibitors for the treatment of fibrotic diseases such as systemic sclerosis: towards molecular targeted therapies.",
+   "journal": "Annals of the rheumatic diseases",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19995744/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28810255",
+   "title": "Ponatinib-Induced Graft-versus-Host Disease/Graft-versus-Leukemia Effect in a Patient with Philadelphia-Positive Acute Lymphoblastic Leukemia without the T315I Mutation Relapsing after Allogeneic Transplant.",
+   "journal": "Chemotherapy",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28810255/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36352302",
+   "title": "Ibrutinib: Pediatric First Approval.",
+   "journal": "Paediatric drugs",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36352302/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "42101632",
+   "title": "Ibrutinib-induced Sweet syndrome.",
+   "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42101632/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34959482",
+   "title": "The TKI Era in Chronic Leukemias.",
+   "journal": "Pharmaceutics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34959482/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34614211",
+   "title": "The cure of leukemia through the optimist's prism.",
+   "journal": "Cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34614211/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38101075",
+   "title": "Development of a highly cytotoxic, clinical-grade virus-specific T cell product for adoptive T cell therapy.",
+   "journal": "Cellular immunology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38101075/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "24963404",
+   "title": "Imatinib: a breakthrough of targeted therapy in cancer.",
+   "journal": "Chemotherapy research and practice",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24963404/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "30069624",
+   "title": "Dasatinib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069624/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.571,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 7 of 8 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:41:46+00:00"
+ }
+}

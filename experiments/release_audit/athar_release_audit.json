@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-12-25T20:47:57+00:00",
+  "metrics": {
+    "phase4_candidates": 1000,
+    "diseases": 100,
+    "phase5_records": 520,
+    "phase5_completed": 520,
+    "phase5_missing_or_unfinished": 480,
+    "phase5_coverage_percent": 52.0,
+    "phase5_status": {
+      "ok": 489,
+      "insufficient_evidence": 31
+    },
+    "claim_status": {
+      "supported": 1178,
+      "partially_supported": 322,
+      "unsupported": 782
+    },
+    "confidence": {
+      "Low": 227,
+      "Medium": 217,
+      "High": 76
+    },
+    "website_phase5_records": 520,
+    "website_coverage_percent": 52.0
+  },
+  "errors": [],
+  "warnings": [
+    "480 of 1000 Phase4 candidates do not have completed Phase5 records"
+  ],
+  "passed_structural_checks": true,
+  "scope": "Static consistency only; does not demonstrate biomedical efficacy or validate ranking accuracy."
+}

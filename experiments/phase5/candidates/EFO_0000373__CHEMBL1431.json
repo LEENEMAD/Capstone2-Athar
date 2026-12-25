@@ -1,0 +1,258 @@
+{
+ "candidate_id": "EFO_0000373__CHEMBL1431",
+ "disease_id": "EFO_0000373",
+ "disease_name": "congestive heart failure",
+ "drug_id": "CHEMBL1431",
+ "drug_name": "metformin",
+ "explanation": "Metformin inhibits NDUFA5, a subunit of mitochondrial complex I. Metformin inhibits NDUFS1, a core subunit of mitochondrial complex I.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "metformin",
+   "object": "NDUFA5",
+   "text": "Metformin inhibits NDUFA5, a subunit of mitochondrial complex I.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor NDUFA5 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor NDUFA5 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NDUFA5",
+   "object": "congestive heart failure",
+   "text": "NDUFA5 is associated with congestive heart failure.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: NDUFA5 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NDUFA5 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "metformin",
+   "object": "NDUFS1",
+   "text": "Metformin inhibits NDUFS1, a core subunit of mitochondrial complex I.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor NDUFS1 [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor NDUFS1 [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "metformin",
+   "object": "neurological deficits",
+   "text": "Metformin upregulated Ndufa11, enhanced its interaction with Ndufs1, and increased the abundance of the Ndufs1-Ndufa11 complex, which may protect against neurological deficits.",
+   "evidence": [
+    "P6"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 41236076; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "41236076",
+    "quote": "MET upregulated the mitochondrial complex I subunit Ndufa11, enhanced its interaction with Ndufs1, and increased the abundance of the Ndufs1-Ndufa11 complex.",
+    "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "off_target_quote": "MET upregulated the mitochondrial complex I subunit Ndufa11, enhanced its interaction with Ndufs1, and increased the abundance of the Ndufs1-Ndufa11 complex."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "metformin",
+   "object": "congestive heart failure",
+   "text": "Metformin may alleviate congestive heart failure by protecting mitochondrial function through its effects on NDUFA5 and NDUFS1.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38869133",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "38639546",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "17896661",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35135918",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38869133",
+   "title": "[Prevention of contrast-induced nephropathy].",
+   "journal": "Revue medicale de Liege",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38869133/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38639546",
+   "title": "Newer Pharmacologic Treatments in Adults With Type 2 Diabetes: A Clinical Guideline From the American College of Physicians.",
+   "journal": "Annals of internal medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38639546/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17896661",
+   "title": "[Glitazones and congestive heart failure: update on PROactive, ADOPT, DREAM and RECORD clinical trials].",
+   "journal": "Revue medicale suisse",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17896661/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35135918",
+   "title": "Cardiac Dysfunction Due to Thiamine Deficiency after Hemodialysis for Biguanide-related Lactic Acidosis.",
+   "journal": "Internal medicine (Tokyo, Japan)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35135918/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "42230543",
+   "title": "An integrative mendelian randomisation and drug mechanism framework for target prioritisation and therapeutic repurposing in major depression.",
+   "journal": "Translational psychiatry",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42230543/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41236076",
+   "title": "Mechanisms of metformin in alleviating neurological deficits in stroke patients: Involving Ndufa11-mediated mitochondrial protection, enhanced neuronal electrophysiology, and inhibition of disulfidptosis.",
+   "journal": "Brain research bulletin",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41236076/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T23:39:54+00:00"
+ }
+}

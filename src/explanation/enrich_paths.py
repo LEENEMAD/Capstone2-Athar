@@ -134,10 +134,23 @@ nested_columns = [
     if isinstance(dtype, (pl.List, pl.Struct, pl.Array))
 ]
 
+def to_plain(value):
+    # map_elements passes List cells as a pl.Series. json.dumps(default=str)
+    # would then store the printed Series repr ("shape: (1,) ...") and cut
+    # long strings with "...". Convert to plain Python lists first.
+    if isinstance(value, pl.Series):
+        return [to_plain(v) for v in value.to_list()]
+    if isinstance(value, dict):
+        return {k: to_plain(v) for k, v in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [to_plain(v) for v in value]
+    return value
+
+
 enriched_csv = enriched_csv.with_columns([
     pl.col(name)
     .map_elements(
-        lambda value: json.dumps(value, default=str),
+        lambda value: json.dumps(to_plain(value), default=str),
         return_dtype=pl.String
     )
     .alias(name)

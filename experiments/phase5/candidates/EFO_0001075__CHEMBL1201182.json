@@ -1,0 +1,350 @@
+{
+ "candidate_id": "EFO_0001075__CHEMBL1201182",
+ "disease_id": "EFO_0001075",
+ "disease_name": "ovarian carcinoma",
+ "drug_id": "CHEMBL1201182",
+ "drug_name": "temsirolimus",
+ "explanation": "Temsirolimus targets MTOR. MTOR is associated with ovarian carcinoma. Temsirolimus is an inhibitor of FKBP1A.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "temsirolimus",
+   "object": "MTOR",
+   "text": "Temsirolimus targets MTOR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MTOR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MTOR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MTOR",
+   "object": "ovarian carcinoma",
+   "text": "MTOR is associated with ovarian carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MTOR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MTOR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "temsirolimus",
+   "object": "FKBP1A",
+   "text": "Temsirolimus is an inhibitor of FKBP1A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "temsirolimus",
+   "object": "ovarian carcinoma",
+   "text": "Temsirolimus can prevent or postpone acquired resistance and increase treatment efficiency in ovarian carcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "30274248",
+    "quote": "",
+    "detail": "abstract does not mention temsirolimus or its effect on ovarian carcinoma"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "temsirolimus",
+   "object": "ovarian carcinoma",
+   "text": "Temsirolimus can induce pyroptosis in combination with 5-fluorouracil in ovarian carcinoma cells.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 41868939; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "41868939",
+    "quote": "GSDME-mediated pyroptosis is essential for the chemotherapeutic effects achieved by combined treatment of temsirolimus and 5-fluorouracil in ovarian carcinoma cells.",
+    "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "temsirolimus",
+   "object": "ovarian carcinoma",
+   "text": "Temsirolimus may be effective in treating ovarian carcinoma by inducing pyroptosis and preventing acquired resistance.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 41868939",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "41868939",
+    "quote": "GSDME-mediated pyroptosis is essential for the chemotherapeutic effects achieved by combined treatment of temsirolimus and 5-fluorouracil in ovarian carcinoma cells.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30274248",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "22705003",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29435166",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41868939",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "GSDME-mediated pyroptosis is essential for the chemotherapeutic effects achieved by combined treatment of temsirolimus and 5-fluorouracil in ovarian carcinoma cells."
+     },
+     {
+      "id": "P5",
+      "pmid": "30253737",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 41868939"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30274248",
+   "title": "Oncobox Bioinformatical Platform for Selecting Potentially Effective Combinations of Target Cancer Drugs Using High-Throughput Gene Expression Data.",
+   "journal": "Cancers",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30274248/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "22705003",
+   "title": "Clinicopathologic and biological analysis of PIK3CA mutation in ovarian clear cell carcinoma.",
+   "journal": "Human pathology",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22705003/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29435166",
+   "title": "Acquired resistance to tyrosine kinase inhibitors may be linked with the decreased sensitivity to X-ray irradiation.",
+   "journal": "Oncotarget",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29435166/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41868939",
+   "title": "GSDME-mediated pyroptosis is essential for the chemotherapeutic effects achieved by combined treatment of temsirolimus and 5-fluorouracil in ovarian carcinoma cells.",
+   "journal": "American journal of translational research",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41868939/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30253737",
+   "title": "Combination of lutetium-177 labelled anti-L1CAM antibody chCE7 with the clinically relevant protein kinase inhibitor MK1775: a novel combination against human ovarian carcinoma.",
+   "journal": "BMC cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30253737/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39186679",
+   "title": "PTEN Loss Shapes Macrophage Dynamics in High-Grade Serous Ovarian Carcinoma.",
+   "journal": "Cancer research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39186679/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38610698",
+   "title": "Endometriosis-Related Ovarian Cancer: Where Are We Now? A Narrative Review towards a Pragmatic Approach.",
+   "journal": "Journal of clinical medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38610698/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "21147869",
+   "title": "Inhibitors of mTOR.",
+   "journal": "The oncologist",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21147869/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "38778348",
+   "title": "PARP1-DOT1L transcription axis drives acquired resistance to PARP inhibitor in ovarian cancer.",
+   "journal": "Molecular cancer",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38778348/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "33691261",
+   "title": "Therapeutic strategies to overcome taxane resistance in cancer.",
+   "journal": "Drug resistance updates : reviews and commentaries in antimicrobial and anticancer chemotherapy",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33691261/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "36883864",
+   "title": "Potential drug candidates as P-glycoprotein inhibitors to reverse multidrug resistance in cancer: an in silico drug discovery study.",
+   "journal": "Journal of biomolecular structure & dynamics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36883864/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "41089665",
+   "title": "Prolonged exposure to axitinib alters the molecular profile of Caki-2 renal cell carcinoma cells.",
+   "journal": "Molecular and clinical oncology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41089665/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T14:47:16+00:00"
+ }
+}

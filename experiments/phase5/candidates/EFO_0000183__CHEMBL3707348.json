@@ -1,0 +1,293 @@
+{
+ "candidate_id": "EFO_0000183__CHEMBL3707348",
+ "disease_id": "EFO_0000183",
+ "disease_name": "Hodgkins lymphoma",
+ "drug_id": "CHEMBL3707348",
+ "drug_name": "acalabrutinib",
+ "explanation": "Acalabrutinib inhibits BTK (Bruton tyrosine kinase). BTK is associated with Hodgkins lymphoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "acalabrutinib",
+   "object": "BTK",
+   "text": "Acalabrutinib inhibits BTK (Bruton tyrosine kinase).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor BTK [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor BTK [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "BTK",
+   "object": "Hodgkins lymphoma",
+   "text": "BTK is associated with Hodgkins lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: BTK associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: BTK associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "acalabrutinib",
+   "object": "Hodgkins lymphoma",
+   "text": "Acalabrutinib has been used in the treatment of relapsed or refractory mantle cell lymphoma, a subtype of non-Hodgkin's lymphoma.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 35732356; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35732356",
+    "quote": "The patient is tolerating this regimen well, remaining in CR 3 years later.",
+    "detail": "The abstract reports a patient in CR for 3 years on acalabrutinib, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "The patient is tolerating this regimen well, remaining in CR 3 years later."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "acalabrutinib",
+   "object": "Hodgkins lymphoma",
+   "text": "Acalabrutinib may have improved target potency and specificity, and therefore better efficacy and tolerability compared to covalent BTK inhibitors.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "33093947",
+    "quote": "",
+    "detail": "abstract does not report on efficacy or tolerability"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "acalabrutinib",
+   "object": "Hodgkins lymphoma",
+   "text": "Acalabrutinib may be effective in treating Hodgkins lymphoma due to its targeted inhibition of BTK, a key kinase in the B-cell receptor signaling pathway.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37818564",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "33093947",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35732356",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32027299",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "29781323",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37818564",
+   "title": "Pirtobrutinib: First Non-covalent Tyrosine Kinase Inhibitor for Treating Relapsed or Refractory Mantle Cell Lymphoma in Adults.",
+   "journal": "Current medicinal chemistry",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37818564/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33093947",
+   "title": "ACCEPT - combining acalabrutinib with rituximab, cyclophosphamide, doxorubicin, vincristine and prednisolone (R-CHOP) for Diffuse Large B-cell Lymphoma (DLBCL): study protocol for a Phase Ib/II open-label non-randomised clinical trial.",
+   "journal": "F1000Research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33093947/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35732356",
+   "title": "Durable remission with Bruton's tyrosine kinase inhibitor therapy in a patient with leptomeningeal disease secondary to relapsed mantle cell lymphoma.",
+   "journal": "BMJ case reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35732356/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32027299",
+   "title": "[Reaserch Advance on Bruton Tyrosine Kinase Inhibitors in the Treatment of B-Cell Tumors--Review].",
+   "journal": "Zhongguo shi yan xue ye xue za zhi",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32027299/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "29781323",
+   "title": "Targeting the B-cell receptor pathway: a review of current and future therapies for non-Hodgkin's lymphoma.",
+   "journal": "Expert opinion on emerging drugs",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29781323/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "23782157",
+   "title": "Targeting BTK with ibrutinib in relapsed or refractory mantle-cell lymphoma.",
+   "journal": "The New England journal of medicine",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23782157/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37452952",
+   "title": "Lymphomas of Central Nervous System.",
+   "journal": "Advances in experimental medicine and biology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37452952/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40311141",
+   "title": "Acalabrutinib Plus Bendamustine-Rituximab in Untreated Mantle Cell Lymphoma.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40311141/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32305093",
+   "title": "Acalabrutinib with or without obinutuzumab versus chlorambucil and obinutuzmab for treatment-naive chronic lymphocytic leukaemia (ELEVATE TN): a randomised, controlled, phase 3 trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32305093/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:16:49+00:00"
+ }
+}

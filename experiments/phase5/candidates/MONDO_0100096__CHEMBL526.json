@@ -1,0 +1,289 @@
+{
+ "candidate_id": "MONDO_0100096__CHEMBL526",
+ "disease_id": "MONDO_0100096",
+ "disease_name": "COVID-19",
+ "drug_id": "CHEMBL526",
+ "drug_name": "propofol",
+ "explanation": "Propofol inhibits FAAH (fatty acid amide hydrolase). FAAH is associated with COVID-19.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "propofol",
+   "object": "FAAH",
+   "text": "Propofol inhibits FAAH (fatty acid amide hydrolase).",
+   "evidence": [
+    "G1",
+    "G6"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme FAAH [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme FAAH [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "FAAH",
+   "object": "COVID-19",
+   "text": "FAAH is associated with COVID-19.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: FAAH associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FAAH associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "propofol",
+   "object": "induced coma",
+   "text": "Propofol is used in the treatment of status epilepticus, often in combination with midazolam to induce coma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "33070121",
+    "quote": "",
+    "rejected_quote": "Orv Hetil. 2020; 161(42): 1779\u20131786. | Orv Hetil. 2020; 161(42): 1779\u20131786.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "propofol",
+   "object": "immune response",
+   "text": "Propofol may cause perioperative immunosuppression, which could be a risk factor for infections in critically ill patients.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 35659687",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "35659687",
+    "quote": "In conclusion, COVID-19 vaccination is a major risk factor for infections in critically ill patients.",
+    "detail": "abstract states vaccination, not propofol, increases risk of infections"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "propofol",
+   "object": "COVID-19",
+   "text": "Propofol's effect on FAAH and its potential to modulate the endocannabinoid system may provide a mechanism for its investigation in managing COVID-19 symptoms or complications.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33070121",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "33889020",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35659687",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33070121",
+   "title": "[Status epilepticus 2020].",
+   "journal": "Orvosi hetilap",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33070121/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33889020",
+   "title": "History of Respiratory Stimulants.",
+   "journal": "Journal of pain research",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33889020/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35659687",
+   "title": "Adverse effects of COVID-19 vaccines and measures to prevent them.",
+   "journal": "Virology journal",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35659687/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34485973",
+   "title": "Cannabidiol and the corticoraphe circuit in post-traumatic stress disorder.",
+   "journal": "IBRO neuroscience reports",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34485973/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37713293",
+   "title": "Extracellular Vesicles and Endocannabinoid Signaling in Patients with COVID-19.",
+   "journal": "Cannabis and cannabinoid research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37713293/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "12839861",
+   "title": "Manipulation of the endocannabinoid system by a general anaesthetic.",
+   "journal": "British journal of pharmacology",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12839861/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "12839875",
+   "title": "The general anesthetic propofol increases brain N-arachidonylethanolamine (anandamide) content and inhibits fatty acid amide hydrolase.",
+   "journal": "British journal of pharmacology",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12839875/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "23640947",
+   "title": "The impact of genetic factors on response to anaesthetics.",
+   "journal": "Advances in medical sciences",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23640947/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35173461",
+   "title": "GABRA1 and GABRB2 Polymorphisms are Associated with Propofol Susceptibility.",
+   "journal": "Pharmacogenomics and personalized medicine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35173461/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "35064216",
+   "title": "A single nucleotide polymorphism-based formula to predict the risk of propofol TCI concentration being over 4 \u03bcg mL-1 at the time of loss of consciousness.",
+   "journal": "The pharmacogenomics journal",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35064216/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": -1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:58:02+00:00"
+ }
+}

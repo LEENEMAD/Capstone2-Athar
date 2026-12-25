@@ -1,0 +1,288 @@
+{
+ "candidate_id": "EFO_0002918__CHEMBL1201182",
+ "disease_id": "EFO_0002918",
+ "disease_name": "rhabdomyosarcoma",
+ "drug_id": "CHEMBL1201182",
+ "drug_name": "temsirolimus",
+ "explanation": "Temsirolimus inhibits FKBP1A (FKBP prolyl isomerase 1A). FKBP1A is associated with rhabdomyosarcoma. Temsirolimus targets MTOR (mechanistic target of rapamycin kinase).",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "temsirolimus",
+   "object": "FKBP1A",
+   "text": "Temsirolimus inhibits FKBP1A (FKBP prolyl isomerase 1A).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "FKBP1A",
+   "object": "rhabdomyosarcoma",
+   "text": "FKBP1A is associated with rhabdomyosarcoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: FKBP1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FKBP1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "temsirolimus",
+   "object": "MTOR",
+   "text": "Temsirolimus targets MTOR (mechanistic target of rapamycin kinase).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MTOR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MTOR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "temsirolimus",
+   "object": "rhabdomyosarcoma",
+   "text": "Temsirolimus has shown promising activity in patients with relapsed or refractory rhabdomyosarcoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 38936378; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38936378",
+    "quote": "Temsirolimus in combination with chemotherapy has shown promising activity in patients with relapsed or refractory rhabdomyosarcoma.",
+    "detail": "The abstract directly states the claim."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "temsirolimus",
+   "object": "rhabdomyosarcoma",
+   "text": "Weekly temsirolimus at 15 mg/m2 /dose during VAC/VI chemotherapy was feasible and well tolerated.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VAC, VI",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "temsirolimus",
+   "object": "rhabdomyosarcoma",
+   "text": "Temsirolimus may be effective in treating rhabdomyosarcoma due to its inhibition of MTOR and FKBP1A, which are associated with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 37243336",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "37243336",
+    "quote": "Temsirolimus has shown in vivo activity against rhabdomyosarcoma (RMS).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38936378",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37243336",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Temsirolimus has shown in vivo activity against rhabdomyosarcoma (RMS)."
+     },
+     {
+      "id": "P3",
+      "pmid": "22033322",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Disease stabilisation at week 12 was observed in 7 of 17 patients (41%) with high-grade glioma (5 diffuse pontine gliomas, 1 glioblastoma multiforme and 1 anaplastic astrocytoma), 6 of 19 (32%) with neuroblastoma and 1 of 16 (6%) with rhabdomyosarcoma (partial response confirmed at week 18)."
+     },
+     {
+      "id": "P4",
+      "pmid": "25924852",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 37243336, 22033322"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38936378",
+   "title": "Addition of temsirolimus to chemotherapy in children, adolescents, and young adults with intermediate-risk rhabdomyosarcoma (ARST1431): a randomised, open-label, phase 3 trial from the Children's Oncology Group.",
+   "journal": "The Lancet. Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38936378/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37243336",
+   "title": "Feasibility of combining temsirolimus to vincristine, dactinomycin, cyclophosphamide, and vincristine and irinotecan chemotherapy for children with intermediate-risk rhabdomyosarcoma: A report from Children's Oncology Group.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37243336/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "22033322",
+   "title": "Phase II trial of temsirolimus in children with high-grade glioma, neuroblastoma and rhabdomyosarcoma.",
+   "journal": "European journal of cancer (Oxford, England : 1990)",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22033322/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25924852",
+   "title": "A dual-specific anti-IGF-1/IGF-2 human monoclonal antibody alone and in combination with temsirolimus for therapy of neuroblastoma.",
+   "journal": "International journal of cancer",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25924852/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "18391632",
+   "title": "Pediatric genitourinary tumors.",
+   "journal": "Current opinion in oncology",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18391632/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32400254",
+   "title": "Maintenance therapy and drug holiday in sarcoma patients: systematic review.",
+   "journal": "Acta oncologica (Stockholm, Sweden)",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32400254/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "21147869",
+   "title": "Inhibitors of mTOR.",
+   "journal": "The oncologist",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21147869/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:07:29+00:00"
+ }
+}

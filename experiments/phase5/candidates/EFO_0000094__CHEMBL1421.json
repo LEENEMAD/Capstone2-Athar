@@ -1,0 +1,303 @@
+{
+ "candidate_id": "EFO_0000094__CHEMBL1421",
+ "disease_id": "EFO_0000094",
+ "disease_name": "B-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1421",
+ "drug_name": "dasatinib",
+ "explanation": "Dasatinib inhibits ABL1, a gene associated with B-cell acute lymphoblastic leukemia. Dasatinib inhibits BCR, a gene associated with B-cell acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dasatinib",
+   "object": "ABL1",
+   "text": "Dasatinib inhibits ABL1, a gene associated with B-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor ABL1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor ABL1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "dasatinib",
+   "object": "BCR",
+   "text": "Dasatinib inhibits BCR, a gene associated with B-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor BCR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor BCR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "dasatinib",
+   "object": "overcomes glucocorticoid resistance",
+   "text": "Dasatinib overcomes glucocorticoid resistance in B-cell acute lymphoblastic leukemia, as shown in a study of primary BCP-ALL cells.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: BCP-ALL",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "dasatinib",
+   "object": "B-cell acute lymphoblastic leukemia",
+   "text": "Dasatinib may be effective in treating B-cell acute lymphoblastic leukemia, especially in overcoming glucocorticoid resistance.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "mixed published evidence: benefit in PMID 37217509, no benefit in PMID 41143846",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "mixed",
+    "pmid": "37217509",
+    "quote": "Dasatinib, a multi-kinase inhibitor, most effectively targets this active signaling in GC-resistant cells, and when combined with glucocorticoids, results in increased cell death in vitro and decreased leukemic burden and prolonged survival in an in vivo xenograft model.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37217509",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Dasatinib, a multi-kinase inhibitor, most effectively targets this active signaling in GC-resistant cells, and when combined with glucocorticoids, results in increased cell death in vitro and decreased leukemic burden and prolonged survival in an in vivo xenograft model."
+     },
+     {
+      "id": "P2",
+      "pmid": "39102629",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39659385",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41143846",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "Dasatinib combined with chemotherapy was ineffective."
+     },
+     {
+      "id": "P5",
+      "pmid": "39996850",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 37217509; negative in PMID 41143846"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37217509",
+   "title": "Dasatinib overcomes glucocorticoid resistance in B-cell acute lymphoblastic leukemia.",
+   "journal": "Nature communications",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37217509/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39102629",
+   "title": "Impact of Age on Pharmacogenomics and Treatment Outcomes of B-Cell Acute Lymphoblastic Leukemia.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39102629/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39659385",
+   "title": "Diazoxide-Responsive Hypoglycemia in a Child Receiving Dasatinib for Treatment of B-Cell Acute Lymphoblastic Leukemia.",
+   "journal": "JCEM case reports",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39659385/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41143846",
+   "title": "BCR::ABL1-Like B-Cell Acute Lymphoblastic Leukemia with BCR::PDGFRA Fusion: A Case Report and Literature Review.",
+   "journal": "Acta haematologica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41143846/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39996850",
+   "title": "Tyrosine Kinase Inhibitor Post-Allogeneic Stem Cell Transplantation in Adult Philadelphia-Positive B-Acute Lymphoblastic Leukemia: State of the Art and Future Directions.",
+   "journal": "Current issues in molecular biology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39996850/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39786374",
+   "title": "Genetic subtypes of B-cell acute lymphoblastic leukemia in adults.",
+   "journal": "Blood",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39786374/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40579588",
+   "title": "Multipotent lineage potential in B cell acute lymphoblastic leukemia is associated with distinct cellular origins and clinical features.",
+   "journal": "Nature cancer",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40579588/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39093014",
+   "title": "Chronic myeloid leukemia: 2025 update on diagnosis, therapy, and monitoring.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39093014/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40094679",
+   "title": "Chronic Myeloid Leukemia: A Review.",
+   "journal": "JAMA",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40094679/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "30069624",
+   "title": "Dasatinib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30069624/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "27664314",
+   "title": "Constitutive Kit activity triggers B-cell acute lymphoblastic leukemia-like disease in mice.",
+   "journal": "Experimental hematology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27664314/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "32661308",
+   "title": "MLPA and DNA index improve the molecular diagnosis of childhood B-cell acute lymphoblastic leukemia.",
+   "journal": "Scientific reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32661308/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.625,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "mixed",
+ "notes": [
+  "kept 4 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T18:20:08+00:00"
+ }
+}

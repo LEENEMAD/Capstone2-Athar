@@ -1,0 +1,221 @@
+{
+ "candidate_id": "EFO_0000501__CHEMBL2108738",
+ "disease_id": "EFO_0000501",
+ "disease_name": "follicular thyroid carcinoma",
+ "drug_id": "CHEMBL2108738",
+ "drug_name": "nivolumab",
+ "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with follicular thyroid carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "nivolumab",
+   "object": "PDCD1",
+   "text": "Nivolumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "follicular thyroid carcinoma",
+   "text": "PDCD1 is associated with follicular thyroid carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "nivolumab",
+   "object": "PDCD1",
+   "text": "The mechanism of nivolumab involves inhibiting PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35107396",
+    "quote": "",
+    "detail": "The abstract does not mention the mechanism of nivolumab involving PDCD1 inhibition."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "HIF-1\u03b1",
+   "object": "PD-L1",
+   "text": "HIF-1\u03b1 activates PD-L1 expression in FTC cells.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FTC, HIF, PD-L1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "PD-L1",
+   "object": "follicular thyroid carcinoma",
+   "text": "PD-L1 is significantly upregulated in FTC tissues and correlates with clinicopathological features.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: FTC, PD-L1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "nivolumab",
+   "object": "follicular thyroid carcinoma",
+   "text": "Nivolumab may be effective in treating follicular thyroid carcinoma by targeting PDCD1, which is upregulated due to HIF-1\u03b1 activation.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HIF",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31616157",
+   "title": "HIF1\u03b1/PD-L1 axis mediates hypoxia-induced cell apoptosis and tumor progression in follicular thyroid carcinoma.",
+   "journal": "OncoTargets and therapy",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31616157/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39586745",
+   "title": "High Expression of Immune Checkpoint Molecules in Different Types of Thyroid Cancer.",
+   "journal": "Iranian journal of allergy, asthma, and immunology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39586745/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35107396",
+   "title": "Adverse cutaneous toxicities by PD-1/PD-L1 immune checkpoint inhibitors: pathogenesis, treatment, and surveillance.",
+   "journal": "Cutaneous and ocular toxicology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35107396/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:47:11+00:00"
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "candidate_id": "MONDO_0002367__CHEMBL1201733",
+ "disease_id": "MONDO_0002367",
+ "disease_name": "kidney cancer",
+ "drug_id": "CHEMBL1201733",
+ "drug_name": "pazopanib",
+ "explanation": "Pazopanib inhibits KDR. Pazopanib inhibits PDGFRA. KDR is associated with kidney cancer. Pazopanib is used as subsequent therapy for patients with clear cell carcinoma after first-line treatment with another tyrosine kinase inhibitor.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pazopanib",
+   "object": "KDR",
+   "text": "Pazopanib inhibits KDR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "pazopanib",
+   "object": "PDGFRA",
+   "text": "Pazopanib inhibits PDGFRA.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDGFRA [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDGFRA [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "kidney cancer",
+   "text": "KDR is associated with kidney cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pazopanib",
+   "object": "kidney cancer",
+   "text": "Pazopanib is used as subsequent therapy for patients with clear cell carcinoma after first-line treatment with another tyrosine kinase inhibitor.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 25691606",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25691606",
+    "quote": "new data to support pazopanib as subsequent therapy for patients with clear cell carcinoma after first-line treatment with another tyrosine kinase inhibitor",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pazopanib",
+   "object": "kidney cancer",
+   "text": "Given pazopanib's inhibition of KDR and its use as subsequent therapy for clear cell renal carcinoma, pazopanib may be effective in treating kidney cancer by targeting the angiogenic pathways associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 32572819; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32572819",
+    "quote": "Real-world evidence from clinical practices is fundamental for understanding the efficacy and tolerability of medicinal products.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25691606",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "new data to support pazopanib as subsequent therapy for patients with clear cell carcinoma after first-line treatment with another tyrosine kinase inhibitor"
+     },
+     {
+      "id": "P2",
+      "pmid": "38555681",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39697250",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32572819",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Real-world evidence from clinical practices is fundamental for understanding the efficacy and tolerability of medicinal products."
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 32572819; limited in PMID 25691606"
+   },
+   "recheck": {
+    "off_target_quote": "Real-world evidence from clinical practices is fundamental for understanding the efficacy and tolerability of medicinal products."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25691606",
+   "title": "Kidney cancer, version 3.2015.",
+   "journal": "Journal of the National Comprehensive Cancer Network : JNCCN",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25691606/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38555681",
+   "title": "Therapeutic Drug Monitoring for Tyrosine Kinase Inhibitors in Metastatic Renal Cell Carcinoma.",
+   "journal": "Clinical genitourinary cancer",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38555681/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39697250",
+   "title": "Production of pazopanib hydrochloride nanoparticles (anti-kidney cancer drug) using a supercritical gas antisolvent (GAS) method.",
+   "journal": "RSC advances",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39697250/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32572819",
+   "title": "Predictive Markers of First Line Pazopanib Treatment in Kidney Cancer.",
+   "journal": "Pathology oncology research : POR",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32572819/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34895421",
+   "title": "[Relevance of renal cell carcinoma angiogenesis and tumor stem cells].",
+   "journal": "Zhonghua yi xue za zhi",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34895421/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41722251",
+   "title": "A key component fumarine of Sijunzi decoction induces necroptosis in clear cell renal cell carcinoma potentially via targeting SLC6A3, OPRD1 and KDR.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41722251/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "35763870",
+   "title": "Gene expression-based prediction of pazopanib efficacy in sarcoma.",
+   "journal": "European journal of cancer (Oxford, England : 1990)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35763870/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30194077",
+   "title": "Copy Number Alterations in Tumor Genomes Deleting Antineoplastic Drug Targets Partially Compensated by Complementary Amplifications.",
+   "journal": "Cancer genomics & proteomics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30194077/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "25709499",
+   "title": "Evaluating the safety and efficacy of axitinib in the treatment of advanced renal cell carcinoma.",
+   "journal": "Cancer management and research",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25709499/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39063239",
+   "title": "The Integrated Bioinformatic Approach Reveals the Prognostic Significance of LRP1 Expression in Ovarian Cancer.",
+   "journal": "International journal of molecular sciences",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39063239/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "26296187",
+   "title": "Pazopanib in ovarian cancer.",
+   "journal": "Expert review of anticancer therapy",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26296187/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "28664385",
+   "title": "Pazopanib: a Review in Advanced Renal Cell Carcinoma.",
+   "journal": "Targeted oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28664385/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:59:28+00:00"
+ }
+}

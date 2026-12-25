@@ -1,0 +1,204 @@
+{
+ "candidate_id": "EFO_0002501__CHEMBL11359",
+ "disease_id": "EFO_0002501",
+ "disease_name": "anaplastic oligodendroglioma",
+ "drug_id": "CHEMBL11359",
+ "drug_name": "cisplatin",
+ "explanation": "Cisplatin was part of the chemotherapy regimen used for anaplastic oligodendroglioma in a patient with a history of childhood acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Cisplatin was used in the treatment of anaplastic oligodendroglioma in a patient with anaplastic features arising from the thalamus.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "11455230",
+    "quote": "",
+    "detail": "abstract does not mention cisplatin treatment for anaplastic oligodendroglioma"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Cisplatin was part of the chemotherapy regimen used for anaplastic oligodendroglioma in a patient with a history of childhood acute lymphoblastic leukemia.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 19011476",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "19011476",
+    "quote": "She was treated with cisplatin, vincristine, etoposide, and ifosfamide followed by cranial irradiation with good response.",
+    "detail": "The abstract directly states the use of cisplatin in the chemotherapy regimen for anaplastic oligodendroglioma in a patient with a history of childhood acute lymphoblastic leukemia."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cisplatin",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Given its use in multiple treatment regimens for anaplastic oligodendroglioma, cisplatin warrants further investigation for its efficacy in treating this disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 11455230",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "11455230",
+    "quote": "She currently has stable disease.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11455230",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "She currently has stable disease."
+     },
+     {
+      "id": "P2",
+      "pmid": "19011476",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "7848125",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "We conclude that 125I brachytherapy with concurrent cisplatin therapy is associated with an acceptable level of toxic effects and warrants further investigation."
+     },
+     {
+      "id": "P4",
+      "pmid": "1560258",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "15701281",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 11455230, 7848125"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11455230",
+   "title": "Oligodendroglial ganglioglioma with anaplastic features arising from the thalamus.",
+   "journal": "Pediatric neurosurgery",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11455230/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19011476",
+   "title": "Anaplastic oligodendroglioma after childhood acute lymphoblastic leukemia: chemotherapy and autologous peripheral blood stem cell transplantation.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19011476/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "7848125",
+   "title": "Concurrent cisplatin therapy and iodine 125 brachytherapy for recurrent malignant brain tumors.",
+   "journal": "Archives of neurology",
+   "year": 1995,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7848125/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "1560258",
+   "title": "Adjuvant chemotherapy with carmustine and cisplatin for patients with malignant gliomas.",
+   "journal": "Journal of neuro-oncology",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1560258/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "15701281",
+   "title": "Sequential chemotherapy, high-dose thiotepa, circulating progenitor cell rescue, and radiotherapy for childhood high-grade glioma.",
+   "journal": "Neuro-oncology",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15701281/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 6 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:19:53+00:00"
+ }
+}

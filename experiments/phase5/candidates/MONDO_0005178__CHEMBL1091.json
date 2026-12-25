@@ -1,0 +1,310 @@
+{
+ "candidate_id": "MONDO_0005178__CHEMBL1091",
+ "disease_id": "MONDO_0005178",
+ "disease_name": "osteoarthritis",
+ "drug_id": "CHEMBL1091",
+ "drug_name": "hydrocortisone",
+ "explanation": "Hydrocortisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with osteoarthritis with an evidence score of 0.61. Hydrocortisone was used in an injectable thermo-ultrasound-triggered drug carrier to treat osteoarthritis in a rat model. Hydrocortisone may be worth investigating for osteoarthritis due to its association with NR3C1, a gene linked to the disease, and its potential as a treatment in animal models.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "hydrocortisone",
+   "object": "NR3C1",
+   "text": "Hydrocortisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "osteoarthritis",
+   "text": "NR3C1 is associated with osteoarthritis with an evidence score of 0.61.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "hydrocortisone",
+   "object": "osteocartilagenous tissue",
+   "text": "Hydrocortisone was used in an injectable thermo-ultrasound-triggered drug carrier to treat osteoarthritis in a rat model.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37072059",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37072059",
+    "quote": "In vivo results showed that the selected hydrocortisone-loaded mixed-micelle hydrogel improved the status of the disease.",
+    "detail": "abstract reports improvement in the disease status, supporting the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "hydrocortisone",
+   "object": "osteocartilagenous tissue",
+   "text": "Intra-articular corticosteroid injections, including hydrocortisone, carry a high risk of secondary central adrenal suppression.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 39430736; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39430736",
+    "quote": "Secondary adrenal insufficiency is a life-threatening condition that may arise in the setting of iatrogenic Cushing syndrome.",
+    "detail": "Directly states the risk of secondary central adrenal suppression from intra-articular corticosteroid injections."
+   },
+   "recheck": {
+    "off_target_quote": "Secondary adrenal insufficiency is a life-threatening condition that may arise in the setting of iatrogenic Cushing syndrome."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "hydrocortisone",
+   "object": "osteoarthritis",
+   "text": "Hydrocortisone may be worth investigating for osteoarthritis due to its association with NR3C1, a gene linked to the disease, and its potential as a treatment in animal models.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 37072059",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37072059",
+    "quote": "In vivo results showed that the selected hydrocortisone-loaded mixed-micelle hydrogel improved the status of the disease.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39430736",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37072059",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "In vivo results showed that the selected hydrocortisone-loaded mixed-micelle hydrogel improved the status of the disease."
+     },
+     {
+      "id": "P3",
+      "pmid": "35087332",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: benefit in PMID 37072059"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39430736",
+   "title": "Iatrogenic Cushing Syndrome and Adrenal Suppression Presenting as Perimenopause.",
+   "journal": "JCEM case reports",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39430736/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37072059",
+   "title": "Ultrasound-responsive hyaluronic acid hydrogel of hydrocortisone to treat osteoarthritis.",
+   "journal": "International journal of biological macromolecules",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37072059/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35087332",
+   "title": "Low-Dose Perioperative Corticosteroids Can Be Administered Without Additional Morbidity in Patients Undergoing Bilateral Total Knee Replacement: A Retrospective Follow-up Study of a Randomized Controlled Trial.",
+   "journal": "HSS journal : the musculoskeletal journal of Hospital for Special Surgery",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35087332/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39105347",
+   "title": "Synovial expression of glucocorticoid receptor parallels fibroblast activation in patients with rheumatoid arthritis.",
+   "journal": "European journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39105347/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38779430",
+   "title": "Network Analysis of Osteoarthritis Progression Using a Steiner Minimal Tree Algorithm.",
+   "journal": "Journal of inflammation research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38779430/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40995703",
+   "title": "Glucocorticoid receptor polymorphisms and bone mineral density in patients receiving conventional glucocorticoid replacement.",
+   "journal": "Endokrynologia Polska",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40995703/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34601003",
+   "title": "Stress-induced glucocorticoids alter the Leydig cells' timing and steroidogenesis-related systems.",
+   "journal": "Molecular and cellular endocrinology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34601003/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "27219496",
+   "title": "AMERICAN ASSOCIATION OF CLINICAL ENDOCRINOLOGISTS AND AMERICAN COLLEGE OF ENDOCRINOLOGY COMPREHENSIVE CLINICAL PRACTICE GUIDELINES FOR MEDICAL CARE OF PATIENTS WITH OBESITY.",
+   "journal": "Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27219496/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32423484",
+   "title": "Sex hormone-binding globulin and arthritis: a Mendelian randomization study.",
+   "journal": "Arthritis research & therapy",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32423484/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "6220224",
+   "title": "Androgen excess in cystic acne.",
+   "journal": "The New England journal of medicine",
+   "year": 1983,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6220224/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "6540595",
+   "title": "Endocrine and clinical consequences of combination tamoxifen-aminoglutethimide in postmenopausal breast cancer.",
+   "journal": "British journal of cancer",
+   "year": 1984,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6540595/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "27872236",
+   "title": "Preclinical and Early Clinical Profile of a Highly Selective and Potent Oral Inhibitor of Aldosterone Synthase (CYP11B2).",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27872236/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T12:12:58+00:00"
+ }
+}

@@ -1,43 +1,18 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, Route, Routes, useNavigate, useParams } from 'react-router-dom'
+import { Link, Navigate, Route, Routes, useNavigate, useParams } from 'react-router-dom'
+import { AccountsPage, ActivityPage } from './admin'
 import { createPrediction, getCandidate, getDiseases } from './api'
+import { AuthProvider, ForcedPasswordChange, LoginPage, useAuth } from './auth'
+import { ErrorPanel, Layout } from './layout'
+import ProfilePage from './profile'
+import EvidenceExplorer from './EvidenceExplorer'
+import CandidateCompare from './CandidateCompare'
 
 const TIER_LABEL = { A: 'Tier A', B: 'Tier B', C: 'Tier C' }
 const WARNING_LABEL = {
   few_known_uses: 'Few known uses',
   possible_duplicate_form: 'Possible duplicate form',
   no_shared_genes: 'No shared genes',
-}
-
-function Brand() {
-  return (
-    <Link className="brand" to="/" aria-label="ATHAR home">
-      <img src="/athar-mark.png" alt="" width="58" height="20" />
-      <span className="brand-name">
-        <strong lang="ar" dir="rtl">أثر</strong>
-        <small>ATHAR</small>
-      </span>
-    </Link>
-  )
-}
-
-function Layout({ children }) {
-  return (
-    <div className="app-shell">
-      <header className="topbar">
-        <Brand />
-        <nav>
-          <Link to="/">New analysis</Link>
-          <span className="mode"><i aria-hidden="true" />Research mode</span>
-        </nav>
-      </header>
-      <main>{children}</main>
-      <footer>
-        <span lang="ar" dir="rtl">أثر</span>
-        <span>ATHAR, an explainable drug-repurposing research platform. Capstone project, Al Hussein Technical University.</span>
-      </footer>
-    </div>
-  )
 }
 
 function Warning({ children }) {
@@ -51,10 +26,6 @@ function Warning({ children }) {
 
 function Tier({ value }) {
   return <span className={`tier tier-${value?.toLowerCase()}`}>{TIER_LABEL[value] || value}</span>
-}
-
-function ErrorPanel({ message }) {
-  return <div className="error-panel" role="alert">{message}</div>
 }
 
 /* ---------------------------------------------------------------- Home */
@@ -89,7 +60,7 @@ function Home() {
       <section className="hero">
         <img className="hero-logo" src="/athar-logo-full.png" alt="ATHAR logo" width="110" height="152" />
         <div>
-          <h1>Which approved drugs could treat this disease?</h1>
+          <h1>Explore research candidates for drug repurposing</h1>
           <p>
             Pick a disease. ATHAR ranks approved, non-withdrawn drugs with a graph neural network
             trained on the OptimusKG knowledge graph, then shows the shared genes that link each
@@ -157,7 +128,7 @@ function Home() {
         <article className="pending">
           <span className="step">3</span>
           <h3>Validate</h3>
-          <p>Checking each claim against scientific literature. Coming in Phase 5.</p>
+          <p>For 500 of 1,000 candidates, ATHAR has generated literature-based explanations and automated claim checks. Results require expert review.</p>
         </article>
       </section>
 
@@ -222,12 +193,15 @@ function Results() {
                 <div><span className="cell-label">Known uses </span>{c.training_indications}</div>
                 <div><span className="cell-label">Shared genes </span>{c.shared_gene_paths}</div>
                 <div className="flags">
-                  {c.warnings.length === 0 ? <span className="muted">None</span> :
+                  {c.confidence_level && <ConfidenceBadge level={c.confidence_level} />}
+                  <LiteratureBadge value={c.literature_evidence} />
+                  {c.warnings.length === 0 ? (!c.confidence_level && <span className="muted">None</span>) :
                     c.warnings.map((w) => <span key={w.code} className={`flag flag-${w.code}`}>{WARNING_LABEL[w.code] || w.code}</span>)}
                 </div>
               </Link>
             ))}
           </div>
+          <CandidateCompare candidates={data.candidates} />
           <p className="note">
             Scores are model ranking scores, not probabilities, and only compare drugs inside this list.
             Known uses is how many diseases the drug already treats in the graph; drugs with very few are ranked less reliably.
@@ -237,6 +211,141 @@ function Results() {
         </>
       )}
     </Layout>
+  )
+}
+
+/* ------------------------------------------------------------- Phase 5 */
+
+const STATUS_LABEL = {
+  supported: 'Supported',
+  partially_supported: 'Partially supported',
+  unsupported: 'Unsupported',
+}
+const CLAIM_TYPE = {
+  drug_gene: 'Drug and gene',
+  gene_disease: 'Gene and disease',
+  mechanism: 'Mechanism',
+  literature: 'Literature',
+  hypothesis: 'Hypothesis',
+}
+const COMPONENT_LABEL = {
+  tier: 'disease tier',
+  claim_support: 'claim support',
+  direct_literature: 'direct literature',
+  warnings: 'review warnings',
+  contradiction: 'contradictions',
+}
+
+const LITERATURE_LABEL = {
+  supported: 'Published evidence',
+  mixed: 'Mixed evidence',
+  limited: 'Limited evidence',
+  contradicted: 'Contradicted',
+}
+
+function LiteratureBadge({ value }) {
+  if (!LITERATURE_LABEL[value]) return null
+  return <span className={`lit lit-${value}`}>{LITERATURE_LABEL[value]}</span>
+}
+
+function ConfidenceBadge({ level }) {
+  return <span className={`confidence confidence-${level?.toLowerCase()}`}>{level} confidence</span>
+}
+
+function Phase5({ data }) {
+  if (!data.phase5_status) {
+    return (
+      <section className="detail-grid">
+        <article className="detail-section pending">
+          <h2>Written explanation</h2>
+          <p>Phase 5 analysis is not available for this candidate. Its ranking and shared-gene paths remain research hypotheses, not validated treatment evidence.</p>
+        </article>
+        <article className="detail-section pending">
+          <h2>Claim validation and literature</h2>
+          <p>No claim-level literature review has been generated for this candidate. Do not interpret missing analysis as negative or positive evidence.</p>
+        </article>
+      </section>
+    )
+  }
+
+  if (data.phase5_status !== 'ok') {
+    return (
+      <section className="detail-section pending">
+        <h2>Phase 5 analysis incomplete</h2>
+        <p>ATHAR could not produce sufficient evidence for a written explanation. This does not establish that the drug is ineffective.</p>
+        {data.phase5_notes.map((note, i) => <p key={i}>{note}</p>)}
+      </section>
+    )
+  }
+
+  const counts = data.claims.reduce((acc, c) => ({ ...acc, [c.status]: (acc[c.status] || 0) + 1 }), {})
+  const paperUrl = Object.fromEntries(data.literature.map((p) => [p.pmid, p.url]))
+  const components = Object.entries(data.confidence?.components || {})
+    .filter(([, v]) => v !== 0)
+    .map(([k, v]) => `${COMPONENT_LABEL[k] || k} ${v > 0 ? '+' : ''}${v}`)
+    .join(', ')
+
+  return (
+    <>
+      <section className="detail-section">
+        <div className="section-title-row">
+          <h2>Written explanation</h2>
+          {data.confidence && <ConfidenceBadge level={data.confidence.level} />}
+        </div>
+        <p className="section-sub">
+          Generated by a language model using graph facts and retrieved abstracts. Automated claim checks are imperfect; this is not clinically validated evidence.
+        </p>
+        <p className="explanation">{data.explanation || 'No claim passed validation, so no explanation is shown.'}</p>
+        <p className="note">
+          {data.claims.length} claims: {counts.supported || 0} supported, {counts.partially_supported || 0} partially supported, {counts.unsupported || 0} unsupported.
+          {data.confidence && <> Confidence {data.confidence.points} points ({components || 'no adjustments'}).</>}
+          {data.generated_by && <> Model: {data.generated_by}.</>}
+        </p>
+      </section>
+
+      <section className="detail-section">
+        <h2>Claim validation</h2>
+        <p className="section-sub">ATHAR applies automated checks to statements against the graph and retrieved abstracts. A 'Supported' label means the automated checker accepted the claim; it is not independent scientific confirmation.</p>
+        <ol className="claims">
+          {data.claims.map((c) => (
+            <li key={c.id} className={`claim claim-${c.status}`}>
+              <div className="claim-head">
+                <span className={`status status-${c.status}`}>{STATUS_LABEL[c.status] || c.status}</span>
+                <span className="claim-type">{CLAIM_TYPE[c.type] || c.type}</span>
+                {c.evidence_ids.length > 0 && <span className="claim-ids">{c.evidence_ids.join(', ')}</span>}
+              </div>
+              <p className="claim-text">{c.text}</p>
+              <p className="claim-reason">{c.reason}</p>
+              {c.quote && (
+                <blockquote>
+                  “{c.quote}”
+                  {c.quote_pmid && <> <a href={paperUrl[c.quote_pmid] || `https://pubmed.ncbi.nlm.nih.gov/${c.quote_pmid}/`} target="_blank" rel="noopener noreferrer">PMID {c.quote_pmid}</a></>}
+                </blockquote>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="detail-section">
+        <h2>Literature</h2>
+        {data.literature.length === 0 ? (
+          <p className="empty">No abstracts were included in this Phase 5 result. This does not mean that no relevant research exists.</p>
+        ) : (
+          <ul className="papers">
+            {data.literature.map((p) => (
+              <li key={p.pmid}>
+                <span className="paper-id">{p.id}</span>
+                <span>
+                  <a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a>
+                  <small>{p.source}{p.year ? `, ${p.year}` : ''} · PMID {p.pmid}</small>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    </>
   )
 }
 
@@ -305,6 +414,11 @@ function Candidate() {
           <div><dt>Known uses in graph</dt><dd>{data.training_indications}</dd></div>
           <div><dt>Shared genes</dt><dd>{data.shared_gene_paths}</dd></div>
           <div><dt>Disease confidence</dt><dd><Tier value={data.confidence_tier} /></dd></div>
+          {data.confidence && <div><dt>Overall confidence</dt><dd><ConfidenceBadge level={data.confidence.level} /></dd></div>}
+          {data.literature_evidence && (
+            <div><dt>Published studies in this disease</dt><dd>{LITERATURE_LABEL[data.literature_evidence]
+              ? <LiteratureBadge value={data.literature_evidence} /> : <span className="muted">None found</span>}</dd></div>
+          )}
         </dl>
         {data.warnings.length > 0 && (
           <ul className="warning-list">
@@ -315,10 +429,14 @@ function Candidate() {
         )}
       </section>
 
+      <Phase5 data={data} />
+
+      <EvidenceExplorer data={data} />
+
       <section className="detail-section">
         <h2>Shared genes</h2>
         <p className="section-sub">
-          Genes the drug acts on that are also linked to {data.disease.name} in the graph the model was trained on, strongest disease evidence first.
+          Recorded drug–gene relationships and gene–disease associations in the model's graph, ordered by disease association score. These paths do not prove a therapeutic mechanism.
         </p>
         {data.evidence.length === 0 ? (
           <p className="empty">No shared gene was found for this pair. That is a limit of the graph and method, not proof that no biological link exists.</p>
@@ -327,21 +445,6 @@ function Candidate() {
             {data.evidence.map((g) => <GenePath key={g.gene_id} gene={g} drugName={data.drug_name} diseaseName={data.disease.name} />)}
           </div>
         )}
-      </section>
-
-      <section className="detail-grid">
-        <article className="detail-section pending">
-          <h2>Written explanation</h2>
-          <p>{data.explanation || 'A plain-language explanation generated from these genes will appear here once the language-model step is connected in Phase 5.'}</p>
-        </article>
-        <article className="detail-section pending">
-          <h2>Claim validation and literature</h2>
-          <p>
-            {data.claims.length || data.literature.length
-              ? `${data.claims.length} claims, ${data.literature.length} sources`
-              : 'Each claim will be marked supported, partially supported or unsupported against published studies in Phase 5.'}
-          </p>
-        </article>
       </section>
 
       <section className="detail-section limits">
@@ -354,13 +457,38 @@ function Candidate() {
   )
 }
 
-export default function App() {
+/* ------------------------------------------------------------- Routing */
+
+function Gate() {
+  const { user } = useAuth()
+
+  // The server checks every request too; these checks only decide what to show.
+  if (user === undefined) return <div className="auth-page"><p className="muted">Loading…</p></div>
+  if (user === null) return <LoginPage />
+  if (user.must_change_password) return <ForcedPasswordChange />
+
+  const adminOnly = (page) => (user.role === 'admin'
+    ? page
+    : <Layout><ErrorPanel message="This page is for administrators." /></Layout>)
+
   return (
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/results/:diseaseId" element={<Results />} />
       <Route path="/candidate/:candidateId" element={<Candidate />} />
+      <Route path="/profile" element={<ProfilePage />} />
+      <Route path="/admin" element={<Navigate to="/admin/accounts" replace />} />
+      <Route path="/admin/accounts" element={adminOnly(<AccountsPage />)} />
+      <Route path="/admin/activity" element={adminOnly(<ActivityPage />)} />
       <Route path="*" element={<Layout><ErrorPanel message="This page doesn't exist. Go back to the disease list." /><p><Link className="back" to="/">Back to diseases</Link></p></Layout>} />
     </Routes>
+  )
+}
+
+export default function App() {
+  return (
+    <AuthProvider>
+      <Gate />
+    </AuthProvider>
   )
 }

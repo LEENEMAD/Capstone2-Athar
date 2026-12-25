@@ -1,0 +1,212 @@
+{
+ "candidate_id": "EFO_0000501__CHEMBL1201583",
+ "disease_id": "EFO_0000501",
+ "disease_name": "follicular thyroid carcinoma",
+ "drug_id": "CHEMBL1201583",
+ "drug_name": "bevacizumab",
+ "explanation": "Bevacizumab inhibits VEGFA. Bevacizumab, an anti-VEGFA agent, has been used in the treatment of various cancers, including colorectal cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "bevacizumab",
+   "object": "VEGFA",
+   "text": "Bevacizumab inhibits VEGFA.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor VEGFA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor VEGFA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "VEGFA",
+   "object": "follicular thyroid carcinoma",
+   "text": "VEGFA is associated with follicular thyroid carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: VEGFA associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: VEGFA associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "bevacizumab",
+   "object": "VEGFA",
+   "text": "Bevacizumab, an anti-VEGFA agent, has been used in the treatment of various cancers, including colorectal cancer.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26775688",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26775688",
+    "quote": "The first VEGFA inhibitor, bevacizumab, was approved by the US Food and Drug Administration in 2004 for the first-line treatment of metastatic colorectal cancer",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "VEGFA",
+   "object": "follicular thyroid carcinoma",
+   "text": "VEGFA levels are significantly higher in dogs with follicular thyroid carcinoma compared to healthy dogs.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35370210",
+    "quote": "",
+    "detail": "The abstract does not compare VEGFA levels between dogs with follicular thyroid carcinoma and healthy dogs."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "bevacizumab",
+   "object": "follicular thyroid carcinoma",
+   "text": "Given the association of VEGFA with follicular thyroid carcinoma and the efficacy of bevacizumab in inhibiting VEGFA, bevacizumab may be a potential therapeutic option for follicular thyroid carcinoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36388462",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36388462",
+   "title": "Optical diagnostic imaging and therapy for thyroid cancer.",
+   "journal": "Materials today. Bio",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36388462/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35370210",
+   "title": "Serum vascular endothelial growth factor in dogs with various proliferative diseases.",
+   "journal": "The Journal of veterinary medical science",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35370210/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "18509004",
+   "title": "Interactions between sphingosine-1-phosphate and vascular endothelial growth factor signalling in ML-1 follicular thyroid carcinoma cells.",
+   "journal": "Endocrine-related cancer",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18509004/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "26775688",
+   "title": "Ten years of anti-vascular endothelial growth factor therapy.",
+   "journal": "Nature reviews. Drug discovery",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26775688/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:38:06+00:00"
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "candidate_id": "MONDO_0000873__CHEMBL1201129",
+ "disease_id": "MONDO_0000873",
+ "disease_name": "lymphoblastic lymphoma",
+ "drug_id": "CHEMBL1201129",
+ "drug_name": "decitabine",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "T-cell lymphoblastic lymphoma",
+   "text": "Decitabine has shown favorable responses in treating T-cell lymphoblastic lymphoma, as evidenced by a case of a 19-year-old adolescent with relapsed T-cell lymphoblastic lymphoma who achieved a dramatic response to venetoclax and decitabine.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 33480649; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33480649",
+    "quote": "The patient was treated with venetoclax and decitabine and achieved a dramatic response.",
+    "detail": "Directly states the patient achieved a dramatic response to the treatment."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "T-cell lymphoblastic lymphoma",
+   "text": "Decitabine, combined with a modified-CAG regimen, induced complete remission in a patient with primary mediastinal neoplasm from early T-cell precursors.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CAG",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "decitabine",
+   "object": "T-cell lymphoblastic lymphoma",
+   "text": "Given the favorable responses in multiple clinical and preclinical settings, decitabine warrants further investigation as a potential therapeutic agent for T-cell lymphoblastic lymphoma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 33480649",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "33480649",
+    "quote": "The BCL-2 inhibitor venetoclax combined with hypomethylating agents like decitabine, has shown favorable responses in elderly patients with acute myeloid leukemia.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33480649",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The BCL-2 inhibitor venetoclax combined with hypomethylating agents like decitabine, has shown favorable responses in elderly patients with acute myeloid leukemia."
+     },
+     {
+      "id": "P2",
+      "pmid": "31507324",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36765607",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Altogether, we here delivered pre-clinical proof of the potential use of decitabine as a new therapeutic agent in T-LBL."
+     },
+     {
+      "id": "P4",
+      "pmid": "37583856",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "We report the therapeutic effect of decitabine, a hypomethylating agent (HMA), in patients with concurrent bilineage hematologic malignancies and suggest that further studies are required to evaluate the therapeutic effect of HMAs on both lymphoid and bilineage hematologic malignancies."
+     },
+     {
+      "id": "P5",
+      "pmid": "40014082",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 33480649, 36765607, 37583856"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33480649",
+   "title": "Venetoclax and Decitabine in Pediatric Refractory T-cell Lymphoblastic Lymphoma.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33480649/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31507324",
+   "title": "Decitabine-containing G-CSF priming regimen overcomes resistance of primary mediastinal neoplasm from early T-cell precursors to conventional chemotherapy: a case report.",
+   "journal": "OncoTargets and therapy",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31507324/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36765607",
+   "title": "Pre-Clinical Evaluation of the Hypomethylating Agent Decitabine for the Treatment of T-Cell Lymphoblastic Lymphoma.",
+   "journal": "Cancers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36765607/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37583856",
+   "title": "Acute myelomonocytic leukemia and T-lymphoblastic lymphoma as simultaneous bilineage hematologic malignancy treated with decitabine: A case report.",
+   "journal": "World journal of clinical cases",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37583856/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40014082",
+   "title": "Efficacy and mechanism of the XPO1 inhibitor selinexor combined with decitabine in T-cell lymphoblastic lymphoma.",
+   "journal": "Annals of hematology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40014082/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T15:02:28+00:00"
+ }
+}

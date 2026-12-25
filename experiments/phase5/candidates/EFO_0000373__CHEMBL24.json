@@ -1,0 +1,309 @@
+{
+ "candidate_id": "EFO_0000373__CHEMBL24",
+ "disease_id": "EFO_0000373",
+ "disease_name": "congestive heart failure",
+ "drug_id": "CHEMBL24",
+ "drug_name": "atenolol",
+ "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with congestive heart failure.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atenolol",
+   "object": "ADRB1",
+   "text": "Atenolol antagonizes ADRB1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist ADRB1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist ADRB1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRB1",
+   "object": "congestive heart failure",
+   "text": "ADRB1 is associated with congestive heart failure.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "atenolol",
+   "object": "ADRB1",
+   "text": "Atenolol's mechanism involves antagonizing the beta-1 adrenergic receptor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "matches a mechanism whose source text is incomplete",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "9990650",
+    "quote": "",
+    "detail": "None of the abstracts directly mention atenolol's mechanism involving beta-1 adrenergic receptor antagonism."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "atenolol",
+   "object": "congestive heart failure",
+   "text": "Atenolol is effective in lowering blood pressure and improving signs and symptoms associated with congestive heart failure.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "2864229",
+    "quote": "",
+    "detail": "Abstract does not mention atenolol's effectiveness in lowering blood pressure or improving signs and symptoms associated with congestive heart failure."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "atenolol",
+   "object": "congestive heart failure",
+   "text": "Atenolol may be worth investigating further for its potential in managing congestive heart failure, given its association with ADRB1 and its efficacy in related conditions.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "9990650",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "10684474",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "2864229",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "33062291",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "9990650",
+   "title": "Pharmacology of nebivolol.",
+   "journal": "Pharmacological research",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9990650/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "10684474",
+   "title": "A Therapeutic Commentary.",
+   "journal": "Journal of cardiovascular pharmacology and therapeutics",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10684474/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "2864229",
+   "title": "Enalapril in hypertension and congestive heart failure. Overall review of efficacy and safety.",
+   "journal": "Drugs",
+   "year": 1985,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2864229/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33062291",
+   "title": "Acquired left-to-right shunting through a valve-incompetent foramen ovale in a cat with hypertrophic cardiomyopathy and congestive heart failure.",
+   "journal": "JFMS open reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33062291/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "29768300",
+   "title": "The hemodynamic response to constant dobutamine infusion: the effect of ADRB1 389 polymorphism and sex.",
+   "journal": "Pharmacogenetics and genomics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29768300/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "26879662",
+   "title": "Impact of the \u03b2-1 adrenergic receptor polymorphism on tolerability and efficacy of bisoprolol therapy in Korean heart failure patients: association between \u03b2 adrenergic receptor polymorphism and bisoprolol therapy in heart failure (ABBA) study.",
+   "journal": "The Korean journal of internal medicine",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26879662/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31624248",
+   "title": "Chronic stress promotes gastric cancer progression and metastasis: an essential role for ADRB2.",
+   "journal": "Cell death & disease",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31624248/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40160309",
+   "title": "Association between beta-1-adrenoceptor blockade and risk of Raynaud's phenomenon: Mendelian randomisation study.",
+   "journal": "Journal of scleroderma and related disorders",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40160309/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "17361123",
+   "title": "Evidence for coexistence of three beta-adrenoceptor subtypes in human peripheral lymphocytes.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17361123/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "17336757",
+   "title": "Arginine 16 glycine beta2-adrenoceptor polymorphism and cardiovascular structure and function in patients with heart failure.",
+   "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17336757/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "18615004",
+   "title": "beta-adrenergic receptor gene polymorphisms and beta-blocker treatment outcomes in hypertension.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18615004/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T23:16:21+00:00"
+ }
+}

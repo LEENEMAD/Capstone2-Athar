@@ -1,0 +1,226 @@
+{
+ "candidate_id": "EFO_0003931__CHEMBL923",
+ "disease_id": "EFO_0003931",
+ "disease_name": "bone fracture",
+ "drug_id": "CHEMBL923",
+ "drug_name": "risedronic acid",
+ "explanation": "Risedronic acid inhibits PTGS2. Risedronic acid has been shown to reduce the risk of fracture at the femoral level in patients with established osteoporosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "risedronic acid",
+   "object": "PTGS2",
+   "text": "Risedronic acid inhibits PTGS2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FDPS [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FDPS [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PTGS2",
+   "object": "bone fracture",
+   "text": "PTGS2 is associated with bone fracture.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P1",
+    "P3"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: PTGS2 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PTGS2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "risedronic acid",
+   "object": "FDPS",
+   "text": "Risedronic acid is an inhibitor of FDPS.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "15903353",
+    "quote": "",
+    "detail": "The abstract does not mention FDPS or risedronic acid as an inhibitor of FDPS."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "risedronic acid",
+   "object": "bone fracture",
+   "text": "Risedronic acid has been shown to reduce the risk of fracture at the femoral level in patients with established osteoporosis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15903353",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15903353",
+    "quote": "Only alendronic acid and risedronic acid have also been shown to reduce the risk of fracture at the femoral level, but they are contraindicated in patients with upper gastrointestinal diseases.",
+    "detail": "Directly states that risedronic acid reduces the risk of femoral fractures."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "risedronic acid",
+   "object": "bone fracture",
+   "text": "Risedronic acid may be effective in preventing bone fractures by inhibiting PTGS2 and FDPS.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 15903353",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "15903353",
+    "quote": "All these drugs are able to prevent new vertebral fractures in patients with established osteoporosis.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15903353",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "All these drugs are able to prevent new vertebral fractures in patients with established osteoporosis."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 15903353"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15903353",
+   "title": "Pharmacological management of severe postmenopausal osteoporosis.",
+   "journal": "Drugs & aging",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15903353/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40754702",
+   "title": "COX-2 in Fracture Callus Chondro-Osseous Junction Osteoclasts Regulates Chondrocyte Hypertrophy and Callus Vasculogenesis.",
+   "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40754702/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41101073",
+   "title": "Shangke Jiegu tablet enhances callus formation during fracture repair by promoting angiogenesis-osteogenesis coupling via PTGS2-PGE2/EP4 axis.",
+   "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41101073/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36575527",
+   "title": "Nebulization of risedronate alleviates airway obstruction and inflammation of chronic obstructive pulmonary diseases via suppressing prenylation-dependent RAS/ERK/NF-\u03baB and RhoA/ROCK1/MLCP signaling.",
+   "journal": "Respiratory research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36575527/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40008422",
+   "title": "Tetranuclear and dinuclear Cu(II) complexes with risedronate as anti-Trypanosoma cruzi and anti-Leishmania mexicana agents. Synthesis, crystal structures, and biological evaluation.",
+   "journal": "Dalton transactions (Cambridge, England : 2003)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40008422/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T01:02:04+00:00"
+ }
+}

@@ -1,0 +1,349 @@
+{
+ "candidate_id": "EFO_0000182__CHEMBL1637",
+ "disease_id": "EFO_0000182",
+ "disease_name": "hepatocellular carcinoma",
+ "drug_id": "CHEMBL1637",
+ "drug_name": "gemcitabine",
+ "explanation": "Gemcitabine inhibits POLD1, the catalytic subunit of DNA polymerase delta. Gemcitabine inhibits POLE, the catalytic subunit of DNA polymerase epsilon. POLD1 is associated with hepatocellular carcinoma. POLE is associated with hepatocellular carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "POLD1",
+   "text": "Gemcitabine inhibits POLD1, the catalytic subunit of DNA polymerase delta.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "POLE",
+   "text": "Gemcitabine inhibits POLE, the catalytic subunit of DNA polymerase epsilon.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLE [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLE [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "POLD1",
+   "object": "hepatocellular carcinoma",
+   "text": "POLD1 is associated with hepatocellular carcinoma.",
+   "evidence": [
+    "G1",
+    "G6",
+    "G7"
+   ],
+   "status": "supported",
+   "reason": "graph: POLD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "POLE",
+   "object": "hepatocellular carcinoma",
+   "text": "POLE is associated with hepatocellular carcinoma.",
+   "evidence": [
+    "G2",
+    "P9"
+   ],
+   "status": "supported",
+   "reason": "graph: POLE associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLE associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "gemcitabine",
+   "object": "hepatocellular carcinoma",
+   "text": "Gemcitabine has shown potential as a treatment for hepatocellular carcinoma, especially in combination with other therapies.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35809836",
+    "quote": "",
+    "detail": "Abstract does not mention gemcitabine for hepatocellular carcinoma."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "gemcitabine",
+   "object": "hepatocellular carcinoma",
+   "text": "Gemcitabine may be effective in treating hepatocellular carcinoma by targeting DNA polymerase enzymes involved in DNA replication and repair.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 30353932",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "30353932",
+    "quote": "Gemcitabine showed a synergetic effect with hYP7-DC in vitro and in vivo.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35809836",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30353932",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Gemcitabine showed a synergetic effect with hYP7-DC in vitro and in vivo."
+     },
+     {
+      "id": "P3",
+      "pmid": "33532180",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32916254",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39046434",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This study aims to evaluate the efficiency of co-treating gemcitabine and silver nanoparticles in treating hepatocellular carcinoma."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 30353932, 39046434"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35809836",
+   "title": "Clinical treatment of cholangiocarcinoma: an updated comprehensive review.",
+   "journal": "Annals of hepatology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35809836/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30353932",
+   "title": "Glypican-3-Specific Antibody Drug Conjugates Targeting Hepatocellular Carcinoma.",
+   "journal": "Hepatology (Baltimore, Md.)",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30353932/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33532180",
+   "title": "Recent advances in drug delivery systems for targeting cancer stem cells.",
+   "journal": "Acta pharmaceutica Sinica. B",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33532180/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32916254",
+   "title": "PI3K/AKT/mTOR pathway-related long non-coding RNAs: roles and mechanisms in hepatocellular carcinoma.",
+   "journal": "Pharmacological research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32916254/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39046434",
+   "title": "Gemcitabine and synthesized silver nanoparticles impact on chemically induced hepatocellular carcinoma in male rats.",
+   "journal": "International journal of immunopathology and pharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39046434/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "21372597",
+   "title": "Significance of DNA polymerase delta catalytic subunit p125 induced by mutant p53 in the invasive potential of human hepatocellular carcinoma.",
+   "journal": "Oncology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21372597/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34868924",
+   "title": "Elevated DNA Polymerase Delta 1 Expression Correlates With Tumor Progression and Immunosuppressive Tumor Microenvironment in Hepatocellular Carcinoma.",
+   "journal": "Frontiers in oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34868924/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31750734",
+   "title": "Inactivating Mutations in Exonuclease and Polymerase Domains in DNA Polymerase Delta Alter Sensitivities to Inhibitors of dNTP Synthesis.",
+   "journal": "DNA and cell biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31750734/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35812186",
+   "title": "Increased DNA Polymerase Epsilon Catalytic Subunit Expression Predicts Tumor Progression and Modulates Tumor Microenvironment of Hepatocellular Carcinoma.",
+   "journal": "Journal of Cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35812186/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36465268",
+   "title": "ESPL1 is Elevated in Hepatocellular Carcinoma and Predicts Prognosis.",
+   "journal": "International journal of general medicine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36465268/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39632053",
+   "title": "[Renal Pelvic Cancer with Inferior Vena Cava Tumor Thrombus: A Case Report].",
+   "journal": "Hinyokika kiyo. Acta urologica Japonica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39632053/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "41794844",
+   "title": "DNA Repair gene alterations and efficacy from gemcitabine and nab-paclitaxel with/without durvalumab and tremelimumab in metastatic pancreatic ductal adenocarcinoma.",
+   "journal": "Nature communications",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41794844/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T19:38:40+00:00"
+ }
+}

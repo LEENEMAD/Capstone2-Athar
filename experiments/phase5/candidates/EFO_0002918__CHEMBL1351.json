@@ -1,0 +1,167 @@
+{
+ "candidate_id": "EFO_0002918__CHEMBL1351",
+ "disease_id": "EFO_0002918",
+ "disease_name": "rhabdomyosarcoma",
+ "drug_id": "CHEMBL1351",
+ "drug_name": "carboplatin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "carboplatin",
+   "object": "rhabdomyosarcoma",
+   "text": "Carboplatin is used in the treatment of rhabdomyosarcoma, with a regimen called HD-ICE.",
+   "evidence": [
+    "P1",
+    "P2",
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HD-ICE",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "carboplatin",
+   "object": "rhabdomyosarcoma",
+   "text": "Carboplatin is part of the HD-ICE regimen, which has shown significant progression-free survival in rhabdomyosarcoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HD-ICE",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "carboplatin",
+   "object": "rhabdomyosarcoma",
+   "text": "Given its use in the HD-ICE regimen and the observed survival benefits, carboplatin warrants further investigation for rhabdomyosarcoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HD-ICE",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34983148",
+   "title": "High-dose Chemotherapy Response in Adults with Relapsed/Refractory Small Round Cell Tumours.",
+   "journal": "Journal of the College of Physicians and Surgeons--Pakistan : JCPSP",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34983148/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30949355",
+   "title": "Rhabdomyosarcoma of the uterus with multiple metastases in a post-menopausal woman.",
+   "journal": "Oxford medical case reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30949355/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23050743",
+   "title": "What is new in rhabdomyosarcoma management in children?",
+   "journal": "Paediatric drugs",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23050743/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "26150380",
+   "title": "Relapse after localized rhabdomyosarcoma: Evaluation of the efficacy of second-line chemotherapy.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26150380/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19826134",
+   "title": "Long-term evaluation of Ifosfamide-related nephrotoxicity in children.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19826134/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:05:23+00:00"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "candidate_id": "EFO_0003047__CHEMBL2109092",
+ "disease_id": "EFO_0003047",
+ "disease_name": "hepatitis C virus infection",
+ "drug_id": "CHEMBL2109092",
+ "drug_name": "epoetin beta",
+ "explanation": "Epoetin beta acts as an agonist on EPOR. EPOR is associated with hepatitis C virus infection with an evidence score of 0.35 and 3 records.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "epoetin beta",
+   "object": "EPOR",
+   "text": "Epoetin beta acts as an agonist on EPOR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist EPOR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist EPOR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "EPOR",
+   "object": "hepatitis C virus infection",
+   "text": "EPOR is associated with hepatitis C virus infection with an evidence score of 0.35 and 3 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: EPOR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: EPOR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "epoetin beta",
+   "object": "anemia",
+   "text": "Epoetin beta was compared with daprodustat in a 52-week randomized open-label phase 3 trial for anemia in Japanese patients not on dialysis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 33561857; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33561857",
+    "quote": "Daprodustat is an oral agent that stimulates erythropoiesis by inhibiting the prolyl hydroxylases which mark hypoxia-inducible factor for degradation through hydroxylation.",
+    "detail": "The abstract directly states the comparison between daprodustat and epoetin beta in a 52-week randomized open-label phase 3 trial for anemia in Japanese patients not on dialysis."
+   },
+   "recheck": {
+    "off_target_quote": "Daprodustat is an oral agent that stimulates erythropoiesis by inhibiting the prolyl hydroxylases which mark hypoxia-inducible factor for degradation through hydroxylation."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "epoetin beta",
+   "object": "hepatitis C virus infection",
+   "text": "Epoetin beta may be worth investigating for its potential to treat anemia associated with hepatitis C virus infection due to its interaction with EPOR.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33561857",
+   "title": "Daprodustat Compared with Epoetin Beta Pegol for Anemia in Japanese Patients Not on Dialysis: A 52-Week Randomized Open-Label Phase 3 Trial.",
+   "journal": "American journal of nephrology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33561857/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:59:42+00:00"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "candidate_id": "MONDO_0002009__CHEMBL1042",
+ "disease_id": "MONDO_0002009",
+ "disease_name": "major depressive disorder",
+ "drug_id": "CHEMBL1042",
+ "drug_name": "cholecalciferol",
+ "explanation": "Cholecalciferol binds to the vitamin D binding protein GC.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cholecalciferol",
+   "object": "GC",
+   "text": "Cholecalciferol binds to the vitamin D binding protein GC.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug carrier GC [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug carrier GC [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cholecalciferol",
+   "object": "decreases depressive symptoms",
+   "text": "Cholecalciferol supplementation may reduce depressive symptoms in adults, with a positive effect revealed in a meta-analysis (P1).",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: P1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "cholecalciferol",
+   "object": "ameliorates depressive-like behavior",
+   "text": "Cholecalciferol treatment abolishes depressive-like behavior in mice induced by corticosterone (P4).",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: P4",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "cholecalciferol",
+   "object": "depression",
+   "text": "Cholecalciferol may be effective in treating major depressive disorder by modulating the glucocorticoid receptor signaling pathway and reducing oxidative stress.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 31836995",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "31836995",
+    "quote": "These findings suggest that vitamin D supplementation may ameliorate symptoms of MDD, particularly in females, via a serotonin-dependent mechanism.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35816192",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31836995",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "These findings suggest that vitamin D supplementation may ameliorate symptoms of MDD, particularly in females, via a serotonin-dependent mechanism."
+     },
+     {
+      "id": "P3",
+      "pmid": "30532541",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32585162",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Cholecalciferol abolishes depressive-like behavior and hippocampal glucocorticoid receptor impairment induced by chronic corticosterone administration in mice."
+     },
+     {
+      "id": "P5",
+      "pmid": "31463580",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "These results show that cholecalciferol, similar to fluoxetine, has a potential antidepressant-like effect, which may be related to the lower ROS production."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 31836995, 32585162, 31463580"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35816192",
+   "title": "The effect of vitamin D supplementation on depressive symptoms in adults: A systematic review and meta-analysis of randomized controlled trials.",
+   "journal": "Critical reviews in food science and nutrition",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35816192/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31836995",
+   "title": "Vitamin D Supplementation Ameliorates Severity of Major Depressive Disorder.",
+   "journal": "Journal of molecular neuroscience : MN",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31836995/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30532541",
+   "title": "Vitamin D3 as adjunctive therapy in the treatment of depression in tuberculosis patients: a short-term pilot randomized double-blind controlled study.",
+   "journal": "Neuropsychiatric disease and treatment",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30532541/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32585162",
+   "title": "Cholecalciferol abolishes depressive-like behavior and hippocampal glucocorticoid receptor impairment induced by chronic corticosterone administration in mice.",
+   "journal": "Pharmacology, biochemistry, and behavior",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32585162/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31463580",
+   "title": "Effects of cholecalciferol on behavior and production of reactive oxygen species in female mice subjected to corticosterone-induced model of depression.",
+   "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31463580/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39361217",
+   "title": "Targeting glucocorticoid receptor signaling pathway for treatment of stress-related brain disorders.",
+   "journal": "Pharmacological reports : PR",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39361217/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "27796193",
+   "title": "IL6-174G > C genetic polymorphism influences antidepressant treatment outcome.",
+   "journal": "Nordic journal of psychiatry",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27796193/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34722053",
+   "title": "Vitamin D and Gastric Cancer: A Ray of Sunshine?",
+   "journal": "Cureus",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34722053/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35474389",
+   "title": "Maternal and Fetal Genetic Variation in Vitamin D Metabolism and Umbilical Cord Blood 25-Hydroxyvitamin D.",
+   "journal": "The Journal of clinical endocrinology and metabolism",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35474389/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.375,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 4 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:35:22+00:00"
+ }
+}

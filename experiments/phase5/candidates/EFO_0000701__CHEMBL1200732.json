@@ -1,0 +1,232 @@
+{
+ "candidate_id": "EFO_0000701__CHEMBL1200732",
+ "disease_id": "EFO_0000701",
+ "disease_name": "skin disease",
+ "drug_id": "CHEMBL1200732",
+ "drug_name": "amcinonide",
+ "explanation": "Amcinonide acts as an agonist on NR3C1. NR3C1 is associated with skin disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "amcinonide",
+   "object": "NR3C1",
+   "text": "Amcinonide acts as an agonist on NR3C1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "skin disease",
+   "text": "NR3C1 is associated with skin disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "amcinonide",
+   "object": "skin disease",
+   "text": "Amcinonide caused contact dermatitis in 10 patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 1834432; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "1834432",
+    "quote": "Between 1987 and 1989, 10 cases of contact dermatitis due to topical corticosteroids were detected in this way.",
+    "detail": "Directly states the number of patients who experienced contact dermatitis due to amcinonide."
+   },
+   "recheck": {
+    "off_target_quote": "Between 1987 and 1989, 10 cases of contact dermatitis due to topical corticosteroids were detected in this way."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ANXA1",
+   "object": "skin disease",
+   "text": "ANXA1 is associated with skin disease.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "amcinonide",
+   "object": "skin disease",
+   "text": "Amcinonide, by modulating NR3C1 and ANXA1, may be worth investigating for skin disease due to its previously reported effects on skin conditions.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "1834432",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "1834432",
+   "title": "Contact allergies to topical corticosteroids: 10 cases of contact dermatitis.",
+   "journal": "Contact dermatitis",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1834432/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34788475",
+   "title": "The mineralocorticoid receptor in skin disease.",
+   "journal": "British journal of pharmacology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34788475/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "28583230",
+   "title": "Differential expression of microRNAs and their possible roles in patients with chronic idiopathic urticaria and active hives.",
+   "journal": "Allergy & rhinology (Providence, R.I.)",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28583230/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33114438",
+   "title": "Cellular Function of Annexin A1 Protein Mimetic Peptide Ac2-26 in Human Skin Keratinocytes HaCaT and Fibroblast Detroit 551 Cells.",
+   "journal": "Nutrients",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33114438/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40409105",
+   "title": "Functional role of Annexin A1 and S100A11 in psoriasis pathogenesis: Insights from IMQ-induced models and keratinocyte modulation.",
+   "journal": "International immunopharmacology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40409105/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39640883",
+   "title": "Identification of oxidative stress-related biomarkers in uterine leiomyoma: a transcriptome-combined Mendelian randomization analysis.",
+   "journal": "Frontiers in endocrinology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39640883/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:01:58+00:00"
+ }
+}

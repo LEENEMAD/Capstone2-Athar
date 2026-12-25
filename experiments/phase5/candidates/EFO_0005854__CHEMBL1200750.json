@@ -1,0 +1,265 @@
+{
+ "candidate_id": "EFO_0005854__CHEMBL1200750",
+ "disease_id": "EFO_0005854",
+ "disease_name": "allergic rhinitis",
+ "drug_id": "CHEMBL1200750",
+ "drug_name": "promethazine",
+ "explanation": "Promethazine antagonizes the histamine receptor H1 (HRH1). The histamine receptor H1 (HRH1) is associated with allergic rhinitis. Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "promethazine",
+   "object": "HRH1",
+   "text": "Promethazine antagonizes the histamine receptor H1 (HRH1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist HRH1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist HRH1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HRH1",
+   "object": "allergic rhinitis",
+   "text": "The histamine receptor H1 (HRH1) is associated with allergic rhinitis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HRH1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HRH1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "promethazine",
+   "object": "antiallergic",
+   "text": "Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 12113215",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "12113215",
+    "quote": "First-generation antihistamines also have antiallergic, anti-inflammatory properties, as suggested by the studies with azatadine, chlorpheniramine, mepyramine, and promethazine; most other first-generation antihistamines have not been studied for these properties.",
+    "detail": "Directly states that promethazine has antiallergic, anti-inflammatory properties independent of H1-blockade activity."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "promethazine",
+   "object": "reduces allergic inflammation",
+   "text": "Promethazine can reduce mediator release from mast cells and basophils, and decrease inflammatory cell infiltration and the expression of adhesion molecules on epithelial cells.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 12113215; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "12113215",
+    "quote": "In vitro studies have shown that H1-antihistamines reduce the release of proinflammatory mediators from mast cells and basophils, the chemotaxis and activation of inflammatory cells (especially eosinophils), and the expression of adhesion molecules induced by immunological and nonimmunological stimuli in epithelial cell lines.",
+    "detail": "Directly states the effects of H1-antihistamines on mediator release and adhesion molecules."
+   },
+   "recheck": {
+    "off_target_quote": "In vitro studies have shown that H1-antihistamines reduce the release of proinflammatory mediators from mast cells and basophils, the chemotaxis and activation of inflammatory cells (especially eosinophils), and the expression of adhesion molecules induced by immunological and nonimmunological stimu"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "promethazine",
+   "object": "allergic rhinitis",
+   "text": "Promethazine may be worth investigating for its potential to reduce allergic inflammation in allergic rhinitis due to its antiallergic and anti-inflammatory properties.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 12113215",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "12113215",
+    "quote": "First-generation antihistamines also have antiallergic, anti-inflammatory properties, as suggested by the studies with azatadine, chlorpheniramine, mepyramine, and promethazine; most other first-generation antihistamines have not been studied for these properties.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "14175878",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12113215",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "First-generation antihistamines also have antiallergic, anti-inflammatory properties, as suggested by the studies with azatadine, chlorpheniramine, mepyramine, and promethazine; most other first-generation antihistamines have not been studied for these properties."
+     },
+     {
+      "id": "P3",
+      "pmid": "24791618",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38967232",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 12113215"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "14175878",
+   "title": "THE TREATMENT OF ALLERGIC RHINITIS.",
+   "journal": "Canadian Medical Association journal",
+   "year": 1964,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14175878/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12113215",
+   "title": "Antiallergic anti-inflammatory effects of H1-antihistamines in humans.",
+   "journal": "Clinical allergy and immunology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12113215/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24791618",
+   "title": "Drowsiness and motor responses to consecutive daily doses of promethazine and loratadine.",
+   "journal": "Clinical neurophysiology : official journal of the International Federation of Clinical Neurophysiology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24791618/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38967232",
+   "title": "Correlation between the expression of the iNOS, caspase-3 and \u03b1-SMA genes in the parotid glands of albino rats following the administration of two antihistamines from two different generations.",
+   "journal": "Dental and medical problems",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38967232/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "9270",
+   "title": "Antihistamines: pharmacology and clinical use.",
+   "journal": "Drugs",
+   "year": 1976,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9270/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "29298819",
+   "title": "Reduction of Motion Sickness Through Targeting Histamine N-Methyltransferase in the Dorsal Vagal Complex of the Brain.",
+   "journal": "The Journal of pharmacology and experimental therapeutics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29298819/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "1989729",
+   "title": "H1 and H2 receptor antagonists and hepatic oxygen supply-demand relationship in pigs.",
+   "journal": "Canadian journal of anaesthesia = Journal canadien d'anesthesie",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1989729/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T03:43:35+00:00"
+ }
+}

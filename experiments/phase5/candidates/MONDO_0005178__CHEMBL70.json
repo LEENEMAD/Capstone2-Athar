@@ -1,0 +1,335 @@
+{
+ "candidate_id": "MONDO_0005178__CHEMBL70",
+ "disease_id": "MONDO_0005178",
+ "disease_name": "osteoarthritis",
+ "drug_id": "CHEMBL70",
+ "drug_name": "morphine",
+ "explanation": "Morphine acts as an agonist on the opioid receptor mu 1 (OPRM1). OPRM1 is associated with osteoarthritis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "morphine",
+   "object": "OPRM1",
+   "text": "Morphine acts as an agonist on the opioid receptor mu 1 (OPRM1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist OPRM1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist OPRM1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "OPRM1",
+   "object": "osteoarthritis",
+   "text": "OPRM1 is associated with osteoarthritis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: OPRM1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: OPRM1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "morphine",
+   "object": "chronic pain relief",
+   "text": "Morphine has been used to manage chronic pain, including pain associated with osteoarthritis.",
+   "evidence": [
+    "P3",
+    "P5"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 20443648; downgraded on recheck: the source describes a combination product containing this drug",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "20443648",
+    "quote": "Morphine/naltrexone was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee participating in a randomized, double-blind, placebo-controlled, phase III study (n = 344).",
+    "detail": "Abstract reports benefit in managing chronic pain associated with osteoarthritis."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "morphine",
+   "object": "rehabilitation",
+   "text": "Morphine was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 20443648; downgraded on recheck: the source describes a combination product containing this drug",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "20443648",
+    "quote": "Morphine/naltrexone was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee participating in a randomized, double-blind, placebo-controlled, phase III study (n = 344).",
+    "detail": "abstract directly states the claim's content"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "morphine",
+   "object": "osteoarthritis",
+   "text": "Given the association of OPRM1 with osteoarthritis and the analgesic properties of morphine, morphine may be worth investigating for its potential in managing osteoarthritis pain.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 20443648; downgraded on recheck: the source describes a combination product containing this drug",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "20443648",
+    "quote": "Morphine/naltrexone was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee participating in a randomized, double-blind, placebo-controlled, phase III study (n = 344).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15907646",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12269850",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "20443648",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Morphine/naltrexone was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee participating in a randomized, double-blind, placebo-controlled, phase III study (n = 344)."
+     },
+     {
+      "id": "P4",
+      "pmid": "41932408",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "29509867",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 20443648"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15907646",
+   "title": "Oxycodone.",
+   "journal": "Journal of pain and symptom management",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15907646/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12269850",
+   "title": "Valdecoxib.",
+   "journal": "Drugs",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12269850/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20443648",
+   "title": "Morphine/naltrexone.",
+   "journal": "CNS drugs",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20443648/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41932408",
+   "title": "Quiet Knee Rehabilitation Protocol After Primary Total Knee Arthroplasty Is Associated With Lower Opioid Exposure and No Added Risks: A Retrospective Cohort Study.",
+   "journal": "The Journal of arthroplasty",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41932408/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "29509867",
+   "title": "Effect of Opioid vs Nonopioid Medications on Pain-Related Function in Patients With Chronic Back Pain or Hip or Knee Osteoarthritis Pain: The SPACE Randomized Clinical Trial.",
+   "journal": "JAMA",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29509867/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37944291",
+   "title": "OPRM1 and BDNF polymorphisms associated with a compensatory neurophysiologic signature in knee osteoarthritis patients.",
+   "journal": "Neurophysiologie clinique = Clinical neurophysiology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37944291/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "36199368",
+   "title": "Association of Mu opioid receptor (A118G) and BDNF (G196A) polymorphisms with rehabilitation-induced cortical inhibition and analgesic response in chronic osteoarthritis pain.",
+   "journal": "International journal of clinical and health psychology : IJCHP",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36199368/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "33728947",
+   "title": "Pharmacogenomics of oxycodone: a narrative literature review.",
+   "journal": "Pharmacogenomics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33728947/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "33847389",
+   "title": "Pharmacogenomics and Morphine.",
+   "journal": "Journal of clinical pharmacology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33847389/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "30466988",
+   "title": "Curcumin downregulates expression of opioid-related nociceptin receptor gene (OPRL1) in isolated neuroglia cells.",
+   "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30466988/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29055075",
+   "title": "Association Between Genetic Polymorphisms and Pain Sensitivity in Patients with Hip Osteoarthritis.",
+   "journal": "Pain practice : the official journal of World Institute of Pain",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29055075/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "33220939",
+   "title": "Intraoperative opioids are associated with improved recurrence-free survival in triple-negative breast cancer.",
+   "journal": "British journal of anaesthesia",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33220939/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:52:15+00:00"
+ }
+}

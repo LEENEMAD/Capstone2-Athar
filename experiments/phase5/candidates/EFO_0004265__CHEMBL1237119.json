@@ -1,0 +1,212 @@
+{
+ "candidate_id": "EFO_0004265__CHEMBL1237119",
+ "disease_id": "EFO_0004265",
+ "disease_name": "peripheral arterial disease",
+ "drug_id": "CHEMBL1237119",
+ "drug_name": "treprostinil",
+ "explanation": "Treprostinil targets P2RY12, a gene associated with peripheral arterial disease. P2RY12 is associated with peripheral arterial disease with an evidence score of 0.56 and 59 records. Treprostinil was used to treat ischemic pain and wounds in subjects with critical limb ischemia and peripheral arterial disease. Treprostinil was effective in treating a nonhealing saphenous vein harvest graft in a patient with peripheral arterial disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "treprostinil",
+   "object": "P2RY12",
+   "text": "Treprostinil targets P2RY12, a gene associated with peripheral arterial disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target P2RY12 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target P2RY12 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "P2RY12",
+   "object": "peripheral arterial disease",
+   "text": "P2RY12 is associated with peripheral arterial disease with an evidence score of 0.56 and 59 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: P2RY12 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: P2RY12 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "treprostinil",
+   "object": "peripheral arterial disease",
+   "text": "Treprostinil was used to treat ischemic pain and wounds in subjects with critical limb ischemia and peripheral arterial disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 16956486",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16956486",
+    "quote": "This study demonstrates that chronic, continuous subcutaneous treprostinil is safe and can be useful in the treatment of ischemic pain and wounds in subjects with CLI.",
+    "detail": "abstract directly states the drug's usefulness for the disease"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "treprostinil",
+   "object": "peripheral arterial disease",
+   "text": "Treprostinil was effective in treating a nonhealing saphenous vein harvest graft in a patient with peripheral arterial disease.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18355483",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18355483",
+    "quote": "We report the use of a continuous subcutaneous infusion of treprostinil sodium, an analog of prostacyclin, to treat a limb-threatening, nonhealing saphenous vein harvest incision site after myocardial revascularization.",
+    "detail": "Directly states the use of treprostinil for treating a nonhealing saphenous vein harvest graft."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "treprostinil",
+   "object": "peripheral arterial disease",
+   "text": "Treprostinil may be effective in treating peripheral arterial disease due to its interaction with P2RY12, a gene associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "16956486",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "18355483",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "16956486",
+   "title": "Treprostinil sodium (Remodulin), a prostacyclin analog, in the treatment of critical limb ischemia: open-label study.",
+   "journal": "Vascular",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16956486/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18355483",
+   "title": "Treatment of a nonhealing saphenous vein harvest graft with treprostinil sodium.",
+   "journal": "The Annals of thoracic surgery",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18355483/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17803810",
+   "title": "Gene sequence variations of the platelet P2Y12 receptor are associated with coronary artery disease.",
+   "journal": "BMC medical genetics",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17803810/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "19435865",
+   "title": "A field synopsis and meta-analysis of genetic association studies in peripheral arterial disease: The CUMAGAS-PAD database.",
+   "journal": "American journal of epidemiology",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19435865/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:14:40+00:00"
+ }
+}

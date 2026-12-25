@@ -1,0 +1,204 @@
+{
+ "candidate_id": "MONDO_0007915__CHEMBL1201587",
+ "disease_id": "MONDO_0007915",
+ "disease_name": "systemic lupus erythematosus",
+ "drug_id": "CHEMBL1201587",
+ "drug_name": "alemtuzumab",
+ "explanation": "Alemtuzumab is another proposition for lupus therapy.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "treatment",
+   "text": "Alemtuzumab is another proposition for lupus therapy.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 27290913",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27290913",
+    "quote": "The CD52 specific monoclonal antibody Alemtuzumab is another proposition for lupus therapy.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "risk",
+   "text": "Alemtuzumab is associated with an increased risk of progressive multifocal leukoencephalopathy (PML).",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PML",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "alemtuzumab",
+   "object": "systemic lupus erythematosus",
+   "text": "Alemtuzumab may be worth investigating for systemic lupus erythematosus due to its potential to disrupt B-T cell collaboration and induce rapid clinical improvement in refractory cases.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 41956272",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "41956272",
+    "quote": "Across multiple refractory disease settings, alemtuzumab has demonstrated the capacity to induce rapid clinical improvement and, in some cases, prolonged drug-free remission.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38642912",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41956272",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Across multiple refractory disease settings, alemtuzumab has demonstrated the capacity to induce rapid clinical improvement and, in some cases, prolonged drug-free remission."
+     },
+     {
+      "id": "P3",
+      "pmid": "27290913",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24559124",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "17119125",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 41956272"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38642912",
+   "title": "Disrupting B and T-cell collaboration in autoimmune disease: T-cell engagers versus CAR T-cell therapy?",
+   "journal": "Clinical and experimental immunology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38642912/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41956272",
+   "title": "Anti-CD52 therapy of rheumatic diseases: Revisited in the era of immune reset.",
+   "journal": "Autoimmunity reviews",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41956272/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27290913",
+   "title": "Therapeutic Interventions of Tissue Specific Autoimmune Onset in Systemic Lupus Erythematosus.",
+   "journal": "Mini reviews in medicinal chemistry",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27290913/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24559124",
+   "title": "The risk of progressive multifocal leukoencephalopathy under biological agents used in the treatment of chronic inflammatory diseases.",
+   "journal": "Inflammation & allergy drug targets",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24559124/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "17119125",
+   "title": "Development of a secondary autoimmune disorder after hematopoietic stem cell transplantation for autoimmune diseases: role of conditioning regimen used.",
+   "journal": "Blood",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17119125/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:31:00+00:00"
+ }
+}

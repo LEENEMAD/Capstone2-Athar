@@ -1,0 +1,336 @@
+{
+ "candidate_id": "EFO_0003756__CHEMBL641",
+ "disease_id": "EFO_0003756",
+ "disease_name": "autism spectrum disorder",
+ "drug_id": "CHEMBL641",
+ "drug_name": "atomoxetine",
+ "explanation": "Atomoxetine targets GRIN2B. Atomoxetine targets GRIN2A. GRIN2B is associated with autism spectrum disorder. Atomoxetine can improve repetitive behaviors in children with autism spectrum disorder.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atomoxetine",
+   "object": "GRIN2B",
+   "text": "Atomoxetine targets GRIN2B.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target GRIN2B [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target GRIN2B [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "atomoxetine",
+   "object": "GRIN2A",
+   "text": "Atomoxetine targets GRIN2A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target GRIN2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target GRIN2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "GRIN2B",
+   "object": "autism spectrum disorder",
+   "text": "GRIN2B is associated with autism spectrum disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: GRIN2B associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: GRIN2B associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "atomoxetine",
+   "object": "improvement in repetitive behaviors",
+   "text": "Atomoxetine can improve repetitive behaviors in children with autism spectrum disorder.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35246237",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35246237",
+    "quote": "atomoxetine (k = 3, RB:0.49 [0.18, 0.80])",
+    "detail": "Improvement in repetitive behaviors in children with autism spectrum disorder"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "atomoxetine",
+   "object": "reduction in hyperactivity",
+   "text": "Atomoxetine reduces hyperactivity in children and youth with autism spectrum disorder.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "32845025",
+    "quote": "",
+    "detail": "The abstract does not mention atomoxetine reducing hyperactivity in children and youth with autism spectrum disorder."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "atomoxetine",
+   "object": "autism spectrum disorder",
+   "text": "Atomoxetine may be effective in treating repetitive behaviors and hyperactivity in autism spectrum disorder due to its targeting of NMDA receptors involved in the disorder.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35246237",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35246237",
+    "quote": "atomoxetine (k = 3, RB:0.49 [0.18, 0.80])",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35246237",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "atomoxetine (k = 3, RB:0.49 [0.18, 0.80])"
+     },
+     {
+      "id": "P2",
+      "pmid": "29237331",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "33857522",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32845025",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "29389748",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Several compounds have evidence for the treatment of co-occurring symptoms in children and youth with ASD, although pharmacological interventions for core symptoms are still lacking."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 35246237, 29389748"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35246237",
+   "title": "Pharmacological and dietary-supplement treatments for autism spectrum disorder: a systematic review and network meta-analysis.",
+   "journal": "Molecular autism",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35246237/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29237331",
+   "title": "Autism spectrum disorder: Consensus guidelines on assessment, treatment and research from the British Association for Psychopharmacology.",
+   "journal": "Journal of psychopharmacology (Oxford, England)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29237331/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33857522",
+   "title": "The pediatric psychopharmacology of autism spectrum disorder: A systematic review - Part I: The past and the present.",
+   "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33857522/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32845025",
+   "title": "Practitioner Review: Pharmacological treatment of attention-deficit/hyperactivity disorder symptoms in children and youth with autism spectrum disorder: a systematic review and meta-analysis.",
+   "journal": "Journal of child psychology and psychiatry, and allied disciplines",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32845025/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "29389748",
+   "title": "Clinical trials in autism spectrum disorder: evidence, challenges and future directions.",
+   "journal": "Current opinion in neurology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29389748/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28584888",
+   "title": "Autism spectrum disorder: neuropathology and animal models.",
+   "journal": "Acta neuropathologica",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28584888/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34074563",
+   "title": "A retrospective analysis of memantine use in a pediatric neurology clinic.",
+   "journal": "Brain & development",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34074563/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "41523331",
+   "title": "Excitatory/Inhibitory balance in autism spectrum disorders: Integrating genetic, neurotransmitter and computational perspectives.",
+   "journal": "AIMS neuroscience",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41523331/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "39487960",
+   "title": "Motor phenotypes associated with genetic neurodevelopmental disorders.",
+   "journal": "Annals of clinical and translational neurology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39487960/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "34525970",
+   "title": "NRXN1\u03b1+/- is associated with increased excitability in ASD iPSC-derived neurons.",
+   "journal": "BMC neuroscience",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34525970/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "21881220",
+   "title": "Animal models of attention-deficit/hyperactivity disorder.",
+   "journal": "Biological & pharmaceutical bulletin",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21881220/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 6 of 7 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:32:59+00:00"
+ }
+}

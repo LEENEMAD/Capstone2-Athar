@@ -1,0 +1,172 @@
+{
+ "candidate_id": "EFO_0000464__CHEMBL2010601",
+ "disease_id": "EFO_0000464",
+ "disease_name": "emphysema",
+ "drug_id": "CHEMBL2010601",
+ "drug_name": "ivacaftor",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "ivacaftor",
+   "object": "emphysema",
+   "text": "Ivacaftor treatment in cystic fibrosis patients can lead to the development of life-threatening emphysema.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 34046494",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "34046494",
+    "quote": "Potent CFTR modulators improve CF manifestations far beyond expectations, including reduction of risk of typical complications.",
+    "detail": "abstract states improvement, not worsening"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "ivacaftor",
+   "object": "emphysema",
+   "text": "Ivacaftor treatment is associated with significant improvements in emphysema extent in people with cystic fibrosis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 40470159; downgraded on recheck: the source describes a combination product containing this drug",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40470159",
+    "quote": "Improvements in emphysema extent (p<0.0027).",
+    "detail": "The abstract directly states the improvement in emphysema extent."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "ivacaftor",
+   "object": "emphysema",
+   "text": "Ivacaftor may be worth investigating for its potential to both prevent and treat emphysema in cystic fibrosis patients.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34046494",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "40470159",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "42358993",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34046494",
+   "title": "Would it have happened without Christmas? Thoracic emphysema and allergic bronchopulmonary aspergillosis in a juvenile cystic fibrosis patient with the G551D mutation receiving ivacaftor.",
+   "journal": "ERJ open research",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34046494/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40470159",
+   "title": "Real-world improvement in ultra-low-dose thoracic computed tomography scores, systemic inflammatory markers and patient-reported outcome measures after elexacaftor/tezacaftor/ivacaftor treatment.",
+   "journal": "ERJ open research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40470159/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42358993",
+   "title": "Type 3 innate lymphoid cells dominate the ILC compartment in endstage lung disease.",
+   "journal": "Frontiers in immunology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42358993/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:19:57+00:00"
+ }
+}

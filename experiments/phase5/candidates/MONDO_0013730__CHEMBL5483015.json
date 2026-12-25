@@ -1,0 +1,285 @@
+{
+ "candidate_id": "MONDO_0013730__CHEMBL5483015",
+ "disease_id": "MONDO_0013730",
+ "disease_name": "graft versus host disease",
+ "drug_id": "CHEMBL5483015",
+ "drug_name": "arsenic trioxide",
+ "explanation": "Arsenic trioxide inhibits TXNRD1.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "arsenic trioxide",
+   "object": "TXNRD1",
+   "text": "Arsenic trioxide inhibits TXNRD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TXNRD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TXNRD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TXNRD1",
+   "object": "graft versus host disease",
+   "text": "TXNRD1 is associated with graft versus host disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: TXNRD1 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TXNRD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "arsenic trioxide",
+   "object": "TXNRD1",
+   "text": "The mechanism of action of arsenic trioxide involves inhibiting TXNRD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38870678",
+    "quote": "",
+    "detail": "The abstract does not mention TXNRD1 inhibition as a mechanism of action for arsenic trioxide."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "arsenic trioxide",
+   "object": "improves survival and reduces severity of graft versus host disease",
+   "text": "Arsenic trioxide treatment clearly improved the survival of GVHD mice and reduced the severity of GVHD.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 32382983; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32382983",
+    "quote": "ATO treatment clearly improved the survival of the mice and reduced the severity of GVHD.",
+    "detail": "directly states the claim's content"
+   },
+   "recheck": {
+    "off_target_quote": "ATO treatment clearly improved the survival of the mice and reduced the severity of GVHD."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "arsenic trioxide",
+   "object": "modulates macrophage polarization",
+   "text": "Arsenic trioxide modulates macrophage polarization toward an M2 phenotype.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: M2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "arsenic trioxide",
+   "object": "graft versus host disease",
+   "text": "Arsenic trioxide may be effective in treating graft versus host disease by modulating macrophage polarization and inhibiting TXNRD1.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 35830931; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35830931",
+    "quote": "The primary endpoint was preliminary efficacy based on the overall response rate (ORR; complete response [CR] or partial response [PR]) at 6 months.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "20505272",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "32382983",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Arsenic trioxide alleviates acute graft-versus-host disease by modulating macrophage polarization."
+     },
+     {
+      "id": "P3",
+      "pmid": "22491256",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Chronic graft-versus-host disease (GVHD) follows allogeneic hematopoietic stem cell transplantation."
+     },
+     {
+      "id": "P4",
+      "pmid": "35830931",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "The primary endpoint was preliminary efficacy based on the overall response rate (ORR; complete response [CR] or partial response [PR]) at 6 months."
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 35830931; limited in PMID 32382983, 22491256"
+   },
+   "recheck": {
+    "off_target_quote": "The primary endpoint was preliminary efficacy based on the overall response rate (ORR; complete response [CR] or partial response [PR]) at 6 months."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "20505272",
+   "title": "Treatment of adult T-cell leukemia.",
+   "journal": "Journal of clinical and experimental hematopathology : JCEH",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20505272/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32382983",
+   "title": "Arsenic trioxide alleviates acute graft-versus-host disease by modulating macrophage polarization.",
+   "journal": "Science China. Life sciences",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32382983/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "22491256",
+   "title": "Arsenic trioxide prevents murine sclerodermatous graft-versus-host disease.",
+   "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22491256/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35830931",
+   "title": "High Response Rate and Corticosteroid Sparing with Arsenic Trioxide-Based First-Line Therapy in Chronic Graft-versus-Host Disease after Allogeneic Hematopoietic Stem Cell Transplantation.",
+   "journal": "Transplantation and cellular therapy",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35830931/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38976734",
+   "title": "Memory effects of prior subculture may impact the quality of multiomic perturbation profiles.",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38976734/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38870678",
+   "title": "Targeting mutant p53 with arsenic trioxide: A preclinical study focusing on triple negative breast cancer.",
+   "journal": "Translational oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38870678/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:36:11+00:00"
+ }
+}

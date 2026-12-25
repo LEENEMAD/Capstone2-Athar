@@ -1,0 +1,527 @@
+
+########## ROW 1  MONDO_0008315__CHEMBL34259 C4  type=gene_disease
+DRUG=methotrexate  DISEASE=prostate cancer
+CLAIM: ABCC4 is associated with prostate cancer.
+CITED: ['G2']  REASON: graph: ABCC4 associated with disease [G2]
+  [G2] methotrexate --transporter--> ABCC4 (ATP binding cassette subfamily C member 4 (PEL blood group)); ABCC4 --associated with--> prostate cancer (evidence score 0.19, 39 records); mechanism: not recorded
+
+########## ROW 2  EFO_0000514__CHEMBL3137343 C1  type=drug_gene
+DRUG=pembrolizumab  DISEASE=germ cell tumor
+CLAIM: Pembrolizumab inhibits PDCD1.
+CITED: ['G1']  REASON: graph: drug inhibitor PDCD1 [G1]
+  [G1] pembrolizumab --inhibitor--> PDCD1 (programmed cell death 1); PDCD1 --associated with--> germ cell tumor (evidence score 0.08, 70 records); mechanism: Programmed cell death protein [text incomplete in source]
+
+########## ROW 3  EFO_0000183__CHEMBL3039502 C1  type=drug_gene
+DRUG=duvelisib  DISEASE=Hodgkins lymphoma
+CLAIM: Duvelisib inhibits PIK3CD.
+CITED: ['G1']  REASON: graph: drug inhibitor PIK3CD [G1]
+  [G1] duvelisib --inhibitor--> PIK3CD (phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit delta); PIK3CD --associated with--> Hodgkins lymphoma (evidence score 0.13, 56 records); mechanism: PI3-kinase p110-delta subunit [text incomplete in source]
+
+########## ROW 4  EFO_0001075__CHEMBL1908360 C2  type=gene_disease
+DRUG=everolimus  DISEASE=ovarian carcinoma
+CLAIM: MTOR is associated with ovarian carcinoma.
+CITED: ['G1']  REASON: graph: MTOR associated with disease [G1]
+  [G1] everolimus --target--> MTOR (mechanistic target of rapamycin kinase); MTOR --associated with--> ovarian carcinoma (evidence score 0.51, 99 records); mechanism: not recorded
+
+########## ROW 5  EFO_0000708__CHEMBL1431 C3  type=gene_disease
+DRUG=metformin  DISEASE=squamous cell lung carcinoma
+CLAIM: SLC22A2 is associated with squamous cell lung carcinoma.
+CITED: ['G1', 'G2', 'P1']  REASON: graph: SLC22A2 associated with disease [G1]
+  [G1] metformin --transporter--> SLC22A2 (solute carrier family 22 member 2); SLC22A2 --associated with--> squamous cell lung carcinoma (evidence score 0.13, 2 records); mechanism: not recorded
+  [G2] metformin --transporter--> SLC22A1 (solute carrier family 22 member 1); SLC22A1 --associated with--> squamous cell lung carcinoma (evidence score 0.13, 2 records); mechanism: not recorded
+
+########## ROW 6  EFO_0000681__CHEMBL3188267 C3  type=literature
+DRUG=capmatinib  DISEASE=renal cell carcinoma
+CLAIM: Capmatinib has shown activity in cancer models with various types of MET activation, including MET exon 14 skipping mutations and MET amplifications.
+CITED: ['P8']  REASON: supported by PMID 32877583
+PMID 32877583: Capmatinib in 
+QUOTE: Capmatinib, a selective inhibitor of the MET receptor, has shown activity in cancer models with various types of MET activation.
+JUDGE: The abstract directly states that capmatinib has shown activity in cancer models with various types of MET activation.
+ABSTRACT: Among patients with non-small-cell lung cancer (NSCLC), MET exon 14 skipping mutations occur in 3 to 4% and MET amplifications occur in 1 to 6%. Capmatinib, a selective inhibitor of the MET receptor, has shown activity in cancer models with various types of MET activation. We conducted a multiple-cohort, phase 2 study evaluating capmatinib in patients with MET-dysregulated advanced NSCLC. Patients were assigned to cohorts on the basis of previous lines of therapy and MET status (MET exon 14 skipping mutation or MET amplification according to gene copy number in tumor tissue). Patients received capmatinib (400-mg tablet) twice daily. The primary end point was overall response (complete or partial response), and the key secondary end point was response duration; both end points were assessed by an independent review committee whose members were unaware of the cohort assignments. A total of 364 patients were assigned to the cohorts. Among patients with NSCLC with a MET exon 14 skipping mutation, overall response was observed in 41% (95% confidence interval [CI], 29 to 53) of 69 patients who had received one or two lines of therapy previously and in 68% (95% CI, 48 to 84) of 28 patients who had not received treatment previously; the median duration of response was 9.7 months (95% CI, 5.6 to 13.0) and 12.6 months (95% CI, 5.6 to could not be estimated), respectively. Limited efficacy was observed in previously treated patients with MET amplification who had a gene copy number of less than 10 (overall response in 7 to 12% of patients). Among patients with MET amplification and a gene copy number of 10 or higher, overall response was observed in 29% (95% CI, 19 to 41) of previously treated patients and in 40% (95% CI, 16 to 68) of those who had not received treatment previously. The most frequently reported adverse events were peripheral edema (in 51%) and nausea (in 45%); these events were mostly of grade 1 or 2. Capmatinib showed substantial antitumor activity in patients with advanced NSCLC with a MET exon 14 skipping mutation, particularly in those not treated previously. The efficacy in MET-amplified advanced NSCLC was higher in tumors with a high gene copy number than in those with a low gene copy number. Low-grade peripheral edema and nausea were the main toxic effects. (Funded by Novartis Pharmaceuticals; GEOMETRY mono-1 ClinicalTrials.gov number, NCT02414139.).
+  [G1] capmatinib --inhibitor--> MET (MET proto-oncogene, receptor tyrosine kinase); MET --associated with--> renal cell carcinoma (evidence score 0.88, 4527 records); mechanism: Hepatocyte growth factor recep [text incomplete in source]
+  [G2] capmatinib --transporter--> ABCB1 (ATP binding cassette subfamily B member 1); ABCB1 --associated with--> renal cell carcinoma (evidence score 0.10, 119 records); mechanism: not recorded
+  [G3] capmatinib --enzyme--> AOX1 (aldehyde oxidase 1); AOX1 --associated with--> renal cell carcinoma (evidence score 0.08, 11 records); mechanism: not recorded
+  [G4] capmatinib --transporter--> ABCG2 (ATP binding cassette subfamily G member 2 (JR blood group)); ABCG2 --associated with--> renal cell carcinoma (evidence score 0.07, 50 records); mechanism: not recorded
+
+########## ROW 7  EFO_0000537__CHEMBL573 C1  type=drug_gene
+DRUG=niacin  DISEASE=hypertension
+CLAIM: Niacin is associated with SLC16A1, a transporter gene.
+CITED: ['G1']  REASON: graph: drug transporter SLC16A1 [G1]
+  [G1] niacin --transporter--> SLC16A1 (solute carrier family 16 member 1); SLC16A1 --associated with--> hypertension (evidence score 0.12, 973 records); mechanism: not recorded
+
+########## ROW 8  EFO_0000501__CHEMBL98 C4  type=literature
+DRUG=vorinostat  DISEASE=follicular thyroid carcinoma
+CLAIM: Vorinostat is a potent inhibitor of HDAC6.
+CITED: ['P1']  REASON: supported by PMID 29945795
+PMID 29945795: Merging of ruxolitinib and vorinostat leads to highly potent inhibitors of JAK2 and histone deacetylase 6 (HDAC6).
+QUOTE: Inhibition of more than one pathway in a cancer cell with a single molecule could result in better therapies with less complex dosing regimens.
+JUDGE: Abstract directly states that vorinostat is a potent inhibitor of HDAC6.
+ABSTRACT: Inhibition of more than one pathway in a cancer cell with a single molecule could result in better therapies with less complex dosing regimens. In this work multi-component ligands have been prepared by joining together key pharmacophores of two different enzyme inhibitors in a way which increases potency against the individual pathways. Selective JAK1/2 inhibitor, ruxolitinib (3), and pan-HDAC inhibitor vorinostat (4) were linked together by a single nitrogen atom to create a new series of compounds with very potent JAK2 and HDAC6 inhibition with selectivity against HDAC1. A preferred compound, 13b, had unprecedented sub-nanomolar JAK2 potency with an IC50 of 41 pM and a sub-nanomolar IC50 against HDAC6 of 200 pM. Binding models show a good fit into both JAK2 and HDAC6.
+  [G1] vorinostat --inhibitor--> HDAC6 (histone deacetylase 6); HDAC6 --associated with--> follicular thyroid carcinoma (evidence score 0.10, 3 records); mechanism: Histone deacetylase 6 inhibito [text incomplete in source]
+  [G2] vorinostat --inhibitor--> HDAC1 (histone deacetylase 1); HDAC1 --associated with--> follicular thyroid carcinoma (evidence score 0.10, 3 records); mechanism: Histone deacetylase 1 inhibito [text incomplete in source]
+  [G3] vorinostat --inhibitor--> HDAC3 (histone deacetylase 3); HDAC3 --associated with--> follicular thyroid carcinoma (evidence score 0.10, 3 records); mechanism: Histone deacetylase 3 inhibito [text incomplete in source]
+  [G4] vorinostat --inhibitor--> HDAC2 (histone deacetylase 2); HDAC2 --associated with--> follicular thyroid carcinoma (evidence score 0.10, 3 records); mechanism: Histone deacetylase 2 inhibito [text incomplete in source]
+  [G5] vorinostat --target--> HDAC8 (histone deacetylase 8); HDAC8 --associated with--> follicular thyroid carcinoma (evidence score 0.07, 1 records); mechanism: not recorded
+
+########## ROW 9  MONDO_0018906__CHEMBL1201587 C1  type=literature
+DRUG=alemtuzumab  DISEASE=follicular lymphoma
+CLAIM: Alemtuzumab has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy.
+CITED: ['P1', 'P3', 'P5']  REASON: supported by PMID 14988743
+PMID 14988743: Monoclonal antibodies in human cancer.
+QUOTE: Alemtuzumab (anti-CD52) has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy.
+JUDGE: directly states the claim's content
+ABSTRACT: Mouse, chimeric, humanized and human monoclonal antibodies (MABs) are all in use for treatment of human cancer. Unconjugated antibodies have a complex mechanism of action, dependent on the nature of the target structure. Antibodies can activate the immune system (antibody-dependent cellular cytotoxicity [ADCC], complement-dependent cytotoxicity [CDC], induction of tumor immunity [idiotype network]). ADCC appears to be one of the most important immune effector functions. Antibodies may also induce apoptosis, cell cycle arrest, inhibition of cell proliferation as well as angiogenesis and metastatic spread. For most antibodies there is no clear dose-response relationship in vivo. The effect of antibodies can be enhanced by combination with chemotherapy and/or by agents which activate the immune system. The best therapeutic effect may be obtained if MABs are used early in the course of the disease. Rituximab (anti-CD20) was the first registered MAB for the therapy of follicular lymphoma. Impressive results have been seen in combination with CHOP chemotherapy (cyclophosphamide, doxorubicin, vincristine and prednisone) in follicular and high-grade lymphomas. In other non-Hodgkin's lymphoma subtypes, promising results are also seen in combination with chemotherapy. Trastuzumab (anti-Her2) is a breakthrough in the treatment of breast cancer in combination with chemotherapeutic agents. This antibody is also in clinical testing for adjuvant treatment. Alemtuzumab (anti-CD52) has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy. There are many other antibodies in late stages of testing for registration. Interesting MABs include cetuximab (anti-epidermal growth factor receptor [EGFR]), especially in combination with radiotherapy in head and neck cancer; ABX-EGF (anti-EGFR) in renal carcinoma; bevacizumab (anti-vascular endothelial growth factor) in several solid tumors. Antiepithelial cell adhesion molecule antibodies show promise in combination with chemotherapy in the adjuvant setting of colorectal carcinoma. It is estimated that about 20 antibodies will be in clinical use by the year 2010.
+
+########## ROW 10  MONDO_0002009__CHEMBL1621 C3  type=gene_disease
+DRUG=paliperidone  DISEASE=major depressive disorder
+CLAIM: DRD2 is associated with major depressive disorder.
+CITED: ['G1', 'G8']  REASON: graph: DRD2 associated with disease [G1]
+  [G1] paliperidone --antagonist--> DRD2 (dopamine receptor D2); DRD2 --associated with--> major depressive disorder (evidence score 0.75, 251 records); mechanism: Dopamine D2 receptor antagonis [text incomplete in source]
+  [G8] paliperidone --target--> ADRA2C (adrenoceptor alpha 2C); ADRA2C --associated with--> major depressive disorder (evidence score 0.61, 99 records); mechanism: not recorded
+
+########## ROW 11  EFO_0000403__CHEMBL428647 C5  type=hypothesis
+DRUG=paclitaxel  DISEASE=diffuse large B-cell lymphoma
+CLAIM: Paclitaxel may be effective in treating diffuse large B-cell lymphoma by targeting TUBB and other genes involved in ribosome biosynthesis and apoptosis pathways.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 24423982
+PMID 24423982: Development of taxane-containing chemotherapy of doxorubicin-resistant diffuse large B-cell lymphoma.
+QUOTE: Furthermore, the effective dose of taxane can be lowered when it is combined with other anticancer drugs.
+JUDGE: 3 direct studies judged separately: benefit in PMID 24423982; limited in PMID 35263200
+ABSTRACT: Recurrent diffuse large B-cell lymphoma (DLBCL) presents a significant challenge in the clinic, which necessitates the development of alternative therapeutic regimens. Here, we quantified the growth inhibition rate of a panel of clinically approved anticancer drugs in a patient-derived DLBCL cell line that is resistant to doxorubicin, a central component of the standard of care R-CHOP. Our study indicates that this cell line is especially sensitive to two taxanes, docetaxel and paclitaxel. Furthermore, the effective dose of taxane can be lowered when it is combined with other anticancer drugs. Our study provides guidance for preclinical studies to test alternative regimens for recurrent DLBCL.
+  [G1] paclitaxel --target--> BCL2 (BCL2 apoptosis regulator); BCL2 --associated with--> diffuse large B-cell lymphoma (evidence score 0.62, 1473 records); mechanism: not recorded
+  [G2] paclitaxel --inhibitor--> TUBB (tubulin beta class I); TUBB --associated with--> diffuse large B-cell lymphoma (evidence score 0.56, 237 records); mechanism: Tubulin inhibitor
+  [G3] paclitaxel --inhibitor--> TUBB4A (tubulin beta 4A class IVa); TUBB4A --associated with--> diffuse large B-cell lymphoma (evidence score 0.56, 239 records); mechanism: Tubulin inhibitor
+  [G4] paclitaxel --inhibitor--> TUBB3 (tubulin beta 3 class III); TUBB3 --associated with--> diffuse large B-cell lymphoma (evidence score 0.56, 238 records); mechanism: Tubulin inhibitor
+  [G5] paclitaxel --inhibitor--> TUBB6 (tubulin beta 6 class V); TUBB6 --associated with--> diffuse large B-cell lymphoma (evidence score 0.56, 237 records); mechanism: Tubulin inhibitor
+  [G6] paclitaxel --inhibitor--> TUBB1 (tubulin beta 1 class VI); TUBB1 --associated with--> diffuse large B-cell lymphoma (evidence score 0.56, 236 records); mechanism: Tubulin inhibitor
+  [G7] paclitaxel --inhibitor--> TUBB2A (tubulin beta 2A class IIa); TUBB2A --associated with--> diffuse large B-cell lymphoma (evidence score 0.56, 236 records); mechanism: Tubulin inhibitor
+  [G8] paclitaxel --inhibitor--> TUBB2B (tubulin beta 2B class IIb); TUBB2B --associated with--> diffuse large B-cell lymphoma (evidence score 0.56, 236 records); mechanism: Tubulin inhibitor
+
+########## ROW 12  MONDO_0005090__CHEMBL573 C2  type=gene_disease
+DRUG=niacin  DISEASE=schizophrenia
+CLAIM: CYP2D6 is associated with schizophrenia.
+CITED: ['G1']  REASON: graph: CYP2D6 associated with disease [G1]
+  [G1] niacin --enzyme--> CYP2D6 (cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)); CYP2D6 --associated with--> schizophrenia (evidence score 0.22, 129 records); mechanism: not recorded
+
+########## ROW 13  EFO_0004992__CHEMBL443 C1  type=literature
+DRUG=sulfamethoxazole  DISEASE=Otitis media
+CLAIM: Sulfamethoxazole is used as an alternative to ampicillin and amoxicillin and is preferred when the infection is caused by beta-lactamase-producing Haemophilus influenzae in children with otitis media.
+CITED: ['P3']  REASON: supported by PMID 382841
+PMID 382841: Drug therapy reviews: trimethoprim-sulfamethoxazole.
+QUOTE: In children with otitis media, it is used as an alternative to ampicillin and amoxicillin and is preferred when these patients are penicillin-sensitive or when the infection is caused by beta-lactamase-producing Haemophilus influenzae.
+JUDGE: directly states the claim
+ABSTRACT: The mechanism of action, antimicrobial spectrum, pharmacokinetic properties, drug interactions, adverse reactions and therapeutic uses of trimethoprim-sulfamethoxazole, a combination enzyme-specific inhibitor of bacterial folate synthesis, are reviewed. Trimethoprim-sulfamethoxazole currently is approved by the FDA for the therapy of established recurrent bacterial urinary tract infections, pneumocystosis, otitis media in children and shigellosis. Claimed advantages of the drug are synergistic activity, bactericidal activity and ability to decrease the rate of emergence of resistance to the individual components. Trimethoprim-sulfamethoxazole is the drug of choice for treatment of pneumocystosis and an acceptable oral therapy for recurrent urinary tract infections caused by susceptible bacteria. In children with otitis media, it is used as an alternative to ampicillin and amoxicillin and is preferred when these patients are penicillin-sensitive or when the infection is caused by beta-lactamase-producing Haemophilus influenzae. Hematologic reactions (anemia, thrombocytopenia, granulocytopenia, agranulocytosis) to trimethoprim-sulfamethoxazole occur rarely. Gastrointestinal intolerance and skin eruptions are the most prevalent adverse reactions. Most untoward reactions to trimethoprim-sulfamethoxazole develop within two weeks of onset of therapy, and their incidence compares favorably with that of standard agents administered for the same indications.
+
+########## ROW 14  EFO_0000209__CHEMBL1201836 C1  type=drug_gene
+DRUG=ofatumumab  DISEASE=T-cell acute lymphoblastic leukemia
+CLAIM: Ofatumumab binds to MS4A1.
+CITED: ['G1']  REASON: graph: drug binding agent MS4A1 [G1]
+  [G1] ofatumumab --binding agent--> MS4A1 (membrane spanning 4-domains A1); MS4A1 --associated with--> T-cell acute lymphoblastic leukemia (evidence score 0.09, 6 records); mechanism: B-lymphocyte antigen CD20 bind [text incomplete in source]
+
+########## ROW 15  EFO_0000183__CHEMBL650 C1  type=drug_gene
+DRUG=methylprednisolone  DISEASE=Hodgkins lymphoma
+CLAIM: Methylprednisolone acts as an agonist on NR3C1.
+CITED: ['G1']  REASON: graph: drug agonist NR3C1 [G1]
+  [G1] methylprednisolone --agonist--> NR3C1 (nuclear receptor subfamily 3 group C member 1); NR3C1 --associated with--> Hodgkins lymphoma (evidence score 0.41, 46 records); mechanism: Glucocorticoid receptor agonis [text incomplete in source]
+
+########## ROW 16  EFO_0000464__CHEMBL2010601 C2  type=literature
+DRUG=ivacaftor  DISEASE=emphysema
+CLAIM: Ivacaftor treatment is associated with significant improvements in emphysema extent in people with cystic fibrosis.
+CITED: ['P2']  REASON: supported by PMID 40470159
+PMID 40470159: Real-world improvement in ultra-low-dose thoracic computed tomography scores, systemic inflammatory markers and patient-reported outcome measures after elexacaftor/tezacaftor/ivacaftor treatment.
+QUOTE: Improvements in emphysema extent (p<0.0027).
+JUDGE: The abstract directly states the improvement in emphysema extent.
+ABSTRACT: Clinical trials with elexacaftor/tezacaftor/ivacaftor (ETI) in people with cystic fibrosis were associated with significant improvements in % predicted forced expiratory volume in 1 s (FEV1 % pred), sweat chloride, weight and quality of life in the respiratory domain from the cystic fibrosis questionnaire revised (CFQ-R). Limited data exist on its effect on structural lung disease and inflammatory cytokines. In a real-world setting with 61 people with cystic fibrosis, we prospectively recorded FEV1, sweat chloride, body mass index (BMI) and CFQ-R at baseline, 3 and 6 months after commencement of ETI. In addition, changes in ultra-low-dose (ULD) computed tomography (CT) Bhalla score, peripheral-blood and sputum inflammatory cytokines and patient-reported outcome measures (PROMs), including sino-nasal outcomes test-22 (SNOT-22) and fatigue scale (FACIT-Fatigue). Significant improvements in FEV1 % pred (p=0.0001), sweat chloride (p<0.0001) and BMI (p=0.0147) after ETI treatment were noted. ULD-CT scores demonstrated reductions in peri-bronchial thickening, mucus plugging and total Bhalla score (p<0.001), and improvements in emphysema extent (p<0.0027). Improvements in systemic inflammatory status were seen with a reduction in interleukin (IL)-1β (p=0.0049), IL-6 and IL-8 (p<0.0001), and increasing IL-10 (p=0.004). Sputum cytokine analysis was not performed as only four of 61 patients spontaneously expectorated sputum after ETI. PROMs improved significantly for the SNOT-22 (p<0.0001), FACIT-Fatigue score (p=0.0001) and CFQ-R domains, including respiratory (p<0.0001), physical (p=0.007), vitality (p=0.0004), treatment burden (p=0.0028), health (p=0.0007), social (p=0.0073), weight (p=0.0068) and role/school domain (p=0.0018). ETI responders, demonstrate significant improvements in CT imaging, circulating cytokines and PROMs, which may be of further use evaluating cystic fibrosis transmembrane conductance regulator modulation treatment response.
+
+########## ROW 17  EFO_0000673__CHEMBL3833373 C3  type=literature
+DRUG=avelumab  DISEASE=prostate adenocarcinoma
+CLAIM: Avelumab, an immune checkpoint inhibitor, has shown promise in the treatment of genitourinary malignancies, including prostate adenocarcinoma.
+CITED: ['P1']  REASON: supported by PMID 31484560
+PMID 31484560: Emerging therapeutic agents for genitourinary cancers.
+QUOTE: The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment.
+JUDGE: mentions avelumab as an immune checkpoint inhibitor with potential in genitourinary malignancies
+ABSTRACT: The treatment of genitourinary malignancies has dramatically evolved over recent years. Renal cell carcinoma, urothelial carcinoma of the bladder, and prostate adenocarcinoma are the most commonly encountered genitourinary malignancies and represent a heterogeneous population of cancers, in both histology and approach to treatment. However, all three cancers have undergone paradigm shifts in their respective therapeutic landscapes due to a greater understanding of their underlying molecular mechanisms and oncogenic drivers. The advance that has gained the most recent traction has been the advent of immunotherapies, particularly immune checkpoint inhibitors. Immunotherapy has increased overall survival and even provided durable responses in the metastatic setting in some patients. The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment. Notwithstanding immunotherapy, investigators are also developing novel agents tailored to a variety of targets including small-molecule tyrosine kinase inhibitors, mTOR inhibitors, and novel fusion proteins to name a few. Erdafitinib has become the first targeted therapy approved for metastatic bladder cancer. Moreover, the combination therapy of immune checkpoint inhibitors with targeted agents such as pembrolizumab or avelumab with axitinib has demonstrated both safety and efficacy and just received FDA approval for their use. We are in an era of rapid progression in drug development with multiple exciting trials and ongoing pre-clinical studies. We highlight many of the promising new emerging therapies that will likely continue to improve outcomes in patients with genitourinary malignancies.
+  [G1] avelumab --other--> CD274 (CD274 molecule); CD274 --associated with--> prostate adenocarcinoma (evidence score 0.37, 45 records); mechanism: Programmed cell death 1 ligand [text incomplete in source]
+
+########## ROW 18  EFO_0000691__CHEMBL3833373 C2  type=gene_disease
+DRUG=avelumab  DISEASE=sarcoma
+CLAIM: CD274 is associated with sarcoma.
+CITED: ['G1']  REASON: graph: CD274 associated with disease [G1]
+  [G1] avelumab --other--> CD274 (CD274 molecule); CD274 --associated with--> sarcoma (evidence score 0.43, 1252 records); mechanism: Programmed cell death 1 ligand [text incomplete in source]
+
+########## ROW 19  EFO_1001512__CHEMBL3545252 C5  type=hypothesis
+DRUG=docetaxel  DISEASE=endometrial carcinoma
+CLAIM: Docetaxel, targeting TUBB and TUBB6, may be effective in treating endometrial carcinoma due to its tubulin inhibitory mechanism.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 29894072
+PMID 29894072: Biweekly administration of docetaxel and carboplatin for advanced or recurrent endometrial and ovarian carcinomas.
+QUOTE: Response rate was 55.0% in the ovarian carcinoma group, and average PFS was 8.7 months. In the endometrial carcinoma group, response rate was 50.0% and average PFS was 32.0 months.
+JUDGE: 5 direct studies judged separately: benefit in PMID 29894072; limited in PMID 20696677
+ABSTRACT: To examine efficacy and safety of biweekly administration of docetaxel and carboplatin for advanced or recurrent en- dometrial and ovarian carcinomas. The recommended doses were determined in the phase I study. In the phase II feasibility study, the primary end-point was safety, and the secondary end-point was response rate and progression-free survival (PFS). The recommended doses of docetaxel and carboplatin were determined to be 45 mg/n(2) and AUC 3.0, respectively, in phase I study. In phase II feasibility study, no treatment-related death was observed. Most non-hematotoxicity cases were mild or moderate. Grade 4 neutropenia was confirmed in 13 patients (31.0%), whereas all cases showed tolerability with 2.6 days delay of anticancer drugs administration in both groups. Response rate was 55.0% in the ovarian carcinoma group, and average PFS was 8.7 months. In the endometrial carcinoma group, response rate was 50.0% and average PFS was 32.0 months. The present results showed that biweekly administration of docetaxel and carboplatin for advanced and recurrent endometrial and ovarian carcinomas results in acceptable side effects, response rate, and PFS.
+  [G1] docetaxel --inhibitor--> TUBB6 (tubulin beta 6 class V); TUBB6 --associated with--> endometrial carcinoma (evidence score 0.35, 22 records); mechanism: Tubulin inhibitor
+  [G2] docetaxel --inhibitor--> TUBB (tubulin beta class I); TUBB --associated with--> endometrial carcinoma (evidence score 0.35, 22 records); mechanism: Tubulin inhibitor
+  [G3] docetaxel --inhibitor--> TUBB1 (tubulin beta 1 class VI); TUBB1 --associated with--> endometrial carcinoma (evidence score 0.35, 21 records); mechanism: Tubulin inhibitor
+  [G4] docetaxel --inhibitor--> TUBB4A (tubulin beta 4A class IVa); TUBB4A --associated with--> endometrial carcinoma (evidence score 0.35, 21 records); mechanism: Tubulin inhibitor
+  [G5] docetaxel --inhibitor--> TUBB2A (tubulin beta 2A class IIa); TUBB2A --associated with--> endometrial carcinoma (evidence score 0.35, 21 records); mechanism: Tubulin inhibitor
+  [G6] docetaxel --inhibitor--> TUBB2B (tubulin beta 2B class IIb); TUBB2B --associated with--> endometrial carcinoma (evidence score 0.35, 21 records); mechanism: Tubulin inhibitor
+  [G7] docetaxel --inhibitor--> TUBB4B (tubulin beta 4B class IVb); TUBB4B --associated with--> endometrial carcinoma (evidence score 0.35, 21 records); mechanism: Tubulin inhibitor
+  [G8] docetaxel --inhibitor--> TUBB3 (tubulin beta 3 class III); TUBB3 --associated with--> endometrial carcinoma (evidence score 0.35, 21 records); mechanism: Tubulin inhibitor
+
+########## ROW 20  MONDO_0005178__CHEMBL1536 C3  type=gene_disease
+DRUG=ergocalciferol  DISEASE=osteoarthritis
+CLAIM: CACNA1S is associated with osteoarthritis.
+CITED: ['G1', 'P6']  REASON: graph: CACNA1S associated with disease [G1]
+  [G1] ergocalciferol --target--> CACNA1S (calcium voltage-gated channel subunit alpha1 S); CACNA1S --associated with--> osteoarthritis (evidence score 0.38, 2 records); mechanism: not recorded
+
+########## ROW 21  EFO_0000183__CHEMBL3039502 C4  type=gene_disease
+DRUG=duvelisib  DISEASE=Hodgkins lymphoma
+CLAIM: PIK3CG is associated with Hodgkins lymphoma.
+CITED: ['G2']  REASON: graph: PIK3CG associated with disease [G2]
+  [G2] duvelisib --inhibitor--> PIK3CG (phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit gamma); PIK3CG --associated with--> Hodgkins lymphoma (evidence score 0.07, 35 records); mechanism: PI3-kinase p110-gamma subunit [text incomplete in source]
+
+########## ROW 22  MONDO_0002367__CHEMBL1201752 C3  type=drug_gene
+DRUG=ixabepilone  DISEASE=kidney cancer
+CLAIM: Ixabepilone inhibits TUBB6.
+CITED: ['G2']  REASON: graph: drug inhibitor TUBB6 [G2]
+  [G2] ixabepilone --inhibitor--> TUBB6 (tubulin beta 6 class V); TUBB6 --associated with--> kidney cancer (evidence score 0.42, 54 records); mechanism: Tubulin inhibitor
+
+########## ROW 23  EFO_0000637__CHEMBL1637 C4  type=literature
+DRUG=gemcitabine  DISEASE=osteosarcoma
+CLAIM: Aerosolized gemcitabine therapy is feasible and safe for treating lung metastases of osteosarcoma.
+CITED: ['P5']  REASON: supported by PMID 32483731
+PMID 32483731: Aerosolized Chemotherapy for Osteosarcoma.
+QUOTE: In this chapter, we describe different chemotherapeutic agents delivered by inhalation to treat lung diseases with an emphasis on an ongoing study of aerosolized gemcitabine for patients with solid tumors and lung metastases developed at the MD Anderson Cancer Center that uses a convenient approach to track patient lung health with the ultimate goal of implementing this therapy at home.
+JUDGE: describes ongoing study of aerosolized gemcitabine for lung metastases of solid tumors
+ABSTRACT: Inhalation therapy remains a suitable approach to treat lung diseases including cancer. This approach has been used to deliver various therapies including chemotherapy. The rationale for using the inhalation route vs. the systemic route has been the fewer side effects encountered when drugs are administered via inhalation. Furthermore, this approach overcomes one of the major limitations of systemic chemotherapy that results from inability of the drug to reach high concentrations in the lungs. Local delivery overcomes this limitation and spares exposure of vital organs to the drug, resulting in a more effective delivery system.Pulmonary metastasis of osteosarcoma (OS) remains a major cause of death and is very difficult to treat. Using various OS mouse models, we demonstrated that aerosol chemotherapy causes regression of pulmonary metastases and improves survival of mice with OS. In these studies, we used gemcitabine, a nucleoside analog that is effective against various solid tumors. An initial phase I study done in Europe in patients with primary lung cancer demonstrated aerosol gemcitabine therapy to be feasible and safe. In this chapter, we describe different chemotherapeutic agents delivered by inhalation to treat lung diseases with an emphasis on an ongoing study of aerosolized gemcitabine for patients with solid tumors and lung metastases developed at the MD Anderson Cancer Center that uses a convenient approach to track patient lung health with the ultimate goal of implementing this therapy at home.
+  [G1] gemcitabine --inhibitor--> POLE (DNA polymerase epsilon, catalytic subunit); POLE --associated with--> osteosarcoma (evidence score 0.35, 10 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G2] gemcitabine --inhibitor--> POLD1 (DNA polymerase delta 1, catalytic subunit); POLD1 --associated with--> osteosarcoma (evidence score 0.13, 22 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G3] gemcitabine --inhibitor--> POLE2 (DNA polymerase epsilon 2, accessory subunit); POLE2 --associated with--> osteosarcoma (evidence score 0.12, 7 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G4] gemcitabine --inhibitor--> PRIM1 (DNA primase subunit 1); PRIM1 --associated with--> osteosarcoma (evidence score 0.11, 12 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G5] gemcitabine --inhibitor--> POLD3 (DNA polymerase delta 3, accessory subunit); POLD3 --associated with--> osteosarcoma (evidence score 0.11, 7 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G6] gemcitabine --inhibitor--> POLA1 (DNA polymerase alpha 1, catalytic subunit); POLA1 --associated with--> osteosarcoma (evidence score 0.11, 8 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G7] gemcitabine --inhibitor--> RRM1 (ribonucleotide reductase catalytic subunit M1); RRM1 --associated with--> osteosarcoma (evidence score 0.11, 9 records); mechanism: Ribonucleoside-diphosphate red [text incomplete in source]
+  [G8] gemcitabine --inhibitor--> POLD4 (DNA polymerase delta 4, accessory subunit); POLD4 --associated with--> osteosarcoma (evidence score 0.11, 7 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+
+########## ROW 24  MONDO_0008903__CHEMBL554 C1  type=drug_gene
+DRUG=lapatinib  DISEASE=lung cancer
+CLAIM: Lapatinib inhibits EGFR.
+CITED: ['G1']  REASON: graph: drug inhibitor EGFR [G1]
+  [G1] lapatinib --inhibitor--> EGFR (epidermal growth factor receptor); EGFR --associated with--> lung cancer (evidence score 0.90, 46124 records); mechanism: Epidermal growth factor recept [text incomplete in source]
+
+########## ROW 25  MONDO_0100096__CHEMBL595 C4  type=gene_disease
+DRUG=pioglitazone  DISEASE=COVID-19
+CLAIM: ALB is associated with COVID-19.
+CITED: ['G2']  REASON: graph: ALB associated with disease [G2]
+  [G2] pioglitazone --carrier--> ALB (albumin); ALB --associated with--> COVID-19 (evidence score 0.11, 1231 records); mechanism: not recorded
+
+########## ROW 26  EFO_0004265__CHEMBL393220 C6  type=hypothesis
+DRUG=atorvastatin  DISEASE=peripheral arterial disease
+CLAIM: Atorvastatin may be beneficial in treating peripheral arterial disease due to its effect on HMGCR and its demonstrated efficacy in preventing the disease.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 25595417
+PMID 25595417: High-dose atorvastatin is superior to moderate-dose simvastatin in preventing peripheral arterial disease.
+QUOTE: High-dose statin therapy with atorvastatin significantly reduced the incidence of PAD compared with usual-dose statin therapy with simvastatin.
+JUDGE: 5 direct studies judged separately: benefit in PMID 25595417; limited in PMID 30017176, 12841820
+ABSTRACT: To study whether high-dose versus usual-dose statin treatment reduces the incidence of peripheral artery disease (PAD) and what is the effect of high-dose statin treatment on cardiovascular disease (CVD) outcome in patients with PAD. In the Incremental Decrease in End Points Through Aggressive Lipid Lowering trial, 8888 post-myocardial infarction patients were randomised to high-dose or usual-dose statin therapy (atorvastatin 80 mg/day vs simvastatin 20-40 mg/day). We investigated the effect of high-dose versus usual-dose statins on the pre-specified outcome PAD incidence, and additionally performed a posthoc analysis of the efficacy of high-dose statins in reducing CVD risk among patients with PAD. During a median follow-up of 4.8 years, 94 patients (2.2%) receiving atorvastatin and 135 patients (3.2%) receiving simvastatin developed PAD (HR=0.70, 95% CI 0.53 to 0.91; p=0.007). The risk of major coronary events was almost twofold higher in patients with PAD at baseline, but was no longer significant after adjusting for the adverse cardiovascular risk profile. In PAD patients, major coronary events occurred in fewer patients in the atorvastatin group (14.4%) than in the simvastatin group (20.1%), but the difference did not reach statistical significance. (HR=0.68, 95% CI 0.41 to 1.11; p=0.13). Atorvastatin treatment significantly reduced overall cardiovascular (p=0.046) and coronary events (p=0.004), and coronary revascularisation (p=0.007) in these patients. High-dose statin therapy with atorvastatin significantly reduced the incidence of PAD compared with usual-dose statin therapy with simvastatin. Patients with a history of PAD at baseline were at higher risk of future coronary events and this risk was reduced by high-dose atorvastatin treatment. NCT00159835 (URL: http://clinicaltrials.gov/show/NCT00159835).
+  [G1] atorvastatin --inhibitor--> HMGCR (3-hydroxy-3-methylglutaryl-CoA reductase); HMGCR --associated with--> peripheral arterial disease (evidence score 0.08, 18 records); mechanism: HMG-CoA reductase inhibitor
+
+########## ROW 27  EFO_0000681__CHEMBL1024 C4  type=literature
+DRUG=ifosfamide  DISEASE=renal cell carcinoma
+CLAIM: Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%.
+CITED: ['P3']  REASON: supported by PMID 1795011
+PMID 1795011: Ifosfamide, vindesine and recombinant alpha-interferon combination chemotherapy for metastatic renal cell carcinoma.
+QUOTE: Among 29 evaluable patients with progressive metastatic renal cell cancer treated by interferon alpha 2b in combination with vindesine and ifosfamide, we have observed an objective (complete and partial) response rate of 24.1% and an overall (complete and partial response and stable disease) response rate of 58.6%
+JUDGE: The abstract directly states the objective and overall response rates for ifosfamide in renal cell carcinoma.
+ABSTRACT: Among 29 evaluable patients with progressive metastatic renal cell cancer treated by interferon alpha 2b in combination with vindesine and ifosfamide, we have observed an objective (complete and partial) response rate of 24.1% and an overall (complete and partial response and stable disease) response rate of 58.6%. The median duration of remission has not yet been reached, but the survival of responding patients is considerably longer than that of non-responders. Because we could not find any differences (sex, age, WHO performance status, prior therapy, site of metastatic disease) between responding and non-responding patients, we believe that the treatment might modify intrinsic characteristics of the tumour growth and/or host-tumour relationship in the long term. Although the toxicity recorded is high, the results are sufficiently positive to justify further investigation of this approach.
+  [G1] ifosfamide --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> renal cell carcinoma (evidence score 0.23, 7 records); mechanism: not recorded
+  [G2] ifosfamide --target--> NR1I2 (nuclear receptor subfamily 1 group I member 2); NR1I2 --associated with--> renal cell carcinoma (evidence score 0.08, 19 records); mechanism: not recorded
+
+########## ROW 28  EFO_0007141__CHEMBL1201191 C3  type=literature
+DRUG=levocetirizine  DISEASE=allergic conjunctivitis
+CLAIM: Levocetirizine is a second-generation antihistamine with a low potential for drug interactions and a low risk of sedation.
+CITED: ['P1', 'P2']  REASON: supported by PMID 23282578
+PMID 23282578: H1 antihistamines: current status and future directions.
+QUOTE: Second-generation H1 antihistamines such as cetirizine, desloratadine, fexofenadine, levocetirizine, and loratadine cross the blood-brain barrier to a significantly smaller extent than their predecessors.
+JUDGE: The abstract directly states that levocetirizine has a low potential for sedation and drug interactions, supporting the claim.
+ABSTRACT: In this review, we compare and contrast the clinical pharmacology, efficacy, and safety of first-generation H1 antihistamines and second-generation H1 antihistamines. First-generation H1 antihistamines cross the blood-brain barrier, and in usual doses, they potentially cause sedation and impair cognitive function and psychomotor performance. These medications, some of which have been in use for more than 6 decades, have never been optimally investigated. Second-generation H1 antihistamines such as cetirizine, desloratadine, fexofenadine, levocetirizine, and loratadine cross the blood-brain barrier to a significantly smaller extent than their predecessors. The clinical pharmacology, efficacy, and safety of these medications have been extensively studied. They are therefore the H1 antihistamines of choice in the treatment of allergic rhinitis, allergic conjunctivitis, and urticaria. In the future, clinically advantageous H1 antihistamines developed with the aid of molecular techniques might be available.
+  [G1] levocetirizine --antagonist--> HRH1 (histamine receptor H1); HRH1 --associated with--> allergic conjunctivitis (evidence score 0.61, 133 records); mechanism: Histamine H1 receptor antagoni [text incomplete in source]
+
+########## ROW 29  MONDO_0005090__CHEMBL45 C3  type=gene_disease
+DRUG=melatonin  DISEASE=schizophrenia
+CLAIM: MTNR1A is associated with schizophrenia.
+CITED: ['G1', 'P7']  REASON: graph: MTNR1A associated with disease [G1]
+  [G1] melatonin --agonist--> MTNR1A (melatonin receptor 1A); MTNR1A --associated with--> schizophrenia (evidence score 0.34, 9 records); mechanism: Melatonin receptor agonist
+
+########## ROW 30  EFO_0001075__CHEMBL502835 C4  type=literature
+DRUG=nintedanib  DISEASE=ovarian carcinoma
+CLAIM: Nintedanib has demonstrated activity in relapsed ovarian cancer and may improve progression-free survival.
+CITED: ['P5']  REASON: supported by PMID 24371652
+PMID 24371652: Prolonged response of relapsed high grade serous ovarian carcinoma to the oral angiokinase inhibitor nintedanib in a patient with a germline BRCA1 mutation.
+QUOTE: ► Nintedanib is an anti-angiogenic agent that has demonstrated activity in relapsed ovarian cancer.
+JUDGE: Directly states the claim's content.
+ABSTRACT: ► Nintedanib is an anti-angiogenic agent that has demonstrated activity in relapsed ovarian cancer. ► Our patient had prolonged response to nintedanib, allowing her to have potentially curative surgery 6 years after her diagnosis. ► The relationship between angiogenesis and BRCA mutation is worth exploring in ovarian cancer.
+  [G1] nintedanib --inhibitor--> FGFR2 (fibroblast growth factor receptor 2); FGFR2 --associated with--> ovarian carcinoma (evidence score 0.69, 22 records); mechanism: Fibroblast growth factor recep [text incomplete in source]
+  [G2] nintedanib --inhibitor--> KDR (kinase insert domain receptor); KDR --associated with--> ovarian carcinoma (evidence score 0.54, 57 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G3] nintedanib --inhibitor--> FLT4 (fms related receptor tyrosine kinase 4); FLT4 --associated with--> ovarian carcinoma (evidence score 0.52, 21 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G4] nintedanib --inhibitor--> PDGFRA (platelet derived growth factor receptor alpha); PDGFRA --associated with--> ovarian carcinoma (evidence score 0.52, 19 records); mechanism: Platelet-derived growth factor [text incomplete in source]
+  [G5] nintedanib --inhibitor--> PDGFRB (platelet derived growth factor receptor beta); PDGFRB --associated with--> ovarian carcinoma (evidence score 0.50, 30 records); mechanism: Platelet-derived growth factor [text incomplete in source]
+  [G6] nintedanib --target--> SRC (SRC proto-oncogene, non-receptor tyrosine kinase); SRC --associated with--> ovarian carcinoma (evidence score 0.48, 32 records); mechanism: not recorded
+  [G7] nintedanib --target--> LCK (LCK proto-oncogene, Src family tyrosine kinase); LCK --associated with--> ovarian carcinoma (evidence score 0.46, 8 records); mechanism: not recorded
+  [G8] nintedanib --target--> FLT3 (fms related receptor tyrosine kinase 3); FLT3 --associated with--> ovarian carcinoma (evidence score 0.43, 12 records); mechanism: not recorded
+
+########## ROW 31  EFO_0000095__CHEMBL1024 C3  type=gene_disease
+DRUG=ifosfamide  DISEASE=chronic lymphocytic leukemia
+CLAIM: CYP2C8 is associated with chronic lymphocytic leukemia.
+CITED: ['G1']  REASON: graph: CYP2C8 associated with disease [G1]
+  [G1] ifosfamide --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> chronic lymphocytic leukemia (evidence score 0.18, 1 records); mechanism: not recorded
+
+########## ROW 32  EFO_0000565__CHEMBL1200485 C2  type=drug_gene
+DRUG=sorafenib  DISEASE=leukemia
+CLAIM: Sorafenib inhibits KIT.
+CITED: ['G2']  REASON: graph: drug inhibitor KIT [G2]
+  [G2] sorafenib --inhibitor--> KIT (KIT proto-oncogene, receptor tyrosine kinase); KIT --associated with--> leukemia (evidence score 0.83, 3319 records); mechanism: Stem cell growth factor recept [text incomplete in source]
+
+########## ROW 33  MONDO_0100096__CHEMBL1434 C2  type=drug_gene
+DRUG=minocycline  DISEASE=COVID-19
+CLAIM: Minocycline targets MMP9, which is associated with COVID-19.
+CITED: ['G2']  REASON: graph: drug target MMP9 [G2]
+  [G2] minocycline --target--> MMP9 (matrix metallopeptidase 9); MMP9 --associated with--> COVID-19 (evidence score 0.31, 153 records); mechanism: not recorded
+
+########## ROW 34  EFO_0004992__CHEMBL454446 C2  type=literature
+DRUG=cefditoren pivoxil  DISEASE=Otitis media
+CLAIM: Cefditoren pivoxil had high antibacterial activities against Streptococcus pneumoniae, Haemophilus influenzae, and other common causative organisms of otitis media.
+CITED: ['P3', 'P5']  REASON: supported by PMID 17724158
+PMID 17724158: Crystal structure of cefditoren complexed with Streptococcus pneumoniae penicillin-binding protein 2X: structural basis for its high antimicrobial activity.
+QUOTE: Cefditoren is the active form of cefditoren pivoxil, an oral cephalosporin antibiotic used for the treatment of respiratory tract infections and otitis media caused by bacteria such as Streptococcus pneumoniae, Haemophilus influenzae, Streptococcus pyogenes, Klebsiella pneumoniae, and methicillin-susceptible strains of Staphylococcus aureus.
+JUDGE: states the antibacterial activities of cefditoren pivoxil against the specified bacteria
+ABSTRACT: Cefditoren is the active form of cefditoren pivoxil, an oral cephalosporin antibiotic used for the treatment of respiratory tract infections and otitis media caused by bacteria such as Streptococcus pneumoniae, Haemophilus influenzae, Streptococcus pyogenes, Klebsiella pneumoniae, and methicillin-susceptible strains of Staphylococcus aureus. Beta-lactam antibiotics, including cefditoren, target penicillin-binding proteins (PBPs), which are membrane-associated enzymes that play essential roles in the peptidoglycan biosynthetic process. To envision the binding of cefditoren to PBPs, we determined the crystal structure of a trypsin-digested form of PBP 2X from S. pneumoniae strain R6 complexed with cefditoren. There are two PBP 2X molecules (designated molecules 1 and 2) per asymmetric unit. The structure reveals that the orientation of Trp374 in each molecule changes in a different way upon the formation of the complex, but each forms a hydrophobic pocket. The methylthiazole group of the C-3 side chain of cefditoren fits into this binding pocket, which consists of residues His394, Trp374, and Thr526 in molecule 1 and residues His394, Asp375, and Thr526 in molecule 2. The formation of the complex is also accompanied by an induced-fit conformational change of the enzyme in the pocket to which the C-7 side chain of cefditoren binds. These features likely play a role in the high level of activity of cefditoren against S. pneumoniae.
+
+########## ROW 35  EFO_0003756__CHEMBL641 C4  type=literature
+DRUG=atomoxetine  DISEASE=autism spectrum disorder
+CLAIM: Atomoxetine can improve repetitive behaviors in children with autism spectrum disorder.
+CITED: ['P1']  REASON: supported by PMID 35246237
+PMID 35246237: Pharmacological and dietary-supplement treatments for autism spectrum disorder: a systematic review and network meta-analysis.
+QUOTE: atomoxetine (k = 3, RB:0.49 [0.18, 0.80])
+JUDGE: Improvement in repetitive behaviors in children with autism spectrum disorder
+ABSTRACT: There is still no approved medication for the core symptoms of autism spectrum disorder (ASD). This network meta-analysis investigated pharmacological and dietary-supplement treatments for ASD. We searched for randomized-controlled-trials (RCTs) with a minimum duration of seven days in ClinicalTrials.gov, EMBASE, MEDLINE, PsycINFO, WHO-ICTRP (from inception up to July 8, 2018), CENTRAL and PubMed (up to November 3, 2021). The co-primary outcomes were core symptoms (social-communication difficulties-SCD, repetitive behaviors-RB, overall core symptoms-OCS) measured by validated scales and standardized-mean-differences (SMDs). Associated symptoms, e.g., irritability/aggression and attention-deficit/hyperactivity disorder (ADHD) symptoms, dropouts and important side-effects, were investigated as secondary outcomes. Studies in children/adolescents and adults were analyzed separately in random-effects pairwise and network meta-analyses. We analyzed data for 41 drugs and 17 dietary-supplements, from 125 RCTs (n = 7450 participants) in children/adolescents and 18 RCTs (n = 1104) in adults. The following medications could improve at least one core symptom domain in comparison with placebo: aripiprazole (k = 6 studies in analysis, SCD: SMD = 0.27 95% CI [0.09, 0.44], RB: 0.48 [0.26, 0.70]), atomoxetine (k = 3, RB:0.49 [0.18, 0.80]), bumetanide (k = 4, RB: 0.35 [0.09, 0.62], OCS: 0.61 [0.31, 0.91]), and risperidone (k = 4, SCM: 0.31 [0.06, 0.55], RB: 0.60 [0.29, 0.90]; k = 3, OCS: 1.18 [0.75, 1.61]) in children/adolescents; fluoxetine (k = 1, RB: 1.20 [0.45, 1.96]), fluvoxamine (k = 1, RB: 1.04 [0.27, 1.81]), oxytocin (k = 6, RB:0.41 [0.16, 0.66]) and risperidone (k = 1, RB: 0.97 [0.21,1.74]) in adults. There were some indications of improvement by carnosine, haloperidol, folinic acid, guanfacine, omega-3-fatty-acids, probiotics, sulforaphane, tideglusib and valproate, yet imprecise and not robust. Confidence in these estimates was very low or low, except moderate for oxytocin. Medications differed substantially in improving associated symptoms, and in their side-effect profiles. Most of the studies were inadequately powered (sample sizes of 20-80 participants), with short duration (8-13 weeks), and about a third focused on associated symptoms. Networks were mainly star-shaped, and there were indications of reporting bias. There was no optimal rating scale measuring change in core symptoms. Some medications could improve core symptoms, although this could be likely secondary to the improvement of associated symptoms. Evidence on their efficacy and safety is preliminary; therefore, routine prescription of medications for the core symptoms cannot be recommended. Trial registration PROSPERO-ID CRD42019125317.
+  [G1] atomoxetine --target--> GRIN2B (glutamate ionotropic receptor NMDA type subunit 2B); GRIN2B --associated with--> autism spectrum disorder (evidence score 0.55, 58 records); mechanism: not recorded
+  [G2] atomoxetine --target--> GRIN2A (glutamate ionotropic receptor NMDA type subunit 2A); GRIN2A --associated with--> autism spectrum disorder (evidence score 0.49, 31 records); mechanism: not recorded
+  [G3] atomoxetine --target--> GRIN1 (glutamate ionotropic receptor NMDA type subunit 1); GRIN1 --associated with--> autism spectrum disorder (evidence score 0.43, 41 records); mechanism: not recorded
+  [G4] atomoxetine --target--> GRIN3B (glutamate ionotropic receptor NMDA type subunit 3B); GRIN3B --associated with--> autism spectrum disorder (evidence score 0.41, 23 records); mechanism: not recorded
+  [G5] atomoxetine --target--> SLC6A4 (solute carrier family 6 member 4); SLC6A4 --associated with--> autism spectrum disorder (evidence score 0.39, 52 records); mechanism: not recorded
+  [G6] atomoxetine --target--> GRIN2D (glutamate ionotropic receptor NMDA type subunit 2D); GRIN2D --associated with--> autism spectrum disorder (evidence score 0.39, 20 records); mechanism: not recorded
+  [G7] atomoxetine --target--> GRIN3A (glutamate ionotropic receptor NMDA type subunit 3A); GRIN3A --associated with--> autism spectrum disorder (evidence score 0.39, 19 records); mechanism: not recorded
+  [G8] atomoxetine --target--> GRIN2C (glutamate ionotropic receptor NMDA type subunit 2C); GRIN2C --associated with--> autism spectrum disorder (evidence score 0.39, 18 records); mechanism: not recorded
+
+########## ROW 36  EFO_0000546__CHEMBL1201621 C4  type=literature
+DRUG=somatropin  DISEASE=injury
+CLAIM: Somatropin administration did not improve immunoglobulin function in burned patients.
+CITED: ['P2']  REASON: supported by PMID 2257072
+PMID 2257072: An investigation of immunological subclass function in burned adults.
+QUOTE: There were no significant increases in concentrations or activity of the subclasses as a result of somatropin administration.
+JUDGE: The abstract directly states that somatropin administration results in no improvement in immunoglobulin function.
+ABSTRACT: The serum concentrations of the immunoglobulin subclasses and their functional activity against pneumococcal polysaccharide (PPS) and E. coli antigens have been studied for 15 days in 12 adult burned patients, of whom six were randomly allocated to receive biosynthetic human growth hormone (somatropin) and six to form a control group. The concentrations of the major subclasses, IgG1 and IgG2, fell below their normal ranges as a result of injury by burning but had recovered significantly by the eleventh day of the study. There were no significant changes in the concentrations of the IgG3 and IgG4 subclasses, however, the relative proportions of the four subclasses remained unchanged and were comparable to those found in normal man. Significantly reduced functional activities, compared with normal volunteers, were observed in all the subclasses except IgG1. The activities of the major subclasses during the study were correlated with their serum concentrations and when corrected for their concentrations were comparable to those of normal blood donors. There were no significant increases in concentrations or activity of the subclasses as a result of somatropin administration. It is concluded that patients with moderately sized burns have reduced immunoglobulin function which results from the changes in serum concentration rather than from any qualitative change and that somatropin administration results in no improvement in immunoglobulin function.
+  [G1] somatropin --agonist--> GHR (growth hormone receptor); GHR --associated with--> injury (evidence score 0.30, 12 records); mechanism: Growth hormone receptor agonis [text incomplete in source]
+
+########## ROW 37  EFO_0000673__CHEMBL24828 C2  type=drug_gene
+DRUG=vandetanib  DISEASE=prostate adenocarcinoma
+CLAIM: Vandetanib inhibits SRC, which is associated with prostate adenocarcinoma.
+CITED: ['G2']  REASON: graph: drug inhibitor SRC [G2]
+  [G2] vandetanib --inhibitor--> SRC (SRC proto-oncogene, non-receptor tyrosine kinase); SRC --associated with--> prostate adenocarcinoma (evidence score 0.35, 11 records); mechanism: Tyrosine-protein kinase SRC in [text incomplete in source]
+
+########## ROW 38  EFO_0003756__CHEMBL196 C1  type=drug_gene
+DRUG=ascorbic acid  DISEASE=autism spectrum disorder
+CLAIM: Ascorbic acid targets TMLHE.
+CITED: ['G1']  REASON: graph: drug target TMLHE [G1]
+  [G1] ascorbic acid --target--> TMLHE (trimethyllysine hydroxylase, epsilon); TMLHE --associated with--> autism spectrum disorder (evidence score 0.62, 20 records); mechanism: not recorded
+
+########## ROW 39  EFO_0000464__CHEMBL1201335 C3  type=literature
+DRUG=glycopyrronium  DISEASE=emphysema
+CLAIM: Glycopyrronium improves lung function, dyspnea, and health-related quality of life in COPD patients.
+CITED: ['P3']  REASON: supported by PMID 27143870
+PMID 27143870: Dual therapy strategies for COPD: the scientific rationale for LAMA + LABA.
+QUOTE: The benefits of new LAMA/LABA combinations include improved pulmonary function, dyspnea, and health-related quality of life, and in some cases, reduced exacerbations.
+JUDGE: abstract states the benefits directly
+ABSTRACT: Chronic obstructive pulmonary disease (COPD) is a leading cause of morbidity, mortality, and health care expenditure worldwide. Relaxation of airway smooth muscle with inhaled bronchodilators is the cornerstone of treatment for stable COPD, with inhaled corticosteroids reserved for those with a history of exacerbations. Tiotropium has occupied center stage in COPD treatment for over 10 years and improves lung function, quality of life, exercise endurance, and reduces the risk of COPD exacerbation. Long-acting β2-agonists (LABAs) improve lung function, reduce dynamic hyperinflation, increase exercise tolerance, health-related quality of life, and reduce acute exacerbation of COPD. The combination of long-acting muscarinic antagonists (LAMAs) and LABAs is thought to leverage different pathways to induce bronchodilation using submaximal drug doses, increasing the benefits and minimizing receptor-specific side effects. Umeclidinium/vilanterol is the first combination of LAMA/LABA to be approved for use in stable COPD in USA and Europe. Additionally, indacaterol/glycopyrronium and aclidinium/formoterol have been approved in Europe and in numerous locations outside USA. Several other agents are in the late stages of development, most of which offer once-daily dosing. The benefits of new LAMA/LABA combinations include improved pulmonary function, dyspnea, and health-related quality of life, and in some cases, reduced exacerbations. These evolving treatments will provide new opportunities and challenges in the management of COPD.
+  [G1] glycopyrronium --antagonist--> CHRM3 (cholinergic receptor muscarinic 3); CHRM3 --associated with--> emphysema (evidence score 0.57, 12 records); mechanism: Muscarinic acetylcholine recep; Muscarinic acetylcholine recep [text incomplete in source]
+
+########## ROW 40  EFO_0003914__CHEMBL24 C3  type=literature
+DRUG=atenolol  DISEASE=atherosclerosis
+CLAIM: Atenolol has no clear benefit in reducing cardiovascular morbidity and mortality in hypertension, as shown in recent meta-analyses.
+CITED: ['P1']  REASON: supported by PMID 22661898
+PMID 22661898: Use of carvedilol in hypertension: an update.
+QUOTE: However, evidence from recent meta-analyses have demonstrated no benefit afforded by atenolol compared with placebo in risk of mortality, myocardial infarction, or stroke, and a higher risk of mortality and stroke with atenolol/propranolol compared with other antihypertensive drug classes.
+JUDGE: The abstract directly states the lack of benefit for atenolol in reducing cardiovascular morbidity and mortality in hypertension.
+ABSTRACT: β-blockers are effective antihypertensive agents and, together with diuretics, have been the cornerstone of pioneering studies showing their benefits on cardiovascular morbidity and mortality as a consequence of blood pressure reduction in patients with hypertension. However, evidence from recent meta-analyses have demonstrated no benefit afforded by atenolol compared with placebo in risk of mortality, myocardial infarction, or stroke, and a higher risk of mortality and stroke with atenolol/propranolol compared with other antihypertensive drug classes. Thus, the effect of these agents on cardiovascular morbidity and mortality in hypertensive patients, especially their use in uncomplicated hypertension, has remained largely controversial. However, it is recognized that the clinical studies used in these meta-analyses were mainly based on the older second-generation β-blockers, such as atenolol and metoprolol. Actually, considerable heterogeneity in, eg, pharmacokinetic, pharmacological, and physicochemical properties exists across the different classes of β-blockers, particularly between the second-generation and newer third-generation agents. Carvedilol is a vasodilating noncardioselective third-generation β-blocker, without the negative hemodynamic and metabolic effects of traditional β-blockers, which can be used as a cardioprotective agent. Compared with conventional β-blockers, carvedilol maintains cardiac output, has a reduced prolonged effect on heart rate, and reduces blood pressure by decreasing vascular resistance. Studies have also shown that carvedilol exhibits favorable effects on metabolic parameters, eg, glycemic control, insulin sensitivity, and lipid metabolism, suggesting that it could be considered in the treatment of patients with metabolic syndrome or diabetes. The present report provides an overview of the main clinical studies concerning carvedilol administered as either monotherapy or in combination with another antihypertensive or more frequently a diuretic agent, with particular focus on the additional benefits beyond blood pressure reduction.
+  [G1] atenolol --antagonist--> ADRB1 (adrenoceptor beta 1); ADRB1 --associated with--> atherosclerosis (evidence score 0.53, 7 records); mechanism: Beta-1 adrenergic receptor ant [text incomplete in source]
+  [G2] atenolol --target--> ADRB2 (adrenoceptor beta 2); ADRB2 --associated with--> atherosclerosis (evidence score 0.50, 16 records); mechanism: not recorded
+  [G3] atenolol --carrier--> ALB (albumin); ALB --associated with--> atherosclerosis (evidence score 0.07, 555 records); mechanism: not recorded
+
+########## ROW 41  EFO_0000501__CHEMBL1738797 C2  type=gene_disease
+DRUG=alectinib  DISEASE=follicular thyroid carcinoma
+CLAIM: RET is associated with follicular thyroid carcinoma.
+CITED: ['G1']  REASON: graph: RET associated with disease [G1]
+  [G1] alectinib --inhibitor--> RET (ret proto-oncogene); RET --associated with--> follicular thyroid carcinoma (evidence score 0.88, 2837 records); mechanism: Tyrosine-protein kinase recept [text incomplete in source]
+
+########## ROW 42  EFO_0003833__CHEMBL554 C2  type=drug_gene
+DRUG=lapatinib  DISEASE=brain neoplasm
+CLAIM: Lapatinib inhibits ERBB2.
+CITED: ['G2']  REASON: graph: drug inhibitor ERBB2 [G2]
+  [G2] lapatinib --inhibitor--> ERBB2 (erb-b2 receptor tyrosine kinase 2); ERBB2 --associated with--> brain neoplasm (evidence score 0.36, 233 records); mechanism: Receptor protein-tyrosine kina [text incomplete in source]
+
+########## ROW 43  EFO_0003777__CHEMBL1095097 C1  type=drug_gene
+DRUG=eplerenone  DISEASE=heart disease
+CLAIM: Eplerenone antagonizes the mineralocorticoid receptor NR3C2.
+CITED: ['G1']  REASON: graph: drug antagonist NR3C2 [G1]
+  [G1] eplerenone --antagonist--> NR3C2 (nuclear receptor subfamily 3 group C member 2); NR3C2 --associated with--> heart disease (evidence score 0.73, 1461 records); mechanism: Mineralocorticoid receptor ant [text incomplete in source]
+
+########## ROW 44  MONDO_0005178__CHEMBL469 C4  type=literature
+DRUG=ketorolac  DISEASE=osteoarthritis
+CLAIM: Ketorolac has strong anti-inflammatory and analgesic potency for treating inflammatory pain, including osteoarthritis.
+CITED: ['P4']  REASON: supported by PMID 37242647
+PMID 37242647: Topical Delivery of Ketorolac Tromethamine via Cataplasm for Inflammatory Pain Therapy.
+QUOTE: Ketorolac tromethamine is considered to be an NSAID with strong anti-inflammatory and analgesic potency, however, traditional applications, such as oral administration and injections, often induce high systemic exposure, leading to adverse events such as gastric ulceration and bleeding.
+JUDGE: abstract states the claim's content directly
+ABSTRACT: Nonsteroidal anti-inflammatory drugs (NSAIDs) have been widely used in the treatment of inflammatory pain, such as in osteoarthritis. Ketorolac tromethamine is considered to be an NSAID with strong anti-inflammatory and analgesic potency, however, traditional applications, such as oral administration and injections, often induce high systemic exposure, leading to adverse events such as gastric ulceration and bleeding. To address this key limitation, herein we designed and fabricated a topical delivery system for ketorolac tromethamine via cataplasm, which is based on a three-dimensional mesh structure formed by the cross-linking of dihydroxyaluminum aminoacetate (DAAA) and sodium polyacrylate. The viscoelasticity of the cataplasm was characterized by rheological methods and exhibited a "gel-like" elastic property. The release behavior showed a Higuchi model characteristic with a dose dependence. To enhance the skin permeation, permeation enhancers were added and screened utilizing ex vivo pig skin, in which 1,2-propanediol was found to have the optimal permeation-promoting effect. The cataplasm was further applied to a rat carrageenan-induced inflammatory pain model, which showed comparable anti-inflammatory and analgesic effects with oral administration. Finally, the biosafety of the cataplasm was tested in healthy human volunteers, and reduced side effects were achieved as compared to the tablet formulation, which can be ascribed to less systemic drug exposure and lower blood drug concentrations. Therefore, the constructed cataplasm can reduce the risk of adverse events while maintaining efficacy, thus serving as a better alternative for the treatment of inflammatory pain, including osteoarthritis.
+  [G1] ketorolac --inhibitor--> PTGS2 (prostaglandin-endoperoxide synthase 2); PTGS2 --associated with--> osteoarthritis (evidence score 0.62, 1736 records); mechanism: Cyclooxygenase inhibitor
+  [G2] ketorolac --inhibitor--> PTGS1 (prostaglandin-endoperoxide synthase 1); PTGS1 --associated with--> osteoarthritis (evidence score 0.61, 963 records); mechanism: Cyclooxygenase inhibitor
+
+########## ROW 45  EFO_0001073__CHEMBL46 C2  type=gene_disease
+DRUG=ondansetron  DISEASE=obesity
+CLAIM: HTR1A is associated with obesity.
+CITED: ['G1', 'P1', 'P7']  REASON: graph: HTR1A associated with disease [G1]
+  [G1] ondansetron --target--> HTR1A (5-hydroxytryptamine receptor 1A); HTR1A --associated with--> obesity (evidence score 0.45, 2 records); mechanism: not recorded
+
+########## ROW 46  EFO_0000220__CHEMBL727 C2  type=drug_gene
+DRUG=thioguanine  DISEASE=acute lymphoblastic leukemia
+CLAIM: Thioguanine inhibits IMPDH2, a gene associated with acute lymphoblastic leukemia.
+CITED: ['G2']  REASON: graph: drug inhibitor IMPDH2 [G2]
+  [G2] thioguanine --inhibitor--> IMPDH2 (inosine monophosphate dehydrogenase 2); IMPDH2 --associated with--> acute lymphoblastic leukemia (evidence score 0.41, 39 records); mechanism: Inosine-5'-monophosphate dehyd [text incomplete in source]
+
+########## ROW 47  EFO_0008528__CHEMBL20883 C1  type=drug_gene
+DRUG=tegafur  DISEASE=urothelial carcinoma
+CLAIM: Tegafur inhibits TYMS.
+CITED: ['G1']  REASON: graph: drug inhibitor TYMS [G1]
+  [G1] tegafur --inhibitor--> TYMS (thymidylate synthetase); TYMS --associated with--> urothelial carcinoma (evidence score 0.38, 24 records); mechanism: Thymidylate synthase inhibitor
+
+########## ROW 48  MONDO_0001187__CHEMBL1201752 C4  type=literature
+DRUG=ixabepilone  DISEASE=urinary bladder cancer
+CLAIM: Ixabepilone significantly improved progression-free survival in a randomized phase II trial for platinum-resistant ovarian cancer, with TUBB3 expression not predicting response.
+CITED: ['P3']  REASON: supported by PMID 35149854
+PMID 35149854: Randomised phase II trial of weekly ixabepilone ± biweekly bevacizumab for platinum-resistant or refractory ovarian/fallopian tube/primary peritoneal cancer.
+QUOTE: This multi-center RP2 study assessed activity/safety of ixabepilone + bevacizumab compared to ixabepilone in platinum-resistant/refractory ovarian/fallopian tube/primary peritoneal cancer.
+JUDGE: The abstract directly states the study's primary objective, which aligns with the claim.
+ABSTRACT: This multi-center RP2 study assessed activity/safety of ixabepilone + bevacizumab compared to ixabepilone in platinum-resistant/refractory ovarian/fallopian tube/primary peritoneal cancer. Additional objectives were to examine the role of prior bevacizumab and taxanes, and explore class III-ß-tubulin (TUBB3) as a predictive biomarker. Participants were randomised to receive ixabepilone 20 mg/m2 days 1, 8, 15 with (IXA + BEV) or without (IXA) bevacizumab 10 mg/kg days 1, 15 every 28 days. Patients were stratified by prior BEV. The primary endpoint was PFS. OS, safety, and ORR served as secondary endpoints. Among 76 evaluable patients who received IXA + BEV (n = 39) compared to IXA (n = 37), the ORR was 33% (n = 13) versus 8% (n = 3)(P = 0.004), durable at 6 months in 37% (n = 14) and 3% (n = 1) (P < 0.001). BEV significantly improved PFS (median:5.5 vs 2.2 months, HR = 0.33, 95%CI 0.19-0.55, P < 0.001) and OS (median:10.0 vs 6.0 months, HR = 0.52, 95%CI 0.31-0.87, P = 0.006). Both regimens were well-tolerated. TUBB3 expression did not predict response. Subgroup analyses revealed minimal effect of prior BEV or taxane resistant/refractory status on response to IXA + BEV. IXA + BEV is a well-tolerated, effective combination for platinum/taxane-resistant ovarian cancer that extends PFS and likely OS relative to IXA monotherapy. Prior receipt of BEV should not preclude the use of IXA + BEV. TUBB3 is not a predictive biomarker. NCT3093155.
+  [G1] ixabepilone --inhibitor--> TUBB3 (tubulin beta 3 class III); TUBB3 --associated with--> urinary bladder cancer (evidence score 0.49, 151 records); mechanism: Tubulin inhibitor
+  [G2] ixabepilone --inhibitor--> TUBB6 (tubulin beta 6 class V); TUBB6 --associated with--> urinary bladder cancer (evidence score 0.47, 146 records); mechanism: Tubulin inhibitor
+  [G3] ixabepilone --inhibitor--> TUBB4A (tubulin beta 4A class IVa); TUBB4A --associated with--> urinary bladder cancer (evidence score 0.47, 138 records); mechanism: Tubulin inhibitor
+  [G4] ixabepilone --inhibitor--> TUBB4B (tubulin beta 4B class IVb); TUBB4B --associated with--> urinary bladder cancer (evidence score 0.47, 138 records); mechanism: Tubulin inhibitor
+  [G5] ixabepilone --inhibitor--> TUBB (tubulin beta class I); TUBB --associated with--> urinary bladder cancer (evidence score 0.42, 138 records); mechanism: Tubulin inhibitor
+  [G6] ixabepilone --inhibitor--> TUBB1 (tubulin beta 1 class VI); TUBB1 --associated with--> urinary bladder cancer (evidence score 0.42, 136 records); mechanism: Tubulin inhibitor
+  [G7] ixabepilone --inhibitor--> TUBB2A (tubulin beta 2A class IIa); TUBB2A --associated with--> urinary bladder cancer (evidence score 0.42, 136 records); mechanism: Tubulin inhibitor
+  [G8] ixabepilone --inhibitor--> TUBB2B (tubulin beta 2B class IIb); TUBB2B --associated with--> urinary bladder cancer (evidence score 0.42, 136 records); mechanism: Tubulin inhibitor
+
+########## ROW 49  EFO_0000519__CHEMBL1614701 C5  type=literature
+DRUG=selumetinib  DISEASE=glioblastoma multiforme
+CLAIM: Selumetinib was tested in a 3D microtumor model of glioblastoma multiforme and showed synergistic effects in combination therapy.
+CITED: ['P1']  REASON: supported by PMID 29849102
+PMID 29849102: Combinatorial Drug Testing in 3D Microtumors Derived from GBM Patient-Derived Xenografts Reveals Cytotoxic Synergy in Pharmacokinomics-informed Pathway Interactions.
+QUOTE: Selumetinib, crizotinib, and cediranib were selected for single and combination therapy using a fully human-derived three-dimensional (3D) microtumor model of GBM xenoline cells embedded in HuBiogel for subsequent molecular and phenotype assays.
+JUDGE: The abstract directly states the use of selumetinib in a 3D microtumor model for combination therapy.
+ABSTRACT: Glioblastoma multiforme (GBM), the most common form of primary malignant brain cancer in adults, is a devastating disease for which effective treatment has remained elusive for over 75 years. One reason for the minimal progress during this time is the lack of accurate preclinical models to represent the patient's tumor's in vivo environment, causing a disconnect in drug therapy effectiveness between the laboratory and clinic. While patient-derived xenografts (PDX's or xenolines) are excellent human tumor representations, they are not amenable to high throughput testing. Therefore, we developed a miniaturized xenoline system (microtumors) for drug testing. Nineteen GBM xenolines were profiled for global kinase (kinomic) activity revealing actionable kinase targets associated with intracranial tumor growth rate. Kinase inhibitors for these targets (WP1066, selumetinib, crizotinib, and cediranib) were selected for single and combination therapy using a fully human-derived three-dimensional (3D) microtumor model of GBM xenoline cells embedded in HuBiogel for subsequent molecular and phenotype assays. GBM microtumors closely resembled orthotopically-implanted tumors based on immunohistochemical analysis and displayed kinomic and morphological diversity. Drug response testing could be reproducibly performed in a 96-well format identifying several synergistic combinations. Our findings indicate that 3D microtumors can provide a suitable high-throughput model for combination drug testing.
+  [G1] selumetinib --inhibitor--> MAP2K1 (mitogen-activated protein kinase kinase 1); MAP2K1 --associated with--> glioblastoma multiforme (evidence score 0.37, 56 records); mechanism: Dual specificity mitogen-activ; Dual specificity mitogen-activ [text incomplete in source]
+  [G2] selumetinib --inhibitor--> MAP2K2 (mitogen-activated protein kinase kinase 2); MAP2K2 --associated with--> glioblastoma multiforme (evidence score 0.28, 2 records); mechanism: Dual specificity mitogen-activ; Dual specificity mitogen-activ [text incomplete in source]
+  [G3] selumetinib --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> glioblastoma multiforme (evidence score 0.23, 7 records); mechanism: not recorded
+  [G4] selumetinib --enzyme--> CYP3A5 (cytochrome P450 family 3 subfamily A member 5); CYP3A5 --associated with--> glioblastoma multiforme (evidence score 0.20, 6 records); mechanism: not recorded
+  [G5] selumetinib --enzyme--> CYP2E1 (cytochrome P450 family 2 subfamily E member 1); CYP2E1 --associated with--> glioblastoma multiforme (evidence score 0.19, 7 records); mechanism: not recorded
+  [G6] selumetinib --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> glioblastoma multiforme (evidence score 0.19, 12 records); mechanism: not recorded
+  [G7] selumetinib --enzyme--> CYP1A2 (cytochrome P450 family 1 subfamily A member 2); CYP1A2 --associated with--> glioblastoma multiforme (evidence score 0.18, 5 records); mechanism: not recorded
+  [G8] selumetinib --enzyme--> CYP2C19 (cytochrome P450 family 2 subfamily C member 19); CYP2C19 --associated with--> glioblastoma multiforme (evidence score 0.18, 5 records); mechanism: not recorded
+
+########## ROW 50  EFO_0003914__CHEMBL192 C5  type=hypothesis
+DRUG=sildenafil  DISEASE=atherosclerosis
+CLAIM: Sildenafil may improve microcirculatory function and exercise tolerance, potentially benefiting atherosclerosis.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 39345415
+PMID 39345415: Increased cGMP improves microvascular exercise training adaptations independent of endothelial nitric oxide synthase.
+QUOTE: Sildenafil synergizes with exercise training to improve performance during an incremental exercise test.
+JUDGE: 5 direct studies judged separately: benefit in PMID 39345415; limited in PMID 34249284, 32315926, 33478246
+ABSTRACT: Impaired microvascular function is a hallmark of pre-diabetes. With development of atherosclerosis this impaired microvascular function can result in diminished capacity for ambulation and is a risk factor for Type 2 Diabetes. Dynamic changes in vascular tone are determined, in large part, by the eNOS/NO/cGMP axis. We used gain of function of the eNOS/NO/cGMP axis in diet-induced obese (DIO) mice and reduced function in lean mice to test the hypothesis that functionality of this vascular control mechanism parallels the benefits of an exercise training regimen. DIO mice have lower exercise capacity than lean mice and were used for pharmacological gain of function. The PDE-5a inhibitor - sildenafil - increases cGMP and was administered to DIO mice daily. In sedentary mice, we find that sildenafil does not improve exercise capacity. In contrast, it amplifies the microcirculatory effects of exercise training. Sildenafil synergizes with exercise training to improve performance during an incremental exercise test. Improved exercise performance was accompanied by increased skeletal muscle capillary flow velocity and capillary density measured via intravital microscopy. Loss of function was tested in lean mice hemizygous for endothelial cell (EC) specific eNOS creating an EC-eNOS knockdown (KD). EC-eNOS KD decreases capillary density and exercise tolerance in sedentary mice; however, it did not prevent exercise-training induced improvements in endurance capacity. These data show that 1) increasing cGMP with sildenafil enhances microcirculatory function and exercise work tolerance that results from training; 2) eNOS KD does not prevent the microcirculatory or improvements in exercise tolerance with training. PDE-5a inhibitors combined with physical exercise are a potential mechanism for improving ambulation in patients with circulatory limitations.
+  [G1] sildenafil --inhibitor--> PDE5A (phosphodiesterase 5A); PDE5A --associated with--> atherosclerosis (evidence score 0.40, 15 records); mechanism: Phosphodiesterase 5A inhibitor
+  [G2] sildenafil --transporter--> SLCO1B1 (solute carrier organic anion transporter family member 1B1); SLCO1B1 --associated with--> atherosclerosis (evidence score 0.22, 2 records); mechanism: not recorded
+  [G3] sildenafil --enzyme--> CYP2C19 (cytochrome P450 family 2 subfamily C member 19); CYP2C19 --associated with--> atherosclerosis (evidence score 0.08, 21 records); mechanism: not recorded
+
+########## ROW 51  EFO_0000384__CHEMBL413 C1  type=drug_gene
+DRUG=sirolimus  DISEASE=Crohn's disease
+CLAIM: Sirolimus inhibits FKBP1A.
+CITED: ['G1']  REASON: graph: drug inhibitor FKBP1A [G1]
+  [G1] sirolimus --inhibitor--> FKBP1A (FKBP prolyl isomerase 1A); FKBP1A --associated with--> Crohn's disease (evidence score 0.10, 3 records); mechanism: FK506-binding protein 1A inhib [text incomplete in source]
+
+########## ROW 52  MONDO_0002158__CHEMBL1201577 C3  type=mechanism
+DRUG=cetuximab  DISEASE=fallopian tube cancer
+CLAIM: Cetuximab inhibits EGFR by partially occluding the ligand binding region on domain III and sterically preventing the receptor from adopting the extended conformation required for dimerization.
+CITED: ['P4']  REASON: supported by PMID 15837620
+PMID 15837620: Structural basis for inhibition of the epidermal growth factor receptor by cetuximab.
+QUOTE: Cetuximab interacts exclusively with domain III of sEGFR, partially occluding the ligand binding region on this domain and sterically preventing the receptor from adopting the extended conformation required for dimerization.
+JUDGE: The abstract directly states the mechanism of action described in the claim.
+ABSTRACT: Recent structural studies of epidermal growth factor receptor (EGFR) family extracellular regions have identified an unexpected mechanism for ligand-induced receptor dimerization that has important implications for activation and inhibition of these receptors. Here we describe the 2.8 angstroms resolution X-ray crystal structure of the antigen binding (Fab) fragment from cetuximab (Erbitux), an inhibitory anti-EGFR antibody, in complex with the soluble extracellular region of EGFR (sEGFR). The sEGFR is in the characteristic "autoinhibited" or "tethered" inactive configuration. Cetuximab interacts exclusively with domain III of sEGFR, partially occluding the ligand binding region on this domain and sterically preventing the receptor from adopting the extended conformation required for dimerization. We suggest that both these effects contribute to potent inhibition of EGFR activation.
+  [G1] cetuximab --inhibitor--> EGFR (epidermal growth factor receptor); EGFR --associated with--> fallopian tube cancer (evidence score 0.35, 15 records); mechanism: Epidermal growth factor recept [text incomplete in source]
+
+########## ROW 53  EFO_0002609__CHEMBL1743068 C1  type=drug_gene
+DRUG=secukinumab  DISEASE=juvenile idiopathic arthritis
+CLAIM: Secukinumab inhibits IL17A.
+CITED: ['G1']  REASON: graph: drug inhibitor IL17A [G1]
+  [G1] secukinumab --inhibitor--> IL17A (interleukin 17A); IL17A --associated with--> juvenile idiopathic arthritis (evidence score 0.11, 123 records); mechanism: Interleukin 17A inhibitor
+
+########## ROW 54  MONDO_0007254__CHEMBL526 C6  type=hypothesis
+DRUG=propofol  DISEASE=breast cancer
+CLAIM: Propofol could be investigated for its potential in inhibiting tumor metastasis and improving the prognosis of patients with breast cancer after surgery.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 39364744
+PMID 39364744: Repurposing propofol for breast cancer therapy through promoting apoptosis and arresting cell cycle.
+QUOTE: Propofol, one of the most widely used intravenous anesthetics in surgery, has exhibited a positive association with improved survival outcomes in patients with breast cancer post‐surgery.
+JUDGE: 5 direct studies judged separately: benefit in PMID 39364744
+ABSTRACT: Breast cancer is the most prevalent cancer among women worldwide, characterized by a high mortality rate and propensity for metastasis. Although surgery is the standard treatment for breast cancer, there is still no effective method to inhibit tumor metastasis and improve the prognosis of patients with breast cancer after surgery. Propofol, one of the most widely used intravenous anesthetics in surgery, has exhibited a positive association with improved survival outcomes in patients with breast cancer post‑surgery. However, the underlying molecular mechanism remains to be elucidated. The present study revealed that triple negative breast cancer cells, MDA‑MB‑231 and 4T1, exposed to propofol exhibited a significant decrease in cell viability. Notably, propofol exhibited minimal cytotoxic effects on HUVECs under the same conditions. Furthermore, propofol significantly inhibited the migration and invasion ability of MDA‑MB‑231 and 4T1 cells. Propofol promoted apoptosis in 4T1 cells through upregulation of Bax and cleaved caspase 3, while downregulating B‑cell lymphoma‑extra large. Concomitantly, propofol induced cell cycle arrest of 4T1 cells by downregulating cyclin E2 and phosphorylated cell division cycle 6. Furthermore, propofol exhibited excellent anticancer efficacy in a 4T1 breast cancer allograft mouse model. The present study sheds light on the potential of propofol as an old medicine with a novel use for breast cancer treatment.
+  [G1] propofol --target--> SCN4A (sodium voltage-gated channel alpha subunit 4); SCN4A --associated with--> breast cancer (evidence score 0.47, 29 records); mechanism: not recorded
+  [G2] propofol --target--> SCN2A (sodium voltage-gated channel alpha subunit 2); SCN2A --associated with--> breast cancer (evidence score 0.46, 16 records); mechanism: not recorded
+  [G3] propofol --transporter--> ABCB1 (ATP binding cassette subfamily B member 1); ABCB1 --associated with--> breast cancer (evidence score 0.34, 1299 records); mechanism: not recorded
+  [G4] propofol --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> breast cancer (evidence score 0.28, 48 records); mechanism: not recorded
+  [G5] propofol --carrier--> ALB (albumin); ALB --associated with--> breast cancer (evidence score 0.27, 1204 records); mechanism: not recorded
+  [G6] propofol --positive allosteric modulator--> GABRA3 (gamma-aminobutyric acid type A receptor subunit alpha3); GABRA3 --associated with--> breast cancer (evidence score 0.14, 26 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G7] propofol --positive allosteric modulator--> GABRG2 (gamma-aminobutyric acid type A receptor subunit gamma2); GABRG2 --associated with--> breast cancer (evidence score 0.13, 7 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G8] propofol --positive allosteric modulator--> GABRA1 (gamma-aminobutyric acid type A receptor subunit alpha1); GABRA1 --associated with--> breast cancer (evidence score 0.13, 7 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+
+########## ROW 55  MONDO_0007254__CHEMBL1289926 C1  type=drug_gene
+DRUG=axitinib  DISEASE=breast cancer
+CLAIM: Axitinib inhibits KDR.
+CITED: ['G1']  REASON: graph: drug inhibitor KDR [G1]
+  [G1] axitinib --inhibitor--> KDR (kinase insert domain receptor); KDR --associated with--> breast cancer (evidence score 0.57, 1067 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+
+########## ROW 56  EFO_0003860__CHEMBL1789844 C1  type=drug_gene
+DRUG=ipilimumab  DISEASE=pancreatic neoplasm
+CLAIM: Ipilimumab inhibits CTLA4.
+CITED: ['G1']  REASON: graph: drug inhibitor CTLA4 [G1]
+  [G1] ipilimumab --inhibitor--> CTLA4 (cytotoxic T-lymphocyte associated protein 4); CTLA4 --associated with--> pancreatic neoplasm (evidence score 0.31, 146 records); mechanism: Cytotoxic T-lymphocyte protein [text incomplete in source]
+
+########## ROW 57  MONDO_0005041__CHEMBL1691 C3  type=literature
+DRUG=betaxolol  DISEASE=glaucoma
+CLAIM: Betaxolol was used in the Early Manifest Glaucoma Trial to reduce intraocular pressure and slow glaucoma progression.
+CITED: ['P1']  REASON: supported by PMID 12365904
+PMID 12365904: Reduction of intraocular pressure and glaucoma progression: results from the Early Manifest Glaucoma Trial.
+QUOTE: To provide the results of the Early Manifest Glaucoma Trial, which compared the effect of immediately lowering the intraocular pressure (IOP), vs no treatment or later treatment, on the progression of newly detected open-angle glaucoma.
+JUDGE: abstract states the trial's objective and results supporting the claim
+ABSTRACT: To provide the results of the Early Manifest Glaucoma Trial, which compared the effect of immediately lowering the intraocular pressure (IOP), vs no treatment or later treatment, on the progression of newly detected open-angle glaucoma. Randomized clinical trial. Two hundred fifty-five patients aged 50 to 80 years (median, 68 years) with early glaucoma, visual field defects (median mean deviation, -4 dB), and a median IOP of 20 mm Hg, mainly identified through a population screening. Patients with an IOP greater than 30 mm Hg or advanced visual field loss were ineligible. Patients were randomized to either laser trabeculoplasty plus topical betaxolol hydrochloride (n = 129) or no initial treatment (n = 126). Study visits included Humphrey Full Threshold 30-2 visual field tests and tonometry every 3 months, and optic disc photography every 6 months. Decisions regarding treatment were made jointly with the patient when progression occurred and thereafter. Glaucoma progression was defined by specific visual field and optic disc outcomes. Criteria for perimetric progression were computer based and defined as the same 3 or more test point locations showing significant deterioration from baseline in glaucoma change probability maps from 3 consecutive tests. Optic disc progression was determined by masked graders using flicker chronoscopy plus side-by-side photogradings. After a median follow-up period of 6 years (range, 51-102 months), retention was excellent, with only 6 patients lost to follow-up for reasons other than death. On average, treatment reduced the IOP by 5.1 mm Hg or 25%, a reduction maintained throughout follow-up. Progression was less frequent in the treatment group (58/129; 45%) than in controls (78/126; 62%) (P =.007) and occurred significantly later in treated patients. Treatment effects were also evident when stratifying patients by median IOP, mean deviation, and age as well as exfoliation status. Although patients reported few systemic or ocular conditions, increases in clinical nuclear lens opacity gradings were associated with treatment (P =.002). The Early Manifest Glaucoma Trial is the first adequately powered randomized trial with an untreated control arm to evaluate the effects of IOP reduction in patients with open-angle glaucoma who have elevated and normal IOP. Its intent-to-treat analysis showed considerable beneficial effects of treatment that significantly delayed progression. Whereas progression varied across patient categories, treatment effects were present in both older and younger patients, high- and normal-tension glaucoma, and eyes with less and greater visual field loss.
+  [G1] betaxolol --antagonist--> ADRB1 (adrenoceptor beta 1); ADRB1 --associated with--> glaucoma (evidence score 0.61, 221 records); mechanism: Beta-1 adrenergic receptor ant [text incomplete in source]
+
+########## ROW 58  EFO_0000621__CHEMBL44657 C3  type=gene_disease
+DRUG=etoposide  DISEASE=neuroblastoma
+CLAIM: TOP2B is associated with neuroblastoma.
+CITED: ['G1']  REASON: graph: TOP2B associated with disease [G1]
+  [G1] etoposide --inhibitor--> TOP2B (DNA topoisomerase II beta); TOP2B --associated with--> neuroblastoma (evidence score 0.43, 61 records); mechanism: DNA topoisomerase II inhibitor
+
+########## ROW 59  EFO_0000373__CHEMBL1144 C1  type=drug_gene
+DRUG=pravastatin  DISEASE=congestive heart failure
+CLAIM: Pravastatin inhibits HMGCR, which is associated with congestive heart failure.
+CITED: ['G1']  REASON: graph: drug inhibitor HMGCR [G1]
+  [G1] pravastatin --inhibitor--> HMGCR (3-hydroxy-3-methylglutaryl-CoA reductase); HMGCR --associated with--> congestive heart failure (evidence score 0.60, 66 records); mechanism: HMG-CoA reductase inhibitor
+
+########## ROW 60  EFO_0000224__CHEMBL34259 C1  type=drug_gene
+DRUG=methotrexate  DISEASE=acute promyelocytic leukemia
+CLAIM: Methotrexate inhibits DHFR.
+CITED: ['G1']  REASON: graph: drug inhibitor DHFR [G1]
+  [G1] methotrexate --inhibitor--> DHFR (dihydrofolate reductase); DHFR --associated with--> acute promyelocytic leukemia (evidence score 0.35, 8 records); mechanism: Dihydrofolate reductase inhibi [text incomplete in source]

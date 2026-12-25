@@ -1,0 +1,281 @@
+{
+ "candidate_id": "EFO_0002609__CHEMBL1743068",
+ "disease_id": "EFO_0002609",
+ "disease_name": "juvenile idiopathic arthritis",
+ "drug_id": "CHEMBL1743068",
+ "drug_name": "secukinumab",
+ "explanation": "Secukinumab inhibits IL17A. Secukinumab demonstrated significantly longer time to disease flare than placebo in children with enthesitis-related arthritis and juvenile psoriatic arthritis. IL17A is associated with juvenile idiopathic arthritis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "secukinumab",
+   "object": "IL17A",
+   "text": "Secukinumab inhibits IL17A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor IL17A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor IL17A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "secukinumab",
+   "object": "improved disease flare time",
+   "text": "Secukinumab demonstrated significantly longer time to disease flare than placebo in children with enthesitis-related arthritis and juvenile psoriatic arthritis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35961761",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35961761",
+    "quote": "Secukinumab demonstrated significantly longer time to disease flare than placebo in children with ERA and JPsA with a consistent safety profile with the adult indications of psoriatic arthritis and axial spondyloarthritis.",
+    "detail": "first quote was not exact; accepted on retry. exact match",
+    "rejected_quote": "Secukinumab demonstrated significantly longer time to disease flare than placebo in children with enthesitis-related arthritis and juvenile psoriatic arthritis."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "secukinumab",
+   "object": "improved MRI findings",
+   "text": "Secukinumab therapy demonstrated improvement in MRI findings in JIA patients.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: JIA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "IL17A",
+   "object": "juvenile idiopathic arthritis",
+   "text": "IL17A is associated with juvenile idiopathic arthritis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: IL17A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: IL17A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "secukinumab",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Secukinumab may be effective in treating juvenile idiopathic arthritis due to its mechanism of inhibiting IL17A, which is associated with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "mixed published evidence: benefit in PMID 36629936, no benefit in PMID 37731263",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "mixed",
+    "pmid": "36629936",
+    "quote": "Secukinumab (anti-IL-17 antibody) has shown a more than 75% response rate in children with ERA and may be a good alternative to anti-TNF therapy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35961761",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36629936",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Secukinumab (anti-IL-17 antibody) has shown a more than 75% response rate in children with ERA and may be a good alternative to anti-TNF therapy."
+     },
+     {
+      "id": "P3",
+      "pmid": "37195125",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Recently, a randomized controlled trial resulted in the approval of secukinumab (an anti-IL17 monoclonal antibody) for JIA, due to its demonstrated efficacy and safety."
+     },
+     {
+      "id": "P4",
+      "pmid": "37731263",
+      "finding": "negative",
+      "verdict": "partially_supports",
+      "quote": "Secukinumab therapy was recently approved for children and adolescents with ERA and PsA, and may offer an efficacious option given its demonstrated improvement in imaging and joint examination, as well as qualitative reports of pain, even in those who have failed other therapies."
+     },
+     {
+      "id": "P5",
+      "pmid": "41251853",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 36629936, 37195125; negative in PMID 37731263"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35961761",
+   "title": "Secukinumab in enthesitis-related arthritis and juvenile psoriatic arthritis: a randomised, double-blind, placebo-controlled, treatment withdrawal, phase 3 trial.",
+   "journal": "Annals of the rheumatic diseases",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35961761/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36629936",
+   "title": "Recent updates in enthesitis-related arthritis.",
+   "journal": "Rheumatology international",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36629936/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37195125",
+   "title": "Anti-IL17 treatment in childhood chronic rheumatic diseases.",
+   "journal": "Expert opinion on biological therapy",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37195125/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37731263",
+   "title": "Secukinumab Therapy in Refractory Juvenile Idiopathic Arthritis.",
+   "journal": "Journal of investigative medicine high impact case reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37731263/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41251853",
+   "title": "Advancing Juvenile Spondyloarthritis: Closing Knowledge Gaps with New Axial JSpA Classification Criteria.",
+   "journal": "Current rheumatology reports",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41251853/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35829981",
+   "title": "Spectrum of Spondyloarthritis Among Chinese Populations.",
+   "journal": "Current rheumatology reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35829981/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38927552",
+   "title": "CBP/P300 Inhibition Impairs CD4+ T Cell Activation: Implications for Autoimmune Disorders.",
+   "journal": "Biomedicines",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38927552/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "42234540",
+   "title": "Phase 3 Trial of Secukinumab in Polymyalgia Rheumatica.",
+   "journal": "The New England journal of medicine",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42234540/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "mixed",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:35:56+00:00"
+ }
+}

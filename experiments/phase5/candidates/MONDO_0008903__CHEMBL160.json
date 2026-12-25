@@ -1,0 +1,328 @@
+{
+ "candidate_id": "MONDO_0008903__CHEMBL160",
+ "disease_id": "MONDO_0008903",
+ "disease_name": "lung cancer",
+ "drug_id": "CHEMBL160",
+ "drug_name": "cyclosporine",
+ "explanation": "Cyclosporine is a transporter of ABCB1. Cyclosporine is a transporter of ABCG2. ABCB1 is associated with lung cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cyclosporine",
+   "object": "ABCB1",
+   "text": "Cyclosporine is a transporter of ABCB1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter ABCB1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter ABCB1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "cyclosporine",
+   "object": "ABCG2",
+   "text": "Cyclosporine is a transporter of ABCG2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter ABCG2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter ABCG2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "ABCB1",
+   "object": "lung cancer",
+   "text": "ABCB1 is associated with lung cancer.",
+   "evidence": [
+    "G1",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "graph: ABCB1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ABCB1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "cyclosporine",
+   "object": "treatment of steroid-resistant checkpoint inhibitor-related pneumonitis",
+   "text": "Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 39574050; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39574050",
+    "quote": "Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis: a case report.",
+    "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "cyclosporine",
+   "object": "lung cancer",
+   "text": "Cyclosporine may be effective in treating lung cancer, particularly in cases of steroid-resistant immune checkpoint inhibitor-related pneumonitis.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39574050",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39574050",
+    "quote": "Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis: a case report.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38291678",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "11180749",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "25712147",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "42268289",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39574050",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis: a case report."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 39574050"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38291678",
+   "title": "Pembrolizumab-induced agranulocytosis.",
+   "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38291678/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "11180749",
+   "title": "Lambert-Eaton Myasthenic Syndrome.",
+   "journal": "Current treatment options in neurology",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11180749/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25712147",
+   "title": "P-glycoprotein in autoimmune rheumatic diseases.",
+   "journal": "Autoimmunity reviews",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25712147/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42268289",
+   "title": "[Corneal melting under PD-1/PD-L1 inhibition].",
+   "journal": "Die Ophthalmologie",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42268289/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39574050",
+   "title": "Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis: a case report.",
+   "journal": "BMC pulmonary medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39574050/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "42107507",
+   "title": "Daraxonrasib (RMC-6236) pharmacokinetics: impact of transporters and drug-metabolizing enzymes on a first-in-class pan-RAS molecular glue.",
+   "journal": "Pharmacological research",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42107507/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "29786110",
+   "title": "Multi\u2010layered prevention and treatment of chronic inflammation, organ fibrosis and cancer associated with canonical WNT/\u03b2\u2010catenin signaling activation (Review).",
+   "journal": "International journal of molecular medicine",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29786110/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "18973929",
+   "title": "Colchicine update: 2008.",
+   "journal": "Seminars in arthritis and rheumatism",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18973929/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41548044",
+   "title": "Therapeutic Strategies to Overcome Payload Resistance of Trastuzumab Deruxtecan in HER2-Positive Cancers.",
+   "journal": "Cancer science",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41548044/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38675154",
+   "title": "Membrane-Fusing Vehicles for Re-Sensitizing Transporter-Mediated Multiple-Drug Resistance in Cancer.",
+   "journal": "Pharmaceutics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38675154/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "36319789",
+   "title": "Cell density modulates chemoresistance in breast cancer cells through differential expression of ABC transporters.",
+   "journal": "Molecular biology reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36319789/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "37493887",
+   "title": "Clinical Pharmacology of Brigatinib: A Next-Generation Anaplastic Lymphoma Kinase Inhibitor.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37493887/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:42:42+00:00"
+ }
+}

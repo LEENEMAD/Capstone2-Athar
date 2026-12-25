@@ -1,0 +1,183 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL1201836",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1201836",
+ "drug_name": "ofatumumab",
+ "explanation": "Ofatumumab binds to MS4A1.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ofatumumab",
+   "object": "MS4A1",
+   "text": "Ofatumumab binds to MS4A1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug binding agent MS4A1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug binding agent MS4A1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MS4A1",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "MS4A1 is associated with T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: MS4A1 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MS4A1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "ofatumumab",
+   "object": "anti-CD20 monoclonal antibodies",
+   "text": "Ofatumumab is an anti-CD20 monoclonal antibody.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CD20",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "MS4A1",
+   "object": "regulation and function of CD20",
+   "text": "MS4A1, encoding CD20, is regulated by various epigenetic factors and transcription factors.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CD20",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ofatumumab",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Ofatumumab may be effective in treating T-cell acute lymphoblastic leukemia due to its binding to MS4A1, which is associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32482755",
+   "title": "The regulation and function of CD20: an \"enigma\" of B-cell biology and targeted therapy.",
+   "journal": "Haematologica",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32482755/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25517315",
+   "title": "Inhibitors of SRC kinases impair antitumor activity of anti-CD20 monoclonal antibodies.",
+   "journal": "mAbs",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25517315/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.3,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:35:48+00:00"
+ }
+}

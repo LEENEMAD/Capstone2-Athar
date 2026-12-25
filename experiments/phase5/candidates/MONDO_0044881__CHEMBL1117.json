@@ -1,0 +1,230 @@
+{
+ "candidate_id": "MONDO_0044881__CHEMBL1117",
+ "disease_id": "MONDO_0044881",
+ "disease_name": "hematopoietic and lymphoid cell neoplasm",
+ "drug_id": "CHEMBL1117",
+ "drug_name": "idarubicin",
+ "explanation": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with hematopoietic and lymphoid cell neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "idarubicin",
+   "object": "TOP2A",
+   "text": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "TOP2A is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "idarubicin",
+   "object": "TOP2A",
+   "text": "The mechanism of action of idarubicin involves inhibiting DNA topoisomerase II alpha.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "matches a mechanism whose source text is incomplete",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "26794000",
+    "quote": "",
+    "detail": "The abstract does not discuss the mechanism of action of idarubicin involving DNA topoisomerase II alpha."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "idarubicin",
+   "object": "ABCC1",
+   "text": "Idarubicin is a transporter of ABCC1, which is associated with hematopoietic and lymphoid cell neoplasm.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "idarubicin",
+   "object": "TOP2A",
+   "text": "Proteasome inhibition potentiates the growth inhibition by idarubicin targeting TOP2A.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 26794000; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26794000",
+    "quote": "Proteasomal inhibition potentiates drugs targeting DNA topoisomerase II.",
+    "detail": "Directly states the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Proteasomal inhibition potentiates drugs targeting DNA topoisomerase II."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "idarubicin",
+   "object": "hematopoietic and lymphoid cell neoplasm",
+   "text": "Given the association of TOP2A with hematopoietic and lymphoid cell neoplasm and the potentiation of idarubicin's effect by proteasome inhibition, idarubicin may be effective in treating hematopoietic and lymphoid cell neoplasm by targeting TOP2A.",
+   "evidence": [
+    "G1",
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39363208",
+   "title": "Identification and evaluation of candidate COVID-19 critical genes and medicinal drugs related to plasma cells.",
+   "journal": "BMC infectious diseases",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39363208/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26794000",
+   "title": "Proteasomal inhibition potentiates drugs targeting DNA topoisomerase II.",
+   "journal": "Biochemical pharmacology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26794000/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29090664",
+   "title": "Pharmacogenetics of Metabolic Genes of Anthracyclines in Acute Myeloid Leukemia.",
+   "journal": "Current drug metabolism",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29090664/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33135528",
+   "title": "Impact of combinations of single-nucleotide polymorphisms of anthracycline transporter genes upon the efficacy and toxicity of induction chemotherapy in acute myeloid leukemia.",
+   "journal": "Leukemia & lymphoma",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33135528/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:48:13+00:00"
+ }
+}

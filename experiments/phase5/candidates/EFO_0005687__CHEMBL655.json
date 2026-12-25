@@ -1,0 +1,186 @@
+{
+ "candidate_id": "EFO_0005687__CHEMBL655",
+ "disease_id": "EFO_0005687",
+ "disease_name": "fibromyalgia",
+ "drug_id": "CHEMBL655",
+ "drug_name": "midazolam",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "midazolam",
+   "object": "fibromyalgia",
+   "text": "Midazolam resulted in a significant decrease in both variability of respiratory rate (VRR) and variability of tidal volume (VTV), potentially impairing the adaptability of the respiratory system.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VRR, VTV",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "midazolam",
+   "object": "fibromyalgia",
+   "text": "Midazolam showed a 17.7% decrease in fatigue VAS scores in a preliminary proof-of-concept trial, though not statistically significant.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VAS",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "midazolam",
+   "object": "fibromyalgia",
+   "text": "Given midazolam's effects on respiratory variability and fatigue, it may be worth investigating its potential for managing fibromyalgia symptoms, particularly in aspects related to respiratory function and fatigue reduction.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 40906732",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "40906732",
+    "quote": "midazolam resulted in a significant decrease in both VRR (\u00df = -0.071, 95% CI: -0.120 to -0.021) and VTV (\u00df = -0.117, 95% CI: -0.170 to -0.062).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40906732",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "midazolam resulted in a significant decrease in both VRR (\u00df = -0.071, 95% CI: -0.120 to -0.021) and VTV (\u00df = -0.117, 95% CI: -0.170 to -0.062)."
+     },
+     {
+      "id": "P2",
+      "pmid": "41569403",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "8999575",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "21482474",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 40906732"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40906732",
+   "title": "Effects of s-ketamine and midazolam on respiratory variability: A randomized controlled pilot trial.",
+   "journal": "PloS one",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40906732/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41569403",
+   "title": "A preliminary proof-of-concept trial on the effects of ketamine on fatigue: a randomized crossover trial.",
+   "journal": "Pharmacological reports : PR",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41569403/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "8999575",
+   "title": "[Analgesic effect of ketamine in a patient with neuropathic pain].",
+   "journal": "Tidsskrift for den Norske laegeforening : tidsskrift for praktisk medicin, ny raekke",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8999575/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "21482474",
+   "title": "Absence of long-term analgesic effect from a short-term S-ketamine infusion on fibromyalgia pain: a randomized, prospective, double blind, active placebo-controlled trial.",
+   "journal": "European journal of pain (London, England)",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21482474/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T03:26:48+00:00"
+ }
+}

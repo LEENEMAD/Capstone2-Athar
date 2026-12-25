@@ -1,0 +1,343 @@
+{
+ "candidate_id": "MONDO_0008315__CHEMBL34259",
+ "disease_id": "MONDO_0008315",
+ "disease_name": "prostate cancer",
+ "drug_id": "CHEMBL34259",
+ "drug_name": "methotrexate",
+ "explanation": "Methotrexate inhibits ATIC, an enzyme associated with prostate cancer. Methotrexate is a transporter of ABCC4, a gene associated with prostate cancer. ABCC4 is associated with prostate cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methotrexate",
+   "object": "ATIC",
+   "text": "Methotrexate inhibits ATIC, an enzyme associated with prostate cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme ATIC [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme ATIC [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ATIC",
+   "object": "prostate cancer",
+   "text": "ATIC is associated with prostate cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: ATIC associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ATIC associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "methotrexate",
+   "object": "ABCC4",
+   "text": "Methotrexate is a transporter of ABCC4, a gene associated with prostate cancer.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter ABCC4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter ABCC4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "ABCC4",
+   "object": "prostate cancer",
+   "text": "ABCC4 is associated with prostate cancer.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: ABCC4 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ABCC4 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "methotrexate",
+   "object": "prostate cancer",
+   "text": "Methotrexate may decrease bone mineral density and increase fracture risk, which could indirectly affect prostate cancer patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "31889220",
+    "quote": "",
+    "detail": "The abstract does not mention methotrexate or its effects on bone mineral density or fracture risk in prostate cancer patients."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "methotrexate",
+   "object": "prostate cancer",
+   "text": "Methotrexate may be worth investigating for its potential to modulate prostate cancer progression through its effects on ATIC and ABCC4, given their associations with the disease and methotrexate's known mechanisms of action.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39182081",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39182081",
+    "quote": "Notably, older age and advanced T and N staging were associated with higher PCDI values. By combining PCDI with T staging, we constructed a nomogram with enhanced predictive performance. Additionally, high PCDI values were significantly correlated with decreased drug sensitivity, including drugs such as Docetaxel and Methotrexate.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31889220",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "16082422",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "32022719",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "39182081",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Notably, older age and advanced T and N staging were associated with higher PCDI values. By combining PCDI with T staging, we constructed a nomogram with enhanced predictive performance. Additionally, high PCDI values were significantly correlated with decreased drug sensitivity, including drugs such as Docetaxel and Methotrexate."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 39182081"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31889220",
+   "title": "Drugs Causing Bone Loss.",
+   "journal": "Handbook of experimental pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31889220/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "16082422",
+   "title": "Gateways to clinical trials.",
+   "journal": "Methods and findings in experimental and clinical pharmacology",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16082422/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32022719",
+   "title": "Men With Inflammatory Bowel Disease: Sexual Function, Fertility, Medication Safety, and Prostate Cancer.",
+   "journal": "The American journal of gastroenterology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32022719/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39182081",
+   "title": "Prognostic and immunological implications of heterogeneous cell death patterns in prostate cancer.",
+   "journal": "Cancer cell international",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39182081/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35836835",
+   "title": "Investigation of the Mechanism of Periploca forrestii against Rheumatoid Arthritis with Network Pharmacology-Based Analysis.",
+   "journal": "Evidence-based complementary and alternative medicine : eCAM",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35836835/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30284468",
+   "title": "Allyl Isothiocyanate Induces Autophagy through the Up-Regulation of Beclin-1 in Human Prostate Cancer Cells.",
+   "journal": "The American journal of Chinese medicine",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30284468/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28267080",
+   "title": "ATIC Gene Polymorphism and Histologic Response to Chemotherapy in Pediatric Osteosarcoma.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28267080/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32793348",
+   "title": "Pharmacogenetic aspects of methotrexate in a cohort of Colombian patients with rheumatoid arthritis.",
+   "journal": "Biomedical reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32793348/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "39247809",
+   "title": "Tumor ABCC4-mediated release of PGE2 induces CD8+ T cell dysfunction and impairs PD-1 blockade in prostate cancer.",
+   "journal": "International journal of biological sciences",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39247809/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36539368",
+   "title": "Circ-ABCC4 contributes to prostate cancer progression and radioresistance by mediating miR-1253/SOX4 cascade.",
+   "journal": "Anti-cancer drugs",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36539368/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29683944",
+   "title": "SLCO1B1 Polymorphisms are Associated With Drug Intolerance in Childhood Leukemia Maintenance Therapy.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29683944/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "27649261",
+   "title": "MiR-pharmacogenetics of methotrexate in childhood B-cell acute lymphoblastic leukemia.",
+   "journal": "Pharmacogenetics and genomics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27649261/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:12:57+00:00"
+ }
+}

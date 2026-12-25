@@ -1,0 +1,207 @@
+{
+ "candidate_id": "EFO_0002609__CHEMBL1535",
+ "disease_id": "EFO_0002609",
+ "disease_name": "juvenile idiopathic arthritis",
+ "drug_id": "CHEMBL1535",
+ "drug_name": "hydroxychloroquine",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "hydroxychloroquine",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Hydroxychloroquine has not been sufficiently investigated for juvenile idiopathic arthritis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 24728117",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "24728117",
+    "quote": "In addition, there is no scientific basis for the application of gold salts or (hydroxy)chloroquine.",
+    "detail": "Abstract explicitly states no scientific basis for hydroxychloroquine, contradicting the claim it has been sufficiently investigated."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "hydroxychloroquine",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Hydroxychloroquine may help prevent the high morbidity of systemic lupus erythematosus in children with anti-nuclear antibody-associated immune thrombocytopenic purpura, a pre-lupus condition.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 40616374",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "40616374",
+    "quote": "The involvement of type I interferon signalling in childhood ITP-ANA+ highlights a distinct pathogenic pathway and IS appears as a pertinent biomarker to identify patients at risk of progression to SLE. The introduction of hydroxychloroquine in these patients could help prevent the high morbidity of SLE at adult age.",
+    "detail": "abstract suggests hydroxychloroquine could help prevent SLE progression, but does not directly state efficacy in preventing high morbidity in children with pre-lupus condition"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "hydroxychloroquine",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Hydroxychloroquine may be worth investigating for juvenile idiopathic arthritis due to its potential in preventing systemic lupus erythematosus in pre-lupus conditions.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "24728117",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "25244345",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "40616374",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38395889",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "37700346",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24728117",
+   "title": "[Not Available].",
+   "journal": "Bundesgesundheitsblatt, Gesundheitsforschung, Gesundheitsschutz",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24728117/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25244345",
+   "title": "An update on disease modifying antirheumatic drugs.",
+   "journal": "Inflammation & allergy drug targets",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25244345/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40616374",
+   "title": "Type I interferon as a pre-lupus marker in anti-nuclear antibody-associated childhood immune thrombocytopenic purpura.",
+   "journal": "British journal of haematology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40616374/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38395889",
+   "title": "Juvenile eosinophilic fasciitis: a single center case series.",
+   "journal": "Pediatric rheumatology online journal",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38395889/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37700346",
+   "title": "Childhood-onset rheumatoid arthritis at a tertiary hospital in Senegal, West Africa.",
+   "journal": "Pediatric rheumatology online journal",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37700346/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:47:05+00:00"
+ }
+}

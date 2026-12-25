@@ -1,0 +1,134 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL160",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL160",
+ "drug_name": "cyclosporine",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "PPIA",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "PPIA is associated with T-cell acute lymphoblastic leukemia",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "",
+   "object": "",
+   "text": "Cyclosporine may be repurposed for T-cell acute lymphoblastic leukemia due to its ability to modulate PPIA, a protein associated with the disease, potentially affecting immune cell function and survival.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40654979",
+   "title": "Precision Editing of Cyclophilin A Generates Cyclosporine and Voclosporin Resistant Cellular Therapies.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40654979/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30542527",
+   "title": "Immunosuppression-associated posterior reversible encephalopathy syndrome in an acute leukemia case.",
+   "journal": "Hematology reports",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30542527/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20353380",
+   "title": "Epididymo-orchitis and central nervous system nocardiosis in a bone marrow transplant recipient for acute lymphoblastic leukemia.",
+   "journal": "Experimental and clinical transplantation : official journal of the Middle East Society for Organ Transplantation",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20353380/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "26752561",
+   "title": "Proteomics Based Identification of Proteins with Deregulated Expression in B Cell Lymphomas.",
+   "journal": "PloS one",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26752561/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 2 of 6 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T18:42:34+00:00"
+ }
+}

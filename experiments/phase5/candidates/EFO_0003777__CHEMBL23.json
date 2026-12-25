@@ -1,0 +1,317 @@
+{
+ "candidate_id": "EFO_0003777__CHEMBL23",
+ "disease_id": "EFO_0003777",
+ "disease_name": "heart disease",
+ "drug_id": "CHEMBL23",
+ "drug_name": "diltiazem",
+ "explanation": "Diltiazem acts as a blocker of the calcium voltage-gated channel subunit alpha1 C (CACNA1C). CACNA1C is associated with heart disease with an evidence score of 0.90. Diltiazem is used in the management of hypertension, ischaemic heart disease, and, in certain instances, arrhythmias, including hypertrophic cardiomyopathy.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "diltiazem",
+   "object": "CACNA1C",
+   "text": "Diltiazem acts as a blocker of the calcium voltage-gated channel subunit alpha1 C (CACNA1C).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker CACNA1C [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker CACNA1C [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CACNA1C",
+   "object": "heart disease",
+   "text": "CACNA1C is associated with heart disease with an evidence score of 0.90.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA1C associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1C associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "diltiazem",
+   "object": "heart disease",
+   "text": "Diltiazem is used in the management of hypertension, ischaemic heart disease, and, in certain instances, arrhythmias, including hypertrophic cardiomyopathy.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 6314104",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "6314104",
+    "quote": "The therapeutic applications of these compounds include the relief of angina pectoris, and the management of hypertension, ischaemic heart disease and, in certain instances, arrhythmias.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "diltiazem",
+   "object": "heart disease",
+   "text": "Diltiazem can be used in combination with a beta-blocker or a calcium channel blocker for pharmacologic cardioversion of recent-onset atrial fibrillation in patients without structural heart disease.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37908936",
+    "quote": "",
+    "detail": "The abstract does not mention diltiazem or support the use of diltiazem in combination with a beta-blocker or a calcium channel blocker for pharmacologic cardioversion of recent-onset atrial fibrillation."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "diltiazem",
+   "object": "heart disease",
+   "text": "Given diltiazem's role as a blocker of CACNA1C and its association with heart disease, diltiazem may be worth investigating for its potential in treating hypertrophic cardiomyopathy and other forms of heart disease related to calcium channel dysfunction.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 6314104",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "6314104",
+    "quote": "Calcium antagonists are also useful in the management of oesophageal achalasia, Raynaud's disease, and hypertrophic obstructive cardiomyopathy, and may be of use in premature labour.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39520615",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "6314104",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Calcium antagonists are also useful in the management of oesophageal achalasia, Raynaud's disease, and hypertrophic obstructive cardiomyopathy, and may be of use in premature labour."
+     },
+     {
+      "id": "P3",
+      "pmid": "37908936",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "15517514",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Calcium antagonists as a group are heterogeneous and include 3 main classes--phenylalkylamines, benzothiazepines, and dihydropyridines--that differ in their molecular structure, sites and modes of action, and effects on various other cardiovascular functions."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 6314104, 15517514"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39520615",
+   "title": "Diagnosis and management of hypertrophic cardiomyopathy: European vs. American guidelines.",
+   "journal": "Heart failure reviews",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39520615/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "6314104",
+   "title": "Calcium antagonists.",
+   "journal": "The Medical journal of Australia",
+   "year": 1983,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6314104/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37908936",
+   "title": "Reassessing the Safety of Pill-in-the-Pocket Propafenone.",
+   "journal": "Cureus",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37908936/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15517514",
+   "title": "Calcium antagonists.",
+   "journal": "Progress in cardiovascular diseases",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15517514/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30384889",
+   "title": "Genetic Basis of Severe Childhood-Onset Cardiomyopathies.",
+   "journal": "Journal of the American College of Cardiology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30384889/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31924211",
+   "title": "Sodium-glucose cotransporter 2 inhibitor Dapagliflozin attenuates diabetic cardiomyopathy.",
+   "journal": "Cardiovascular diabetology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31924211/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39091742",
+   "title": "DREAMER: Exploring Common Mechanisms of Adverse Drug Reactions and Disease Phenotypes through Network-Based Analysis.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39091742/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "19215628",
+   "title": "Extracting a needle from a haystack: reanalysis of whole genome data reveals a readily translatable finding.",
+   "journal": "Psychological medicine",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19215628/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "39958978",
+   "title": "The first-line antihypertensive nitrendipine potentiated the therapeutic effect of oxaliplatin by downregulating CACNA1D in colorectal cancer.",
+   "journal": "Open medicine (Warsaw, Poland)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39958978/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "25190801",
+   "title": "Essential role of the zinc finger transcription factor Casz1 for mammalian cardiac morphogenesis and development.",
+   "journal": "The Journal of biological chemistry",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25190801/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "26024096",
+   "title": "Genetic dissection of horizontal cell inhibitory signaling in mice in complete darkness in vivo.",
+   "journal": "Investigative ophthalmology & visual science",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26024096/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "26476274",
+   "title": "Calcium channel genes associated with bipolar disorder modulate lithium's amplification of circadian rhythms.",
+   "journal": "Neuropharmacology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26476274/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:04:19+00:00"
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "candidate_id": "EFO_0000621__CHEMBL44657",
+ "disease_id": "EFO_0000621",
+ "disease_name": "neuroblastoma",
+ "drug_id": "CHEMBL44657",
+ "drug_name": "etoposide",
+ "explanation": "Etoposide inhibits TOP2B (DNA topoisomerase II beta). Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2B is associated with neuroblastoma. Etoposide acts as a DNA topoisomerase II inhibitor, which is relevant to neuroblastoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "TOP2B",
+   "text": "Etoposide inhibits TOP2B (DNA topoisomerase II beta).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2B [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2B [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "TOP2A",
+   "text": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TOP2B",
+   "object": "neuroblastoma",
+   "text": "TOP2B is associated with neuroblastoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2B associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2B associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "neuroblastoma",
+   "text": "Etoposide was used in combination chemotherapy for neuroblastoma, with some patients achieving treatment failure.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 11573111; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11573111",
+    "quote": "Out of the 27 evaluable patients with stage IV, 4 patients achieved [...]",
+    "detail": "The abstract states that 4 out of 27 evaluable patients with stage IV disease achieved treatment, supporting the claim of some patients achieving treatment failure."
+   },
+   "recheck": {
+    "off_target_quote": "Out of the 27 evaluable patients with stage IV, 4 patients achieved [...]"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "neuroblastoma",
+   "text": "Etoposide was part of the IREC regimen for refractory or relapsed neuroblastoma, showing an objective response rate of 15%.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IREC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "mechanism",
+   "subject": "etoposide",
+   "object": "neuroblastoma",
+   "text": "Etoposide acts as a DNA topoisomerase II inhibitor, which is relevant to neuroblastoma.",
+   "evidence": [
+    "G1",
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "etoposide",
+   "object": "neuroblastoma",
+   "text": "Etoposide may be worth investigating for neuroblastoma due to its established use in combination chemotherapy and its mechanism of action targeting DNA topoisomerase II.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 35233973; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35233973",
+    "quote": "IREC showed an objective response rate of 15% including 1 case with partial response.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11573111",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The chemotherapy protocol used in the current study consisted of alternating combination chemotherapy regimens containing, Cyclophosphamide, Vincristine and Doxorubicin, alternating with Cis-platinum and Etoposide."
+     },
+     {
+      "id": "P2",
+      "pmid": "38363484",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "41643518",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The most promising salvage options for patients responding insufficiently to treatment are the chemotherapy combinations, topotecan/vincristine/doxorubicin (TVD), topotecan/cyclophosphamide/etoposide (TCE), ifosfamide/carboplatin/etoposide [...]"
+     },
+     {
+      "id": "P4",
+      "pmid": "35233973",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "IREC showed an objective response rate of 15% including 1 case with partial response."
+     },
+     {
+      "id": "P5",
+      "pmid": "31454045",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 35233973; limited in PMID 11573111, 41643518"
+   },
+   "recheck": {
+    "off_target_quote": "IREC showed an objective response rate of 15% including 1 case with partial response."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11573111",
+   "title": "Neuroblastoma.",
+   "journal": "Saudi medical journal",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11573111/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38363484",
+   "title": "Biosafety evaluation of etoposide lipid nanomedicines in C. elegans.",
+   "journal": "Drug delivery and translational research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38363484/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "41643518",
+   "title": "Current treatment strategies for first relapse of high-risk neuroblastoma.",
+   "journal": "European journal of cancer (Oxford, England : 1990)",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41643518/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35233973",
+   "title": "Combination chemotherapy consisting of irinotecan, etoposide, and carboplatin for refractory or relapsed neuroblastoma.",
+   "journal": "Cancer medicine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35233973/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31454045",
+   "title": "Effect of Tandem Autologous Stem Cell Transplant vs Single Transplant on Event-Free Survival in Patients With High-Risk Neuroblastoma: A Randomized Clinical Trial.",
+   "journal": "JAMA",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31454045/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40183884",
+   "title": "TOP2B is required for compartment strength changes upon retinoic acid treatment in SH-SY5Y cells.",
+   "journal": "Chromosome research : an international journal on the molecular, supramolecular and evolutionary aspects of chromosome biology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40183884/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34753908",
+   "title": "The chemotherapeutic CX-5461 primarily targets TOP2B and exhibits selective activity in high-risk neuroblastoma.",
+   "journal": "Nature communications",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34753908/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40990248",
+   "title": "ATRX cooperates with TOP2B for replication fork stability and DNA damage response through G-quadruplex regulation.",
+   "journal": "Nucleic acids research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40990248/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "25945730",
+   "title": "Differential Targeting of Human Topoisomerase II Isoforms with Small Molecules.",
+   "journal": "Journal of medicinal chemistry",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25945730/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "34550633",
+   "title": "KMT2A-MAML2 rearrangement emerged and regressed during neuroblastoma therapy without leukemia after 12.8-year follow-up.",
+   "journal": "Pediatric blood & cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34550633/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "24336569",
+   "title": "Genetic screens in human cells using the CRISPR-Cas9 system.",
+   "journal": "Science (New York, N.Y.)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24336569/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.571,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:58:44+00:00"
+ }
+}

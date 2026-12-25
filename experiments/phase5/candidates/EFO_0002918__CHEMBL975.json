@@ -1,0 +1,206 @@
+{
+ "candidate_id": "EFO_0002918__CHEMBL975",
+ "disease_id": "EFO_0002918",
+ "disease_name": "rhabdomyosarcoma",
+ "drug_id": "CHEMBL975",
+ "drug_name": "mesna",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "mesna",
+   "object": "ifosfamide",
+   "text": "Mesna was used in combination with ifosfamide in the treatment of rhabdomyosarcoma.",
+   "evidence": [
+    "P5",
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "2503257",
+    "quote": "",
+    "detail": "No mention of mesna used in combination with ifosfamide for rhabdomyosarcoma."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "mesna",
+   "object": "ifosfamide",
+   "text": "Mesna was used to protect against the neurotoxicity of ifosfamide in the treatment of rhabdomyosarcoma.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "20118215",
+    "quote": "",
+    "detail": "Abstract does not mention mesna or rhabdomyosarcoma."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "mesna",
+   "object": "rhabdomyosarcoma",
+   "text": "Mesna may be worth investigating for its potential to mitigate chemotherapy-induced complications in rhabdomyosarcoma patients.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35530538",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35530538",
+    "quote": "with the administration of 5 courses of doxorubicin, ifosfamide and 2-mercaptoethane sulfonate sodium (mesna), with planned subsequent radiotherapy to the prostatic bed (60 Gy/30 fractions).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27550883",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "18287801",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35530538",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "with the administration of 5 courses of doxorubicin, ifosfamide and 2-mercaptoethane sulfonate sodium (mesna), with planned subsequent radiotherapy to the prostatic bed (60 Gy/30 fractions)."
+     },
+     {
+      "id": "P4",
+      "pmid": "20118215",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "2503257",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 35530538"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27550883",
+   "title": "Chemotherapy-induced Spontaneous Pneumothorax: Case Series.",
+   "journal": "Acta medica Indonesiana",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27550883/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18287801",
+   "title": "Primary mediastinal pleomorphic rhabdomyosarcoma: a case report.",
+   "journal": "Medical principles and practice : international journal of the Kuwait University, Health Science Centre",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18287801/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35530538",
+   "title": "Prostatic rhabdomyosarcoma in the adult, A case report.",
+   "journal": "Urology case reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35530538/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "20118215",
+   "title": "Successful treatment of ifosfamide neurotoxicity with dexmedetomidine.",
+   "journal": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20118215/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "2503257",
+   "title": "Ifosfamide in pediatric malignant solid tumors.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2503257/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:25:11+00:00"
+ }
+}

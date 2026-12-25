@@ -1,0 +1,296 @@
+{
+ "candidate_id": "EFO_0000616__CHEMBL196",
+ "disease_id": "EFO_0000616",
+ "disease_name": "neoplasm",
+ "drug_id": "CHEMBL196",
+ "drug_name": "ascorbic acid",
+ "explanation": "ascorbic acid targets PLOD2 ascorbic acid acts as an enzyme on TXNRD1 PLOD2 is associated with neoplasm",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ascorbic acid",
+   "object": "PLOD2",
+   "text": "ascorbic acid targets PLOD2",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target PLOD2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target PLOD2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ascorbic acid",
+   "object": "TXNRD1",
+   "text": "ascorbic acid acts as an enzyme on TXNRD1",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme TXNRD1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme TXNRD1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "PLOD2",
+   "object": "neoplasm",
+   "text": "PLOD2 is associated with neoplasm",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PLOD2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PLOD2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ascorbic acid",
+   "object": "neoplasm",
+   "text": "Intravenous vitamin C was associated with a significantly longer median overall survival in patients with malignant neoplasm",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "40613397",
+    "quote": "",
+    "rejected_quote": "Intravenous vitamin C was associated with a significantly longer median overall survival (pooled estimated median survival ratio: 1.83; 95% confidence interval: 1.40-2.40; p < 0.001; moderate certainty) | Intravenous vitamin C was associated with a significantly longer median overall survival (pooled estimated median survival ratio: 1.83; 95% confidence interval: 1.40-2.40; p < 0.001; moderate certainty).",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ascorbic acid",
+   "object": "neoplasm",
+   "text": "Ascorbic acid may be investigated for its potential to modulate neoplasm progression through its effects on PLOD2 and TXNRD1.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 31947879",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "31947879",
+    "quote": "Ascorbic acid/Vitamin C (Vit.C), a potent antioxidant, is a cofactor for several biosynthetic and gene regulatory enzymes and a vital contributor to immune defense of the body, and was found to be deficient in patients with advanced stages of cancer.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "40613397",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31947879",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Ascorbic acid/Vitamin C (Vit.C), a potent antioxidant, is a cofactor for several biosynthetic and gene regulatory enzymes and a vital contributor to immune defense of the body, and was found to be deficient in patients with advanced stages of cancer."
+     },
+     {
+      "id": "P3",
+      "pmid": "31387399",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "29467326",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 31947879"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40613397",
+   "title": "Overall and Progression-Free Survival of Patients With Malignant Neoplasm Following Intravenous Vitamin C: A Systematic Review and Meta-Analysis.",
+   "journal": "International journal for vitamin and nutrition research. Internationale Zeitschrift fur Vitamin- und Ernahrungsforschung. Journal international de vitaminologie et de nutrition",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40613397/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31947879",
+   "title": "Combination Therapy with Vitamin C Could Eradicate Cancer Stem Cells.",
+   "journal": "Biomolecules",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31947879/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31387399",
+   "title": "Kiwifruit and Cancer: An Overview of Biological Evidence.",
+   "journal": "Nutrition and cancer",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31387399/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29467326",
+   "title": "Loss of epigenetic regulator TET2 and oncogenic KIT regulate myeloid cell transformation via PI3K pathway.",
+   "journal": "JCI insight",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29467326/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30695860",
+   "title": "[Expression of PLOD2 in esophageal squamous cell carcinoma and its correlation with invasion and metastasis].",
+   "journal": "Zhonghua bing li xue za zhi = Chinese journal of pathology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30695860/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31668813",
+   "title": "An in vitro model to evaluate the properties of matrices produced by fibroblasts from osteogenesis imperfecta and Ehlers-Danlos Syndrome patients.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31668813/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38025761",
+   "title": "A novel metabolism-related gene signature in patients with hepatocellular carcinoma.",
+   "journal": "PeerJ",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38025761/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40575338",
+   "title": "Celastrol alleviates esophageal stricture in rats by inhibiting NLR family pyrin domain containing 3 activation.",
+   "journal": "World journal of gastroenterology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40575338/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "33392397",
+   "title": "Oral consumption of \u03b1-glucosyl-hesperidin could prevent lens hardening, which causes presbyopia.",
+   "journal": "Biochemistry and biophysics reports",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33392397/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "19768707",
+   "title": "Modulation of ascorbic acid metabolism by cytochrome P450 induction revealed by metabonomics and transcriptional profiling.",
+   "journal": "Magnetic resonance in chemistry : MRC",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19768707/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:36:19+00:00"
+ }
+}

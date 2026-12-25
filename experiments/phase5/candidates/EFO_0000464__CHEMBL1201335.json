@@ -1,0 +1,242 @@
+{
+ "candidate_id": "EFO_0000464__CHEMBL1201335",
+ "disease_id": "EFO_0000464",
+ "disease_name": "emphysema",
+ "drug_id": "CHEMBL1201335",
+ "drug_name": "glycopyrronium",
+ "explanation": "Glycopyrronium antagonizes CHRM3. CHRM3 is associated with emphysema.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "glycopyrronium",
+   "object": "CHRM3",
+   "text": "Glycopyrronium antagonizes CHRM3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist CHRM3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist CHRM3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CHRM3",
+   "object": "emphysema",
+   "text": "CHRM3 is associated with emphysema.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CHRM3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CHRM3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "glycopyrronium",
+   "object": "improves symptoms and lung function",
+   "text": "Glycopyrronium improves lung function, dyspnea, and health-related quality of life in COPD patients.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 27143870; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27143870",
+    "quote": "The benefits of new LAMA/LABA combinations include improved pulmonary function, dyspnea, and health-related quality of life, and in some cases, reduced exacerbations.",
+    "detail": "abstract states the benefits directly"
+   },
+   "recheck": {
+    "off_target_quote": "The benefits of new LAMA/LABA combinations include improved pulmonary function, dyspnea, and health-related quality of life, and in some cases, reduced exacerbations."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "glycopyrronium",
+   "object": "reduces pulmonary hypertension",
+   "text": "Glycopyrronium prevents COPD-related pulmonary hypertension in mouse models.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35761394",
+    "quote": "",
+    "detail": "No mention of glycopyrronium alone or its effect on COPD-related pulmonary hypertension in mice."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "glycopyrronium",
+   "object": "emphysema",
+   "text": "Glycopyrronium may be effective in treating emphysema by modulating CHRM3 activity.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29705779",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35761394",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "27143870",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40043918",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29705779",
+   "title": "When Two Drugs Are Better than Three: Re-Modulating the Therapeutic Plan of a Chronic Obstructive Pulmonary Disease Patient.",
+   "journal": "Respiration; international review of thoracic diseases",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29705779/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35761394",
+   "title": "Budesonide/glycopyrronium/formoterol fumarate triple therapy prevents pulmonary hypertension in a COPD mouse model via NF\u03baB inactivation.",
+   "journal": "Respiratory research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35761394/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27143870",
+   "title": "Dual therapy strategies for COPD: the scientific rationale for LAMA + LABA.",
+   "journal": "International journal of chronic obstructive pulmonary disease",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27143870/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40043918",
+   "title": "Reduction in circulating Endothelin-1 levels by inhaled COPD medications.",
+   "journal": "Respiratory medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40043918/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30214182",
+   "title": "Gene expression profile of human lung in a relatively early stage of COPD with emphysema.",
+   "journal": "International journal of chronic obstructive pulmonary disease",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30214182/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:24:20+00:00"
+ }
+}

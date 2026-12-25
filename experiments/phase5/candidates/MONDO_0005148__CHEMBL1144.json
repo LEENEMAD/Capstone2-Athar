@@ -1,0 +1,319 @@
+{
+ "candidate_id": "MONDO_0005148__CHEMBL1144",
+ "disease_id": "MONDO_0005148",
+ "disease_name": "type 2 diabetes mellitus",
+ "drug_id": "CHEMBL1144",
+ "drug_name": "pravastatin",
+ "explanation": "Pravastatin inhibits HMGCR, a gene associated with type 2 diabetes mellitus. HMGCR is associated with type 2 diabetes mellitus. Pravastatin may have potential benefits for improving eGFR in Korean patients with dyslipidemia and type 2 diabetes mellitus, as shown in a multicenter prospective observational study. Pravastatin has shown some very preliminary promise for preventing diabetes in patients treated for hypertension, hyperlipidemia, and menopause, but needs a more rigorous evaluation. Pravastatin may be worth investigating for its potential in preventing or delaying the onset of type 2 diabetes mellitus through its effects on HMGCR and eGFR improvement.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pravastatin",
+   "object": "HMGCR",
+   "text": "Pravastatin inhibits HMGCR, a gene associated with type 2 diabetes mellitus.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HMGCR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HMGCR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HMGCR",
+   "object": "type 2 diabetes mellitus",
+   "text": "HMGCR is associated with type 2 diabetes mellitus.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HMGCR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HMGCR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pravastatin",
+   "object": "type 2 diabetes mellitus",
+   "text": "Pravastatin may have potential benefits for improving eGFR in Korean patients with dyslipidemia and type 2 diabetes mellitus, as shown in a multicenter prospective observational study.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 38880822",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38880822",
+    "quote": "Our findings suggest that pravastatin may have potential benefits for improving eGFR in Korean patients with dyslipidemia and T2DM.",
+    "detail": "directly states the claim's content"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pravastatin",
+   "object": "type 2 diabetes mellitus",
+   "text": "Pravastatin has shown some very preliminary promise for preventing diabetes in patients treated for hypertension, hyperlipidemia, and menopause, but needs a more rigorous evaluation.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 15709062",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15709062",
+    "quote": "Ramipril, captopril, losartan, pravastatin, and estrogens show some very preliminary promise for preventing diabetes in patients treated for hypertension, hyperlipidemia, and menopause, but each needs a more rigorous evaluation.",
+    "detail": "abstract states the same preliminary promise and need for further evaluation"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pravastatin",
+   "object": "type 2 diabetes mellitus",
+   "text": "Pravastatin may be worth investigating for its potential in preventing or delaying the onset of type 2 diabetes mellitus through its effects on HMGCR and eGFR improvement.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 38880822",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38880822",
+    "quote": "Our findings suggest that pravastatin may have potential benefits for improving eGFR in Korean patients with dyslipidemia and T2DM.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35331984",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "15709062",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "pravastatin, and estrogens show some very preliminary promise for preventing diabetes in patients treated for hypertension, hyperlipidemia, and menopause, but each needs a more rigorous evaluation."
+     },
+     {
+      "id": "P3",
+      "pmid": "28437620",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "14598569",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In these studies the relative risk reduction of newly diagnosed diabetes was evaluated in comparison to placebo or other drugs in a subgroup of non-diabetic patients at baseline."
+     },
+     {
+      "id": "P5",
+      "pmid": "38880822",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Our findings suggest that pravastatin may have potential benefits for improving eGFR in Korean patients with dyslipidemia and T2DM."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 38880822; limited in PMID 15709062, 14598569"
+   }
+  }
+ ],
+ "flagged_claims": [],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35331984",
+   "title": "Comparative effectiveness of statins on non-high density lipoprotein cholesterol in people with diabetes and at risk of cardiovascular disease: systematic review and network meta-analysis.",
+   "journal": "BMJ (Clinical research ed.)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35331984/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "15709062",
+   "title": "Preventing type 2 diabetes mellitus.",
+   "journal": "The Journal of the American Board of Family Practice",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15709062/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "28437620",
+   "title": "AMERICAN ASSOCIATION OF CLINICAL ENDOCRINOLOGISTS AND AMERICAN COLLEGE OF ENDOCRINOLOGY GUIDELINES FOR MANAGEMENT OF DYSLIPIDEMIA AND PREVENTION OF CARDIOVASCULAR DISEASE.",
+   "journal": "Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28437620/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "14598569",
+   "title": "[Is type-2 diabetes mellitus preventable?].",
+   "journal": "Orvosi hetilap",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14598569/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38880822",
+   "title": "Effect of Pravastatin on Kidney Function in Patients with Dyslipidemia and Type 2 Diabetes Mellitus: A Multicenter Prospective Observational Study.",
+   "journal": "Advances in therapy",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38880822/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36382190",
+   "title": "Advances in multi-omics study of biomarkers of glycolipid metabolism disorder.",
+   "journal": "Computational and structural biotechnology journal",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36382190/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39202419",
+   "title": "Effects of ACLY Inhibition on Body Weight Distribution: A Drug Target Mendelian Randomization Study.",
+   "journal": "Genes",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39202419/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34425670",
+   "title": "A Novel Splice Site Variant in the LDLRAP1 Gene Causes Familial Hypercholesterolemia.",
+   "journal": "Iranian biomedical journal",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34425670/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "15616150",
+   "title": "Differential interaction of 3-hydroxy-3-methylglutaryl-coa reductase inhibitors with ABCB1, ABCC2, and OATP1B1.",
+   "journal": "Drug metabolism and disposition: the biological fate of chemicals",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15616150/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "33096729",
+   "title": "Gene Expression Profiling of Multiple Histone Deacetylases (HDAC) and Its Correlation with NRF2-Mediated Redox Regulation in the Pathogenesis of Diabetic Foot Ulcers.",
+   "journal": "Biomolecules",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33096729/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29852291",
+   "title": "Repurposing of sodium valproate in colon cancer associated with diabetes mellitus: Role of HDAC inhibition.",
+   "journal": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29852291/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "37610884",
+   "title": "Identification of clinical and pharmacogenetic factors influencing metformin response in Type 2 diabetes mellitus.",
+   "journal": "Pharmacogenomics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37610884/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 1.0,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T11:36:47+00:00"
+ }
+}

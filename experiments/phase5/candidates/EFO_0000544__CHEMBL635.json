@@ -1,0 +1,328 @@
+{
+ "candidate_id": "EFO_0000544__CHEMBL635",
+ "disease_id": "EFO_0000544",
+ "disease_name": "infection",
+ "drug_id": "CHEMBL635",
+ "drug_name": "prednisone",
+ "explanation": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). The nuclear receptor subfamily 3 group C member 1 (NR3C1) is associated with infection. Prednisone was used successfully in treating a case of toxocariasis-associated nephrotic syndrome. Prednisone may be effective in managing infections through its interaction with the glucocorticoid receptor (NR3C1) and potential anti-inflammatory effects.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "prednisone",
+   "object": "NR3C1",
+   "text": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "infection",
+   "text": "The nuclear receptor subfamily 3 group C member 1 (NR3C1) is associated with infection.",
+   "evidence": [
+    "G1",
+    "P1",
+    "P3",
+    "P6",
+    "P7"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "prednisone",
+   "object": "infection",
+   "text": "Prednisone was used successfully in treating a case of toxocariasis-associated nephrotic syndrome.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 31929297",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31929297",
+    "quote": "Our patient was treated with prednisone and albendazole. These treatments resulted in partial remission of renal symptoms as well as the abatement of the Toxocariasis infection.",
+    "detail": "Prednisone was used successfully in treating the patient's toxocariasis-associated nephrotic syndrome."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "prednisone",
+   "object": "infection",
+   "text": "Prednisone was used in combination with other treatments to manage pemphigus vulgaris and pemphigus foliaceus.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 2001906; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2001906",
+    "quote": "Sixty-one cases were pemphigus vulgaris (PV), 22 cases were pemphigus foliaceus, generalized type (PFG) in which one case developed pemphigus vegetans, 11 cases were pemphigus foliaceus localized type (PFL), and four cases were pemphigus erythematosus (PE).",
+    "detail": "The abstract directly states the number of cases for pemphigus vulgaris and pemphigus foliaceus."
+   },
+   "recheck": {
+    "off_target_quote": "Sixty-one cases were pemphigus vulgaris (PV), 22 cases were pemphigus foliaceus, generalized type (PFG) in which one case developed pemphigus vegetans, 11 cases were pemphigus foliaceus localized type (PFL), and four cases were pemphigus erythematosus (PE)."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "prednisone",
+   "object": "infection",
+   "text": "Prednisone may be effective in managing infections through its interaction with the glucocorticoid receptor (NR3C1) and potential anti-inflammatory effects.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 31929297",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31929297",
+    "quote": "These treatments resulted in partial remission of renal symptoms as well as the abatement of the Toxocariasis infection.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31929297",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "These treatments resulted in partial remission of renal symptoms as well as the abatement of the Toxocariasis infection."
+     },
+     {
+      "id": "P2",
+      "pmid": "2001906",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "7138054",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "37292558",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "1589877",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 31929297"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31929297",
+   "title": "Toxocariasis and nephrotic syndrome.",
+   "journal": "Saudi journal of kidney diseases and transplantation : an official publication of the Saudi Center for Organ Transplantation, Saudi Arabia",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31929297/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "2001906",
+   "title": "Treatment of pemphigus.",
+   "journal": "International journal of dermatology",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2001906/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "7138054",
+   "title": "Generalized ulcerative sarcoidosis.",
+   "journal": "Archives of dermatology",
+   "year": 1982,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7138054/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37292558",
+   "title": "IgA Vasculitis Associated With COVID-19.",
+   "journal": "Cureus",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37292558/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "1589877",
+   "title": "The carcinogenicity of ciclosporin.",
+   "journal": "Toxicology",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1589877/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37899449",
+   "title": "Genome-wide neonatal epigenetic changes associated with maternal exposure to the COVID-19 pandemic.",
+   "journal": "BMC medical genomics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37899449/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39212406",
+   "title": "Glucocorticoid-mediated Suppression of Effector Programming Assists the Memory Transition of Virus-specific CD8+ T Cells.",
+   "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39212406/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38572553",
+   "title": "CD9 shapes glucocorticoid sensitivity in pediatric B-cell precursor acute lymphoblastic leukemia.",
+   "journal": "Haematologica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38572553/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "35026285",
+   "title": "Acute serum protein and cytokine response of single dose of prednisone in adult volunteers.",
+   "journal": "Steroids",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35026285/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "12086554",
+   "title": "Kaletra (lopinavir/ritonavir).",
+   "journal": "The Annals of pharmacotherapy",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12086554/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "24252529",
+   "title": "[Pharmacokinetic interactions].",
+   "journal": "Enfermedades infecciosas y microbiologia clinica",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24252529/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "19719333",
+   "title": "Interactions between herbal medicines and prescribed drugs: an updated systematic review.",
+   "journal": "Drugs",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19719333/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T23:18:06+00:00"
+ }
+}

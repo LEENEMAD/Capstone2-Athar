@@ -1,0 +1,195 @@
+{
+ "candidate_id": "MONDO_0002367__CHEMBL1201568",
+ "disease_id": "MONDO_0002367",
+ "disease_name": "kidney cancer",
+ "drug_id": "CHEMBL1201568",
+ "drug_name": "pegfilgrastim",
+ "explanation": "Pegfilgrastim acts as an agonist on CSF3R. CSF3R is associated with kidney cancer. Same-day pegfilgrastim administration after cabazitaxel treatment in metastatic castration-resistant prostate cancer patients is feasible.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pegfilgrastim",
+   "object": "CSF3R",
+   "text": "Pegfilgrastim acts as an agonist on CSF3R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist CSF3R [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist CSF3R [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CSF3R",
+   "object": "kidney cancer",
+   "text": "CSF3R is associated with kidney cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CSF3R associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CSF3R associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "pegfilgrastim",
+   "object": "CSF3R",
+   "text": "The mechanism of action of pegfilgrastim involves CSF3R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "27544379",
+    "quote": "",
+    "detail": "The abstract does not mention CSF3R or pegfilgrastim's mechanism of action."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pegfilgrastim",
+   "object": "same-day administration",
+   "text": "Same-day pegfilgrastim administration after cabazitaxel treatment in metastatic castration-resistant prostate cancer patients is feasible.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28038931",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28038931",
+    "quote": "Same-day pegfilgrastim administration after cabazitaxel treatment with or without carboplatin in patients with mCRPC is feasible.",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pegfilgrastim",
+   "object": "kidney cancer",
+   "text": "Pegfilgrastim may be worth investigating for its potential to affect kidney cancer through CSF3R.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "28038931",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "28038931",
+   "title": "Safety of Same-day Pegfilgrastim Administration in Metastatic Castration-resistant Prostate Cancer Treated With Cabazitaxel With or Without Carboplatin.",
+   "journal": "Clinical genitourinary cancer",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28038931/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40645038",
+   "title": "A new STAT3-based potency assay for human G-CSF analog therapeutics.",
+   "journal": "Journal of pharmaceutical and biomedical analysis",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40645038/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27544379",
+   "title": "Granulocyte Colony-Stimulating Factor Ameliorates Skeletal Muscle Dysfunction in Amyotrophic Lateral Sclerosis Mice and Improves Proliferation of SOD1-G93A Myoblasts in vitro.",
+   "journal": "Neuro-degenerative diseases",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27544379/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:05:22+00:00"
+ }
+}

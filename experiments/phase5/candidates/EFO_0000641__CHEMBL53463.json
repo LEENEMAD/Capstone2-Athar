@@ -1,0 +1,283 @@
+{
+ "candidate_id": "EFO_0000641__CHEMBL53463",
+ "disease_id": "EFO_0000641",
+ "disease_name": "papillary thyroid carcinoma",
+ "drug_id": "CHEMBL53463",
+ "drug_name": "doxorubicin",
+ "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "doxorubicin",
+   "object": "TOP2A",
+   "text": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "papillary thyroid carcinoma",
+   "text": "TOP2A is associated with papillary thyroid carcinoma.",
+   "evidence": [
+    "G1",
+    "P5"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: TOP2A associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "doxorubicin",
+   "object": "TOP2A",
+   "text": "The mechanism of action of doxorubicin involves DNA topoisomerase II alpha inhibition.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "matches a mechanism whose source text is incomplete",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38451729",
+    "quote": "",
+    "detail": "abstract does not mention doxorubicin's mechanism of action involving DNA topoisomerase II alpha inhibition"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "papillary thyroid carcinoma",
+   "text": "Silencing NOB1 enhances doxorubicin antitumor activity in papillary thyroid carcinoma in vitro and in vivo.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NOB1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "doxorubicin",
+   "object": "papillary thyroid carcinoma",
+   "text": "Calcitriol enhances doxorubicin-induced apoptosis in papillary thyroid carcinoma cells via regulating VDR/PTPN2/p-STAT3 pathway.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PTPN2, STAT3, VDR",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "doxorubicin",
+   "object": "papillary thyroid carcinoma",
+   "text": "Inhibition of UBE2C may increase sensitivity of papillary thyroid carcinoma cells to doxorubicin.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: UBE2C",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35234269",
+   "title": "[Retracted] Silencing NOB1 enhances doxorubicin antitumor activity of the papillary thyroid carcinoma in vitro and in vivo.",
+   "journal": "Oncology reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35234269/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32285621",
+   "title": "Calcitriol enhances Doxorubicin-induced apoptosis in papillary thyroid carcinoma cells via regulating VDR/PTPN2/p-STAT3 pathway.",
+   "journal": "Journal of cellular and molecular medicine",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32285621/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35396551",
+   "title": "Targeting NOX4 disrupts the resistance of papillary thyroid carcinoma to chemotherapeutic drugs and lenvatinib.",
+   "journal": "Cell death discovery",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35396551/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42334181",
+   "title": "Targeted therapy of highly aggressive thyroid papillary carcinoma by AS1411-guided nanomaterials.",
+   "journal": "Nanomedicine (London, England)",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42334181/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25592304",
+   "title": "Silencing NOB1 enhances doxorubicin antitumor activity of the papillary thyroid carcinoma in vitro and in vivo.",
+   "journal": "Oncology reports",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25592304/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31792675",
+   "title": "A novel RNA sequencing-based risk score model to predict papillary thyroid carcinoma recurrence.",
+   "journal": "Clinical & experimental metastasis",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31792675/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32603365",
+   "title": "Genetic relationship between Hashimoto`s thyroiditis and papillary thyroid carcinoma with coexisting Hashimoto`s thyroiditis.",
+   "journal": "PloS one",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32603365/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40729680",
+   "title": "Inhibition of UBE2C Promotes Parkin-Mediated K63-Linked Ubiquitination of TOP2A to Induce Senescence and Increase Sensitivity of Doxorubicin in Breast Cancer.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40729680/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:03:06+00:00"
+ }
+}

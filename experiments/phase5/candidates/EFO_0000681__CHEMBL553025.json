@@ -1,0 +1,329 @@
+{
+ "candidate_id": "EFO_0000681__CHEMBL553025",
+ "disease_id": "EFO_0000681",
+ "disease_name": "renal cell carcinoma",
+ "drug_id": "CHEMBL553025",
+ "drug_name": "vinorelbine",
+ "explanation": "Vinorelbine inhibits TUBB3, a gene associated with renal cell carcinoma. Vinorelbine inhibits TUBB6, a gene associated with renal cell carcinoma. TUBB3 is associated with renal cell carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "vinorelbine",
+   "object": "TUBB3",
+   "text": "Vinorelbine inhibits TUBB3, a gene associated with renal cell carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "vinorelbine",
+   "object": "TUBB6",
+   "text": "Vinorelbine inhibits TUBB6, a gene associated with renal cell carcinoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB6 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB6 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TUBB3",
+   "object": "renal cell carcinoma",
+   "text": "TUBB3 is associated with renal cell carcinoma.",
+   "evidence": [
+    "G1",
+    "G7"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "vinorelbine",
+   "object": "renal cell carcinoma",
+   "text": "Vinorelbine showed a response rate of 8% and stable disease in 46% of patients with metastatic renal cell carcinoma in a second-line therapy setting.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 10831276; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10831276",
+    "quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients.",
+    "detail": "exact match"
+   },
+   "recheck": {
+    "off_target_quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "vinorelbine",
+   "object": "renal cell carcinoma",
+   "text": "Vinorelbine may be effective in treating renal cell carcinoma due to its inhibition of TUBB3 and TUBB6, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 10831276; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10831276",
+    "quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37056387",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "17591810",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35023290",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "10831276",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients."
+     },
+     {
+      "id": "P5",
+      "pmid": "34329838",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 10831276"
+   },
+   "recheck": {
+    "off_target_quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37056387",
+   "title": "Construction and Validation of Protein Expression-related Prognostic Models in Clear Cell Renal Cell Carcinoma.",
+   "journal": "Journal of Cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37056387/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17591810",
+   "title": "Immunotherapy for metastatic renal cell carcinoma: is it a therapeutic option yet?",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17591810/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35023290",
+   "title": "M2-polarization-related CNTNAP1 gene might be a novel immunotherapeutic target and biomarker for clear cell renal cell carcinoma.",
+   "journal": "IUBMB life",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35023290/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "10831276",
+   "title": "Vinorelbine and interferon-alpha2c as second-line therapy in metastatic renal cell carcinoma.",
+   "journal": "Anti-cancer drugs",
+   "year": 2000,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10831276/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34329838",
+   "title": "Integrated analysis of immune-related gene subtype and immune index for immunotherapy in clear cell renal cell carcinoma.",
+   "journal": "Pathology, research and practice",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34329838/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37589430",
+   "title": "Clinicopathological significance of TUBB3 in upper tract urothelial carcinoma and possible application in urine cytology.",
+   "journal": "Pathology international",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37589430/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "29022485",
+   "title": "Prevalence of \u03b2III-tubulin (TUBB3) expression in human normal tissues and cancers.",
+   "journal": "Tumour biology : the journal of the International Society for Oncodevelopmental Biology and Medicine",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29022485/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "22306125",
+   "title": "Association between class III \u03b2-tubulin expression and response to paclitaxel/vinorebine-based chemotherapy for non-small cell lung cancer: a meta-analysis.",
+   "journal": "Lung cancer (Amsterdam, Netherlands)",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22306125/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "20029418",
+   "title": "Class III beta-tubulin expression and in vitro resistance to microtubule targeting agents.",
+   "journal": "British journal of cancer",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20029418/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "35308143",
+   "title": "A Novel Pyroptosis-Related Prognostic Signature for Risk Stratification and Clinical Prognosis in Clear Cell Renal Cell Carcinoma.",
+   "journal": "Disease markers",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35308143/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "41406083",
+   "title": "Lactate metabolism orchestrates immune dysregulation in renal cancer: A multi-omics and causal inference study.",
+   "journal": "Science progress",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41406083/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "25975782",
+   "title": "[Screening of citrullinated proteins in ten tumor cell lines].",
+   "journal": "Zhonghua zhong liu za zhi [Chinese journal of oncology]",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25975782/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:01:19+00:00"
+ }
+}

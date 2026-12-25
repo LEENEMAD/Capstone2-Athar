@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0005681__CHEMBL161",
+ "disease_id": "EFO_0005681",
+ "disease_name": "Staphylococcus aureus infection",
+ "drug_id": "CHEMBL161",
+ "drug_name": "ceftriaxone",
+ "explanation": "Ceftriaxone was initiated after both knees were aspirated by the orthopedic surgeon. Ceftriaxone may be effective in treating Staphylococcus aureus infections in immunocompromised patients.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "ceftriaxone",
+   "object": "treatment",
+   "text": "Ceftriaxone was initiated after both knees were aspirated by the orthopedic surgeon.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 41040756",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "41040756",
+    "quote": "Ceftriaxone was subsequently initiated after both knees were aspirated by the orthopedic surgeon, since beta-lactams are generally more effective than vancomycin against Streptococcus.",
+    "detail": "directly states the initiation of ceftriaxone after knee aspiration"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "ceftriaxone",
+   "object": "effectiveness",
+   "text": "Ceftriaxone is effective to reduce postoperative S. aureus infection compared with the control group.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "27899142",
+    "quote": "",
+    "detail": "The abstract does not mention ceftriaxone or its effectiveness in reducing postoperative S. aureus infection."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "ceftriaxone",
+   "object": "Staphylococcus aureus infection",
+   "text": "Ceftriaxone may be effective in treating Staphylococcus aureus infections in immunocompromised patients.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 39310552",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39310552",
+    "quote": "Following port removal and a four-week course of ceftriaxone, the patient's condition improved.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39310552",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Following port removal and a four-week course of ceftriaxone, the patient's condition improved."
+     },
+     {
+      "id": "P2",
+      "pmid": "37953798",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "31026083",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "27899142",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "41040756",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 39310552"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39310552",
+   "title": "Strategies for Diagnosing and Treating Disseminated Methicillin-Sensitive Staphylococcus aureus Infections: Insights From a Pustular Eruption.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39310552/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37953798",
+   "title": "Diagnostic value of inflammatory indicators for surgical site infection in patients with breast cancer.",
+   "journal": "Frontiers in cellular and infection microbiology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37953798/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31026083",
+   "title": "Intravenous flucloxacillin treatment is associated with a high incidence of hypokalaemia.",
+   "journal": "British journal of clinical pharmacology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31026083/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27899142",
+   "title": "Vancomycin microspheres reduce postoperative spine infection in an in vivo rabbit model.",
+   "journal": "BMC pharmacology & toxicology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27899142/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41040756",
+   "title": "Rapid Diagnosis of Group A Streptococcal Septic Arthritis of the Knees in the Emergency Department Using Point-of-Care Gram Staining of the Synovial Fluid.",
+   "journal": "Cureus",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41040756/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:53:25+00:00"
+ }
+}

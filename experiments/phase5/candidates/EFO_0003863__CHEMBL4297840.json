@@ -1,0 +1,160 @@
+{
+ "candidate_id": "EFO_0003863__CHEMBL4297840",
+ "disease_id": "EFO_0003863",
+ "disease_name": "urogenital neoplasm",
+ "drug_id": "CHEMBL4297840",
+ "drug_name": "tislelizumab",
+ "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with urogenital neoplasm.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tislelizumab",
+   "object": "PDCD1",
+   "text": "Tislelizumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "urogenital neoplasm",
+   "text": "PDCD1 is associated with urogenital neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PDCD1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "tislelizumab",
+   "object": "improved progression-free survival",
+   "text": "Tislelizumab in combination with chemotherapy is associated with improved progression-free survival in patients with advanced squamous non-small-cell lung cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 33792623; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33792623",
+    "quote": "This study demonstrates that tislelizumab in combination with chemotherapy is associated with improved progression-free survival (PFS) in patients with advanced squamous non-small-cell lung cancer (sq-NSCLC).",
+    "detail": "first quote was not exact; accepted on retry. directly states improved progression-free survival",
+    "rejected_quote": "This study demonstrates that tislezumab in combination with chemotherapy is associated with improved progression-free survival (PFS) in patients with advanced squamous non-small-cell lung cancer (sq-NSCLC)."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "tislelizumab",
+   "object": "urogenital neoplasm",
+   "text": "Tislelizumab may be effective in treating urogenital neoplasms through its interaction with PDCD1.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "40373876",
+   "title": "Concordance Between the PD-L1 Tumor Area Positivity Score and Combined Positive Score for Gastric or Esophageal Cancers Treated With Tislelizumab.",
+   "journal": "Modern pathology : an official journal of the United States and Canadian Academy of Pathology, Inc",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40373876/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33792623",
+   "title": "Tislelizumab Plus Chemotherapy vs Chemotherapy Alone as First-line Treatment for Advanced Squamous Non-Small-Cell Lung Cancer: A Phase 3 Randomized Clinical Trial.",
+   "journal": "JAMA oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33792623/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.625,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:02:26+00:00"
+ }
+}

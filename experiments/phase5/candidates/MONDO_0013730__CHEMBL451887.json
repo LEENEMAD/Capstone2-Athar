@@ -1,0 +1,277 @@
+{
+ "candidate_id": "MONDO_0013730__CHEMBL451887",
+ "disease_id": "MONDO_0013730",
+ "disease_name": "graft versus host disease",
+ "drug_id": "CHEMBL451887",
+ "drug_name": "carfilzomib",
+ "explanation": "Carfilzomib inhibits PSMB5, a component of the proteasome. PSMB5 is associated with graft versus host disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "carfilzomib",
+   "object": "PSMB5",
+   "text": "Carfilzomib inhibits PSMB5, a component of the proteasome.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PSMB5 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PSMB5 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PSMB5",
+   "object": "graft versus host disease",
+   "text": "PSMB5 is associated with graft versus host disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PSMB5 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PSMB5 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "carfilzomib",
+   "object": "graft versus host disease",
+   "text": "Carfilzomib combined with cyclosporine and methotrexate reduced the incidence of acute graft-versus-host disease (aGVHD) in patients after unrelated donor stem-cell transplantation.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 32873915; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32873915",
+    "quote": "The cumulative incidence of aGVHD grade II-IV, 6 months post transplant was 11% (95% CI, 4-32) and 39% (95% CI, 30-50), respectively (P = 0.01).",
+    "detail": "reduced incidence of aGVHD grade II-IV"
+   },
+   "recheck": {
+    "off_target_quote": "The cumulative incidence of aGVHD grade II-IV, 6 months post transplant was 11% (95% CI, 4-32) and 39% (95% CI, 30-50), respectively (P = 0.01)."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "carfilzomib",
+   "object": "graft versus host disease",
+   "text": "Carfilzomib may improve survival after unrelated donor stem-cell transplantation.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 32873915; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32873915",
+    "quote": "Three-year survival was 81% (95%CI, 66-96) and 56% (95% CI, 46-66), respectively (P = 0.05).",
+    "detail": "first quote was not exact; accepted on retry. reports improved survival",
+    "rejected_quote": "Three-year survival was 81% (95CI, 66-96) and 56% (95 CI, 46-66), respectively (P = 0.05)."
+   },
+   "recheck": {
+    "off_target_quote": "Three-year survival was 81% (95%CI, 66-96) and 56% (95% CI, 46-66), respectively (P = 0.05)."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "carfilzomib",
+   "object": "graft versus host disease",
+   "text": "Carfilzomib could be investigated for its potential to reduce the incidence and severity of graft-versus-host disease in stem-cell transplantation.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 32873915",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "32873915",
+    "quote": "These initial observations merit further study in larger comparative studies.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32873915",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "These initial observations merit further study in larger comparative studies."
+     },
+     {
+      "id": "P2",
+      "pmid": "30374242",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "31499215",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "31902813",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "31695009",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 32873915"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32873915",
+   "title": "Carfilzomib combined with cyclosporine and methotrexate for the prevention of graft-versus-host disease after allogeneic stem-cell transplantation from unrelated donors.",
+   "journal": "Bone marrow transplantation",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32873915/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30374242",
+   "title": "Bortezomib-Induced Cardiac Tamponade in a 49-Year-Old Man.",
+   "journal": "Texas Heart Institute journal",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30374242/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31499215",
+   "title": "Carfilzomib for Treatment of Refractory Chronic Graft-versus-Host Disease: A Chronic GVHD Consortium Pilot Phase II Trial.",
+   "journal": "Biology of blood and marrow transplantation : journal of the American Society for Blood and Marrow Transplantation",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31499215/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "31902813",
+   "title": "[Elotuzumab treatment for a multiple myeloma patient relapsing after allogenic stem cell transplantation].",
+   "journal": "[Rinsho ketsueki] The Japanese journal of clinical hematology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31902813/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31695009",
+   "title": "[Successful treatment of relapse/refractory multiple myeloma with carfilzomib, lenalidomide, and dexamethasone combination therapy following allogeneic bone marrow transplantation].",
+   "journal": "[Rinsho ketsueki] The Japanese journal of clinical hematology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31695009/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41339338",
+   "title": "Proteasome inhibition as a potential therapeutic target in thymic cancer.",
+   "journal": "Cell death & disease",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41339338/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30026573",
+   "title": "Spectrum and functional validation of PSMB5 mutations in multiple myeloma.",
+   "journal": "Leukemia",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30026573/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:24:26+00:00"
+ }
+}

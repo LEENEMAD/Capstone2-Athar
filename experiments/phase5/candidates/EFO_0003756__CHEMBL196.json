@@ -1,0 +1,337 @@
+{
+ "candidate_id": "EFO_0003756__CHEMBL196",
+ "disease_id": "EFO_0003756",
+ "disease_name": "autism spectrum disorder",
+ "drug_id": "CHEMBL196",
+ "drug_name": "ascorbic acid",
+ "explanation": "Ascorbic acid targets TMLHE. Ascorbic acid targets PAM. TMLHE is associated with autism spectrum disorder.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ascorbic acid",
+   "object": "TMLHE",
+   "text": "Ascorbic acid targets TMLHE.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target TMLHE [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target TMLHE [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ascorbic acid",
+   "object": "PAM",
+   "text": "Ascorbic acid targets PAM.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target PAM [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target PAM [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "TMLHE",
+   "object": "autism spectrum disorder",
+   "text": "TMLHE is associated with autism spectrum disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TMLHE associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TMLHE associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ascorbic acid",
+   "object": "scurvy",
+   "text": "A case of scurvy was reported in an 8-year-old boy with autism spectrum disorder, characterized by lower limb pain and other constitutional symptoms.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38855399",
+    "quote": "",
+    "detail": "The abstract does not report a case of scurvy in an 8-year-old boy with autism spectrum disorder; it reports a case of scurvy in an 8-year-old boy with underlying autism spectrum disorder."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "ascorbic acid",
+   "object": "autism spectrum disorder",
+   "text": "Children with autism spectrum disorder may have selective eating habits leading to ascorbic acid deficiency.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 33214786; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33214786",
+    "quote": "However, oral supplementation may pose unique challenges in this patient population.",
+    "detail": "The abstract supports the claim by indicating that selective eating in children with autism spectrum disorder can lead to ascorbic acid deficiency, which is a form of scurvy."
+   },
+   "recheck": {
+    "off_target_quote": "However, oral supplementation may pose unique challenges in this patient population."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "ascorbic acid",
+   "object": "autism spectrum disorder",
+   "text": "Ascorbic acid supplementation may be beneficial for children with autism spectrum disorder who exhibit ascorbic acid deficiency.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38855399",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37729311",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "33214786",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40526584",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39154879",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38855399",
+   "title": "Case report: A Boy with an inability to walk; do not forget about scurvy.",
+   "journal": "Malaysian family physician : the official journal of the Academy of Family Physicians of Malaysia",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38855399/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37729311",
+   "title": "Scurvy and food selectivity in childhood: a case report.",
+   "journal": "Einstein (Sao Paulo, Brazil)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37729311/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33214786",
+   "title": "Pediatric Scurvy: How an Old Disease Is Becoming a New Problem.",
+   "journal": "The journal of pediatric pharmacology and therapeutics : JPPT : the official journal of PPAG",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33214786/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40526584",
+   "title": "Pulmonary hypertension secondary to vitamin C deficiency: A case report.",
+   "journal": "Archivos argentinos de pediatria",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40526584/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39154879",
+   "title": "Spectrofluorometric determination of ascorbic acid in the plasma matrix: Exploring correlation with autism spectrum disorder.",
+   "journal": "Analytical biochemistry",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39154879/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37553674",
+   "title": "Knockout of Tmlhe in mice is not associated with autism spectrum disorder phenotypes or motor dysfunction despite low carnitine levels.",
+   "journal": "Molecular autism",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37553674/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39610113",
+   "title": "Whole-genome sequencing analysis of Japanese autism spectrum disorder trios.",
+   "journal": "Psychiatry and clinical neurosciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39610113/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37101154",
+   "title": "DGH-GO: dissecting the genetic heterogeneity of complex diseases using gene ontology.",
+   "journal": "BMC bioinformatics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37101154/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32322297",
+   "title": "Physical activity rates in children and adolescents with autism spectrum disorder compared to the general population.",
+   "journal": "Research in autism spectrum disorders",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32322297/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "1303147",
+   "title": "Secretion of peptidylglycine alpha-amidating monooxygenase (PAM) from rat salivary glands.",
+   "journal": "Neurochemistry international",
+   "year": 1992,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1303147/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "11960773",
+   "title": "Gastrin biosynthesis in canine G cells.",
+   "journal": "American journal of physiology. Gastrointestinal and liver physiology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11960773/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:47:16+00:00"
+ }
+}

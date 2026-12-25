@@ -1,0 +1,295 @@
+{
+ "candidate_id": "EFO_0000641__CHEMBL428647",
+ "disease_id": "EFO_0000641",
+ "disease_name": "papillary thyroid carcinoma",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": "Paclitaxel targets BCL2, a gene associated with papillary thyroid carcinoma. Paclitaxel may be effective in treating papillary thyroid carcinoma, especially in combination with agents that target BCL2 or p53.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "BCL2",
+   "text": "Paclitaxel targets BCL2, a gene associated with papillary thyroid carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target BCL2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target BCL2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "BCL2",
+   "object": "papillary thyroid carcinoma",
+   "text": "BCL2 is associated with papillary thyroid carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: BCL2 associated with disease [G1]; downgraded on recheck: evidence score 0.06 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: BCL2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.06 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "sensitive to p53-inactivated papillary thyroid carcinoma",
+   "text": "Paclitaxel showed sensitivity to p53-inactivated papillary thyroid carcinoma cells by inducing S arrest, G2/M arrest and apoptosis.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: G2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "inhibits tumor growth in papillary thyroid carcinoma",
+   "text": "Paclitaxel inhibited tumor growth in a TPC-1 xenograft model.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: TPC-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "papillary thyroid carcinoma",
+   "text": "Paclitaxel may be effective in treating papillary thyroid carcinoma, especially in combination with agents that target BCL2 or p53.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 34400889",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34400889",
+    "quote": "p53-dependent apoptosis is essential for the antitumor effect of paclitaxel response to DNA damage in papillary thyroid carcinoma.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36142303",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "32984531",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34400889",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "p53-dependent apoptosis is essential for the antitumor effect of paclitaxel response to DNA damage in papillary thyroid carcinoma."
+     },
+     {
+      "id": "P4",
+      "pmid": "42266660",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30325582",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 34400889"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36142303",
+   "title": "Potential Therapeutic Agents against Paclitaxel-And Sorafenib-Resistant Papillary Thyroid Carcinoma.",
+   "journal": "International journal of molecular sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36142303/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32984531",
+   "title": "ERADICATION OF PAPILLARY THYROID CARCINOMA IN A PATIENT RECEIVING PEMETREXED AND BEVACIZUMAB.",
+   "journal": "AACE clinical case reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32984531/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34400889",
+   "title": "p53-dependent apoptosis is essential for the antitumor effect of paclitaxel response to DNA damage in papillary thyroid carcinoma.",
+   "journal": "International journal of medical sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34400889/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42266660",
+   "title": "Papillary thyroid carcinoma with brain and lung metastases: a case report.",
+   "journal": "Frontiers in oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42266660/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30325582",
+   "title": "miR-199b-5p-Stonin 2 axis regulates metastases and epithelial-to-mesenchymal transition of papillary thyroid carcinoma.",
+   "journal": "IUBMB life",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30325582/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32884453",
+   "title": "Good or not good: Role of miR-18a in cancer biology.",
+   "journal": "Reports of practical oncology and radiotherapy : journal of Greatpoland Cancer Center in Poznan and Polish Society of Radiation Oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32884453/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39119938",
+   "title": "FHL1: A novel diagnostic marker for papillary thyroid carcinoma.",
+   "journal": "Pathology international",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39119938/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30879165",
+   "title": "Improved in vivo targeting of BCL-2 phenotypic conversion through hollow gold nanoshell delivery.",
+   "journal": "Apoptosis : an international journal on programmed cell death",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30879165/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34294680",
+   "title": "Guanylate-binding proteins induce apoptosis of leukemia cells by regulating MCL-1 and BAK.",
+   "journal": "Oncogenesis",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34294680/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:07:35+00:00"
+ }
+}

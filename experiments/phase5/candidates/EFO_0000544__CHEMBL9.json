@@ -1,0 +1,241 @@
+{
+ "candidate_id": "EFO_0000544__CHEMBL9",
+ "disease_id": "EFO_0000544",
+ "disease_name": "infection",
+ "drug_id": "CHEMBL9",
+ "drug_name": "norfloxacin",
+ "explanation": "Norfloxacin is an enzyme that interacts with CYP3A4. CYP3A4 is associated with infection. Norfloxacin is a transporter that interacts with SLC22A6. SLC22A6 is associated with infection. Norfloxacin is a fluoroquinolone that is extensively metabolized by CYP3A4 and is used to treat infections.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "norfloxacin",
+   "object": "CYP3A4",
+   "text": "Norfloxacin is an enzyme that interacts with CYP3A4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP3A4",
+   "object": "infection",
+   "text": "CYP3A4 is associated with infection.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP3A4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP3A4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "norfloxacin",
+   "object": "SLC22A6",
+   "text": "Norfloxacin is a transporter that interacts with SLC22A6.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter SLC22A6 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter SLC22A6 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "SLC22A6",
+   "object": "infection",
+   "text": "SLC22A6 is associated with infection.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: SLC22A6 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC22A6 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "norfloxacin",
+   "object": "infection",
+   "text": "Norfloxacin is a fluoroquinolone that is extensively metabolized by CYP3A4 and is used to treat infections.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 11735605",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11735605",
+    "quote": "fluoroquinolones (especially enoxacin, ciprofloxacin and norfloxacin versus CYP1A2)",
+    "detail": "The abstract directly states that norfloxacin is a fluoroquinolone metabolized by CYP1A2."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "norfloxacin",
+   "object": "infection",
+   "text": "Norfloxacin may be effective in treating infections due to its interaction with CYP3A4 and SLC22A6.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "12086554",
+   "title": "Kaletra (lopinavir/ritonavir).",
+   "journal": "The Annals of pharmacotherapy",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12086554/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "24252529",
+   "title": "[Pharmacokinetic interactions].",
+   "journal": "Enfermedades infecciosas y microbiologia clinica",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24252529/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33894291",
+   "title": "Potentiating activity of Norfloxacin by synthetic chalcones against NorA overproducing Staphylococcus aureus.",
+   "journal": "Microbial pathogenesis",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33894291/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "11735605",
+   "title": "Pharmacokinetic aspects of treating infections in the intensive care unit: focus on drug interactions.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11735605/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38713940",
+   "title": "Pharmacogenetics of tenofovir drug transporters in the context of HBV: Is there an impact?",
+   "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38713940/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "23196129",
+   "title": "Organic anion transport pathways in antiviral handling in choroid plexus in Oat1 (Slc22a6) and Oat3 (Slc22a8) deficient tissue.",
+   "journal": "Neuroscience letters",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23196129/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T23:01:55+00:00"
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "candidate_id": "EFO_0000673__CHEMBL3833373",
+ "disease_id": "EFO_0000673",
+ "disease_name": "prostate adenocarcinoma",
+ "drug_id": "CHEMBL3833373",
+ "drug_name": "avelumab",
+ "explanation": "CD274 is associated with prostate adenocarcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "avelumab",
+   "object": "CD274",
+   "text": "Avelumab binds to CD274 (PDL1) on the surface of tumor cells.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PDL1",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug other CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "prostate adenocarcinoma",
+   "text": "CD274 is associated with prostate adenocarcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "avelumab",
+   "object": "prostate adenocarcinoma",
+   "text": "Avelumab, an immune checkpoint inhibitor, has shown promise in the treatment of genitourinary malignancies, including prostate adenocarcinoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 31484560; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "31484560",
+    "quote": "The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment.",
+    "detail": "mentions avelumab as an immune checkpoint inhibitor with potential in genitourinary malignancies"
+   },
+   "recheck": {
+    "off_target_quote": "The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "B7-H3",
+   "object": "prostate adenocarcinoma",
+   "text": "B7-H3 protein expression is associated with poor outcome and androgen receptor status in prostate cancer.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: B7-H3",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "avelumab",
+   "object": "prostate adenocarcinoma",
+   "text": "Avelumab may be effective in treating prostate adenocarcinoma by targeting CD274, given its association with the disease and the success of immune checkpoint inhibitors in genitourinary malignancies.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 31484560",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "31484560",
+    "quote": "The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "31484560",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 31484560"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31484560",
+   "title": "Emerging therapeutic agents for genitourinary cancers.",
+   "journal": "Journal of hematology & oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31484560/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40718709",
+   "title": "Aurora kinase-a expression heterogeneity and potential benefit of combination therapy in prostate adenocarcinoma.",
+   "journal": "Frontiers in cell and developmental biology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40718709/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34125445",
+   "title": "Immune checkpoint B7-H3 protein expression is associated with poor outcome and androgen receptor status in prostate cancer.",
+   "journal": "The Prostate",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34125445/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29048660",
+   "title": "Canonical and non-canonical WNT signaling in cancer stem cells and their niches: Cellular heterogeneity, omics reprogramming, targeted therapy and tumor plasticity (Review).",
+   "journal": "International journal of oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29048660/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.3,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:32:21+00:00"
+ }
+}

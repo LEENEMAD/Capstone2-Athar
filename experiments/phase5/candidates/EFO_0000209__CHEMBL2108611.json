@@ -1,0 +1,126 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL2108611",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL2108611",
+ "drug_name": "inotuzumab ozogamicin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "inotuzumab ozogamicin",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Inotuzumab ozogamicin has shown significant clinical benefits in acute myeloid leukemia (AML), particularly in molecularly defined subsets.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "41348009",
+    "quote": "",
+    "detail": "The abstract mentions that inotuzumab ozogamicin has shown significant clinical benefits in AML, particularly in molecularly defined subsets. However, the abstract does not provide direct evidence or support for the claim that inotuzumab ozogamicin has shown significant clinical benefits in AML, par"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "inotuzumab ozogamicin",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Inotuzumab ozogamicin has become an established treatment for relapsed/refractory disease in T-cell acute lymphoblastic leukemia (T-ALL).",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "The abstract does not support the claim that inotuzumab ozogamicin has become an established treatment for relapsed/refractory disease in T-cell acute lymphoblastic leukemia (T-ALL). The abstract mentions inotuzumab ozogamicin as an established treatment for relapsed/refractory B-cell acute lymphobl"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "inotuzumab ozogamicin",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Inotuzumab ozogamicin may be worth investigating as a treatment for T-cell acute lymphoblastic leukemia.",
+   "evidence": [],
+   "source": "system",
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41348009",
+   "title": "Where do immunotherapies stand in management of acute leukemia in adults?",
+   "journal": "Hematology. American Society of Hematology. Education Program",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41348009/",
+   "matched": [
+    "contextual"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 2 of 3 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T18:39:17+00:00"
+ }
+}

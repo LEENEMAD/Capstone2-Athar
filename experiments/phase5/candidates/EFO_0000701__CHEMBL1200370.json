@@ -1,0 +1,212 @@
+{
+ "candidate_id": "EFO_0000701__CHEMBL1200370",
+ "disease_id": "EFO_0000701",
+ "disease_name": "skin disease",
+ "drug_id": "CHEMBL1200370",
+ "drug_name": "benzoyl peroxide",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "Benzoyl peroxide",
+   "object": "Acne vulgaris",
+   "text": "Benzoyl peroxide is an effective treatment for acne vulgaris, often used in combination with retinoids and antibiotics.",
+   "evidence": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 34691199; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34691199",
+    "quote": "Depending on the severity of the acne, topical retinoids may be used alone or in combination with benzoyl peroxide and topical or oral antibiotics.",
+    "detail": "The abstract directly states the use of benzoyl peroxide in combination with retinoids for acne treatment."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "Benzoyl peroxide",
+   "object": "Cutibacterium acnes",
+   "text": "Benzoyl peroxide modulates the cutaneous microbiome by affecting Cutibacterium acnes, a key contributor to acne pathogenesis.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39269130",
+    "quote": "",
+    "rejected_quote": "identified C. acnes, S. aureus and S. epidermidis as key contributors through overproliferation, commensalism, or dysbiosis. | identified C. acnes, S. aureus and S. epidermidis as key contributors through overproliferation, commensalism, or dysbiosis.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "Benzoyl peroxide",
+   "object": "Acne vulgaris",
+   "text": "Given its efficacy and mechanism of action, benzoyl peroxide may be a valuable adjunct in the treatment of acne vulgaris, particularly in combination with other therapies.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34691199",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31613567",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39269130",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25113333",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "37487721",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34691199",
+   "title": "Dermatology: how to manage acne vulgaris.",
+   "journal": "Drugs in context",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34691199/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31613567",
+   "title": "Acne Vulgaris: Diagnosis and Treatment.",
+   "journal": "American family physician",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31613567/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39269130",
+   "title": "Acne and the cutaneous microbiome: A systematic review of mechanisms and implications for treatments.",
+   "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39269130/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25113333",
+   "title": "[Acne vulgaris].",
+   "journal": "Der Hautarzt; Zeitschrift fur Dermatologie, Venerologie, und verwandte Gebiete",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25113333/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37487721",
+   "title": "Comparative Efficacy of Pharmacological Treatments for Acne Vulgaris: A Network Meta-Analysis of 221 Randomized Controlled Trials.",
+   "journal": "Annals of family medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37487721/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:44:52+00:00"
+ }
+}

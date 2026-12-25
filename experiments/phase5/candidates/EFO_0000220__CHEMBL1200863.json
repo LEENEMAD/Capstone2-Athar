@@ -1,0 +1,204 @@
+{
+ "candidate_id": "EFO_0000220__CHEMBL1200863",
+ "disease_id": "EFO_0000220",
+ "disease_name": "acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1200863",
+ "drug_name": "melphalan",
+ "explanation": "Melphalan has been used in autologous peripheral blood stem cell transplantation for Philadelphia chromosome-positive acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "acute lymphoblastic leukemia",
+   "text": "Melphalan has been used in autologous peripheral blood stem cell transplantation for Philadelphia chromosome-positive acute lymphoblastic leukemia.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37206256",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37206256",
+    "quote": "Melphalan, cyclophosphamide, etoposide, and dexamethasone were used for conditioning.",
+    "detail": "The abstract directly states the use of melphalan in the conditioning regimen for autologous peripheral blood stem cell transplantation in Philadelphia chromosome-positive acute lymphoblastic leukemia."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "melphalan",
+   "object": "acute lymphoblastic leukemia",
+   "text": "Melphalan has been used in conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies, including acute lymphoblastic leukemia.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 32440015; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32440015",
+    "quote": "Comparison of reduced-intensity/toxicity conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies.",
+    "detail": "The abstract directly states the use of melphalan in conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies, including acute lymphoblastic leukemia."
+   },
+   "recheck": {
+    "off_target_quote": "Comparison of reduced-intensity/toxicity conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "melphalan",
+   "object": "acute lymphoblastic leukemia",
+   "text": "Given melphalan's historical use in conditioning regimens for acute lymphoblastic leukemia, it may be worth investigating its potential as a therapeutic agent for this disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "17353625",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "9384474",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "42378590",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "37206256",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "32440015",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "17353625",
+   "title": "[Hematological malignancies].",
+   "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17353625/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9384474",
+   "title": "Allogeneic bone marrow transplantation for high-risk acute lymphoblastic leukemia in first remission: long-term results for 42 patients conditioned with an intensified regimen (TBI, high-dose Ara-C and melphalan).",
+   "journal": "Bone marrow transplantation",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9384474/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42378590",
+   "title": "Secondary B-acute lymphoblastic leukemia following lenalidomide maintenance in multiple myeloma.",
+   "journal": "Indian journal of pathology & microbiology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42378590/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37206256",
+   "title": "Autologous peripheral blood stem cell transplantation for Philadelphia chromosome-positive acute lymphoblastic leukemia is safe but poses challenges for long-term maintenance of molecular remission: Results of the Auto-Ph17 study.",
+   "journal": "EJHaem",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37206256/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32440015",
+   "title": "Comparison of reduced-intensity/toxicity conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies.",
+   "journal": "Bone marrow transplantation",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32440015/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:16:01+00:00"
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "candidate_id": "EFO_0003106__CHEMBL1449",
+ "disease_id": "EFO_0003106",
+ "disease_name": "pneumonia",
+ "drug_id": "CHEMBL1449",
+ "drug_name": "ticarcillin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "ticarcillin",
+   "object": "pneumonia",
+   "text": "Ticarcillin is effective in the treatment of pneumonia, with 93% of patients cured when treated with ceftazidime for pneumonia.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: cured",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "ticarcillin",
+   "object": "pneumonia",
+   "text": "Ticarcillin is effective in the treatment of bacteremia, with 87% of patients responding favorably when treated with ticarcillin and tobramycin for bacteremia.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 3899005",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "3899005",
+    "quote": "87% of those with bacteremia responded favorably.",
+    "detail": "The abstract reports a response rate but does not confirm the drug's effectiveness in the treatment of bacteremia."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "ticarcillin",
+   "object": "pneumonia",
+   "text": "Given ticarcillin's efficacy and safety profile in treating pneumonia and bacteremia, it may be worth investigating ticarcillin for the treatment of pneumonia in patients who are not neutropenic.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 3899005",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "3899005",
+    "quote": "Ceftazidime appears to be as efficacious as the ticarcillin-tobramycin combination and is probably safer with regard to oto-and nephrotoxicity; however, superinfections did occur more frequently in the group treated with ceftazidime.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25706494",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "10353303",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "6405475",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "1771308",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "3899005",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Ceftazidime appears to be as efficacious as the ticarcillin-tobramycin combination and is probably safer with regard to oto-and nephrotoxicity; however, superinfections did occur more frequently in the group treated with ceftazidime."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 3899005"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25706494",
+   "title": "Achromobacter respiratory infections.",
+   "journal": "Annals of the American Thoracic Society",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25706494/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "10353303",
+   "title": "Piperacillin/tazobactam: an updated review of its use in the treatment of bacterial infections.",
+   "journal": "Drugs",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10353303/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "6405475",
+   "title": "Infections caused by Pseudomonas aeruginosa.",
+   "journal": "Reviews of infectious diseases",
+   "year": 1983,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6405475/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "1771308",
+   "title": "Antibiotic therapy of pleural empyema.",
+   "journal": "Seminars in respiratory infections",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1771308/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "3899005",
+   "title": "Ceftazidime versus tobramycin-ticarcillin in the treatment of pneumonia and bacteremia.",
+   "journal": "Antimicrobial agents and chemotherapy",
+   "year": 1985,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3899005/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:01:47+00:00"
+ }
+}

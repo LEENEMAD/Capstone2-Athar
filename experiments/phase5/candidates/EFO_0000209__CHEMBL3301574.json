@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL3301574",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL3301574",
+ "drug_name": "tisagenlecleucel",
+ "explanation": "tisagenlecleucel binds to CD19. Tisagenlecleucel has produced high rates of complete remission in children and young adults with B-cell acute lymphoblastic leukemia. Tisagenlecleucel has been associated with serious but mainly reversible toxic effects in patients with T-cell acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "tisagenlecleucel",
+   "object": "CD19",
+   "text": "tisagenlecleucel binds to CD19.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug binding agent CD19 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug binding agent CD19 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD19",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "CD19 is associated with T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: CD19 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD19 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "tisagenlecleucel",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Tisagenlecleucel has produced high rates of complete remission in children and young adults with B-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29385370",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29385370",
+    "quote": "In a single-center phase 1-2a study, the anti-CD19 chimeric antigen receptor (CAR) T-cell therapy tisagenlecleucel produced high rates of complete remission and was associated with serious but mainly reversible toxic effects in children and young adults with relapsed or refractory B-cell acute lymphoblastic leukemia (ALL).",
+    "detail": "The abstract directly states high rates of complete remission in children and young adults with B-cell acute lymphoblastic leukemia."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "tisagenlecleucel",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Tisagenlecleucel has been associated with serious but mainly reversible toxic effects in patients with T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29385370",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29385370",
+    "quote": "In a single-center phase 1-2a study, the anti-CD19 chimeric antigen receptor (CAR) T-cell therapy tisagenlecleucel produced high rates of complete remission and was associated with serious but mainly reversible toxic effects in children and young adults with relapsed or refractory B-cell acute lymphoblastic leukemia (ALL).",
+    "detail": "The abstract directly states the association between tisagenlecleucel and serious but mainly reversible toxic effects in patients with B-cell acute lymphoblastic leukemia."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "tisagenlecleucel",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Tisagenlecleucel may be worth investigating for T-cell acute lymphoblastic leukemia due to its high remission rates in B-cell acute lymphoblastic leukemia and the lack of effective CAR T-cell therapy targets in T-cell acute lymphoblastic leukemia.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CAR",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27446573",
+   "title": "T-cell acute lymphoblastic leukemia with co-expression of CD56, CD34, CD117 and CD33: A case with poor prognosis.",
+   "journal": "Molecular and clinical oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27446573/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38832423",
+   "title": "Chimeric antigen receptor T-cell therapy for T-cell acute lymphoblastic leukemia.",
+   "journal": "Haematologica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38832423/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29385370",
+   "title": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia.",
+   "journal": "The New England journal of medicine",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29385370/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35012754",
+   "title": "CAR T-cell therapy for B-cell lymphoma.",
+   "journal": "Current problems in cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35012754/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T20:44:56+00:00"
+ }
+}

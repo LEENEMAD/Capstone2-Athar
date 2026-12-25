@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0000764__CHEMBL64391",
+ "disease_id": "EFO_0000764",
+ "disease_name": "HIV infection",
+ "drug_id": "CHEMBL64391",
+ "drug_name": "itraconazole",
+ "explanation": "Itraconazole is used to treat oropharyngeal candidiasis in HIV infection.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "itraconazole",
+   "object": "candidiasis",
+   "text": "Itraconazole is used to treat oropharyngeal candidiasis in HIV infection.",
+   "evidence": [
+    "P1",
+    "P3",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 11363911",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "11363911",
+    "quote": "Antifungal agents for oral or esophageal candidiasis may include nystatin, clotrimazole, ketoconazole, fluconazole, itraconazole, or amphotericin B;",
+    "detail": "The abstract explicitly lists itraconazole as an antifungal agent for oral or esophageal candidiasis, supporting the claim."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "itraconazole",
+   "object": "penicilliosis",
+   "text": "Itraconazole is used to treat penicilliosis in HIV infection.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "11364335",
+    "quote": "",
+    "detail": "No mention of itraconazole being used to treat penicilliosis in HIV infection."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "itraconazole",
+   "object": "HIV infection",
+   "text": "Itraconazole may be effective in managing fungal infections associated with HIV infection, warranting further investigation for broader antifungal therapy in HIV patients.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "11363911",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "11364335",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24209593",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "19445752",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "19069104",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "11363911",
+   "title": "Candidiasis.",
+   "journal": "Journal of the International Association of Physicians in AIDS Care",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11363911/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "11364335",
+   "title": "Penicilliosis.",
+   "journal": "Journal of the International Association of Physicians in AIDS Care",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11364335/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24209593",
+   "title": "Candidiasis (oropharyngeal).",
+   "journal": "BMJ clinical evidence",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24209593/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "19445752",
+   "title": "Candidiasis (oropharyngeal).",
+   "journal": "BMJ clinical evidence",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19445752/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19069104",
+   "title": "[Cryptococcosis].",
+   "journal": "Nihon rinsho. Japanese journal of clinical medicine",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19069104/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:25:47+00:00"
+ }
+}

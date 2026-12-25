@@ -1,0 +1,198 @@
+{
+ "candidate_id": "EFO_1000984__CHEMBL225072",
+ "disease_id": "EFO_1000984",
+ "disease_name": "inflammatory breast carcinoma",
+ "drug_id": "CHEMBL225072",
+ "drug_name": "pemetrexed",
+ "explanation": "Pemetrexed inhibits TYMS, a gene associated with inflammatory breast carcinoma. TYMS is associated with inflammatory breast carcinoma with an evidence score of 0.28. The mechanism of pemetrexed is as a thymidylate synthase inhibitor. TYMS overexpression increases pemetrexed resistance in cell lines.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pemetrexed",
+   "object": "TYMS",
+   "text": "Pemetrexed inhibits TYMS, a gene associated with inflammatory breast carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TYMS [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TYMS [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TYMS",
+   "object": "inflammatory breast carcinoma",
+   "text": "TYMS is associated with inflammatory breast carcinoma with an evidence score of 0.28.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TYMS associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TYMS associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "pemetrexed",
+   "object": "TYMS",
+   "text": "The mechanism of pemetrexed is as a thymidylate synthase inhibitor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "TYMS",
+   "object": "pemetrexed resistance",
+   "text": "TYMS overexpression increases pemetrexed resistance in cell lines.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34646134",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34646134",
+    "quote": "TYMS overexpression significantly increased drug resistance in the parental cells.",
+    "detail": "The abstract directly states that TYMS overexpression increases drug resistance, supporting the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "TYMS",
+   "object": "pemetrexed resistance",
+   "text": "Knocking down TYMS expression reduces pemetrexed resistance in cell lines.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "34646134",
+    "quote": "",
+    "detail": "The abstract does not mention cell lines or pemetrexed resistance experiments."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "pemetrexed",
+   "object": "inflammatory breast carcinoma",
+   "text": "Inhibiting TYMS may be a potential therapeutic strategy for treating inflammatory breast carcinoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34646134",
+   "title": "Upregulation of Thymidylate Synthase Induces Pemetrexed Resistance in Malignant Pleural Mesothelioma.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34646134/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30848214",
+   "title": "Establishment and Characterization of Pemetrexed-resistant NCI-H460/PMT Cells.",
+   "journal": "Anti-cancer agents in medicinal chemistry",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30848214/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:17:24+00:00"
+ }
+}

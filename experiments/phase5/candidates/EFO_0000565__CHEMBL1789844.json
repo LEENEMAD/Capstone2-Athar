@@ -1,0 +1,298 @@
+{
+ "candidate_id": "EFO_0000565__CHEMBL1789844",
+ "disease_id": "EFO_0000565",
+ "disease_name": "leukemia",
+ "drug_id": "CHEMBL1789844",
+ "drug_name": "ipilimumab",
+ "explanation": "Ipilimumab inhibits CTLA4. CTLA4 is associated with leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ipilimumab",
+   "object": "CTLA4",
+   "text": "Ipilimumab inhibits CTLA4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CTLA4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CTLA4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CTLA4",
+   "object": "leukemia",
+   "text": "CTLA4 is associated with leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CTLA4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CTLA4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "ipilimumab",
+   "object": "CTLA4",
+   "text": "The mechanism of action of ipilimumab is through inhibition of CTLA4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 29429506; downgraded on recheck: the source describes a combination product containing this drug",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29429506",
+    "quote": "xi/ ipilimumab treatment (anti-CTLA4 antibody, immune checkpoint [...]",
+    "detail": "The abstract directly states the mechanism of action of ipilimumab through inhibition of CTLA4."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ipilimumab",
+   "object": "leukemia",
+   "text": "Ipilimumab has been used in the treatment of pre-B acute lymphoblastic leukemia, leading to complete remission in 43% of patients.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "41026928",
+    "quote": "",
+    "detail": "No mention of pre-B acute lymphoblastic leukemia or ipilimumab treatment outcomes."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ipilimumab",
+   "object": "leukemia",
+   "text": "Ipilimumab may be effective in treating leukemia by modulating T-cell activity and potentially overcoming immune escape mechanisms observed in leukemia cutis.",
+   "evidence": [
+    "P2",
+    "P3"
+   ],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 41026928",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "41026928",
+    "quote": "Furthermore, HLA class II was downregulated in 4 of 7 leukemia cutis specimens, consistent with an immune escape phenotype in eAML.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26667979",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "41026928",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Furthermore, HLA class II was downregulated in 4 of 7 leukemia cutis specimens, consistent with an immune escape phenotype in eAML."
+     },
+     {
+      "id": "P3",
+      "pmid": "31314622",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "36706355",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "29429506",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 41026928"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26667979",
+   "title": "Immunotherapy in Tumors.",
+   "journal": "Deutsches Arzteblatt international",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26667979/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41026928",
+   "title": "Mechanisms of immune escape and extramedullary tropism in leukemia cutis.",
+   "journal": "Blood",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41026928/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "31314622",
+   "title": "Retinal Vasculitis Associated with Ipilimumab.",
+   "journal": "Ocular immunology and inflammation",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31314622/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36706355",
+   "title": "Mechanisms of response and resistance to combined decitabine and ipilimumab for advanced myeloid disease.",
+   "journal": "Blood",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36706355/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "29429506",
+   "title": "[What's new in internal medecine?].",
+   "journal": "Annales de dermatologie et de venereologie",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29429506/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33996408",
+   "title": "Biological drug and drug delivery-mediated immunotherapy.",
+   "journal": "Acta pharmaceutica Sinica. B",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33996408/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "26437031",
+   "title": "Integrated molecular analysis of adult T cell leukemia/lymphoma.",
+   "journal": "Nature genetics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26437031/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "26558876",
+   "title": "CTLA-4 and PD-1 Pathways: Similarities, Differences, and Implications of Their Inhibition.",
+   "journal": "American journal of clinical oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26558876/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "26027431",
+   "title": "Combined Nivolumab and Ipilimumab or Monotherapy in Untreated Melanoma.",
+   "journal": "The New England journal of medicine",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26027431/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:21:01+00:00"
+ }
+}

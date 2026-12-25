@@ -1,0 +1,201 @@
+{
+ "candidate_id": "MONDO_0004986__CHEMBL1201583",
+ "disease_id": "MONDO_0004986",
+ "disease_name": "urinary bladder carcinoma",
+ "drug_id": "CHEMBL1201583",
+ "drug_name": "bevacizumab",
+ "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with urinary bladder carcinoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "bevacizumab",
+   "object": "VEGFA",
+   "text": "Bevacizumab inhibits VEGFA.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor VEGFA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor VEGFA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "VEGFA",
+   "object": "urinary bladder carcinoma",
+   "text": "VEGFA is associated with urinary bladder carcinoma.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: VEGFA associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: VEGFA associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "bevacizumab",
+   "object": "anti-angiogenic",
+   "text": "Bevacizumab's mechanism is anti-angiogenic.",
+   "evidence": [
+    "G1",
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 26775688; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26775688",
+    "quote": "The targeting of vascular endothelial growth factor A (VEGFA), a crucial regulator of both normal and pathological angiogenesis, has revealed innovative therapeutic approaches in oncology and ophthalmology.",
+    "detail": "The abstract directly states that bevacizumab, an anti-VEGF therapy, is used in oncology."
+   },
+   "recheck": {
+    "off_target_quote": "The targeting of vascular endothelial growth factor A (VEGFA), a crucial regulator of both normal and pathological angiogenesis, has revealed innovative therapeutic approaches in oncology and ophthalmology."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "VEGFA",
+   "object": "tumor angiogenesis, tumor growth, progression, and metastasis",
+   "text": "VEGF is a central mediator of tumor angiogenesis and is essential for tumor growth, progression, and metastasis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: VEGF",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "bevacizumab",
+   "object": "urinary bladder carcinoma",
+   "text": "Bevacizumab may be effective in treating urinary bladder carcinoma due to its anti-angiogenic properties targeting VEGFA.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34567184",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34567184",
+   "title": "Significance of Vascular Endothelial Growth Factor Expression in the Bladder Urothelial Carcinoma and Its Association with Tumor Grade and Invasiveness.",
+   "journal": "Iranian journal of pathology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34567184/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "25662337",
+   "title": "Panel of Urinary Diagnostic Markers for Non-Invasive Detection of Primary and Recurrent Urothelial Urinary Bladder Carcinoma.",
+   "journal": "Urologia internationalis",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25662337/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26775688",
+   "title": "Ten years of anti-vascular endothelial growth factor therapy.",
+   "journal": "Nature reviews. Drug discovery",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26775688/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:12:45+00:00"
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "candidate_id": "EFO_0000537__CHEMBL1771",
+ "disease_id": "EFO_0000537",
+ "disease_name": "hypertension",
+ "drug_id": "CHEMBL1771",
+ "drug_name": "clopidogrel",
+ "explanation": "Clopidogrel is an enzyme of CYP1A2. CYP1A2 is associated with hypertension. Clopidogrel is an enzyme of CYP3A4.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "clopidogrel",
+   "object": "CYP1A2",
+   "text": "Clopidogrel is an enzyme of CYP1A2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP1A2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP1A2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP1A2",
+   "object": "hypertension",
+   "text": "CYP1A2 is associated with hypertension.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP1A2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP1A2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "clopidogrel",
+   "object": "CYP3A4",
+   "text": "Clopidogrel is an enzyme of CYP3A4.",
+   "evidence": [
+    "G4"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP3A4 [G4]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP3A4 [G4]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "clopidogrel",
+   "object": "treatment for hypertension",
+   "text": "Clopidogrel is an established treatment for hypertension, as it is used to prevent and treat cardiovascular atherosclerosis and thrombosis.",
+   "evidence": [
+    "P1",
+    "P3",
+    "P10"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "34997200",
+    "quote": "",
+    "detail": "The abstract does not mention clopidogrel as a treatment for hypertension or its effectiveness in preventing or treating cardiovascular atherosclerosis and thrombosis."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "clopidogrel",
+   "object": "hypertension",
+   "text": "Clopidogrel may be worth investigating for hypertension due to its association with CYP1A2 and CYP3A4, which are linked to hypertension, and its established use in treating cardiovascular conditions.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34997200",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30144419",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "27816341",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35656824",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34997200",
+   "title": "Update on the pathophysiology and medical treatment of peripheral artery disease.",
+   "journal": "Nature reviews. Cardiology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34997200/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30144419",
+   "title": "Antithrombotic Therapy for Atrial Fibrillation: CHEST Guideline and Expert Panel Report.",
+   "journal": "Chest",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30144419/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27816341",
+   "title": "Stroke prevention.",
+   "journal": "Presse medicale (Paris, France : 1983)",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27816341/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35656824",
+   "title": "Effect of Hypertension on Efficacy and Safety of Ticagrelor-Aspirin Versus Clopidogrel-Aspirin in Minor Stroke or Transient Ischemic Attack.",
+   "journal": "Stroke",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35656824/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19999796",
+   "title": "[Side effects of caffeine].",
+   "journal": "Polski merkuriusz lekarski : organ Polskiego Towarzystwa Lekarskiego",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19999796/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36701157",
+   "title": "CYP1A2 Genetic Variation, Coffee Intake, and Kidney Dysfunction.",
+   "journal": "JAMA network open",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36701157/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "37403641",
+   "title": "Role of circadian clock in the chronoefficacy and chronotoxicity of clopidogrel.",
+   "journal": "British journal of pharmacology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37403641/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "36213502",
+   "title": "Effect of chronic unpredicted mild stress-induced depression on clopidogrel pharmacokinetics in rats.",
+   "journal": "PeerJ",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36213502/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "31443568",
+   "title": "Neuroprotective and Anti-Inflammatory Effects of a Hydrophilic Saffron Extract in a Model of Glaucoma.",
+   "journal": "International journal of molecular sciences",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31443568/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "35633333",
+   "title": "ASSOCIATIONS OF POLYMORPHISMS NOS3-T-786C, MTHFR-C667T, P2RY12-T-744C, (GPIB\u03b1) -C482T AND GENE INTERACTIONS IN MACROANGIOPATHIES IN PATIENTS WITH COMBINED HYPERTENSION AND TYPE DIABETES MELLITUS 2.",
+   "journal": "Wiadomosci lekarskie (Warsaw, Poland : 1960)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35633333/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "32160082",
+   "title": "The P2RY12 receptor promotes VSMC-derived foam cell formation by inhibiting autophagy in advanced atherosclerosis.",
+   "journal": "Autophagy",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32160082/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "38630489",
+   "title": "Extended Clopidogrel Monotherapy vs DAPT in Patients With Acute Coronary Syndromes at High Ischemic and Bleeding Risk: The OPT-BIRISK Randomized Clinical Trial.",
+   "journal": "JAMA cardiology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38630489/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T03:25:44+00:00"
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "candidate_id": "EFO_0003863__CHEMBL1289601",
+ "disease_id": "EFO_0003863",
+ "disease_name": "urogenital neoplasm",
+ "drug_id": "CHEMBL1289601",
+ "drug_name": "lenvatinib",
+ "explanation": "Lenvatinib inhibits KDR. Lenvatinib targets vascular endothelial growth factor receptors.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lenvatinib",
+   "object": "KDR",
+   "text": "Lenvatinib inhibits KDR.",
+   "evidence": [
+    "G1",
+    "G5",
+    "G6"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "urogenital neoplasm",
+   "text": "KDR is associated with urogenital neoplasm.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: KDR associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "lenvatinib",
+   "object": "vascular endothelial growth factor receptors",
+   "text": "Lenvatinib targets vascular endothelial growth factor receptors.",
+   "evidence": [
+    "G1",
+    "G5",
+    "G6"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 27398740",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "27398740",
+    "quote": "Lenvatinib is an oral potent multi kinase inhibitor [MKI] of different growth factor receptors including VEGFR1/Flt-1, VEGFR2/KDR, VEGFR3, FGFR1,2,3,4, PDGFR-\u03b2 as well as RET and KIT signaling networks.",
+    "detail": "The abstract directly states that lenvatinib targets VEGFR2/KDR, which supports the claim."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "lenvatinib",
+   "object": "effective against RAI-refractory differentiated thyroid cancer",
+   "text": "Lenvatinib has demonstrated effectiveness against RAI-refractory differentiated thyroid cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: RAI",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "lenvatinib",
+   "object": "urogenital neoplasm",
+   "text": "Lenvatinib may be effective in treating urogenital neoplasm due to its inhibition of KDR and other vascular endothelial growth factor receptors associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27398740",
+   "title": "Efficacy of lenvatinib in treating thyroid cancer.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27398740/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38201446",
+   "title": "Kinase Insert Domain Receptor Q472H Pathogenic Germline Variant Impacts Melanoma Tumor Growth and Patient Treatment Outcomes.",
+   "journal": "Cancers",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38201446/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29433850",
+   "title": "Lenvatinib versus sorafenib in first-line treatment of patients with unresectable hepatocellular carcinoma: a randomised phase 3 non-inferiority trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29433850/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38319329",
+   "title": "Thyroid Cancer: A Review.",
+   "journal": "JAMA",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38319329/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:58:42+00:00"
+ }
+}

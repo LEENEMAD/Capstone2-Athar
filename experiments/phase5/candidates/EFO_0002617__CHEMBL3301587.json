@@ -1,0 +1,245 @@
+{
+ "candidate_id": "EFO_0002617__CHEMBL3301587",
+ "disease_id": "EFO_0002617",
+ "disease_name": "metastatic melanoma",
+ "drug_id": "CHEMBL3301587",
+ "drug_name": "durvalumab",
+ "explanation": "Durvalumab inhibits CD274. CD274 is associated with metastatic melanoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "durvalumab",
+   "object": "CD274",
+   "text": "Durvalumab inhibits CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "metastatic melanoma",
+   "text": "CD274 is associated with metastatic melanoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "durvalumab",
+   "object": "immune checkpoint inhibitor",
+   "text": "Durvalumab is an immune checkpoint inhibitor targeting PD-L1.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-L1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "durvalumab",
+   "object": "combination therapy",
+   "text": "Durvalumab has been used in combination with tremelimumab for immunotherapy.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 30681807; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30681807",
+    "quote": "Novel immunotherapies including antibodies to programmed death ligand 1 (PD-1) and cytotoxic T-lymphocyte-associated antigen 4 (CTLA-4) have become common therapies for neoplasms including metastatic melanoma and non-small cell lung cancer (NSCLC).",
+    "detail": "mentions use of durvalumab and tremelimumab for immunotherapy"
+   },
+   "recheck": {
+    "off_target_quote": "Novel immunotherapies including antibodies to programmed death ligand 1 (PD-1) and cytotoxic T-lymphocyte-associated antigen 4 (CTLA-4) have become common therapies for neoplasms including metastatic melanoma and non-small cell lung cancer (NSCLC)."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "durvalumab",
+   "object": "metastatic melanoma",
+   "text": "Durvalumab may be effective in treating metastatic melanoma by inhibiting PD-L1 and restoring T cell function.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-L1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35621637",
+   "title": "Immune Checkpoint Inhibitors in Cancer Therapy.",
+   "journal": "Current oncology (Toronto, Ont.)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35621637/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30681807",
+   "title": "Bullous Pemphigoid Associated With a New Combination Checkpoint Inhibitor Immunotherapy.",
+   "journal": "Journal of drugs in dermatology : JDD",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30681807/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "28537004",
+   "title": "MEK Inhibitors in the Treatment of Metastatic Melanoma and Solid Tumors.",
+   "journal": "American journal of clinical dermatology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28537004/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34710570",
+   "title": "Phase II study of ceralasertib (AZD6738) in combination with durvalumab in patients with advanced/metastatic melanoma who have failed prior anti-PD-1 therapy.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34710570/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32815757",
+   "title": "Immune Checkpoint Inhibitor-associated Uveitis: Review of Treatments and Outcomes.",
+   "journal": "Ocular immunology and inflammation",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32815757/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38539569",
+   "title": "Regulation of PD-L1 Expression by YY1 in Cancer: Therapeutic Efficacy of Targeting YY1.",
+   "journal": "Cancers",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38539569/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "35053465",
+   "title": "Biomarkers Associated with Immune-Related Adverse Events under Checkpoint Inhibitors in Metastatic Melanoma.",
+   "journal": "Cancers",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35053465/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37430006",
+   "title": "Construction and validation of a gene expression classifier to predict immunotherapy response in primary triple-negative breast cancer.",
+   "journal": "Communications medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37430006/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:26:16+00:00"
+ }
+}

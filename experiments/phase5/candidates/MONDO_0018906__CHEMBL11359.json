@@ -1,0 +1,186 @@
+{
+ "candidate_id": "MONDO_0018906__CHEMBL11359",
+ "disease_id": "MONDO_0018906",
+ "disease_name": "follicular lymphoma",
+ "drug_id": "CHEMBL11359",
+ "drug_name": "cisplatin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "follicular lymphoma",
+   "text": "Cisplatin was used in the treatment of follicular lymphoma in a case report.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37933332",
+    "quote": "",
+    "detail": "No mention of cisplatin treatment for follicular lymphoma."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "follicular lymphoma",
+   "text": "Cisplatin was part of the R-GDP regimen effective in treating follicular lymphoma.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GDP",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cisplatin",
+   "object": "follicular lymphoma",
+   "text": "Cisplatin may be effective in treating follicular lymphoma due to its use in combination therapies with other drugs.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 22476761",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "22476761",
+    "quote": "This study was conducted to evaluate the efficacy and safety of Rituximab, Gemcitabine, Cisplatin, and Dexamethasone (R-GDP) in relapsed or refractory aggressive B-Cell Non-Hodgkin's Lymphoma (NHL).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "36069063",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37933332",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "22476761",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This study was conducted to evaluate the efficacy and safety of Rituximab, Gemcitabine, Cisplatin, and Dexamethasone (R-GDP) in relapsed or refractory aggressive B-Cell Non-Hodgkin's Lymphoma (NHL)."
+     },
+     {
+      "id": "P4",
+      "pmid": "19918516",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 22476761"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "36069063",
+   "title": "Incidentally Detected Malignancies in Lung Explants.",
+   "journal": "Progress in transplantation (Aliso Viejo, Calif.)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36069063/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37933332",
+   "title": "Successful Treatment of Concurrent Follicular Lymphoma and Triple-Negative Breast Cancer Using Rituximab Plus Nab-Paclitaxel and Cisplatin: A Case Report and Literature Review.",
+   "journal": "OncoTargets and therapy",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37933332/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "22476761",
+   "title": "Rituximab, gemcitabine, cisplatin, and dexamethasone in patients with refractory or relapsed aggressive B-cell lymphoma.",
+   "journal": "Medical oncology (Northwood, London, England)",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22476761/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "19918516",
+   "title": "Metastatic seminoma and grade 1 follicular lymphoma presenting concurrently in a supraclavicular lymph node: a case report.",
+   "journal": "Cases journal",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19918516/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:27:53+00:00"
+ }
+}

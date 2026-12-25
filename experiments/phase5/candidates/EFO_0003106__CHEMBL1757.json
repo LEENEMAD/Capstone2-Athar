@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0003106__CHEMBL1757",
+ "disease_id": "EFO_0003106",
+ "disease_name": "pneumonia",
+ "drug_id": "CHEMBL1757",
+ "drug_name": "fosfomycin",
+ "explanation": "Fosfomycin is an option for treating infections caused by extended-spectrum \u03b2-lactamase and AmpC producers, and is considered in some specific situations. Fosfomycin is active against carbapenemase-producing Enterobacteriaceae, but double carbapenems can also be considered in specific situations.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "fosfomycin",
+   "object": "treatment",
+   "text": "Fosfomycin is an option for treating infections caused by extended-spectrum \u03b2-lactamase and AmpC producers, and is considered in some specific situations.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29444952",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29444952",
+    "quote": "Potential active drugs include classic and newer \u03b2-lactam-\u03b2-lactamase inhibitor combinations, cephamycins, temocillin, aminoglycosides, tigecycline, fosfomycin, and, rarely, fluoroquinolones or trimethoprim-sulfamethoxazole.",
+    "detail": "The abstract explicitly mentions fosfomycin as a potential active drug for treating infections caused by extended-spectrum \u03b2-lactamase and AmpC producers."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "fosfomycin",
+   "object": "treatment",
+   "text": "Fosfomycin is active against carbapenemase-producing Enterobacteriaceae, but double carbapenems can also be considered in specific situations.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29444952",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29444952",
+    "quote": "In the case of carbapenemase-producing Enterobacteriaceae (CPE), only some 'second-line' drugs, such as polymyxins, tigecycline, aminoglycosides, and fosfomycin, may be active; double carbapenems can also be considered in specific situations.",
+    "detail": "The abstract directly states that double carbapenems can be considered in specific situations for CPE."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "fosfomycin",
+   "object": "treatment",
+   "text": "Given fosfomycin's activity against multidrug-resistant Enterobacteriaceae and its potential use in treating infections caused by Pseudomonas aeruginosa, it may be worth investigating fosfomycin for treating pneumonia caused by multidrug-resistant Gram-negative bacilli.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 29444952",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "29444952",
+    "quote": "Potential active drugs include classic and newer \u03b2-lactam-\u03b2-lactamase inhibitor combinations, cephamycins, temocillin, aminoglycosides, tigecycline, fosfomycin, and, rarely, fluoroquinolones or trimethoprim-sulfamethoxazole.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29444952",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Potential active drugs include classic and newer \u03b2-lactam-\u03b2-lactamase inhibitor combinations, cephamycins, temocillin, aminoglycosides, tigecycline, fosfomycin, and, rarely, fluoroquinolones or trimethoprim-sulfamethoxazole."
+     },
+     {
+      "id": "P2",
+      "pmid": "28943167",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "40854462",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35787918",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "38688353",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 29444952"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29444952",
+   "title": "Treatment of Infections Caused by Extended-Spectrum-Beta-Lactamase-, AmpC-, and Carbapenemase-Producing Enterobacteriaceae.",
+   "journal": "Clinical microbiology reviews",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29444952/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28943167",
+   "title": "Bordetella bronchiseptica infection.",
+   "journal": "Medecine et maladies infectieuses",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28943167/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40854462",
+   "title": "How do I manage difficult-to-treat Pseudomonas aeruginosa infections? Key questions for today's clinicians.",
+   "journal": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40854462/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35787918",
+   "title": "Clinical data from studies involving novel antibiotics to treat multidrug-resistant Gram-negative bacterial infections.",
+   "journal": "International journal of antimicrobial agents",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35787918/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38688353",
+   "title": "Treatment of infections caused by multidrug-resistant Gram-negative bacilli: A practical approach by the Italian (SIMIT) and French (SPILF) Societies of Infectious Diseases.",
+   "journal": "International journal of antimicrobial agents",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38688353/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:17:57+00:00"
+ }
+}

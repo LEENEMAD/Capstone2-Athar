@@ -1,0 +1,287 @@
+{
+ "candidate_id": "EFO_0000095__CHEMBL1201129",
+ "disease_id": "EFO_0000095",
+ "disease_name": "chronic lymphocytic leukemia",
+ "drug_id": "CHEMBL1201129",
+ "drug_name": "decitabine",
+ "explanation": "Decitabine inhibits DNMT3A. Decitabine inhibits DNMT1. DNMT3A is associated with chronic lymphocytic leukemia. Decitabine has documented efficacy in chronic lymphocytic leukemia and is being investigated for its use in this disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "decitabine",
+   "object": "DNMT3A",
+   "text": "Decitabine inhibits DNMT3A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT3A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT3A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "decitabine",
+   "object": "DNMT1",
+   "text": "Decitabine inhibits DNMT1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "DNMT3A",
+   "object": "chronic lymphocytic leukemia",
+   "text": "DNMT3A is associated with chronic lymphocytic leukemia.",
+   "evidence": [
+    "G1",
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: DNMT3A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DNMT3A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "TWIST2",
+   "object": "chronic lymphocytic leukemia",
+   "text": "TWIST2 is differentially methylated in chronic lymphocytic leukemia.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: TWIST2",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "cites no gene in the evidence pack"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "decitabine",
+   "object": "chronic lymphocytic leukemia",
+   "text": "Decitabine has documented efficacy in chronic lymphocytic leukemia and is being investigated for its use in this disease.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 16015505",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16015505",
+    "quote": "Clinical trials of decitabine in chronic lymphocytic leukemia are ongoing.",
+    "detail": "Abstract mentions ongoing clinical trials for chronic lymphocytic leukemia, supporting the claim."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "decitabine",
+   "object": "chronic lymphocytic leukemia",
+   "text": "Decitabine may be effective in treating chronic lymphocytic leukemia by targeting DNMT3A and DNMT1, and potentially other methylated genes such as TWIST2.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: TWIST2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35755897",
+   "title": "Practical Management of the Venetoclax-Treated Patient in Chronic Lymphocytic Leukemia and Acute Myeloid Leukemia.",
+   "journal": "Journal of the advanced practitioner in oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35755897/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "15059895",
+   "title": "Epigenetic profiling in chronic lymphocytic leukemia reveals novel methylation targets.",
+   "journal": "Cancer research",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15059895/",
+   "matched": [
+    "drug_disease",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "15809452",
+   "title": "TWIST2 demonstrates differential methylation in immunoglobulin variable heavy chain mutated and unmutated chronic lymphocytic leukemia.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15809452/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "16015505",
+   "title": "Decitabine in chronic leukemias.",
+   "journal": "Seminars in hematology",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16015505/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36624313",
+   "title": "Evolutionary history of transformation from chronic lymphocytic leukemia to Richter syndrome.",
+   "journal": "Nature medicine",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36624313/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41528026",
+   "title": "The landscape and evolution of clonal hematopoiesis in chronic lymphocytic leukemia.",
+   "journal": "Blood",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41528026/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38450850",
+   "title": "Chronic myelomonocytic leukemia: 2024 update on diagnosis, risk stratification and management.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38450850/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32528824",
+   "title": "Epigenetic strategies synergize with PD-L1/PD-1 targeted cancer immunotherapies to enhance antitumor responses.",
+   "journal": "Acta pharmaceutica Sinica. B",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32528824/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34790902",
+   "title": "Discovery of a first-in-class reversible DNMT1-selective inhibitor with improved tolerability and efficacy in acute myeloid leukemia.",
+   "journal": "Nature cancer",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34790902/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "37341641",
+   "title": "A Metabolically Optimized, Noncytotoxic Low-Dose Weekly Decitabine/Venetoclax in MDS and AML.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37341641/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T18:53:43+00:00"
+ }
+}

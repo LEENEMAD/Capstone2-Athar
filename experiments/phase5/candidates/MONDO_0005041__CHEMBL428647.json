@@ -1,0 +1,303 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL428647",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": "Paclitaxel inhibits the enzyme CYP1B1. CYP1B1 is associated with glaucoma. Paclitaxel can induce glaucoma, as reported in patients treated with paclitaxel for metastatic breast cancer. Paclitaxel has been shown to increase intraocular pressure, leading to the development of open-angle glaucoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paclitaxel",
+   "object": "CYP1B1",
+   "text": "Paclitaxel inhibits the enzyme CYP1B1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug enzyme CYP1B1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug enzyme CYP1B1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CYP1B1",
+   "object": "glaucoma",
+   "text": "CYP1B1 is associated with glaucoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CYP1B1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CYP1B1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "glaucoma",
+   "text": "Paclitaxel can induce glaucoma, as reported in patients treated with paclitaxel for metastatic breast cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 10513720",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10513720",
+    "quote": "We report a case of glaucoma induced by doxetaxel therapy for metastatic breast cancer. The disorder recurred during treatment with paclitaxel.",
+    "detail": "Directly states that paclitaxel can induce glaucoma in patients with metastatic breast cancer."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "glaucoma",
+   "text": "Paclitaxel has been shown to increase intraocular pressure, leading to the development of open-angle glaucoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18217789",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18217789",
+    "quote": "Glucocorticoids administered systemically, topically or intravitreally are known to increase intraocular pressure, which can lead to the development of open-angle glaucoma in susceptible patients. This painless form of glaucoma has also been associated with the use of the anticancer agents docetaxel and paclitaxel.",
+    "detail": "Directly states that paclitaxel can lead to the development of open-angle glaucoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "glaucoma",
+   "text": "Paclitaxel may be worth investigating for its potential role in the treatment or prevention of glaucoma due to its ability to increase intraocular pressure and induce glaucoma-like symptoms.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 10513720)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "10513720",
+    "quote": "We report a case of glaucoma induced by doxetaxel therapy for metastatic breast cancer. The disorder recurred during treatment with paclitaxel.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "18217789",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This painless form of glaucoma has also been associated with the use of the anticancer agents docetaxel and paclitaxel."
+     },
+     {
+      "id": "P2",
+      "pmid": "10513720",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "We report a case of glaucoma induced by doxetaxel therapy for metastatic breast cancer. The disorder recurred during treatment with paclitaxel."
+     },
+     {
+      "id": "P3",
+      "pmid": "18091179",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "19898860",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: negative in PMID 10513720; limited in PMID 18217789"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "18217789",
+   "title": "Drug-induced ocular disorders.",
+   "journal": "Drug safety",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18217789/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "10513720",
+   "title": "Taxane-induced glaucoma.",
+   "journal": "Lancet (London, England)",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10513720/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "18091179",
+   "title": "The effect of paclitaxel on conjunctival wound healing: a pilot study.",
+   "journal": "Journal of glaucoma",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18091179/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "19898860",
+   "title": "Paclitaxel inhibits growth, migration and collagen production of human Tenon's fibroblasts--potential use in drug-eluting glaucoma drainage devices.",
+   "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19898860/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34536459",
+   "title": "Juvenile-onset open-angle glaucoma - A clinical and genetic update.",
+   "journal": "Survey of ophthalmology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34536459/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "40522756",
+   "title": "Discovery of Highly Selective CYP1B1 Inhibitors.",
+   "journal": "Journal of medicinal chemistry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40522756/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40768862",
+   "title": "trans-Styrylquinazolinone CYP1B1 inhibitors as potential therapeutics in A549 cells.",
+   "journal": "European journal of medicinal chemistry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40768862/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "33516874",
+   "title": "Mutant three-repeat tau expression initiates retinal ganglion cell death through Caspase-2.",
+   "journal": "Neurobiology of disease",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33516874/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41957682",
+   "title": "Integrating single-cell and spatial transcriptomics to reveal the spatiotemporal dynamics of retinal cells during ischemia-reperfusion injury progression in rats.",
+   "journal": "Cell & bioscience",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41957682/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39915011",
+   "title": "RNF31 induces paclitaxel resistance by sustaining ALYREF cytoplasmic-nuclear shuttling in human triple-negative breast cancer.",
+   "journal": "Clinical and translational medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39915011/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "27564103",
+   "title": "CD64-directed microtubule associated protein tau kills leukemic blasts ex vivo.",
+   "journal": "Oncotarget",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27564103/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:33:11+00:00"
+ }
+}

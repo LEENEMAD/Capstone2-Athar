@@ -1,0 +1,271 @@
+{
+ "candidate_id": "MONDO_0007915__CHEMBL1201581",
+ "disease_id": "MONDO_0007915",
+ "disease_name": "systemic lupus erythematosus",
+ "drug_id": "CHEMBL1201581",
+ "drug_name": "infliximab",
+ "explanation": "Infliximab inhibits TNF. TNF is associated with systemic lupus erythematosus. The mechanism of action of infliximab is TNF-alpha inhibition. Infliximab was used to achieve remission in a patient with systemic lupus erythematosus and Crohn's disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "infliximab",
+   "object": "TNF",
+   "text": "Infliximab inhibits TNF.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TNF [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TNF [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TNF",
+   "object": "systemic lupus erythematosus",
+   "text": "TNF is associated with systemic lupus erythematosus.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TNF associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TNF associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "infliximab",
+   "object": "TNF",
+   "text": "The mechanism of action of infliximab is TNF-alpha inhibition.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (67% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (67% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "infliximab",
+   "object": "systemic lupus erythematosus",
+   "text": "Infliximab was used to achieve remission in a patient with systemic lupus erythematosus and Crohn's disease.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34268276",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34268276",
+    "quote": "The patient was unresponsive to steroids and we achieved remission with infliximab.",
+    "detail": "directly states the use of infliximab to achieve remission in a patient with systemic lupus erythematosus and Crohn's disease"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "infliximab",
+   "object": "systemic lupus erythematosus",
+   "text": "Infliximab has been identified as a causative agent in drug-induced lupus, particularly in cases involving etanercept and infliximab.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 37581114",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "37581114",
+    "quote": "All tumor necrosis factor inhibitors have been identified as causative agents in drug induced lupus, particularly etanercept and infliximab.",
+    "detail": "The abstract states that infliximab is a causative agent in drug-induced lupus, but the claim incorrectly identifies infliximab as a causative agent, implying it is a drug that can cause lupus, which is not the same as being identified as a causative agent."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "infliximab",
+   "object": "systemic lupus erythematosus",
+   "text": "Infliximab may be effective in treating systemic lupus erythematosus due to its mechanism of inhibiting TNF, which is associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 37581114)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "37581114",
+    "quote": "All tumor necrosis factor inhibitors have been identified as causative agents in drug induced lupus, particularly etanercept and infliximab.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25484055",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "34268276",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37581114",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "All tumor necrosis factor inhibitors have been identified as causative agents in drug induced lupus, particularly etanercept and infliximab."
+     },
+     {
+      "id": "P4",
+      "pmid": "41631904",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: negative in PMID 37581114"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25484055",
+   "title": "Antibodies to watch in 2015.",
+   "journal": "mAbs",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25484055/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34268276",
+   "title": "Systemic Lupus Erythematosus with Crohn's Disease: A Rare Combination and Unusual Presentation.",
+   "journal": "European journal of case reports in internal medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34268276/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37581114",
+   "title": "Adalimumab-induced systemic lupus erythematosus: A case report and review of the literature.",
+   "journal": "SAGE open medical case reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37581114/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41631904",
+   "title": "Neurologic Manifestations of Rheumatologic Disease.",
+   "journal": "Continuum (Minneapolis, Minn.)",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41631904/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39297883",
+   "title": "Targeting TNF/TNFR superfamilies in immune-mediated inflammatory diseases.",
+   "journal": "The Journal of experimental medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39297883/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "20485900",
+   "title": "Osteoporosis and inflammation.",
+   "journal": "Arquivos brasileiros de endocrinologia e metabologia",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20485900/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:53:11+00:00"
+ }
+}

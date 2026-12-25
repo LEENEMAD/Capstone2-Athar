@@ -1,0 +1,264 @@
+{
+ "candidate_id": "MONDO_0018906__CHEMBL483254",
+ "disease_id": "MONDO_0018906",
+ "disease_name": "follicular lymphoma",
+ "drug_id": "CHEMBL483254",
+ "drug_name": "panobinostat",
+ "explanation": "Panobinostat inhibits HDAC6. Panobinostat inhibits HDAC1. HDAC6 is associated with follicular lymphoma. Panobinostat is effective against non-Hodgkin lymphoma and synergizes with ibrutinib in follicular lymphoma. Panobinostat acts as a histone deacetylase inhibitor.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "panobinostat",
+   "object": "HDAC6",
+   "text": "Panobinostat inhibits HDAC6.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC6 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC6 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "panobinostat",
+   "object": "HDAC1",
+   "text": "Panobinostat inhibits HDAC1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "HDAC6",
+   "object": "follicular lymphoma",
+   "text": "HDAC6 is associated with follicular lymphoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HDAC6 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HDAC6 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "panobinostat",
+   "object": "follicular lymphoma",
+   "text": "Panobinostat is effective against non-Hodgkin lymphoma and synergizes with ibrutinib in follicular lymphoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 30693983",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30693983",
+    "quote": "The HDAC6-selective inhibitor is effective against non-Hodgkin lymphoma and synergizes with ibrutinib in follicular lymphoma.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "mechanism",
+   "subject": "panobinostat",
+   "object": "follicular lymphoma",
+   "text": "Panobinostat acts as a histone deacetylase inhibitor.",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "panobinostat",
+   "object": "follicular lymphoma",
+   "text": "Panobinostat, as a histone deacetylase inhibitor, may synergize with ibrutinib to effectively treat follicular lymphoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30693983",
+   "title": "The HDAC6-selective inhibitor is effective against non-Hodgkin lymphoma and synergizes with ibrutinib in follicular lymphoma.",
+   "journal": "Molecular carcinogenesis",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30693983/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27454933",
+   "title": "Histone deacetylase 6 structure and molecular basis of catalysis and inhibition.",
+   "journal": "Nature chemical biology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27454933/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37528157",
+   "title": "HDAC1 and HDAC6 are essential for driving growth in IDH1 mutant glioma.",
+   "journal": "Scientific reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37528157/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37560925",
+   "title": "Recent histone deacetylase inhibitors in cancer therapy.",
+   "journal": "Cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37560925/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32013816",
+   "title": "Romidepsin (FK228), A Histone Deacetylase Inhibitor and its Analogues in Cancer Chemotherapy.",
+   "journal": "Current medicinal chemistry",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32013816/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28062671",
+   "title": "Targeting HDAC3 in CREBBP-Mutant Lymphomas Counterstrikes Unopposed Enhancer Deacetylation of B-cell Signaling and Immune Response Genes.",
+   "journal": "Cancer discovery",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28062671/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39261475",
+   "title": "Phosphatase LHPP confers prostate cancer ferroptosis activation by modulating the AKT-SKP2-ACSL4 pathway.",
+   "journal": "Cell death & disease",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39261475/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 6 of 7 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:13:26+00:00"
+ }
+}

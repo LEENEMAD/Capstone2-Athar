@@ -1,0 +1,331 @@
+{
+ "candidate_id": "EFO_0004265__CHEMBL1496",
+ "disease_id": "EFO_0004265",
+ "disease_name": "peripheral arterial disease",
+ "drug_id": "CHEMBL1496",
+ "drug_name": "rosuvastatin",
+ "explanation": "Rosuvastatin inhibits HMGCR. Rosuvastatin was associated with a higher risk of peripheral arterial disease in older adults.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "rosuvastatin",
+   "object": "HMGCR",
+   "text": "Rosuvastatin inhibits HMGCR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HMGCR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HMGCR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HMGCR",
+   "object": "peripheral arterial disease",
+   "text": "HMGCR is associated with peripheral arterial disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: HMGCR associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HMGCR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "rosuvastatin",
+   "object": "peripheral arterial disease",
+   "text": "Rosuvastatin was used in 82% of patients with peripheral arterial disease, but only 39% were on high-intensity statins.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 38881136; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38881136",
+    "quote": "Statins were used in 82% of patients, among whom only 39% were on high-intensity statins.",
+    "detail": "The abstract directly states the percentage of patients using statins and the percentage on high-intensity statins."
+   },
+   "recheck": {
+    "off_target_quote": "Statins were used in 82% of patients, among whom only 39% were on high-intensity statins."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "rosuvastatin",
+   "object": "peripheral arterial disease",
+   "text": "Rosuvastatin was associated with a higher risk of peripheral arterial disease in older adults.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 41471348",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "41471348",
+    "quote": "rosuvastatin was associated with a higher risk of PAD (hazard ratio [HR] 1.19; 95% confidence interval [CI] 1.03-1.38), and this finding was consistent in sensitivity analysis (HR 1.31; 95% CI 1.01-1.70).",
+    "detail": "directly states the association"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "rosuvastatin",
+   "object": "peripheral arterial disease",
+   "text": "Rosuvastatin may be beneficial in managing peripheral arterial disease by targeting HMGCR, although its use should be carefully monitored for potential adverse effects.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 41471348)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "41471348",
+    "quote": "rosuvastatin was associated with a higher risk of PAD (hazard ratio [HR] 1.19; 95% confidence interval [CI] 1.03-1.38), and this finding was consistent in sensitivity analysis (HR 1.31; 95% CI 1.01-1.70).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38881136",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "31538826",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "17935554",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41471348",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "rosuvastatin was associated with a higher risk of PAD (hazard ratio [HR] 1.19; 95% confidence interval [CI] 1.03-1.38), and this finding was consistent in sensitivity analysis (HR 1.31; 95% CI 1.01-1.70)."
+     },
+     {
+      "id": "P5",
+      "pmid": "41467185",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 41471348"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38881136",
+   "title": "Statin Usage in Peripheral Arterial Disease Patients.",
+   "journal": "The Journal of the Association of Physicians of India",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38881136/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "31538826",
+   "title": "Severe Combined Dyslipidemia With a Complex Genetic Basis.",
+   "journal": "Journal of investigative medicine high impact case reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31538826/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17935554",
+   "title": "Who needs to care about small, dense low-density lipoproteins?",
+   "journal": "International journal of clinical practice",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17935554/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41471348",
+   "title": "Rosuvastatin Versus Atorvastatin for Cardiovascular Disease Risk in Patients with Type 2 Diabetes: A Korean Cohort Study.",
+   "journal": "Pharmaceuticals (Basel, Switzerland)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41471348/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41467185",
+   "title": "Multi-trait association analysis reveals shared genetic architecture between lung cancer and cardiometabolic diseases.",
+   "journal": "iScience",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41467185/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39304430",
+   "title": "Association of lipids and lipid-lowering drugs with peripheral arterial disease: A Mendelian randomization study.",
+   "journal": "Journal of clinical lipidology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39304430/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "42967085",
+   "title": "Severe Rhabdomyolysis With Minimal Muscular Symptoms After Long-Term Rosuvastatin Use: A Case Report and Brief Literature Review.",
+   "journal": "Cureus",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42967085/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38919212",
+   "title": "Anti-HMGCR (Hydroxy-3-Methylglutaryl-CoA Reductase) Myopathy: A Rare Cause of Proximal Muscle Weakness.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38919212/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "30692522",
+   "title": "Induction of 3-hydroxy-3-methylglutaryl-CoA reductase mediates statin resistance in breast cancer cells.",
+   "journal": "Cell death & disease",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30692522/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38378459",
+   "title": "The significance of glycocalyx in surgery.",
+   "journal": "Rozhledy v chirurgii : mesicnik Ceskoslovenske chirurgicke spolecnosti",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38378459/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "37065766",
+   "title": "Clinical characteristics and risk factors of lower extremity amputation in the diabetic inpatients with foot ulcers.",
+   "journal": "Frontiers in endocrinology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37065766/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "17982511",
+   "title": "Gateways to clinical trials.",
+   "journal": "Methods and findings in experimental and clinical pharmacology",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17982511/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:06:36+00:00"
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "candidate_id": "MONDO_0018906__CHEMBL1201587",
+ "disease_id": "MONDO_0018906",
+ "disease_name": "follicular lymphoma",
+ "drug_id": "CHEMBL1201587",
+ "drug_name": "alemtuzumab",
+ "explanation": "Alemtuzumab has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "treatment",
+   "text": "Alemtuzumab has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy.",
+   "evidence": [
+    "P1",
+    "P3",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 14988743",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "14988743",
+    "quote": "Alemtuzumab (anti-CD52) has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy.",
+    "detail": "directly states the claim's content"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "alemtuzumab",
+   "object": "treatment",
+   "text": "Alemtuzumab is also undergoing clinical investigation in patients with relapsed/refractory diffuse large B-cell lymphomas, a patient population with limited therapeutic options currently.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "21530769",
+    "quote": "",
+    "detail": "Abstract does not mention alemtuzumab's clinical investigation in relapsed/refractory diffuse large B-cell lymphomas."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "alemtuzumab",
+   "object": "treatment",
+   "text": "Given its efficacy in treating chronic lymphocytic leukemia and its potential in treating B cell non-Hodgkin's lymphoma, alemtuzumab may be worth investigating for the treatment of follicular lymphoma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 14988743",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "14988743",
+    "quote": "Alemtuzumab (anti-CD52) has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "14988743",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Alemtuzumab (anti-CD52) has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy."
+     },
+     {
+      "id": "P2",
+      "pmid": "35663281",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "22045523",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "22830942",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "21530769",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 14988743"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "14988743",
+   "title": "Monoclonal antibodies in human cancer.",
+   "journal": "Drugs of today (Barcelona, Spain : 1998)",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14988743/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35663281",
+   "title": "Immunotherapy in indolent Non-Hodgkin's Lymphoma.",
+   "journal": "Leukemia research reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35663281/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "22045523",
+   "title": "[Proteins in haematology].",
+   "journal": "Therapeutische Umschau. Revue therapeutique",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22045523/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "22830942",
+   "title": "Ofatumumab, the first human anti-CD20 monoclonal antibody for the treatment of B cell hematologic malignancies.",
+   "journal": "Annals of the New York Academy of Sciences",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22830942/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "21530769",
+   "title": "Bendamustine's emerging role in the management of lymphoid malignancies.",
+   "journal": "Seminars in hematology",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21530769/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:17:24+00:00"
+ }
+}

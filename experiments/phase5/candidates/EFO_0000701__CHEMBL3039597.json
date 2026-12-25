@@ -1,0 +1,203 @@
+{
+ "candidate_id": "EFO_0000701__CHEMBL3039597",
+ "disease_id": "EFO_0000701",
+ "disease_name": "skin disease",
+ "drug_id": "CHEMBL3039597",
+ "drug_name": "gentamicin",
+ "explanation": "Gentamicin sulphate was positive in 6 of 75 (8%) patients with rosacea, indicating a high prevalence of contact allergy to gentamicin in this population.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "gentamicin",
+   "object": "treatment",
+   "text": "Topical gentamicin therapy led to complete resolution of the lesions in a cat with pemphigus foliaceus.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "42078849",
+    "quote": "",
+    "detail": "The abstract does not mention topical gentamicin therapy leading to complete resolution of lesions in a cat with pemphigus foliaceus."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "gentamicin",
+   "object": "antibiotic",
+   "text": "Gentamicin sulphate was positive in 6 of 75 (8%) patients with rosacea, indicating a high prevalence of contact allergy to gentamicin in this population.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18452530",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18452530",
+    "quote": "6 of 75 (8%) patients were positive to gentamicin sulphate",
+    "detail": "exact match"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "gentamicin",
+   "object": "skin disease",
+   "text": "Topical gentamicin may be effective in treating skin infections associated with conditions like rosacea due to its known efficacy in resolving cutaneous infections in cats.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 42078849",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "42078849",
+    "quote": "Such an approach supports antimicrobial stewardship in veterinary medicine, highlighting that topical therapy may be considered a reasonable first step in selected patients with localized superficial skin infections before escalating to systemic antimicrobials.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "3254827",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "18452530",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "42078849",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Such an approach supports antimicrobial stewardship in veterinary medicine, highlighting that topical therapy may be considered a reasonable first step in selected patients with localized superficial skin infections before escalating to systemic antimicrobials."
+     },
+     {
+      "id": "P4",
+      "pmid": "38366625",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "26211388",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 42078849"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "3254827",
+   "title": "Diflucortolone valerate. Asian experience.",
+   "journal": "Drugs",
+   "year": 1988,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3254827/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18452530",
+   "title": "Contact allergy in patients with rosacea: a clinic-based, prospective epidemiological study.",
+   "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18452530/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42078849",
+   "title": "Case Report: Resolution of a cutaneous infection with methicillin-resistant Staphylococcus pseudintermedius with topical therapy in a cat with pemphigus foliaceus.",
+   "journal": "Frontiers in veterinary science",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42078849/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38366625",
+   "title": "Intravenous gentamicin therapy induces functional type VII collagen in patients with recessive dystrophic epidermolysis bullosa: an open-label clinical trial.",
+   "journal": "The British journal of dermatology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38366625/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "26211388",
+   "title": "Prevalence and patterns of antimicrobial resistance among Escherichia coli isolated from Zambian dairy cattle across different production systems.",
+   "journal": "Scientific reports",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26211388/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:57:10+00:00"
+ }
+}

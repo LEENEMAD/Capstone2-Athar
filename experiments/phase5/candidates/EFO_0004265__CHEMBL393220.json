@@ -1,0 +1,322 @@
+{
+ "candidate_id": "EFO_0004265__CHEMBL393220",
+ "disease_id": "EFO_0004265",
+ "disease_name": "peripheral arterial disease",
+ "drug_id": "CHEMBL393220",
+ "drug_name": "atorvastatin",
+ "explanation": "Atorvastatin inhibits HMGCR. Atorvastatin may be beneficial in treating peripheral arterial disease due to its effect on HMGCR and its demonstrated efficacy in preventing the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "atorvastatin",
+   "object": "HMGCR",
+   "text": "Atorvastatin inhibits HMGCR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HMGCR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HMGCR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HMGCR",
+   "object": "peripheral arterial disease",
+   "text": "HMGCR is associated with peripheral arterial disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: HMGCR associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HMGCR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "atorvastatin",
+   "object": "HMGCR",
+   "text": "The mechanism of action of atorvastatin is HMG-CoA reductase inhibition.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HMG",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (75% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "atorvastatin",
+   "object": "peripheral arterial disease",
+   "text": "Atorvastatin is used in patients with peripheral arterial disease, with 82% of patients receiving statins, but only 39% receiving high-intensity statins.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 38881136; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38881136",
+    "quote": "Statins were used in 82% of patients, among whom only 39% were on high-intensity statins.",
+    "detail": "The abstract directly states the percentage of patients receiving statins and high-intensity statins, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Statins were used in 82% of patients, among whom only 39% were on high-intensity statins."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "atorvastatin",
+   "object": "peripheral arterial disease",
+   "text": "High-dose atorvastatin is superior to moderate-dose simvastatin in preventing peripheral arterial disease.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "25595417",
+    "quote": "",
+    "rejected_quote": "High-dose atorvastatin is superior to moderate-dose simvastatin in preventing peripheral artery disease. | High-dose atorvastatin is superior to moderate-dose simvastatin in preventing peripheral artery disease.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "atorvastatin",
+   "object": "peripheral arterial disease",
+   "text": "Atorvastatin may be beneficial in treating peripheral arterial disease due to its effect on HMGCR and its demonstrated efficacy in preventing the disease.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 25595417",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25595417",
+    "quote": "High-dose statin therapy with atorvastatin significantly reduced the incidence of PAD compared with usual-dose statin therapy with simvastatin.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38881136",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30017176",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Its priority use is proposed in: prior intolerance to the highest dose of atorvastatin (80mg), age>75 years, low weight, stage 3 of chronic renal failure, hypothyroidism, drug interactions and Asian origin."
+     },
+     {
+      "id": "P3",
+      "pmid": "12841820",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Substantial evidence exists for the use of statins in acute coronary syndromes."
+     },
+     {
+      "id": "P4",
+      "pmid": "25595417",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "High-dose statin therapy with atorvastatin significantly reduced the incidence of PAD compared with usual-dose statin therapy with simvastatin."
+     },
+     {
+      "id": "P5",
+      "pmid": "16842328",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 25595417; limited in PMID 30017176, 12841820"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38881136",
+   "title": "Statin Usage in Peripheral Arterial Disease Patients.",
+   "journal": "The Journal of the Association of Physicians of India",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38881136/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30017176",
+   "title": "Use of the cardiovascular polypill 40mg in secondary cardiovascular prevention.",
+   "journal": "Clinica e investigacion en arteriosclerosis : publicacion oficial de la Sociedad Espanola de Arteriosclerosis",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30017176/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12841820",
+   "title": "Potential nontraditional applications of statins.",
+   "journal": "The Annals of pharmacotherapy",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12841820/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25595417",
+   "title": "High-dose atorvastatin is superior to moderate-dose simvastatin in preventing peripheral arterial disease.",
+   "journal": "Heart (British Cardiac Society)",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25595417/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "16842328",
+   "title": "Intracellular retention of hepatic serpins caused by severe hyperlipidemia.",
+   "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16842328/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39304430",
+   "title": "Association of lipids and lipid-lowering drugs with peripheral arterial disease: A Mendelian randomization study.",
+   "journal": "Journal of clinical lipidology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39304430/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "42967085",
+   "title": "Severe Rhabdomyolysis With Minimal Muscular Symptoms After Long-Term Rosuvastatin Use: A Case Report and Brief Literature Review.",
+   "journal": "Cureus",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42967085/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39534931",
+   "title": "[Not Available].",
+   "journal": "Ugeskrift for laeger",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39534931/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34219515",
+   "title": "Statin-Induced Autoimmune Necrotizing Myopathy.",
+   "journal": "Journal of primary care & community health",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34219515/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.417,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:18:14+00:00"
+ }
+}

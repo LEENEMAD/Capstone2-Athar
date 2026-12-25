@@ -1,0 +1,208 @@
+{
+ "candidate_id": "EFO_0000616__CHEMBL975",
+ "disease_id": "EFO_0000616",
+ "disease_name": "neoplasm",
+ "drug_id": "CHEMBL975",
+ "drug_name": "mesna",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "mesna",
+   "object": "doxorubicin, ifosfamide, vincristine sulfate, dexamethasone, methotrexate, cyclophosphamide, vincristine sulfate, doxoru",
+   "text": "Mesna was used in combination with doxorubicin, ifosfamide, vincristine sulfate, dexamethasone, methotrexate, cyclophosphamide, vincristine sulfate, doxorubicin hydrochloride, dexamethasone, and methotrexate/cytarabine in various chemotherapy regimens.",
+   "evidence": [
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 37261141; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37261141",
+    "quote": "The patient has no signs or symptoms of recurrence to date. In this case, the combination of surgery and chemotherapy has shown to have a good clinical outcome.",
+    "detail": "The abstract reports a good clinical outcome for the chemotherapy regimen including mesna."
+   },
+   "recheck": {
+    "off_target_quote": "The patient has no signs or symptoms of recurrence to date. In this case, the combination of surgery and chemotherapy has shown to have a good clinical outcome."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "mesna",
+   "object": "chemotherapy-induced pneumothorax",
+   "text": "Mesna was associated with the occurrence of chemotherapy-induced pneumothorax in patients undergoing chemotherapy for lymphoma and rhabdomyosarcoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "27550883",
+    "quote": "",
+    "detail": "No mention of mesna or its association with pneumothorax."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "mesna",
+   "object": "neoplasm",
+   "text": "Mesna may be worth investigating for its potential in treating or preventing neoplasm-related complications such as pneumothorax.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27550883",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37261141",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37908217",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40662008",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "39677122",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27550883",
+   "title": "Chemotherapy-induced Spontaneous Pneumothorax: Case Series.",
+   "journal": "Acta medica Indonesiana",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27550883/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37261141",
+   "title": "A Rare Case of Primary Mesenteric Liposarcoma.",
+   "journal": "Cureus",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37261141/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37908217",
+   "title": "T-cell Lymphoblastic Lymphoma Presenting as a Pituitary Mass.",
+   "journal": "JCEM case reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37908217/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40662008",
+   "title": "Intrathoracic Extrapulmonary Pleomorphic Liposarcoma: A Rare Presentation.",
+   "journal": "Cureus",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40662008/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39677122",
+   "title": "Transformation of a Testicular Teratoma to an Aggressive Primitive Neuroectodermal Tumor.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39677122/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:42:46+00:00"
+ }
+}

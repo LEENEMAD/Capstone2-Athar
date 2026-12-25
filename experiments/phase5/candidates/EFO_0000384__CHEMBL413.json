@@ -1,0 +1,306 @@
+{
+ "candidate_id": "EFO_0000384__CHEMBL413",
+ "disease_id": "EFO_0000384",
+ "disease_name": "Crohn's disease",
+ "drug_id": "CHEMBL413",
+ "drug_name": "sirolimus",
+ "explanation": "Sirolimus inhibits FKBP1A. Sirolimus upregulates autophagy, a process implicated in Crohn's disease pathogenesis. Sirolimus may be worth investigating for its potential to induce autophagy and treat Crohn's disease, given its known effects on FKBP1A and autophagy's role in the disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "sirolimus",
+   "object": "FKBP1A",
+   "text": "Sirolimus inhibits FKBP1A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "FKBP1A",
+   "object": "Crohn's disease",
+   "text": "FKBP1A is associated with Crohn's disease.",
+   "evidence": [
+    "G1",
+    "G2"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: FKBP1A associated with disease [G1]; downgraded on recheck: evidence score 0.07 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FKBP1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "sirolimus",
+   "object": "Crohn's disease",
+   "text": "Sirolimus may have clinical utility in treating refractory Crohn's disease, as shown in pediatric case series.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 38883582",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "38883582",
+    "quote": "Pediatric case series show the potential benefit of sirolimus therapy in refractory Crohn's disease (CD); however, limited data exist in adult patients.",
+    "detail": "mentions potential benefit but also adverse effects"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "sirolimus",
+   "object": "Crohn's disease",
+   "text": "Sirolimus upregulates autophagy, a process implicated in Crohn's disease pathogenesis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18719139",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18719139",
+    "quote": "Sirolimus (rapamycin) is a drug used to upregulate autophagy in cell culture in the laboratory, and in clinical practice to prevent rejection following organ transplantation due to independent immunosuppressive action.",
+    "detail": "abstract directly states that sirolimus upregulates autophagy"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "sirolimus",
+   "object": "Crohn's disease",
+   "text": "Sirolimus may be worth investigating for its potential to induce autophagy and treat Crohn's disease, given its known effects on FKBP1A and autophagy's role in the disease.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 25240477",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25240477",
+    "quote": "Our data provide evidence that sirolimus seems to be effective as rescue therapy in a subgroup of children with severe IBD refractory to conventional therapies by inducing both clinical remission and mucosal healing.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38883582",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Pediatric case series show the potential benefit of sirolimus therapy in refractory Crohn's disease (CD); however, limited data exist in adult patients."
+     },
+     {
+      "id": "P2",
+      "pmid": "18719139",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This is the first reported case of the use of sirolimus to treat Crohn's disease."
+     },
+     {
+      "id": "P3",
+      "pmid": "11992809",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25240477",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Our data provide evidence that sirolimus seems to be effective as rescue therapy in a subgroup of children with severe IBD refractory to conventional therapies by inducing both clinical remission and mucosal healing."
+     },
+     {
+      "id": "P5",
+      "pmid": "23809406",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 25240477; limited in PMID 38883582, 18719139"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38883582",
+   "title": "Sirolimus Use in Refractory Crohn's Disease.",
+   "journal": "ACG case reports journal",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38883582/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18719139",
+   "title": "Use of sirolimus (rapamycin) to treat refractory Crohn's disease.",
+   "journal": "Gut",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18719139/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "11992809",
+   "title": "Ninety-five cases of intestinal transplantation at the University of Miami.",
+   "journal": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11992809/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25240477",
+   "title": "The use of sirolimus (rapamycin) in the management of refractory inflammatory bowel disease in children.",
+   "journal": "Journal of Crohn's & colitis",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25240477/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "23809406",
+   "title": "Infection among adult small bowel and multivisceral transplant recipients in the 30-day postoperative period.",
+   "journal": "Transplant infectious disease : an official journal of the Transplantation Society",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23809406/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "42427600",
+   "title": "Engineering CAR T Cells for Hepatocellular Carcinoma Recurrence after Liver Transplantation.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42427600/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31393129",
+   "title": "Crohn's Disease Is Associated with Decreased CYP3A4 and P-Glycoprotein Protein Expression.",
+   "journal": "Molecular pharmaceutics",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31393129/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "28301431",
+   "title": "CYP3A4 Activity is Markedly Lower in Patients with Crohn's Disease.",
+   "journal": "Inflammatory bowel diseases",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28301431/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "31596164",
+   "title": "Temsirolimus metabolic pathways revisited.",
+   "journal": "Xenobiotica; the fate of foreign compounds in biological systems",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31596164/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "29801578",
+   "title": "The Pharmacogenetics of Immune-Modulating Therapy.",
+   "journal": "Advances in pharmacology (San Diego, Calif.)",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29801578/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 5,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T00:15:30+00:00"
+ }
+}

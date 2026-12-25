@@ -1,0 +1,298 @@
+{
+ "candidate_id": "EFO_0000514__CHEMBL3137343",
+ "disease_id": "EFO_0000514",
+ "disease_name": "germ cell tumor",
+ "drug_id": "CHEMBL3137343",
+ "drug_name": "pembrolizumab",
+ "explanation": "Pembrolizumab inhibits PDCD1. Pembrolizumab was overall well tolerated in 12 heavily pretreated patients with advanced metastatic germ cell tumors, and three patients had radiographic stable disease.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pembrolizumab",
+   "object": "PDCD1",
+   "text": "Pembrolizumab inhibits PDCD1.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDCD1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDCD1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PDCD1",
+   "object": "germ cell tumor",
+   "text": "PDCD1 is associated with germ cell tumor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: PDCD1 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PDCD1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "germ cell tumor",
+   "text": "Pembrolizumab was overall well tolerated in 12 heavily pretreated patients with advanced metastatic germ cell tumors, and three patients had radiographic stable disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33491277",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33491277",
+    "quote": "Pembrolizumab was overall well tolerated in 12 heavily pretreated patients. Three patients had radiographic stable disease that lasted for 10.9 months, 5.5 months, and 4.5 months, respectively.",
+    "detail": "Reports stable disease in the disease of interest."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pembrolizumab",
+   "object": "germ cell tumor",
+   "text": "Immunotherapy, notably with PD-1 inhibitors, has proven to be very effective in treating testicular germ cell tumor relapsing after multiple lines of treatment.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: PD-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pembrolizumab",
+   "object": "germ cell tumor",
+   "text": "Given the association of PDCD1 with germ cell tumors and the observed stable disease in patients treated with pembrolizumab, further investigation of pembrolizumab for germ cell tumors is warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 30624089; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30624089",
+    "quote": "Immunotherapy, notably with PD-1 inhibitors, has proven to be very effective in treating various solid tumors.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33491277",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Three patients had radiographic stable disease that lasted for 10.9 months, 5.5 months, and 4.5 months, respectively."
+     },
+     {
+      "id": "P2",
+      "pmid": "28975019",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Active investigations on novel treatment options for platinum-refractory GCTs include immunotherapies such as program-death 1 (PD-1)/program death-ligand 1 (PD-L1) inhibitors."
+     },
+     {
+      "id": "P3",
+      "pmid": "30636617",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "42614904",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30624089",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Immunotherapy, notably with PD-1 inhibitors, has proven to be very effective in treating various solid tumors."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 30624089; limited in PMID 33491277, 28975019"
+   },
+   "recheck": {
+    "off_target_quote": "Immunotherapy, notably with PD-1 inhibitors, has proven to be very effective in treating various solid tumors."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33491277",
+   "title": "Pembrolizumab in Patients with Advanced Metastatic Germ Cell Tumors.",
+   "journal": "The oncologist",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33491277/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28975019",
+   "title": "Novel Therapies in Platinum-refractory Metastatic Germ Cell Tumor: A Case Report with a Focus on a PD-1 Inhibitor.",
+   "journal": "Rare tumors",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28975019/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30636617",
+   "title": "New Anti-Cancer Strategies in Testicular Germ Cell Tumors.",
+   "journal": "Recent patents on anti-cancer drug discovery",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30636617/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "42614904",
+   "title": "Microsatellite Instability-High Somatic-Type Malignancy Arising From a Primary Retroperitoneal Germ Cell Tumor: A Case Report.",
+   "journal": "IJU case reports",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42614904/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30624089",
+   "title": "Immunotherapy: last bullet in platinum refractory germ cell testicular cancer.",
+   "journal": "Future oncology (London, England)",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30624089/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30416972",
+   "title": "Less known aspects of central hypothyroidism: Part 1 - Acquired etiologies.",
+   "journal": "Journal of clinical & translational endocrinology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30416972/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "42296720",
+   "title": "HAVCR2 (TIM-3) as a favorable prognostic immune marker in seminoma: Integrative checkpoint screening and tissue validation.",
+   "journal": "Cancer treatment and research communications",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42296720/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "30886395",
+   "title": "Immunotherapy in colorectal cancer: rationale, challenges and potential.",
+   "journal": "Nature reviews. Gastroenterology & hepatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30886395/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34671202",
+   "title": "Immunotherapy in colorectal cancer: current achievements and future perspective.",
+   "journal": "International journal of biological sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34671202/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T17:37:37+00:00"
+ }
+}

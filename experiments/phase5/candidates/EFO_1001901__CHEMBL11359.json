@@ -1,0 +1,171 @@
+{
+ "candidate_id": "EFO_1001901__CHEMBL11359",
+ "disease_id": "EFO_1001901",
+ "disease_name": "neuroendocrine neoplasm",
+ "drug_id": "CHEMBL11359",
+ "drug_name": "cisplatin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "chemotherapy",
+   "text": "Cisplatin combined with etoposide is the established standard regimen for advanced gastrointestinal NEC.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NEC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cisplatin",
+   "object": "chemotherapy",
+   "text": "Substituting carboplatin for cisplatin or irinotecan for etoposide is considered an alternative first-line regimen.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 28161703; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28161703",
+    "quote": "Substituting carboplatin for cisplatin or irinotecan for etoposide is considered alternative first-line regimen.",
+    "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cisplatin",
+   "object": "neuroendocrine neoplasm",
+   "text": "Given cisplatin's established use in treating neuroendocrine neoplasms, particularly gastrointestinal NEC, it may be worth investigating its efficacy in other subtypes of neuroendocrine neoplasms.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NEC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "28161703",
+   "title": "Neuroendocrine Cancer, Therapeutic Strategies in G3 Cancers.",
+   "journal": "Digestion",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28161703/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38884082",
+   "title": "Ureter mixed neuroendocrine-non-neuroendocrine neoplasm: a case report and literature review.",
+   "journal": "Frontiers in oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38884082/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38868918",
+   "title": "Neuroendocrine tumor of the liver in pregnancy: A very rare case report.",
+   "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38868918/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37817765",
+   "title": "Small cell carcinoma with neuroendocrine differentiation of subglottic larynx- a case report.",
+   "journal": "Frontiers in oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37817765/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39326373",
+   "title": "Agressive small cell neuroendocrine carcinoma of the neck: A case report.",
+   "journal": "International journal of surgery case reports",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39326373/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T14:14:26+00:00"
+ }
+}

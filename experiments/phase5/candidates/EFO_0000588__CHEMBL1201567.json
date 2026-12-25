@@ -1,0 +1,240 @@
+{
+ "candidate_id": "EFO_0000588__CHEMBL1201567",
+ "disease_id": "EFO_0000588",
+ "disease_name": "mesothelioma",
+ "drug_id": "CHEMBL1201567",
+ "drug_name": "filgrastim",
+ "explanation": "Filgrastim acts as an agonist on CSF3R. CSF3R is associated with mesothelioma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "filgrastim",
+   "object": "CSF3R",
+   "text": "Filgrastim acts as an agonist on CSF3R.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist CSF3R [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist CSF3R [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CSF3R",
+   "object": "mesothelioma",
+   "text": "CSF3R is associated with mesothelioma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CSF3R associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CSF3R associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "filgrastim",
+   "object": "paclitaxel",
+   "text": "Filgrastim was used in combination with paclitaxel in a phase II study for treating mesothelioma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 10416012; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10416012",
+    "quote": "Thirty-five patients accrued to this multi-institutional phase II study of paclitaxel given as a 24-hour infusion at 250 mg/m2 every three weeks plus filgrastim (G-CSF) 300 mcg subcutaneously days 3-18.",
+    "detail": "The abstract directly states the phase II study involving filgrastim and paclitaxel for mesothelioma."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "paclitaxel",
+   "object": "mesothelioma",
+   "text": "Paclitaxel showed some activity in treating mesothelioma in the phase II study.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 10416012; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "10416012",
+    "quote": "There were three (9%) regressions of evaluable disease.",
+    "detail": "The abstract reports objective responses in mesothelioma."
+   },
+   "recheck": {
+    "off_target_quote": "There were three (9%) regressions of evaluable disease."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "filgrastim",
+   "object": "mesothelioma",
+   "text": "Filgrastim, in combination with paclitaxel, may be worth investigating for treating mesothelioma due to its known activity and the association of CSF3R with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 10416012",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "10416012",
+    "quote": "New agents with activity in mesothelioma are sorely needed.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "10416012",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "New agents with activity in mesothelioma are sorely needed."
+     },
+     {
+      "id": "P2",
+      "pmid": "9045327",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "8677455",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: limited in PMID 10416012"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "10416012",
+   "title": "High-dose paclitaxel plus G-CSF for malignant mesothelioma: CALGB phase II study 9234.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10416012/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "9045327",
+   "title": "Phase I trial of dose-escalated paclitaxel and carboplatin in combination with ifosfamide and filgrastim: preliminary results.",
+   "journal": "Seminars in oncology",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9045327/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "8677455",
+   "title": "Phase I trial of dose-escalated paclitaxel and carboplatin in combination with ifosfamide and filgrastim: preliminary results.",
+   "journal": "Seminars in oncology",
+   "year": 1996,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8677455/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40645038",
+   "title": "A new STAT3-based potency assay for human G-CSF analog therapeutics.",
+   "journal": "Journal of pharmaceutical and biomedical analysis",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40645038/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41037715",
+   "title": "[Patient with severe congenital neutropenia associated with ELANE gene mutation: c.684C>G, p.Tyr228Ter].",
+   "journal": "Revista alergia Mexico (Tecamachalco, Puebla, Mexico : 1993)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41037715/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:15:01+00:00"
+ }
+}

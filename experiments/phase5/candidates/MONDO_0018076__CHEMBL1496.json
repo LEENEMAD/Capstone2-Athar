@@ -1,0 +1,251 @@
+{
+ "candidate_id": "MONDO_0018076__CHEMBL1496",
+ "disease_id": "MONDO_0018076",
+ "disease_name": "tuberculosis",
+ "drug_id": "CHEMBL1496",
+ "drug_name": "rosuvastatin",
+ "explanation": "Rosuvastatin inhibits HMGCR. HMGCR is associated with tuberculosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "rosuvastatin",
+   "object": "HMGCR",
+   "text": "Rosuvastatin inhibits HMGCR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HMGCR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HMGCR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "HMGCR",
+   "object": "tuberculosis",
+   "text": "HMGCR is associated with tuberculosis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: HMGCR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HMGCR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "rosuvastatin",
+   "object": "tuberculosis",
+   "text": "A phase 2b, randomised, open-label, multicentre trial investigated the safety and efficacy of adjunctive rosuvastatin in people with rifampicin-susceptible pulmonary tuberculosis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "36966799",
+    "quote": "",
+    "detail": "abstract does not report any benefit in the primary outcome of culture conversion"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "rosuvastatin",
+   "object": "tuberculosis",
+   "text": "The trial tested the hypothesis that adjunctive rosuvastatin accelerates sputum culture conversion within the first 8 weeks of treatment of rifampicin-susceptible tuberculosis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 36966799; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36966799",
+    "quote": "We investigated the safety and efficacy of adjunctive rosuvastatin in people with tuberculosis. We tested the hypothesis that adjunctive rosuvastatin accelerates sputum culture conversion within the first 8 weeks of treatment of rifampicin-susceptible tuberculosis.",
+    "detail": "Directly states the hypothesis being tested."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "rosuvastatin",
+   "object": "tuberculosis",
+   "text": "Adjunctive rosuvastatin may accelerate sputum culture conversion in rifampicin-susceptible pulmonary tuberculosis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 39622823)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "39622823",
+    "quote": "Adjunctive rosuvastatin for rifampicin-susceptible pulmonary tuberculosis (rs-PTB) shows no effect on microbiological or radiological outcomes in a phase IIb randomised, controlled trial (NCT04504851).",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "27631189",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36966799",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39622823",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "Adjunctive rosuvastatin for rifampicin-susceptible pulmonary tuberculosis (rs-PTB) shows no effect on microbiological or radiological outcomes in a phase IIb randomised, controlled trial (NCT04504851)."
+     }
+    ],
+    "detail": "3 direct studies judged separately: negative in PMID 39622823"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "27631189",
+   "title": "Pharmacogenomics of Rosuvastatin: A Glocal (Global+Local) African Perspective and Expert Review on a Statin Drug.",
+   "journal": "Omics : a journal of integrative biology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27631189/",
+   "matched": [
+    "drug_disease",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36966799",
+   "title": "Rosuvastatin adjunctive therapy for rifampicin-susceptible pulmonary tuberculosis: a phase 2b, randomised, open-label, multicentre trial.",
+   "journal": "The Lancet. Infectious diseases",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36966799/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39622823",
+   "title": "PET-CT outcomes from a randomised controlled trial of rosuvastatin as an adjunct to standard tuberculosis treatment.",
+   "journal": "Nature communications",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39622823/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39010219",
+   "title": "The Association between Dyslipidemia and Pulmonary Diseases.",
+   "journal": "Journal of atherosclerosis and thrombosis",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39010219/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38919212",
+   "title": "Anti-HMGCR (Hydroxy-3-Methylglutaryl-CoA Reductase) Myopathy: A Rare Cause of Proximal Muscle Weakness.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38919212/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "30692522",
+   "title": "Induction of 3-hydroxy-3-methylglutaryl-CoA reductase mediates statin resistance in breast cancer cells.",
+   "journal": "Cell death & disease",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30692522/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:55:20+00:00"
+ }
+}

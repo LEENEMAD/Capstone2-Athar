@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0005681__CHEMBL3039597",
+ "disease_id": "EFO_0005681",
+ "disease_name": "Staphylococcus aureus infection",
+ "drug_id": "CHEMBL3039597",
+ "drug_name": "gentamicin",
+ "explanation": "A fixation plate of the composite loaded with 5% of gentamicin sulphate was able to prevent S. aureus infection in the bone and surrounding tissue in an in vivo mouse bone fixation plate infection model 3 days post-surgery. Given gentamicin's effectiveness in reducing intracellular S. aureus bioburden and preventing infection in bone, further investigation of gentamicin for treating Staphylococcus aureus infection, especially in bone-related infections, is warranted.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "gentamicin",
+   "object": "inhibits S. aureus",
+   "text": "Gentamicin-containing compounds were most effective in reducing intracellular MRSA bioburden.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: MRSA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "gentamicin",
+   "object": "prevents S. aureus infection in bone",
+   "text": "A fixation plate of the composite loaded with 5% of gentamicin sulphate was able to prevent S. aureus infection in the bone and surrounding tissue in an in vivo mouse bone fixation plate infection model 3 days post-surgery.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35890261",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35890261",
+    "quote": "A fixation plate of the composite loaded with 5% of gentamicin sulphate was able to prevent S. aureus infection in the bone and surrounding tissue in an in vivo mouse bone fixation plate infection model 3 days post-surgery.",
+    "detail": "exact match"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "gentamicin",
+   "object": "Staphylococcus aureus infection",
+   "text": "Given gentamicin's effectiveness in reducing intracellular S. aureus bioburden and preventing infection in bone, further investigation of gentamicin for treating Staphylococcus aureus infection, especially in bone-related infections, is warranted.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 32435455",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32435455",
+    "quote": "Gentamicin-containing compounds were most effective in reducing intracellular MRSA bioburden.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "28671807",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "32435455",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Gentamicin-containing compounds were most effective in reducing intracellular MRSA bioburden."
+     },
+     {
+      "id": "P3",
+      "pmid": "35890261",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Moreover, a fixation plate of the composite loaded with 5% of gentamicin sulphate was able to prevent S. aureus infection in the bone and surrounding tissue in an in vivo mouse bone fixation plate infection model 3 days post-surgery."
+     },
+     {
+      "id": "P4",
+      "pmid": "30770577",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "32605209",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 32435455; limited in PMID 35890261"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "28671807",
+   "title": "Valvular Heart Disease in Adults: Infective Endocarditis.",
+   "journal": "FP essentials",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28671807/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32435455",
+   "title": "Recalcitrant methicillin-resistant Staphylococcus aureus infection of bone cells: Intracellular penetration and control strategies.",
+   "journal": "Bone & joint research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32435455/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35890261",
+   "title": "3D-Printed Gentamicin-Releasing Poly-\u03b5-Caprolactone Composite Prevents Fracture-Related Staphylococcus aureus Infection in Mice.",
+   "journal": "Pharmaceutics",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35890261/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "30770577",
+   "title": "An in vitro biofilm model of Staphylococcus aureus infection of bone.",
+   "journal": "Letters in applied microbiology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30770577/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32605209",
+   "title": "Prolactin and Estradiol are Epigenetic Modulators in Bovine Mammary Epithelial Cells during Staphylococcus aureus Infection.",
+   "journal": "Pathogens (Basel, Switzerland)",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32605209/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T02:58:33+00:00"
+ }
+}

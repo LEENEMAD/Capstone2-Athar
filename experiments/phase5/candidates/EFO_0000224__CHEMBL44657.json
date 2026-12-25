@@ -1,0 +1,267 @@
+{
+ "candidate_id": "EFO_0000224__CHEMBL44657",
+ "disease_id": "EFO_0000224",
+ "disease_name": "acute promyelocytic leukemia",
+ "drug_id": "CHEMBL44657",
+ "drug_name": "etoposide",
+ "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with acute promyelocytic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "etoposide",
+   "object": "TOP2A",
+   "text": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "acute promyelocytic leukemia",
+   "text": "TOP2A is associated with acute promyelocytic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP2A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "acute promyelocytic leukemia",
+   "text": "Etoposide is associated with the development of therapy-related acute promyelocytic leukemia (tAPL) after treatment of other malignancies.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 12775738",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "12775738",
+    "quote": "tAPL is not exceptional, and develops usually less than 3 years after a primary neoplasm (especially breast carcinoma) treated in particular with topoisomerase II-targeted drugs (anthracyclines or mitoxantrone and less often etoposide).",
+    "detail": "The abstract mentions etoposide as a less frequent topoisomerase II-targeted drug associated with tAPL, but does not directly state a causal relationship."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "etoposide",
+   "object": "acute promyelocytic leukemia",
+   "text": "Etoposide is associated with the development of therapy-related acute myeloid leukemia (t-AML) after treatment of acute promyelocytic leukemia.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "the literature judge cited a quote that is not in the abstract, so it was discarded",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "11999558",
+    "quote": "",
+    "rejected_quote": "Ankylating agents and etoposide are two major agents able to induce t-MDS or t-AML. | Ankylating agents and etoposide are two major agents able to induce t-MDS or t-AML.",
+    "detail": "judge quote not found in the abstract after a retry; discarded"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "etoposide",
+   "object": "acute promyelocytic leukemia",
+   "text": "Etoposide may be worth investigating for the treatment of acute promyelocytic leukemia due to its association with the development of therapy-related acute promyelocytic leukemia and its role as a DNA topoisomerase II inhibitor.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 9697869; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "9697869",
+    "quote": "The development of therapy-related acute myeloid leukemia (t-AML) has become a growing concern over the past decade, because of the increase in the percentage of long-term survivors of primary malignancy.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "9058027",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12775738",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "9697869",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "The development of therapy-related acute myeloid leukemia (t-AML) has become a growing concern over the past decade, because of the increase in the percentage of long-term survivors of primary malignancy."
+     },
+     {
+      "id": "P4",
+      "pmid": "11999558",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: benefit in PMID 9697869"
+   },
+   "recheck": {
+    "off_target_quote": "The development of therapy-related acute myeloid leukemia (t-AML) has become a growing concern over the past decade, because of the increase in the percentage of long-term survivors of primary malignancy."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "9058027",
+   "title": "Adult acute leukemia.",
+   "journal": "Current problems in cancer",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9058027/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12775738",
+   "title": "Therapy-related acute promyelocytic leukemia.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12775738/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "9697869",
+   "title": "Etoposide-related acute promyelocytic leukemia.",
+   "journal": "Leukemia",
+   "year": 1998,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9697869/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "11999558",
+   "title": "Therapy-related acute myeloid leukemia and myelodysplasia after successful treatment of acute promyelocytic leukemia.",
+   "journal": "Leukemia & lymphoma",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11999558/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "39186080",
+   "title": "Identification of a novel RAB6A::TOP2A fusion in acute non-promyelocytic leukemia harboring t(11;17)(q13;q21) translocation.",
+   "journal": "Virchows Archiv : an international journal of pathology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39186080/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24336569",
+   "title": "Genetic screens in human cells using the CRISPR-Cas9 system.",
+   "journal": "Science (New York, N.Y.)",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24336569/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38451729",
+   "title": "DNA topoisomerase II inhibition potentiates osimertinib's therapeutic efficacy in EGFR-mutant non-small cell lung cancer models.",
+   "journal": "The Journal of clinical investigation",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38451729/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:40:08+00:00"
+ }
+}

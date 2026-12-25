@@ -1,0 +1,186 @@
+{
+ "candidate_id": "EFO_0003833__CHEMBL3989514",
+ "disease_id": "EFO_0003833",
+ "disease_name": "brain neoplasm",
+ "drug_id": "CHEMBL3989514",
+ "drug_name": "irinotecan",
+ "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with brain neoplasm. The mechanism of irinotecan is DNA topoisomerase I inhibition.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan inhibits TOP1 (DNA topoisomerase I).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP1",
+   "object": "brain neoplasm",
+   "text": "TOP1 is associated with brain neoplasm.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "The mechanism of irinotecan is DNA topoisomerase I inhibition.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (67% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (67% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "irinotecan",
+   "object": "quality of life",
+   "text": "Irinotecan did not show significant differences in quality of life compared to temozolomide in glioblastoma patients.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "29121274",
+    "quote": "",
+    "detail": "No direct comparison of irinotecan and temozolomide on quality of life."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "irinotecan",
+   "object": "brain neoplasm",
+   "text": "Irinotecan may have beneficial effects on quality of life in relapsed glioblastoma patients.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 29121274",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "29121274",
+    "quote": "Moreover, GLARIUS provided some indirect corroborative data supporting the notion that BEV may have beneficial effects upon QoL in relapsed GBM.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29121274",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Moreover, GLARIUS provided some indirect corroborative data supporting the notion that BEV may have beneficial effects upon QoL in relapsed GBM."
+     }
+    ],
+    "detail": "1 direct studies judged separately: limited in PMID 29121274"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29121274",
+   "title": "Quality of life in the GLARIUS trial randomizing bevacizumab/irinotecan versus temozolomide in newly diagnosed, MGMT-nonmethylated glioblastoma.",
+   "journal": "Neuro-oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29121274/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "16990856",
+   "title": "Topoisomerase I inhibitors: camptothecins and beyond.",
+   "journal": "Nature reviews. Cancer",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16990856/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T23:27:04+00:00"
+ }
+}

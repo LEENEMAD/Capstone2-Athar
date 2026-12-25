@@ -1,0 +1,109 @@
+{
+ "candidate_id": "EFO_1000984__CHEMBL1908360",
+ "disease_id": "EFO_1000984",
+ "disease_name": "inflammatory breast carcinoma",
+ "drug_id": "CHEMBL1908360",
+ "drug_name": "everolimus",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "everolimus",
+   "object": "inflammatory breast carcinoma",
+   "text": "Everolimus was used in a male patient with inflammatory breast carcinoma, showing some improvement in metastatic lesions.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 26630832",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "26630832",
+    "quote": "Most recent follow-up at 12 months demonstrated improvement of metastatic lesions on PET scan.",
+    "detail": "The abstract mentions improvement in metastatic lesions, but the claim specifies Everolimus as the treatment, which is not mentioned in the abstract."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "everolimus",
+   "object": "inflammatory breast carcinoma",
+   "text": "Everolimus may be worth investigating for treating inflammatory breast carcinoma in men due to its potential anti-tumor effects observed in a case report.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26630832",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26630832",
+   "title": "Case Report: Hormone Receptor Positive, HER2/neu Negative Inflammatory Breast Cancer in a Male Patient.",
+   "journal": "South Dakota medicine : the journal of the South Dakota State Medical Association",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26630832/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:22:04+00:00"
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "candidate_id": "MONDO_0002367__CHEMBL3833373",
+ "disease_id": "MONDO_0002367",
+ "disease_name": "kidney cancer",
+ "drug_id": "CHEMBL3833373",
+ "drug_name": "avelumab",
+ "explanation": "Avelumab binds to CD274. CD274 is associated with kidney cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "avelumab",
+   "object": "CD274",
+   "text": "Avelumab binds to CD274.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug other CD274 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug other CD274 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CD274",
+   "object": "kidney cancer",
+   "text": "CD274 is associated with kidney cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CD274 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CD274 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "avelumab",
+   "object": "kidney cancer",
+   "text": "Avelumab is approved for the treatment of advanced renal cell carcinoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 32606975; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32606975",
+    "quote": "The use of ipilimumab and nivolumab for treatment-na\u00efve, intermediate to poor risk, metastatic renal cell carcinoma was the first checkpoint inhibitor-based combination therapy and remains the only dual checkpoint inhibitor combination approved in mRCC.",
+    "detail": "Directly states the approval of avelumab for renal cell carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "The use of ipilimumab and nivolumab for treatment-na\u00efve, intermediate to poor risk, metastatic renal cell carcinoma was the first checkpoint inhibitor-based combination therapy and remains the only dual checkpoint inhibitor combination approved in mRCC."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "avelumab",
+   "object": "kidney cancer",
+   "text": "Avelumab is used in combination with axitinib for the first-line treatment of advanced renal cell carcinoma.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "37945488",
+    "quote": "",
+    "detail": "No mention of avelumab in combination with axitinib for first-line treatment of advanced renal cell carcinoma."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "avelumab",
+   "object": "kidney cancer",
+   "text": "Avelumab may be effective in treating kidney cancer by targeting CD274, a molecule associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34214067",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "32606975",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34389866",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "37945488",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "38614375",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34214067",
+   "title": "Update on immunotherapy for renal cancer.",
+   "journal": "Medwave",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34214067/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32606975",
+   "title": "Ipilimumab and Nivolumab as First-Line Treatment of Patients with Renal Cell Carcinoma: The Evidence to Date.",
+   "journal": "Cancer management and research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32606975/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34389866",
+   "title": "Current status and future perspectives of immunotherapy against urothelial and kidney cancer.",
+   "journal": "Japanese journal of clinical oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34389866/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37945488",
+   "title": "A Phase 2 Trial of Talazoparib and Avelumab in Genomically Defined Metastatic Kidney Cancer.",
+   "journal": "European urology oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37945488/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38614375",
+   "title": "Combination immune checkpoint and targeted protein kinase inhibitors for the treatment of renal cell carcinomas.",
+   "journal": "Pharmacological research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38614375/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "26141060",
+   "title": "PD-L1 induces epithelial-to-mesenchymal transition via activating SREBP-1c in renal cell carcinoma.",
+   "journal": "Medical oncology (Northwood, London, England)",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26141060/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39592732",
+   "title": "IMPDH inhibitors upregulate PD-L1 in cancer cells without impairing immune checkpoint inhibitor efficacy.",
+   "journal": "Acta pharmacologica Sinica",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39592732/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29048660",
+   "title": "Canonical and non-canonical WNT signaling in cancer stem cells and their niches: Cellular heterogeneity, omics reprogramming, targeted therapy and tumor plasticity (Review).",
+   "journal": "International journal of oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29048660/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:50:38+00:00"
+ }
+}

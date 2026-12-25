@@ -1,0 +1,166 @@
+{
+ "candidate_id": "EFO_1000637__CHEMBL107",
+ "disease_id": "EFO_1000637",
+ "disease_name": "acute respiratory distress syndrome",
+ "drug_id": "CHEMBL107",
+ "drug_name": "colchicine",
+ "explanation": "Colchicine was associated with a lower risk of death and a better survival rate in patients with acute respiratory distress syndrome. Colchicine reduced the area of histological lung injury by 61% and improved oxygenation in a rat model of acute respiratory distress syndrome.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "colchicine",
+   "object": "improved survival in patients with acute respiratory distress syndrome",
+   "text": "Colchicine was associated with a lower risk of death and a better survival rate in patients with acute respiratory distress syndrome.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32732245",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32732245",
+    "quote": "Patients treated with colchicine had a better survival rate as compared with SoC at 21 days of follow-up (84.2% (SE=3.3%) vs 63.6% (SE=4.1%), p=0.001).",
+    "detail": "Reports better survival rate and lower risk of death for patients with acute respiratory distress syndrome."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "colchicine",
+   "object": "reduced lung injury in experimental acute respiratory distress syndrome",
+   "text": "Colchicine reduced the area of histological lung injury by 61% and improved oxygenation in a rat model of acute respiratory distress syndrome.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33264297",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33264297",
+    "quote": "Colchicine reduced the area of histological lung injury by 61%, reduced lung edema, and markedly improved oxygenation by increasing PaO2/FiO2 from 66 \u00b1 13 mmHg (mean \u00b1 SEM) to 246 \u00b1 45 mmHg compared to 380 \u00b1 18 mmHg in sham animals.",
+    "detail": "exact match"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "colchicine",
+   "object": "acute respiratory distress syndrome",
+   "text": "Colchicine may be effective in treating acute respiratory distress syndrome due to its anti-inflammatory and potential antiviral properties.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35203452",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35203452",
+    "quote": "Finally, frequently used, non-specific anti-inflammatory agents such as corticosteroids, statins, colchicine, and macrolides represent additional therapeutic considerations.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35203452",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Finally, frequently used, non-specific anti-inflammatory agents such as corticosteroids, statins, colchicine, and macrolides represent additional therapeutic considerations."
+     },
+     {
+      "id": "P2",
+      "pmid": "32732245",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "In the present study, colchicine was proposed to patients with COVID-19, and its effects compared with 'standard-of-care' (SoC)."
+     },
+     {
+      "id": "P3",
+      "pmid": "33264297",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "3 direct studies judged separately: limited in PMID 35203452, 32732245"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35203452",
+   "title": "Genetic Predisposition and Inflammatory Inhibitors in COVID-19: Where Do We Stand?",
+   "journal": "Biomedicines",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35203452/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "32732245",
+   "title": "Association between treatment with colchicine and improved survival in a single-centre cohort of adult hospitalised patients with COVID-19 pneumonia and acute respiratory distress syndrome.",
+   "journal": "Annals of the rheumatic diseases",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32732245/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33264297",
+   "title": "Colchicine reduces lung injury in experimental acute respiratory distress syndrome.",
+   "journal": "PloS one",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33264297/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:49:34+00:00"
+ }
+}

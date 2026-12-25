@@ -1,0 +1,282 @@
+{
+ "candidate_id": "MONDO_0018076__CHEMBL635",
+ "disease_id": "MONDO_0018076",
+ "disease_name": "tuberculosis",
+ "drug_id": "CHEMBL635",
+ "drug_name": "prednisone",
+ "explanation": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with tuberculosis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "prednisone",
+   "object": "NR3C1",
+   "text": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "tuberculosis",
+   "text": "NR3C1 is associated with tuberculosis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "prednisone",
+   "object": "tuberculosis",
+   "text": "Prednisone can lead to secondary immunodeficiency, increasing the risk of infections, including tuberculosis.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 35903826; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35903826",
+    "quote": "High doses of glucocorticosteroids for prolonged periods increase the risk for pneumonia with Pneumocystis jirovecii, especially if combined with other DMARDs.",
+    "detail": "mentions increased risk of infections, including pneumonia, with glucocorticoids"
+   },
+   "recheck": {
+    "off_target_quote": "High doses of glucocorticosteroids for prolonged periods increase the risk for pneumonia with Pneumocystis jirovecii, especially if combined with other DMARDs."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "prednisone",
+   "object": "tuberculosis",
+   "text": "A case of tubercular choroiditis was treated with prednisone, suggesting a potential link between prednisone and tuberculosis.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "39917450",
+    "quote": "",
+    "detail": "abstract does not mention prednisone's effect on tuberculosis"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "prednisone",
+   "object": "tuberculosis",
+   "text": "Given the association of NR3C1 with tuberculosis and the immunosuppressive effects of prednisone, prednisone may be worth investigating for its potential to modulate tuberculosis susceptibility or progression.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32463603",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35903826",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39917450",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "27542302",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "11487456",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32463603",
+   "title": "Adrenal paracoccidioidomycosis.",
+   "journal": "Biomedica : revista del Instituto Nacional de Salud",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32463603/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35903826",
+   "title": "[Secondary Immunodeficiency in Rheumatology].",
+   "journal": "Therapeutische Umschau. Revue therapeutique",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35903826/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39917450",
+   "title": "Presumed Tubercular Multifocal Choroiditis.",
+   "journal": "Journal of ophthalmic & vision research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39917450/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27542302",
+   "title": "Adalimumab for prevention of uveitic flare in patients with inactive non-infectious uveitis controlled by corticosteroids (VISUAL II): a multicentre, double-masked, randomised, placebo-controlled phase 3 trial.",
+   "journal": "Lancet (London, England)",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27542302/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "11487456",
+   "title": "Tuberculosis Meningitis.",
+   "journal": "Current treatment options in neurology",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11487456/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32724080",
+   "title": "Hepatocytic transcriptional signatures predict comparative drug interaction potential of rifamycin antibiotics.",
+   "journal": "Scientific reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32724080/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38572553",
+   "title": "CD9 shapes glucocorticoid sensitivity in pediatric B-cell precursor acute lymphoblastic leukemia.",
+   "journal": "Haematologica",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38572553/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35026285",
+   "title": "Acute serum protein and cytokine response of single dose of prednisone in adult volunteers.",
+   "journal": "Steroids",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35026285/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:00:13+00:00"
+ }
+}

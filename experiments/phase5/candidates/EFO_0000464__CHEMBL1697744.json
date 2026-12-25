@@ -1,0 +1,168 @@
+{
+ "candidate_id": "EFO_0000464__CHEMBL1697744",
+ "disease_id": "EFO_0000464",
+ "disease_name": "emphysema",
+ "drug_id": "CHEMBL1697744",
+ "drug_name": "erdosteine",
+ "explanation": "Erdosteine is a novel thiol derivative endowed with reducing properties, which can protect against the functional inactivation of alpha 1-antitrypsin induced by smoke.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "erdosteine",
+   "object": "antioxidant",
+   "text": "Erdosteine is a novel thiol derivative endowed with reducing properties, which can protect against the functional inactivation of alpha 1-antitrypsin induced by smoke.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 2786856",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "2786856",
+    "quote": "The present study was performed with the aim to evaluate the protective activity of erdosteine, a novel thiol derivative endowed with reducing properties, against the functional inactivation of alpha 1-AT induced by smoke.",
+    "detail": "directly states the aim of the study"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "erdosteine",
+   "object": "emphysema",
+   "text": "Erdosteine can partially prevent the loss of elastase inhibitory capacity (EIC) of alpha 1-antitrypsin in bronchoalveolar fluids, which is associated with the development of pulmonary emphysema.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: EIC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "erdosteine",
+   "object": "emphysema",
+   "text": "Given erdosteine's antioxidant properties and its ability to protect against alpha 1-antitrypsin inactivation, it may be worth investigating erdosteine as a potential therapeutic agent for emphysema.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 32336666",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "32336666",
+    "quote": "There is a search for more effective antioxidants, which include superoxide dismutase mimetics, NADPH oxidase inhibitors, mitochondria-targeted antioxidants and Nrf2 activators.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32336666",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "There is a search for more effective antioxidants, which include superoxide dismutase mimetics, NADPH oxidase inhibitors, mitochondria-targeted antioxidants and Nrf2 activators."
+     },
+     {
+      "id": "P2",
+      "pmid": "2786856",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The findings indicate that the loss of EIC of alpha 1-AT in BAL fluids can be partially prevented by pharmacological treatment."
+     },
+     {
+      "id": "P3",
+      "pmid": "23256719",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Thus, therapeutic strategies targeting oxidative stress with pharmacological antioxidant agents or boosting the endogenous levels of antioxidants is likely to be beneficial as an adjunctive tool in the treatment of COPD patients."
+     }
+    ],
+    "detail": "3 direct studies judged separately: limited in PMID 32336666, 2786856, 23256719"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32336666",
+   "title": "Oxidative stress-based therapeutics in COPD.",
+   "journal": "Redox biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32336666/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "2786856",
+   "title": "Erdosteine protection against cigarette smoking-induced functional antiprotease deficiency in human bronchiolo-alveolar structures.",
+   "journal": "International journal of clinical pharmacology, therapy, and toxicology",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2786856/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23256719",
+   "title": "Antioxidants and mucolytics in COPD management: when (if ever) and in whom?",
+   "journal": "Current drug targets",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23256719/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T01:02:12+00:00"
+ }
+}

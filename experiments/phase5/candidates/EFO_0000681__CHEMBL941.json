@@ -1,0 +1,324 @@
+{
+ "candidate_id": "EFO_0000681__CHEMBL941",
+ "disease_id": "EFO_0000681",
+ "disease_name": "renal cell carcinoma",
+ "drug_id": "CHEMBL941",
+ "drug_name": "imatinib",
+ "explanation": "Imatinib inhibits KIT, a proto-oncogene associated with renal cell carcinoma. Imatinib inhibits PDGFRB, a receptor associated with renal cell carcinoma. KIT is associated with renal cell carcinoma. Imatinib has shown antitumour activity in patients with advanced renal cell carcinoma following unsuccessful cytokine therapy.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "imatinib",
+   "object": "KIT",
+   "text": "Imatinib inhibits KIT, a proto-oncogene associated with renal cell carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KIT [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KIT [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "imatinib",
+   "object": "PDGFRB",
+   "text": "Imatinib inhibits PDGFRB, a receptor associated with renal cell carcinoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PDGFRB [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PDGFRB [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KIT",
+   "object": "renal cell carcinoma",
+   "text": "KIT is associated with renal cell carcinoma.",
+   "evidence": [
+    "G1",
+    "G5",
+    "P1",
+    "P9"
+   ],
+   "status": "supported",
+   "reason": "graph: KIT associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KIT associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "imatinib",
+   "object": "renal cell carcinoma",
+   "text": "Imatinib has shown antitumour activity in patients with advanced renal cell carcinoma following unsuccessful cytokine therapy.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 17137406",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17137406",
+    "quote": "Sunitinib also exhibited antitumour activity in patients with advanced renal cell carcinoma (RCC) following unsuccessful cytokine therapy.",
+    "detail": "Directly states antitumour activity in patients with advanced RCC following unsuccessful cytokine therapy."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "imatinib",
+   "object": "renal cell carcinoma",
+   "text": "Given imatinib's inhibition of KIT and PDGFRB, and its demonstrated efficacy in renal cell carcinoma, further investigation of imatinib as a treatment for renal cell carcinoma is warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "17137406",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "17136543",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "17927489",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "40568844",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "19453268",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "17137406",
+   "title": "Sunitinib.",
+   "journal": "Drugs",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17137406/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17136543",
+   "title": "Sunitinib malate.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17136543/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17927489",
+   "title": "Sunitinib.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17927489/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40568844",
+   "title": "Excessive autophagic degradation of MYLK3 causes sunitinib-induced cardiotoxicity.",
+   "journal": "Autophagy",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40568844/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "19453268",
+   "title": "Sunitinib in solid tumors.",
+   "journal": "Expert opinion on investigational drugs",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19453268/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24756792",
+   "title": "Regorafenib.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24756792/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32578014",
+   "title": "Ripretinib: First Approval.",
+   "journal": "Drugs",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32578014/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "14515284",
+   "title": "Gastrointestinal stromal tumours.",
+   "journal": "The British journal of surgery",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14515284/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "19542731",
+   "title": "[Sorafenib(Nexavar)].",
+   "journal": "Gan to kagaku ryoho. Cancer & chemotherapy",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19542731/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38378000",
+   "title": "Methionine secreted by tumor-associated pericytes supports cancer stem cells in clear cell renal carcinoma.",
+   "journal": "Cell metabolism",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38378000/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38551368",
+   "title": "World Health Organization and International Consensus Classification of eosinophilic disorders: 2024 update on diagnosis, risk stratification, and management.",
+   "journal": "American journal of hematology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38551368/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "29173361",
+   "title": "Eosinophilic Myocarditis.",
+   "journal": "The American journal of the medical sciences",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29173361/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.8,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:47:40+00:00"
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "candidate_id": "EFO_0003756__CHEMBL655",
+ "disease_id": "EFO_0003756",
+ "disease_name": "autism spectrum disorder",
+ "drug_id": "CHEMBL655",
+ "drug_name": "midazolam",
+ "explanation": "Midazolam is a positive allosteric modulator of GABRB3. GABRB3 is associated with autism spectrum disorder. Midazolam's effect on patients with autism spectrum disorder is difficult to predict due to abnormalities in gamma-aminobutyric acid.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "midazolam",
+   "object": "GABRB3",
+   "text": "Midazolam is a positive allosteric modulator of GABRB3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug positive allosteric modulator GABRB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug positive allosteric modulator GABRB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "GABRB3",
+   "object": "autism spectrum disorder",
+   "text": "GABRB3 is associated with autism spectrum disorder.",
+   "evidence": [
+    "G1",
+    "P6",
+    "P12"
+   ],
+   "status": "supported",
+   "reason": "graph: GABRB3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: GABRB3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "midazolam",
+   "object": "autism spectrum disorder",
+   "text": "Midazolam is commonly used as premedication for uncooperative patients, including those with autism spectrum disorder.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "26248302",
+    "quote": "",
+    "detail": "No mention of midazolam being commonly used as premedication for uncooperative patients with autism spectrum disorder."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "midazolam",
+   "object": "autism spectrum disorder",
+   "text": "Midazolam's effect on patients with autism spectrum disorder is difficult to predict due to abnormalities in gamma-aminobutyric acid.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 36754992",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "36754992",
+    "quote": "While midazolam is commonly used as premedication for uncooperative patients, its effects are difficult to predict in patients with autism spectrum disorder for whom abnormalities in gamma-aminobutyric acid have been reported.",
+    "detail": "The abstract directly states the claim."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "midazolam",
+   "object": "autism spectrum disorder",
+   "text": "Midazolam may be worth investigating for its potential to modulate GABAergic function in autism spectrum disorder, given its positive allosteric modulation of GABRB3 and its association with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26248302",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36754992",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39502665",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "35849815",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "38859732",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26248302",
+   "title": "Autism spectrum disorder (ASD) and its perioperative management.",
+   "journal": "Paediatric anaesthesia",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26248302/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36754992",
+   "title": "Effect of midazolam in autism spectrum disorder: A retrospective observational analysis.",
+   "journal": "Acta anaesthesiologica Scandinavica",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36754992/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39502665",
+   "title": "Local activity alterations in autism spectrum disorder correlate with neurotransmitter properties and ketamine induced brain changes.",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39502665/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35849815",
+   "title": "A Survey of Dentist Anesthesiologists on Preoperative Intramuscular Sedation.",
+   "journal": "Anesthesia progress",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35849815/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38859732",
+   "title": "Optimising the oral midazolam dose for premedication in people with intellectual disabilities and/or autism spectrum disorder.",
+   "journal": "Journal of applied research in intellectual disabilities : JARID",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38859732/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36446382",
+   "title": "Gabrb3 is required for the functional integration of pyramidal neuron subtypes in the somatosensory cortex.",
+   "journal": "Neuron",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36446382/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31872500",
+   "title": "Molecular causes of sex-specific deficits in rodent models of neurodevelopmental disorders.",
+   "journal": "Journal of neuroscience research",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31872500/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31312421",
+   "title": "Mechanisms underlying the EEG biomarker in Dup15q syndrome.",
+   "journal": "Molecular autism",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31312421/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "36792381",
+   "title": "Repurposing ketamine to treat cocaine use disorder: integration of artificial intelligence-based prediction, expert evaluation, clinical corroboration and mechanism of action analyses.",
+   "journal": "Addiction (Abingdon, England)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36792381/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "34673206",
+   "title": "GABRB2, a key player in neuropsychiatric disorders and beyond.",
+   "journal": "Gene",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34673206/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "42499009",
+   "title": "Autism Spectrum Disorder-Associated Genes Enrich in Discrete Cortical, Limbic and Cerebellar Brain Regions.",
+   "journal": "The European journal of neuroscience",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42499009/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "26239769",
+   "title": "Association between GABA(A) receptor subunit polymorphisms and autism spectrum disorder (ASD).",
+   "journal": "Psychiatry research",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26239769/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T22:26:17+00:00"
+ }
+}

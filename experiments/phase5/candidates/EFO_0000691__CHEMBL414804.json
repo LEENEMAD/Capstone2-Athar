@@ -1,0 +1,204 @@
+{
+ "candidate_id": "EFO_0000691__CHEMBL414804",
+ "disease_id": "EFO_0000691",
+ "disease_name": "sarcoma",
+ "drug_id": "CHEMBL414804",
+ "drug_name": "oxaliplatin",
+ "explanation": "Oxaliplatin is used in the treatment of colorectal cancer and other solid tumors. Oxaliplatin suppresses autophagy in colorectal cancer cells.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "oxaliplatin",
+   "object": "treatment",
+   "text": "Oxaliplatin is used in the treatment of colorectal cancer and other solid tumors.",
+   "evidence": [
+    "P4",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28528980",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28528980",
+    "quote": "Furthermore, PLC\u03b41 overexpression suppresses the autophagy induced by the anti-cancer drug oxaliplatin and promotes cell death under oxaliplatin treatment.",
+    "detail": "The abstract directly states that PLC\u03b41 overexpression suppresses the autophagy induced by oxaliplatin, supporting the claim that oxaliplatin is used in the treatment of colorectal cancer."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "oxaliplatin",
+   "object": "autophagy",
+   "text": "Oxaliplatin suppresses autophagy in colorectal cancer cells.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 28528980",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "28528980",
+    "quote": "Furthermore, PLC\u03b41 overexpression suppresses the autophagy induced by the anti-cancer drug oxaliplatin and promotes cell death under oxaliplatin treatment.",
+    "detail": "Directly states that PLC\u03b41 suppresses autophagy induced by oxaliplatin."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "oxaliplatin",
+   "object": "sarcoma",
+   "text": "Oxaliplatin may be effective in treating sarcoma by targeting autophagy pathways.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 28528980",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "28528980",
+    "quote": "Furthermore, PLC\u03b41 overexpression suppresses the autophagy induced by the anti-cancer drug oxaliplatin and promotes cell death under oxaliplatin treatment.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "22700610",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36005935",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "35024322",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41151612",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28528980",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Furthermore, PLC\u03b41 overexpression suppresses the autophagy induced by the anti-cancer drug oxaliplatin and promotes cell death under oxaliplatin treatment."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 28528980"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "22700610",
+   "title": "Gallbladder carcinosarcoma.",
+   "journal": "BMJ case reports",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22700610/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36005935",
+   "title": "Colon Cancer Pharmacogenetics: A Narrative Review.",
+   "journal": "Pharmacy (Basel, Switzerland)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36005935/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35024322",
+   "title": "Deubiquitinase JOSD2 stabilizes YAP/TAZ to promote cholangiocarcinoma progression.",
+   "journal": "Acta pharmaceutica Sinica. B",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35024322/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41151612",
+   "title": "[Current progress and latest therapeutic options in immuno-oncology].",
+   "journal": "Deutsche medizinische Wochenschrift (1946)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41151612/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28528980",
+   "title": "Phospholipase C \u03b41 negatively regulates autophagy in colorectal cancer cells.",
+   "journal": "Biochemical and biophysical research communications",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28528980/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:18:04+00:00"
+ }
+}

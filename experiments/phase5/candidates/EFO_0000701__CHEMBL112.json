@@ -1,0 +1,325 @@
+{
+ "candidate_id": "EFO_0000701__CHEMBL112",
+ "disease_id": "EFO_0000701",
+ "disease_name": "skin disease",
+ "drug_id": "CHEMBL112",
+ "drug_name": "acetaminophen",
+ "explanation": "Acetaminophen inhibits PTGS2, which is associated with skin disease. Acetaminophen inhibits PTGS1, which is associated with skin disease. Acetaminophen acts as a Cyclooxygenase inhibitor with its mechanism of action involving PTGS2 and PTGS1 inhibition.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "acetaminophen",
+   "object": "PTGS2",
+   "text": "Acetaminophen inhibits PTGS2, which is associated with skin disease.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "acetaminophen",
+   "object": "PTGS1",
+   "text": "Acetaminophen inhibits PTGS1, which is associated with skin disease.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor PTGS1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor PTGS1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "acetaminophen",
+   "object": "Cyclooxygenase inhibitor",
+   "text": "Acetaminophen acts as a Cyclooxygenase inhibitor with its mechanism of action involving PTGS2 and PTGS1 inhibition.",
+   "evidence": [
+    "G1",
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "acetaminophen",
+   "object": "skin disease",
+   "text": "Acetaminophen has shown promise in treating skin diseases such as congenital ichthyoses, psychodermatological conditions, acne vulgaris, and wound healing.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 42183686",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "42183686",
+    "quote": "In acne vulgaris and wound healing, its antioxidant and anti-inflammatory actions appear beneficial, with early data supporting its role as an adjunctive treatment.",
+    "detail": "The abstract mentions benefits in acne vulgaris and wound healing, but does not directly state that acetaminophen has shown promise in these conditions."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "acetaminophen",
+   "object": "skin disease",
+   "text": "Acetaminophen may be investigated for its potential in treating various skin diseases, including psoriasis, due to its anti-inflammatory and antioxidant properties.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 23754349)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "23754349",
+    "quote": "We conclude that acetaminophen use in childhood may be an important factor associated with development and/or maintenance of AE and other allergic diseases.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "42183686",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "38966442",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34289766",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "23872880",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "23754349",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "We conclude that acetaminophen use in childhood may be an important factor associated with development and/or maintenance of AE and other allergic diseases."
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 23754349"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "42183686",
+   "title": "N-acetylcysteine: reinventing classic pharmacology through skin.",
+   "journal": "European journal of dermatology : EJD",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42183686/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38966442",
+   "title": "A Case of an Autoimmune Blistering Disease: Pemphigus Vulgaris.",
+   "journal": "Cureus",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38966442/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34289766",
+   "title": "Characteristics of hospitalizations and emergency department visits due to generalized pustular psoriasis in the United States.",
+   "journal": "Current medical research and opinion",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34289766/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "23872880",
+   "title": "Antioxidant and hepatoprotective potential of Pouteria campechiana on acetaminophen-induced hepatic toxicity in rats.",
+   "journal": "Journal of physiology and biochemistry",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23872880/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "23754349",
+   "title": "Is acetaminophen use associated with atopic eczema and other allergic diseases in adolescents?",
+   "journal": "Iranian journal of allergy, asthma, and immunology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23754349/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36592708",
+   "title": "ALA-PDT augments intense inflammation in the treatment of acne vulgaris by COX2/TREM1 mediated M1 macrophage polarization.",
+   "journal": "Biochemical pharmacology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36592708/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "42482777",
+   "title": "Jaungo-based herbal complex regulates psoriasis-associated macrophage-keratinocyte inflammatory axis.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42482777/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32951003",
+   "title": "(+)-Clausenamide protects against drug-induced liver injury by inhibiting hepatocyte ferroptosis.",
+   "journal": "Cell death & disease",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32951003/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "41173313",
+   "title": "7,8-Dihydroxyflavone protects acetaminophen induced liver injury through activating PI3K/Akt/NRF2/GPX4 mediated ferroptosis suppression.",
+   "journal": "Free radical biology & medicine",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41173313/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39511635",
+   "title": "Drug risks associated with sarcopenia: a real-world and GWAS study.",
+   "journal": "BMC pharmacology & toxicology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39511635/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "15263079",
+   "title": "Acetaminophen-induced hypothermia in mice is mediated by a prostaglandin endoperoxide synthase 1 gene-derived protein.",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15263079/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "33133059",
+   "title": "The Role of Nociceptive Neurons in the Pathogenesis of Psoriasis.",
+   "journal": "Frontiers in immunology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33133059/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T12:50:23+00:00"
+ }
+}

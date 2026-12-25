@@ -1,0 +1,270 @@
+{
+ "candidate_id": "EFO_0000546__CHEMBL1059",
+ "disease_id": "EFO_0000546",
+ "disease_name": "injury",
+ "drug_id": "CHEMBL1059",
+ "drug_name": "pregabalin",
+ "explanation": "Pregabalin modulates CACNA2D1, a calcium voltage-gated channel auxiliary subunit. CACNA2D1 is associated with injury. Pregabalin is a first-line therapy for neuropathic pain, along with gabapentinoids.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "pregabalin",
+   "object": "CACNA2D1",
+   "text": "Pregabalin modulates CACNA2D1, a calcium voltage-gated channel auxiliary subunit.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug modulator CACNA2D1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug modulator CACNA2D1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CACNA2D1",
+   "object": "injury",
+   "text": "CACNA2D1 is associated with injury.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: CACNA2D1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA2D1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "pregabalin",
+   "object": "neuropathic pain",
+   "text": "Pregabalin is effective in treating post-burn pruritus, a condition with neuropathic aspects.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "32485929",
+    "quote": "",
+    "detail": "The abstract does not provide evidence of the effectiveness of pregabalin in treating post-burn pruritus."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "pregabalin",
+   "object": "neuropathic pain",
+   "text": "Pregabalin is a first-line therapy for neuropathic pain, along with gabapentinoids.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 40572751",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "40572751",
+    "quote": "First-line therapies include gabapentinoids (e.g., gabapentin, pregabalin), which target voltage-gated calcium channels;",
+    "detail": "The abstract explicitly mentions pregabalin as a first-line therapy for neuropathic pain."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "pregabalin",
+   "object": "injury",
+   "text": "Given pregabalin's modulation of CACNA2D1 and its effectiveness in treating neuropathic pain, it may be worth investigating pregabalin for its potential in managing injury-related neuropathic symptoms.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 32485929",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "32485929",
+    "quote": "Clinically, post-burn pruritus tends to be intractable to conventional treatment but rather responds to neuroleptic agents, such as gabapentin and pregabalin.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32485929",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Clinically, post-burn pruritus tends to be intractable to conventional treatment but rather responds to neuroleptic agents, such as gabapentin and pregabalin."
+     },
+     {
+      "id": "P2",
+      "pmid": "40572751",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: limited in PMID 32485929"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32485929",
+   "title": "Post-Burn Pruritus.",
+   "journal": "International journal of molecular sciences",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32485929/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40572751",
+   "title": "Evolving Treatment Strategies for Neuropathic Pain: A Narrative Review.",
+   "journal": "Medicina (Kaunas, Lithuania)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40572751/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "38124193",
+   "title": "Constitutive KCC2 Cell- and Synapse-Specifically Regulates NMDA Receptor Activity in the Spinal Cord.",
+   "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38124193/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38495825",
+   "title": "Exercise training affects calcium ion transport by downregulating the CACNA2D1 protein to reduce hypertension-induced myocardial injury in mice.",
+   "journal": "iScience",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38495825/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32607809",
+   "title": "Neuronal \u03b12\u03b4 proteins and brain disorders.",
+   "journal": "Pflugers Archiv : European journal of physiology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32607809/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38373629",
+   "title": "Influence of the calcium voltage-gated channel auxiliary subunit (CACNA2D1) absence on intraocular pressure in mice.",
+   "journal": "Experimental eye research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38373629/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38615700",
+   "title": "Study on analgesic effect of Shentong Zhuyu Decoction in neuropathic pain rats by network pharmacology and RNA-Seq.",
+   "journal": "Journal of ethnopharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38615700/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "38522078",
+   "title": "Impaired neuronal macroautophagy in the prelimbic cortex contributes to comorbid anxiety-like behaviors in rats with chronic neuropathic pain.",
+   "journal": "Autophagy",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38522078/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "16311588",
+   "title": "Neuronal glutathione deficiency and age-dependent neurodegeneration in the EAAC1 deficient mouse.",
+   "journal": "Nature neuroscience",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16311588/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:10:49+00:00"
+ }
+}

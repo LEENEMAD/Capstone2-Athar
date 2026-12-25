@@ -1,0 +1,106 @@
+{
+ "candidate_id": "MONDO_0004986__CHEMBL414804",
+ "disease_id": "MONDO_0004986",
+ "disease_name": "urinary bladder carcinoma",
+ "drug_id": "CHEMBL414804",
+ "drug_name": "oxaliplatin",
+ "explanation": "Oxaliplatin correlates with the effects exerted by Sirt5 in urinary bladder carcinoma cells.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "oxaliplatin",
+   "object": "urinary bladder carcinoma",
+   "text": "Oxaliplatin correlates with the effects exerted by Sirt5 in urinary bladder carcinoma cells.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35008351",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35008351",
+    "quote": "Moreover, it was identified that Sirt5 correlates with the effects exerted by oxaliplatin or topotecan, as well as between HDAC4 expression and these two drugs.",
+    "detail": "The abstract directly states the correlation between Sirt5 and the effects of oxaliplatin."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "oxaliplatin",
+   "object": "urinary bladder carcinoma",
+   "text": "Combining oxaliplatin with Sirt5 inhibitors may enhance its antitumor activity in urinary bladder carcinoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35008351",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35008351",
+   "title": "Correlation Analysis of Protein Expression of 10 HDAC/Sirtuin Isoenzymes with Sensitivities of 23 Anticancer Drugs in 17 Cancer Cell Lines and Potentiation of Drug Activity by Co-Treatment with HDAC Inhibitors.",
+   "journal": "Cancers",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35008351/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T10:20:36+00:00"
+ }
+}

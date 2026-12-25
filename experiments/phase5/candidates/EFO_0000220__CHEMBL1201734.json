@@ -1,0 +1,205 @@
+{
+ "candidate_id": "EFO_0000220__CHEMBL1201734",
+ "disease_id": "EFO_0000220",
+ "disease_name": "acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1201734",
+ "drug_name": "bendamustine",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "bendamustine",
+   "object": "synergistic with venetoclax",
+   "text": "The combination of venetoclax and bendamustine demonstrated the greatest synergistic effect in suppressing ETP-ALL cell proliferation.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ETP-ALL",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "bendamustine",
+   "object": "effective in pediatric B-ALL",
+   "text": "Bendamustine has been used as an effective LD prior to CD19-CAR in adult lymphoma. Although use in the pediatric CAR setting is limited, tolerability has been established in pediatric Hodgkin's lymphoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CAR, CD19-CAR, LD",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "bendamustine",
+   "object": "may be effective in treating acute lymphoblastic leukemia",
+   "text": "Given the synergistic effect of bendamustine with venetoclax and its established use in pediatric B-ALL, bendamustine may be effective in treating acute lymphoblastic leukemia, particularly in combination therapies.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 38936885",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "38936885",
+    "quote": "The combination of venetoclax and bendamustine demonstrated the greatest synergistic effect in suppressing ETP-ALL cell proliferation.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38936885",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The combination of venetoclax and bendamustine demonstrated the greatest synergistic effect in suppressing ETP-ALL cell proliferation."
+     },
+     {
+      "id": "P2",
+      "pmid": "37099243",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "26886449",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "33845259",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "38878208",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 38936885"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38936885",
+   "title": "Synergistic Effect of Venetoclax and Bendamustine in Early T-cell Precursor Acute Lymphoblastic Leukemia.",
+   "journal": "In vivo (Athens, Greece)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38936885/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37099243",
+   "title": "Rational Alternatives to Fludarabine and Cyclophosphamide-Based Pre-CAR Lymphodepleting Regimens in the Pediatric and Young Adult B-ALL Setting.",
+   "journal": "Current oncology reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37099243/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26886449",
+   "title": "The combination effects of bendamustine with antimetabolites against childhood acute lymphoblastic leukemia cells.",
+   "journal": "International journal of hematology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26886449/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "33845259",
+   "title": "Graft-versus-Host Disease Prophylaxis with Post-Transplantation Bendamustine in Patients with Refractory Acute Leukemia: A Dose-Ranging Study.",
+   "journal": "Transplantation and cellular therapy",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33845259/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38878208",
+   "title": "Comparable efficacy of oral bendamustine versus intravenous administration in treating hematologic malignancies.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38878208/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:21:57+00:00"
+ }
+}

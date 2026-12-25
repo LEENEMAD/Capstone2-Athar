@@ -1,0 +1,279 @@
+{
+ "candidate_id": "MONDO_0005178__CHEMBL1536",
+ "disease_id": "MONDO_0005178",
+ "disease_name": "osteoarthritis",
+ "drug_id": "CHEMBL1536",
+ "drug_name": "ergocalciferol",
+ "explanation": "Ergocalciferol targets CACNA1S, which is associated with osteoarthritis.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ergocalciferol",
+   "object": "VDR",
+   "text": "Ergocalciferol targets VDR, which is associated with osteoarthritis.",
+   "evidence": [
+    "G6",
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "direction not stated; graph records agonist",
+   "graph_check": {
+    "result": "partial",
+    "detail": "direction not stated; graph records agonist"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38836946",
+    "quote": "",
+    "detail": "The abstract does not mention VDR or osteoarthritis."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ergocalciferol",
+   "object": "CACNA1S",
+   "text": "Ergocalciferol targets CACNA1S, which is associated with osteoarthritis.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target CACNA1S [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target CACNA1S [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "CACNA1S",
+   "object": "osteoarthritis",
+   "text": "CACNA1S is associated with osteoarthritis.",
+   "evidence": [
+    "G1",
+    "P6"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: CACNA1S associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CACNA1S associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ergocalciferol",
+   "object": "LC3A",
+   "text": "Ergocalciferol supplementation decreased serum levels of LC3A, an autophagosome protein, in patients with knee osteoarthritis.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: LC3A",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ergocalciferol",
+   "object": "osteoarthritis",
+   "text": "Ergocalciferol may be worth investigating for osteoarthritis due to its effect on autophagy and potential impact on inflammation and physical performance.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 37749758; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37749758",
+    "quote": "Vitamin D2 supplementation was shown to not only decrease serum levels of LC3A, inflammatory markers, as well as oxidative stress, but also improve muscle strength and physical performance in patients with KOA.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38836946",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "18431091",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "37749758",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Vitamin D2 supplementation was shown to not only decrease serum levels of LC3A, inflammatory markers, as well as oxidative stress, but also improve muscle strength and physical performance in patients with KOA."
+     },
+     {
+      "id": "P4",
+      "pmid": "28421358",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "28933742",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Vitamin D2 supplementation for six months reduced oxidative protein damage, [...]"
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 37749758, 28933742"
+   },
+   "recheck": {
+    "off_target_quote": "Vitamin D2 supplementation was shown to not only decrease serum levels of LC3A, inflammatory markers, as well as oxidative stress, but also improve muscle strength and physical performance in patients with KOA."
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38836946",
+   "title": "Optimisation of vitamin D status in global populations.",
+   "journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38836946/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "18431091",
+   "title": "Diffuse musculoskeletal pain is not associated with low vitamin D levels or improved by treatment with vitamin D.",
+   "journal": "Journal of clinical rheumatology : practical reports on rheumatic & musculoskeletal diseases",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18431091/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37749758",
+   "title": "Effect of vitamin D supplementation on circulating level of autophagosome protein LC3A, inflammation, and physical performance in knee osteoarthritis.",
+   "journal": "Clinical and translational science",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37749758/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28421358",
+   "title": "Vitamin D supplementation for the management of knee osteoarthritis: a systematic review of randomized controlled trials.",
+   "journal": "Rheumatology international",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28421358/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28933742",
+   "title": "Vitamin D Supplementation Improves Quality of Life and Physical Performance in Osteoarthritis Patients.",
+   "journal": "Nutrients",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28933742/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36769232",
+   "title": "The Effects of Mechanical Load on Chondrogenic Responses of Bone Marrow Mesenchymal Stem Cells and Chondrocytes Encapsulated in Chondroitin Sulfate-Based Hydrogel.",
+   "journal": "International journal of molecular sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36769232/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40143007",
+   "title": "The Effect of TGF-\u03b23 and IL-1\u03b2 on L-Type Voltage-Operated Calcium Channels and Calcium Ion Homeostasis in Osteoarthritic Chondrocytes and Human Bone Marrow-Derived Mesenchymal Stem Cells During Chondrogenesis.",
+   "journal": "Pharmaceutics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40143007/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T12:19:37+00:00"
+ }
+}

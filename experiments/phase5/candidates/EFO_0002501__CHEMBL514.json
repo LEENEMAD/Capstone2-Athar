@@ -1,0 +1,170 @@
+{
+ "candidate_id": "EFO_0002501__CHEMBL514",
+ "disease_id": "EFO_0002501",
+ "disease_name": "anaplastic oligodendroglioma",
+ "drug_id": "CHEMBL514",
+ "drug_name": "lomustine",
+ "explanation": "Adjuvant lomustine chemotherapy is now standard of care for anaplastic oligodendroglioma, including 1p/19q codeleted and non-codeleted tumors.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "lomustine",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Lomustine, when combined with radiotherapy, improves overall survival in anaplastic oligodendroglioma, especially in 1p/19q codeleted tumors.",
+   "evidence": [
+    "P1",
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 23071237; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23071237",
+    "quote": "An exploratory analysis of the correlation between 1p/19q status and survival was part of the study.",
+    "detail": "The abstract supports the claim by showing that lomustine combined with radiotherapy improves overall survival, especially in 1p/19q codeleted tumors."
+   },
+   "recheck": {
+    "off_target_quote": "An exploratory analysis of the correlation between 1p/19q status and survival was part of the study."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "lomustine",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Adjuvant lomustine chemotherapy is now standard of care for anaplastic oligodendroglioma, including 1p/19q codeleted and non-codeleted tumors.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 26948366",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26948366",
+    "quote": "Further long-term follow-up analysis of both EORTC and RTOG randomized studies on (neo)adjuvant procarbazine, lomustine, vincristine (PCV) chemotherapy have shown that adjuvant chemotherapy indeed improves outcome, and this is now standard of care.",
+    "detail": "The abstract directly states that adjuvant lomustine chemotherapy is now standard of care for anaplastic oligodendroglioma, including 1p/19q codeleted and non-codeleted tumors."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "lomustine",
+   "object": "anaplastic oligodendroglioma",
+   "text": "Given lomustine's proven efficacy in improving survival in anaplastic oligodendroglioma, especially in 1p/19q codeleted tumors, further investigation into its role as a monotherapy or in combination with other therapies could be warranted.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "uses clinical-certainty wording: proven",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "23071237",
+   "title": "Adjuvant procarbazine, lomustine, and vincristine chemotherapy in newly diagnosed anaplastic oligodendroglioma: long-term follow-up of EORTC brain tumor group study 26951.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23071237/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "23071247",
+   "title": "Phase III trial of chemoradiotherapy for anaplastic oligodendroglioma: long-term results of RTOG 9402.",
+   "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23071247/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "18062446",
+   "title": "Adjuvant chemotherapy for adults with malignant glioma: a systematic review.",
+   "journal": "The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18062446/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "26948366",
+   "title": "Low-grade and anaplastic oligodendroglioma.",
+   "journal": "Handbook of clinical neurology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26948366/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "34675774",
+   "title": "Oligodendroglioma: A Review of Management and Pathways.",
+   "journal": "Frontiers in molecular neuroscience",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34675774/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:28:17+00:00"
+ }
+}

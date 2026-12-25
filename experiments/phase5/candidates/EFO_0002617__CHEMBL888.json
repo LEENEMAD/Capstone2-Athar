@@ -1,0 +1,294 @@
+{
+ "candidate_id": "EFO_0002617__CHEMBL888",
+ "disease_id": "EFO_0002617",
+ "disease_name": "metastatic melanoma",
+ "drug_id": "CHEMBL888",
+ "drug_name": "gemcitabine",
+ "explanation": "Gemcitabine inhibits POLA2, a DNA polymerase alpha subunit. Gemcitabine inhibits POLD1, a DNA polymerase delta 1 subunit. POLA2 is associated with metastatic melanoma.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "POLA2",
+   "text": "Gemcitabine inhibits POLA2, a DNA polymerase alpha subunit.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLA2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLA2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "gemcitabine",
+   "object": "POLD1",
+   "text": "Gemcitabine inhibits POLD1, a DNA polymerase delta 1 subunit.",
+   "evidence": [
+    "G4"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor POLD1 [G4]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor POLD1 [G4]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "POLA2",
+   "object": "metastatic melanoma",
+   "text": "POLA2 is associated with metastatic melanoma.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: POLA2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: POLA2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "gemcitabine",
+   "object": "combination therapy",
+   "text": "Gemcitabine combined with methotrexate sensitizes drug-resistant metastatic melanoma cells to BRAF V600E inhibitors.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: BRAF, V600E",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "gemcitabine",
+   "object": "metastatic melanoma",
+   "text": "Gemcitabine may be effective in treating metastatic melanoma, especially in combination with other drugs.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 23873089; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23873089",
+    "quote": "Furthermore, when combined with CTLA-4 blockade, ixabepilone, etoposide, and gemcitabine elicited prolonged antitumor effects in some murine models with induction of a memory immune response.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "12528801",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The highest sensitivity was detected for the combination of treosulfan and gemcitabine, with 76% of the tissue samples revealing high sensitivity and 10% resistance, followed by the combination of paclitaxel and doxorubicine (66%/0%), gemcitabine and cisplatin (55%/21%),and paclitaxel and cisplatin (46%/8%)."
+     },
+     {
+      "id": "P2",
+      "pmid": "29568360",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "23873089",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Furthermore, when combined with CTLA-4 blockade, ixabepilone, etoposide, and gemcitabine elicited prolonged antitumor effects in some murine models with induction of a memory immune response."
+     },
+     {
+      "id": "P4",
+      "pmid": "35145907",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "35029241",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 23873089; limited in PMID 12528801"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "12528801",
+   "title": "Chemosensitivity testing in malignant melanoma.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12528801/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29568360",
+   "title": "Methotrexate sensitizes drug-resistant metastatic melanoma cells to BRAF V600E inhibitors dabrafenib and encorafenib.",
+   "journal": "Oncotarget",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29568360/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "23873089",
+   "title": "Synergy between chemotherapeutic agents and CTLA-4 blockade in preclinical tumor models.",
+   "journal": "Cancer immunology, immunotherapy : CII",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23873089/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35145907",
+   "title": "Vemurafenib Combined With Trametinib Significantly Benefits the Survival of a Patient With Stage IV Pancreatic Ductal Adenocarcinoma With BRAF V600E Mutation: A Case Report.",
+   "journal": "Frontiers in oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35145907/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "35029241",
+   "title": "PD-1 inhibitor toripalimab with gemcitabine as a neoadjuvant therapy for muscle-invasive bladder urothelial carcinoma: A case report.",
+   "journal": "Medicine",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35029241/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24987109",
+   "title": "Efficient identification of mutated cancer antigens recognized by T cells associated with durable tumor regressions.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24987109/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25521664",
+   "title": "Novel SNP improves differential survivability and mortality in non-small cell lung cancer patients.",
+   "journal": "BMC genomics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25521664/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "28155658",
+   "title": "Knockdown of POLA2 increases gemcitabine resistance in lung cancer cells.",
+   "journal": "BMC genomics",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28155658/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "29845423",
+   "title": "G6PD as a predictive marker for glioma risk, prognosis and chemosensitivity.",
+   "journal": "Journal of neuro-oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29845423/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T20:36:22+00:00"
+ }
+}

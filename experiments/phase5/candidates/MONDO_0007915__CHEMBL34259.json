@@ -1,0 +1,273 @@
+{
+ "candidate_id": "MONDO_0007915__CHEMBL34259",
+ "disease_id": "MONDO_0007915",
+ "disease_name": "systemic lupus erythematosus",
+ "drug_id": "CHEMBL34259",
+ "drug_name": "methotrexate",
+ "explanation": "Methotrexate inhibits DHFR. DHFR is associated with systemic lupus erythematosus. Methotrexate is recommended as an immunosuppressive drug for systemic lupus erythematosus.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "methotrexate",
+   "object": "DHFR",
+   "text": "Methotrexate inhibits DHFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DHFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DHFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "DHFR",
+   "object": "systemic lupus erythematosus",
+   "text": "DHFR is associated with systemic lupus erythematosus.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: DHFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DHFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "methotrexate",
+   "object": "DHFR",
+   "text": "The mechanism of action of methotrexate is by inhibiting DHFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "34601503",
+    "quote": "",
+    "detail": "abstract does not directly state that methotrexate inhibits DHFR, but rather that metformin increases sensitivity to methotrexate by targeting DHFR"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "methotrexate",
+   "object": "SLE",
+   "text": "Methotrexate is recommended as an immunosuppressive drug for systemic lupus erythematosus.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37827694",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37827694",
+    "quote": "Methotrexate, azathioprine, mycophenolate), and/or biological agents (anifrolumab, belimumab) should be considered to control the disease and facilitate GC tapering/discontinuation.",
+    "detail": "Mentions methotrexate as an immunosuppressive drug for SLE."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "methotrexate",
+   "object": "systemic lupus erythematosus",
+   "text": "Methotrexate may be effective in managing systemic lupus erythematosus by targeting DHFR, a gene associated with the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 41328032",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "41328032",
+    "quote": "Second-line or third-line agents such as methotrexate, retinoids, dapsone, thalidomide and lenalidomide are recommended in refractory cases.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37827694",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35210867",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "30926722",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "41328032",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Second-line or third-line agents such as methotrexate, retinoids, dapsone, thalidomide and lenalidomide are recommended in refractory cases."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 41328032"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37827694",
+   "title": "EULAR recommendations for the management of systemic lupus erythematosus: 2023 update.",
+   "journal": "Annals of the rheumatic diseases",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37827694/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35210867",
+   "title": "Systemic Lupus Erythematosus Management in Pregnancy.",
+   "journal": "International journal of women's health",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35210867/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30926722",
+   "title": "2019 update of the EULAR recommendations for the management of systemic lupus erythematosus.",
+   "journal": "Annals of the rheumatic diseases",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30926722/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41328032",
+   "title": "Update on cutaneous lupus erythematosus pathogenesis, diagnosis and management.",
+   "journal": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41328032/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "18785313",
+   "title": "Functional polymorphisms of folate-metabolizing enzymes in relation to homocysteine concentrations in systemic lupus erythematosus.",
+   "journal": "The Journal of rheumatology",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18785313/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "320644",
+   "title": "Metabolic disturbances of the lymphoid cells and their significance for clinical pathology.",
+   "journal": "Medecine interne",
+   "year": 1977,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/320644/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40911784",
+   "title": "PAX3-FOXO1 Drives Targetable Cell State-Dependent Metabolic Vulnerabilities in Rhabdomyosarcoma.",
+   "journal": "Cancer research",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40911784/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "34601503",
+   "title": "Metformin sensitises hepatocarcinoma cells to methotrexate by targeting dihydrofolate reductase.",
+   "journal": "Cell death & disease",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34601503/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:35:28+00:00"
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL58",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL58",
+ "drug_name": "mitoxantrone",
+ "explanation": "Mitoxantrone may be worth investigating as a treatment for T-cell acute lymphoblastic leukemia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "...",
+   "object": "TOP2A",
+   "text": "...",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not name the candidate drug"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "The abstracts do not provide evidence supporting or contradicting the claim about mitoxantrone treating T-cell malignancies or its effects on myocardial infiltration in T-cell acute lymphoblastic leukemia (T-ALL). The abstracts focus on different aspects of mitoxantrone and do not directly address t"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "mitoxantrone",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Mitoxantrone may be worth investigating as a treatment for T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 8625112",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "8625112",
+    "quote": "Mitoxantrone is effective in treating childhood T-cell malignancies. Its efficacy needs to be compared with the anthracyclines in a future randomized study.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "8625112",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Mitoxantrone is effective in treating childhood T-cell malignancies. Its efficacy needs to be compared with the anthracyclines in a future randomized study."
+     }
+    ],
+    "detail": "1 direct studies judged separately: benefit in PMID 8625112"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "8625112",
+   "title": "Mitoxantrone is effective in treating childhood T-cell lymphoma/T-cell acute lymphoblastic leukemia.",
+   "journal": "Cancer",
+   "year": 1995,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8625112/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42558160",
+   "title": "Acute lymphoblastic leukemia presenting as myocardial infiltration mimicking hypertrophic cardiomyopathy: a case report.",
+   "journal": "Frontiers in oncology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42558160/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20019844",
+   "title": "Chemotherapeutic drug-induced ABCG2 promoter demethylation as a novel mechanism of acquired multidrug resistance.",
+   "journal": "Neoplasia (New York, N.Y.)",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20019844/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "15637138",
+   "title": "Impact of TCR status and genotype on outcome in adult T-cell acute lymphoblastic leukemia: a LALA-94 study.",
+   "journal": "Blood",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15637138/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "2586146",
+   "title": "Efficient formation of cytosine arabinoside-5'-triphosphate in leukemic blasts of human T-cell acute lymphoblastic leukemia.",
+   "journal": "Leukemia research",
+   "year": 1989,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2586146/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "21533509",
+   "title": "Human DNA topoisomerase II-alpha.",
+   "journal": "International journal of oncology",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21533509/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "9054961",
+   "title": "DNA topoisomerase II-dependent cytotoxicity of alkylaminoanthraquinones and their N-oxides.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9054961/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "25309961",
+   "title": "The DN2 Myeloid-T (DN2mt) Progenitor is a Target Cell for Leukemic Transformation by the TLX1 Oncogene.",
+   "journal": "Journal of bone marrow research",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25309961/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 1 of 4 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T18:02:19+00:00"
+ }
+}

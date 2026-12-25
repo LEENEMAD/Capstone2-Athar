@@ -1,0 +1,269 @@
+{
+ "candidate_id": "EFO_1000637__CHEMBL778",
+ "disease_id": "EFO_1000637",
+ "disease_name": "acute respiratory distress syndrome",
+ "drug_id": "CHEMBL778",
+ "drug_name": "dexmedetomidine",
+ "explanation": "Dexmedetomidine acts as an agonist on ADRA2B. ADRA2B is associated with acute respiratory distress syndrome. Dexmedetomidine acts as an agonist on ADRA2A. Dexmedetomidine may have a role in weaning for agitated patients in acute respiratory distress syndrome, though further investigation is needed.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dexmedetomidine",
+   "object": "ADRA2B",
+   "text": "Dexmedetomidine acts as an agonist on ADRA2B.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA2B [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA2B [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ADRA2B",
+   "object": "acute respiratory distress syndrome",
+   "text": "ADRA2B is associated with acute respiratory distress syndrome.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: ADRA2B associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ADRA2B associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "dexmedetomidine",
+   "object": "ADRA2A",
+   "text": "Dexmedetomidine acts as an agonist on ADRA2A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist ADRA2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist ADRA2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "dexmedetomidine",
+   "object": "acute respiratory distress syndrome",
+   "text": "Dexmedetomidine may have a role in weaning for agitated patients in acute respiratory distress syndrome, though further investigation is needed.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 39526693",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "39526693",
+    "quote": "Dexmedetomidine may have a role in weaning for agitated patients.",
+    "detail": "abstract states potential role for dexmedetomidine in weaning agitated patients in ARDS"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "dexmedetomidine",
+   "object": "acute respiratory distress syndrome",
+   "text": "Dexmedetomidine may be investigated for its potential to facilitate weaning in acute respiratory distress syndrome patients.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 39526693",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "39526693",
+    "quote": "Dexmedetomidine may have a role in weaning for agitated patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39526693",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Dexmedetomidine may have a role in weaning for agitated patients."
+     },
+     {
+      "id": "P2",
+      "pmid": "38459902",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: limited in PMID 39526693"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39526693",
+   "title": "Management of sedation during weaning from mechanical ventilation.",
+   "journal": "Current opinion in critical care",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39526693/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38459902",
+   "title": "Effect of Dexmedetomidine on Fluid Resuscitation in Burn-Injured Patients.",
+   "journal": "Journal of burn care & research : official publication of the American Burn Association",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38459902/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "42789047",
+   "title": "Dexmedetomidine attenuates hypoxia/reoxygenation-induced cardiomyocyte injury in association with ADRA2A/ADRA2B and Notch1/Hes1 modulation.",
+   "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42789047/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39840108",
+   "title": "Pharmacogenetic and pharmacokinetic factors for dexmedetomidine-associated hemodynamic instability in pediatric patients.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39840108/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32003020",
+   "title": "\u03b12A -AR antagonism by BRL-44408 maleate attenuates acute lung injury in rats with downregulation of ERK1/2, p38MAPK, and p65 pathway.",
+   "journal": "Journal of cellular physiology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32003020/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39644147",
+   "title": "A systematic review of dexmedetomidine pharmacology in pediatric patients.",
+   "journal": "Clinical and translational science",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39644147/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38132444",
+   "title": "Activation of Adrenoceptor Alpha-2 (ADRA2A) Promotes Chemosensitization to Carboplatin in Ovarian Cancer Cell Lines.",
+   "journal": "Current issues in molecular biology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38132444/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35873555",
+   "title": "CYP2A6 and GABRA2 Gene Polymorphisms are Associated With Dexmedetomidine Drug Response.",
+   "journal": "Frontiers in pharmacology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35873555/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "18071056",
+   "title": "Ethnic and genetic determinants of cardiovascular response to the selective alpha 2-adrenoceptor agonist dexmedetomidine.",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18071056/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T06:05:52+00:00"
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "candidate_id": "MONDO_0018076__CHEMBL8",
+ "disease_id": "MONDO_0018076",
+ "disease_name": "tuberculosis",
+ "drug_id": "CHEMBL8",
+ "drug_name": "ciprofloxacin",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "ciprofloxacin",
+   "object": "tuberculosis",
+   "text": "Ciprofloxacin has been clinically tested for tuberculosis and can be used in co-therapy with other anti-TB drugs.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: TB",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "ciprofloxacin",
+   "object": "tuberculosis",
+   "text": "Ciprofloxacin has anti-TB activity in vitro but only a few fluoroquinolones, including ciprofloxacin, have been clinically tested.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: TB",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "ciprofloxacin",
+   "object": "tuberculosis",
+   "text": "Ciprofloxacin may be worth investigating for tuberculosis due to its in vitro activity and clinical testing for the disease.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 11829714",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "11829714",
+    "quote": "The anti-TB activity of the fluoroquinolones has been under investigation since the 1980s. Many are active in vitro but only a few, including ofloxacin, ciprofloxacin, sparfloxacin, levofloxacin and lomefloxacin, have been clinically tested.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15721386",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "26413275",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "11829714",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The anti-TB activity of the fluoroquinolones has been under investigation since the 1980s. Many are active in vitro but only a few, including ofloxacin, ciprofloxacin, sparfloxacin, levofloxacin and lomefloxacin, have been clinically tested."
+     },
+     {
+      "id": "P4",
+      "pmid": "36843718",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "1807799",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 11829714"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15721386",
+   "title": "Liposome-encapsulated antibiotics.",
+   "journal": "Methods in enzymology",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15721386/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26413275",
+   "title": "Granulomatous interstitial nephritis.",
+   "journal": "Clinical kidney journal",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26413275/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "11829714",
+   "title": "Fluoroquinolones and tuberculosis.",
+   "journal": "Expert opinion on investigational drugs",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11829714/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36843718",
+   "title": "Breast Tuberculosis: A Case Report.",
+   "journal": "Cureus",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36843718/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "1807799",
+   "title": "Therapeutic review: tuberculosis.",
+   "journal": "The Central African journal of medicine",
+   "year": 1991,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1807799/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:09:53+00:00"
+ }
+}

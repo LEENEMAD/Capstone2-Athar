@@ -1,0 +1,377 @@
+{
+ "candidate_id": "EFO_0002610__CHEMBL490",
+ "disease_id": "EFO_0002610",
+ "disease_name": "cocaine dependence",
+ "drug_id": "CHEMBL490",
+ "drug_name": "paroxetine",
+ "explanation": "Paroxetine targets SLC6A2, a gene associated with cocaine dependence. Paroxetine is an inhibitor of SLC6A4, a gene associated with cocaine dependence. SLC6A2 is associated with cocaine dependence. SLC6A4 is associated with cocaine dependence. Platelet serotonin transporter sites, measured using tritiated paroxetine binding, were found to be associated with treatment outcome in cocaine-dependent individuals.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "paroxetine",
+   "object": "SLC6A2",
+   "text": "Paroxetine targets SLC6A2, a gene associated with cocaine dependence.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target SLC6A2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target SLC6A2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "paroxetine",
+   "object": "SLC6A4",
+   "text": "Paroxetine is an inhibitor of SLC6A4, a gene associated with cocaine dependence.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC6A4 [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC6A4 [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "SLC6A2",
+   "object": "cocaine dependence",
+   "text": "SLC6A2 is associated with cocaine dependence.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: SLC6A2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC6A2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "SLC6A4",
+   "object": "cocaine dependence",
+   "text": "SLC6A4 is associated with cocaine dependence.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: SLC6A4 associated with disease [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC6A4 associated with disease [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "paroxetine",
+   "object": "cocaine dependence",
+   "text": "Paroxetine was evaluated for its efficacy in treating cocaine dependence in a multi-arm, modified blinded, placebo-controlled design study.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "15730346",
+    "quote": "",
+    "detail": "No significant benefit in cocaine dependence was found for paroxetine."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "paroxetine",
+   "object": "cocaine dependence",
+   "text": "Platelet serotonin transporter sites, measured using tritiated paroxetine binding, were found to be associated with treatment outcome in cocaine-dependent individuals.",
+   "evidence": [
+    "P5",
+    "P3",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 12661981",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "12661981",
+    "quote": "We investigated whether platelet tritiated paroxetine binding, a measure of serotonin uptake sites differed between cocaine-dependent subjects and controls, and whether paroxetine binding was related to treatment-outcome for cocaine patients.",
+    "detail": "The abstract directly states the relationship between platelet serotonin uptake sites and treatment outcome in cocaine-dependent individuals."
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "paroxetine",
+   "object": "cocaine dependence",
+   "text": "Given the association of paroxetine with SLC6A2 and SLC6A4, and its reported efficacy in treating cocaine dependence, further investigation of paroxetine for treating cocaine dependence is warranted.",
+   "evidence": [
+    "G2",
+    "G3",
+    "P1",
+    "P5",
+    "P3",
+    "P4"
+   ],
+   "status": "partially_supported",
+   "reason": "rests on graph paths G2, G3; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G2, G3; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15730346",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "12127466",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "15091312",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "18321529",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "12661981",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15730346",
+   "title": "Efficacy screening trials of paroxetine, pentoxifylline, riluzole, pramipexole and venlafaxine in cocaine dependence.",
+   "journal": "Addiction (Abingdon, England)",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15730346/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "12127466",
+   "title": "Predicting treatment-outcome in cocaine dependence from admission urine drug screen and peripheral serotonergic measures.",
+   "journal": "Journal of substance abuse treatment",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12127466/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "15091312",
+   "title": "Relationship between serotonin transporter gene polymorphisms and platelet serotonin transporter sites among African-American cocaine-dependent individuals and healthy volunteers.",
+   "journal": "Psychiatric genetics",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15091312/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "18321529",
+   "title": "Relationship of the serotonin transporter with prolactin response to meta-chlorophenylpiperazine in cocaine dependence.",
+   "journal": "Journal of psychiatric research",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18321529/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "12661981",
+   "title": "Relationship between platelet serotonin uptake sites and treatment outcome among African-American cocaine dependent individuals.",
+   "journal": "Journal of addictive diseases",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12661981/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "24359476",
+   "title": "The dopamine receptor D2 (DRD2) SNP rs1076560 is associated with opioid addiction.",
+   "journal": "Annals of human genetics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24359476/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "10023512",
+   "title": "No association between D2 dopamine receptor (DRD2) alleles or haplotypes and cocaine dependence or severity of cocaine dependence in European- and African-Americans.",
+   "journal": "Biological psychiatry",
+   "year": 1999,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10023512/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "12957328",
+   "title": "D2 dopamine receptor gene polymorphism: paroxetine and social functioning in posttraumatic stress disorder.",
+   "journal": "European neuropsychopharmacology : the journal of the European College of Neuropsychopharmacology",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12957328/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24555772",
+   "title": "Lack of influence of rs4680 (COMT) and rs6276 (DRD2) on diagnosis and clinical outcomes in patients with major depression.",
+   "journal": "International journal of psychiatry in clinical practice",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24555772/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "23518607",
+   "title": "Multi-cultural association of the serotonin transporter gene (SLC6A4) with substance use disorder.",
+   "journal": "Neuropsychopharmacology : official publication of the American College of Neuropsychopharmacology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23518607/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "33658787",
+   "title": "Association of Serotonin Transporter (SERT) Polymorphisms with Opioid Dependence and Dimensional Aspects of Cocaine Use in a Caucasian Cohort of Opioid Users.",
+   "journal": "Neuropsychiatric disease and treatment",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33658787/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "37032427",
+   "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37032427/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.786,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:59:12+00:00"
+ }
+}

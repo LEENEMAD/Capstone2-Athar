@@ -1,0 +1,296 @@
+{
+ "candidate_id": "MONDO_0100096__CHEMBL1434",
+ "disease_id": "MONDO_0100096",
+ "disease_name": "COVID-19",
+ "drug_id": "CHEMBL1434",
+ "drug_name": "minocycline",
+ "explanation": "Minocycline targets VEGFA, which is associated with COVID-19. Minocycline targets MMP9, which is associated with COVID-19. Minocycline has significant anti-inflammatory, immunomodulatory, and antiviral properties as potential mechanisms for efficacy against the novel coronavirus.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "minocycline",
+   "object": "VEGFA",
+   "text": "Minocycline targets VEGFA, which is associated with COVID-19.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target VEGFA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target VEGFA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "minocycline",
+   "object": "MMP9",
+   "text": "Minocycline targets MMP9, which is associated with COVID-19.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MMP9 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MMP9 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "minocycline",
+   "object": "anti-inflammatory, immunomodulatory, and antiviral properties",
+   "text": "Minocycline has significant anti-inflammatory, immunomodulatory, and antiviral properties as potential mechanisms for efficacy against the novel coronavirus.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32552044",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32552044",
+    "quote": "Here, we review the significant anti-inflammatory, immunomodulatory, and antiviral properties of minocycline as potential mechanisms for efficacy against the novel coronavirus and highlight the promises and pitfalls of this approach.",
+    "detail": "abstract directly states the anti-inflammatory, immunomodulatory, and antiviral properties of minocycline as potential mechanisms for efficacy against the novel coronavirus"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "minocycline",
+   "object": "COVID-19",
+   "text": "Minocycline may be effective in managing moderate to severe COVID-19 infection due to its anti-inflammatory and anticytokine properties.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 33008280",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "33008280",
+    "quote": "Combining HCQ and minocycline offers many advantages in the management of moderate to severe COVID-19 infection.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "32552044",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "40042869",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "33008280",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Combining HCQ and minocycline offers many advantages in the management of moderate to severe COVID-19 infection."
+     },
+     {
+      "id": "P4",
+      "pmid": "35966933",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 33008280"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "32552044",
+   "title": "Repurposing minocycline for COVID-19 management: mechanisms, opportunities, and challenges.",
+   "journal": "Expert review of anti-infective therapy",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32552044/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "40042869",
+   "title": "Efficacy, Safety, and Tolerability of Oral DFD-29, a Low-Dose Formulation of Minocycline, in Rosacea: Two Phase 3 Randomized Clinical Trials.",
+   "journal": "JAMA dermatology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40042869/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33008280",
+   "title": "Combining hydroxychloroquine and minocycline: potential role in moderate to severe COVID-19 infection.",
+   "journal": "Expert review of clinical pharmacology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33008280/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "35966933",
+   "title": "Hypothesized neuroprotective effect of minocycline against COVID-19-induced stroke and neurological dysfunction: possible role of matrix metalloprotease signaling pathway.",
+   "journal": "Biologia",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35966933/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "38029740",
+   "title": "VEGFA mRNA-LNP promotes biliary epithelial cell-to-hepatocyte conversion in acute and chronic liver diseases and reverses steatosis and fibrosis.",
+   "journal": "Cell stem cell",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38029740/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "33052054",
+   "title": "Platelets Promote Thromboinflammation in SARS-CoV-2 Pneumonia.",
+   "journal": "Arteriosclerosis, thrombosis, and vascular biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33052054/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "23977149",
+   "title": "VEGF receptor blockade markedly reduces retinal microglia/macrophage infiltration into laser-induced CNV.",
+   "journal": "PloS one",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23977149/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29486300",
+   "title": "Vascular tight junction disruption and angiogenesis in spontaneously hypertensive rat with neuroinflammatory white matter injury.",
+   "journal": "Neurobiology of disease",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29486300/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34261487",
+   "title": "SARS-CoV-2: is there neuroinvasion?",
+   "journal": "Fluids and barriers of the CNS",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34261487/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38587211",
+   "title": "The abortive SARS-CoV-2 infection of osteoclast precursors promotes their differentiation into osteoclasts.",
+   "journal": "Journal of medical virology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38587211/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "30282353",
+   "title": "Microglia CREB-Phosphorylation Mediates Amyloid-\u03b2-Induced Neuronal Toxicity.",
+   "journal": "Journal of Alzheimer's disease : JAD",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30282353/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "35151055",
+   "title": "Minocycline Pretreatment Prevents Blood-Brain Barrier Disruption in Septic Rats.",
+   "journal": "The Journal of surgical research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35151055/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.875,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T17:07:39+00:00"
+ }
+}

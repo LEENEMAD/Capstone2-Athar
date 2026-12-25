@@ -1,0 +1,230 @@
+{
+ "candidate_id": "EFO_1000131__CHEMBL1489",
+ "disease_id": "EFO_1000131",
+ "disease_name": "Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
+ "drug_id": "CHEMBL1489",
+ "drug_name": "azacitidine",
+ "explanation": "Azacitidine inhibits DNMT3A. Azacitidine inhibits DNMT1.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "azacitidine",
+   "object": "DNMT3A",
+   "text": "Azacitidine inhibits DNMT3A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT3A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT3A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "azacitidine",
+   "object": "DNMT1",
+   "text": "Azacitidine inhibits DNMT1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor DNMT1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor DNMT1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "DNMT3A",
+   "object": "Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
+   "text": "DNMT3A is associated with Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: DNMT3A associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DNMT3A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "DNMT1",
+   "object": "Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
+   "text": "DNMT1 is associated with Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: DNMT1 associated with disease [G2]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DNMT1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "azacitidine",
+   "object": "Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
+   "text": "Azacitidine is used in the management of Chronic Myelomonocytic Leukemia (CMML), a clonal hematopoietic stem cell disorder with overlapping features of myelodysplastic syndromes and myeloproliferative neoplasms, with an inherent risk for leukemic transformation.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CMML",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "azacitidine",
+   "object": "Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
+   "text": "Azacitidine may be effective in treating Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive due to its inhibition of DNMT3A and DNMT1, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34985762",
+   "title": "Chronic myelomonocytic leukemia: 2022 update on diagnosis, risk stratification, and management.",
+   "journal": "American journal of hematology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34985762/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39519198",
+   "title": "Translational Research on Azacitidine Post-Remission Therapy of Acute Myeloid Leukemia in Elderly Patients (QOL-ONE Trans-2).",
+   "journal": "International journal of molecular sciences",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39519198/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37341641",
+   "title": "A Metabolically Optimized, Noncytotoxic Low-Dose Weekly Decitabine/Venetoclax in MDS and AML.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37341641/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "37045940",
+   "title": "DNA damage, demethylation and anticancer activity of DNA methyltransferase (DNMT) inhibitors.",
+   "journal": "Scientific reports",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37045940/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T05:13:14+00:00"
+ }
+}

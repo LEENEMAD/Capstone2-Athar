@@ -1,0 +1,202 @@
+{
+ "candidate_id": "EFO_0000224__CHEMBL2108989",
+ "disease_id": "EFO_0000224",
+ "disease_name": "acute promyelocytic leukemia",
+ "drug_id": "CHEMBL2108989",
+ "drug_name": "asparaginase",
+ "explanation": "asparaginase treatment induced a hypofibrinolytic state in acute leukemia, and prior to chemotherapy there seemed to be little to no change in fibrinolysis. asparaginase use in acute lymphoblastic leukemia was associated with coagulopathy, including hypofibrinogenemia and bleeding.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "asparaginase",
+   "object": "acute promyelocytic leukemia",
+   "text": "asparaginase treatment induced a hypofibrinolytic state in acute leukemia, and prior to chemotherapy there seemed to be little to no change in fibrinolysis.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 34058766",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "34058766",
+    "quote": "L-asparaginase treatment induced a hypofibrinolytic state, and prior to chemotherapy there seemed to be little to no change in fibrinolysis.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "asparaginase",
+   "object": "acute promyelocytic leukemia",
+   "text": "asparaginase use in acute lymphoblastic leukemia was associated with coagulopathy, including hypofibrinogenemia and bleeding.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29401102",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29401102",
+    "quote": "Coagulopathy in pediatric leukemia patients is typically associated with acute promyelocytic leukemia or after asparaginase use in acute lymphoblastic leukemia.",
+    "detail": "abstract directly states the association"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "asparaginase",
+   "object": "acute promyelocytic leukemia",
+   "text": "asparaginase may be worth investigating for acute promyelocytic leukemia due to its potential to modulate fibrinolysis and thrombosis risk.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34058766",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30262170",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "27040964",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "24398846",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "29401102",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34058766",
+   "title": "Altered Fibrinolysis in Hematological Malignances.",
+   "journal": "Seminars in thrombosis and hemostasis",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34058766/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30262170",
+   "title": "Venous thromboembolism incidence in hematologic malignancies.",
+   "journal": "Blood reviews",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30262170/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "27040964",
+   "title": "Hematological Practice in Hong Kong and China.",
+   "journal": "Hematology/oncology clinics of North America",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27040964/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24398846",
+   "title": "Analysis of gene profiles involved in the enhancement of all-trans retinoic acid-induced HL-60 cell differentiation by sesquiterpene lactones identifies asparagine synthetase as a novel target for differentiation-inducing therapy.",
+   "journal": "International journal of oncology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24398846/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "29401102",
+   "title": "Acquired Hypofibrinogenemia Before Asparaginase Exposure During Induction Therapy for Pediatric Acute Lymphoblastic Leukemia: A Report of 2 Cases and Review of the Literature.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29401102/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-04T21:27:53+00:00"
+ }
+}

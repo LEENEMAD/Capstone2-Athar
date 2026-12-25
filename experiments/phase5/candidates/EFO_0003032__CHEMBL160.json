@@ -1,0 +1,212 @@
+{
+ "candidate_id": "EFO_0003032__CHEMBL160",
+ "disease_id": "EFO_0003032",
+ "disease_name": "anaplastic large cell lymphoma",
+ "drug_id": "CHEMBL160",
+ "drug_name": "cyclosporine",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cyclosporine",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Cyclosporine may be associated with the development of anaplastic large cell lymphoma.",
+   "evidence": [
+    "P2",
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 15096373; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "15096373",
+    "quote": "Although we have not been able to establish a causative link, we believe that the association of these 2 conditions has not occurred by chance.",
+    "detail": "The abstract suggests an association between cyclosporine and anaplastic large cell lymphoma, even though a causative link could not be established."
+   },
+   "recheck": {
+    "off_target_quote": "Although we have not been able to establish a causative link, we believe that the association of these 2 conditions has not occurred by chance."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cyclosporine",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Cyclosporine therapy may be effective and safe for patients with anaplastic large cell lymphoma at early stages.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 30544379; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "30544379",
+    "quote": "Immunosuppressive treatment may be effective and safe for patients with pcALCL at early stages.",
+    "detail": "directly states the claim"
+   },
+   "recheck": {
+    "off_target_quote": "Immunosuppressive treatment may be effective and safe for patients with pcALCL at early stages."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cyclosporine",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Cyclosporine may contribute to the development or progression of anaplastic large cell lymphoma through chronic immunosuppression.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 16546591",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "16546591",
+    "quote": "Seventeen cases had renal transplants and the majority received both cyclosporine and azathioprine.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "29177692",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "15096373",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "30544379",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "16546591",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Seventeen cases had renal transplants and the majority received both cyclosporine and azathioprine."
+     },
+     {
+      "id": "P5",
+      "pmid": "16440742",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 16546591"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "29177692",
+   "title": "Dermatological Complications After Solid Organ Transplantation.",
+   "journal": "Clinical reviews in allergy & immunology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29177692/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "15096373",
+   "title": "CD30(+) cutaneous lymphoma in association with atopic eczema.",
+   "journal": "Archives of dermatology",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15096373/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30544379",
+   "title": "Primary cutaneous anaplastic large cell lymphoma arising from a long-standing erythema nodosum: A case report.",
+   "journal": "Medicine",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30544379/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "16546591",
+   "title": "Primary cutaneous T-cell lymphoma occurring after organ transplantation.",
+   "journal": "Journal of the American Academy of Dermatology",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16546591/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "16440742",
+   "title": "[CD30-negative diffuse large B-cell lymphoma expressing ALK].",
+   "journal": "[Rinsho ketsueki] The Japanese journal of clinical hematology",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16440742/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:39:45+00:00"
+ }
+}

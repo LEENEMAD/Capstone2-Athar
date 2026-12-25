@@ -1,0 +1,273 @@
+{
+ "candidate_id": "EFO_0000546__CHEMBL1077896",
+ "disease_id": "EFO_0000546",
+ "disease_name": "injury",
+ "drug_id": "CHEMBL1077896",
+ "drug_name": "ropivacaine",
+ "explanation": "Ropivacaine blocks SCN9A. Ropivacaine blocks SCN7A. SCN9A is associated with injury. Ropivacaine is used in spinal anesthesia.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ropivacaine",
+   "object": "SCN9A",
+   "text": "Ropivacaine blocks SCN9A.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker SCN9A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker SCN9A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "ropivacaine",
+   "object": "SCN7A",
+   "text": "Ropivacaine blocks SCN7A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug blocker SCN7A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug blocker SCN7A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "SCN9A",
+   "object": "injury",
+   "text": "SCN9A is associated with injury.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: SCN9A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SCN9A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ropivacaine",
+   "object": "spinal anesthesia",
+   "text": "Ropivacaine is used in spinal anesthesia.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 16534288",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16534288",
+    "quote": "Modern anesthetic and analgesic techniques include resurgence of older agents (2-chloroprocaine) as well as new agents (levobupivacaine and ropivacaine) that are used in conjunction with adjuvant intrathecal medications (opioids, vasopressors, and alpha-2 adrenergic agonists).",
+    "detail": "The abstract mentions ropivacaine as an agent used in spinal anesthesia."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ropivacaine",
+   "object": "injury",
+   "text": "Ropivacaine may be effective in treating injury by modulating sodium voltage-gated channels.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 29803784",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "29803784",
+    "quote": "The study demonstrated the feasibility to achieve sustained release of lipophilic molecules from the nanocomposite carrier in vitro and in vivo.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "16534288",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "38576012",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "39600397",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "29803784",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The study demonstrated the feasibility to achieve sustained release of lipophilic molecules from the nanocomposite carrier in vitro and in vivo."
+     }
+    ],
+    "detail": "4 direct studies judged separately: limited in PMID 29803784"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "16534288",
+   "title": "Spinal anesthesia.",
+   "journal": "Current opinion in anaesthesiology",
+   "year": 2005,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16534288/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38576012",
+   "title": "Establishment of stellate ganglion block in mice.",
+   "journal": "European journal of medical research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38576012/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "39600397",
+   "title": "Nerve Block Extends Nerve Function Recovery in Patients with Diabetic Foot Ulcers.",
+   "journal": "Journal of pain research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39600397/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "29803784",
+   "title": "Injectable nanocomposite analgesic delivery system for musculoskeletal pain management.",
+   "journal": "Acta biomaterialia",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29803784/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36895957",
+   "title": "Investigating genotype-phenotype relationship of extreme neuropathic pain disorders in a UK national cohort.",
+   "journal": "Brain communications",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36895957/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35436702",
+   "title": "Neuropathologic damage induced by radiofrequency ablation at different temperatures.",
+   "journal": "Clinics (Sao Paulo, Brazil)",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35436702/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "31324323",
+   "title": "Genetics of neonatal-onset epilepsies.",
+   "journal": "Handbook of clinical neurology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31324323/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35911888",
+   "title": "Case Report: Effect of Targeted Therapy With Carbamazepine in KCNQ2 Neonatal Epilepsy.",
+   "journal": "Frontiers in neurology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35911888/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "kept 5 of 11 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:00:26+00:00"
+ }
+}

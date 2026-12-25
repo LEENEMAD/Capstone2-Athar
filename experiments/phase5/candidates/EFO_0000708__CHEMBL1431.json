@@ -1,0 +1,259 @@
+{
+ "candidate_id": "EFO_0000708__CHEMBL1431",
+ "disease_id": "EFO_0000708",
+ "disease_name": "squamous cell lung carcinoma",
+ "drug_id": "CHEMBL1431",
+ "drug_name": "metformin",
+ "explanation": "Metformin is a transporter of SLC22A2. Metformin is a transporter of SLC22A1. Polymorphisms within SLC22A2 could potentially contribute to the inter-individual variable response to drugs.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "metformin",
+   "object": "SLC22A2",
+   "text": "Metformin is a transporter of SLC22A2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter SLC22A2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter SLC22A2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "metformin",
+   "object": "SLC22A1",
+   "text": "Metformin is a transporter of SLC22A1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug transporter SLC22A1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug transporter SLC22A1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "SLC22A2",
+   "object": "squamous cell lung carcinoma",
+   "text": "SLC22A2 is associated with squamous cell lung carcinoma.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: SLC22A2 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC22A2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "SLC22A1",
+   "object": "squamous cell lung carcinoma",
+   "text": "SLC22A1 is associated with squamous cell lung carcinoma.",
+   "evidence": [
+    "G2",
+    "P4"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: SLC22A1 associated with disease [G2]; downgraded on recheck: only 2 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: SLC22A1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "mechanism",
+   "subject": "metformin",
+   "object": "Mitochondrial complex I (NADH)",
+   "text": "Metformin inhibits Mitochondrial complex I (NADH).",
+   "evidence": [
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NADH",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "SLC22A2",
+   "object": "polymorphism",
+   "text": "Polymorphisms within SLC22A2 could potentially contribute to the inter-individual variable response to drugs.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 35143948",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35143948",
+    "quote": "Polymorphisms within SLC22A2 could potentially contribute to the inter-individual variable response to drugs.",
+    "detail": "abstract directly states the claim"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "metformin",
+   "object": "squamous cell lung carcinoma",
+   "text": "Metformin may be worth investigating for squamous cell lung carcinoma due to its transporters SLC22A1 and SLC22A2, and its potential to inhibit Mitochondrial complex I (NADH).",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NADH",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35143948",
+   "title": "Promoter haplotype structure of solute carrier 22 member 2 (SLC22A2) in the Xhosa population of South Africa and their differential effect on gene expression.",
+   "journal": "Gene",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35143948/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "21677353",
+   "title": "[Metformin - mechanisms of action and use for the treatment of type 2 diabetes mellitus].",
+   "journal": "Postepy higieny i medycyny doswiadczalnej (Online)",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21677353/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37550919",
+   "title": "Influence of Solute Carrier Family 22 Member 1 (SLC22A1) Gene Polymorphism on Metformin Pharmacokinetics and HbA1c Levels: A Systematic Review.",
+   "journal": "Current diabetes reviews",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37550919/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24324494",
+   "title": "Pharmacogenetics of oral antidiabetic drugs.",
+   "journal": "International journal of endocrinology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24324494/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.571,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:17:09+00:00"
+ }
+}

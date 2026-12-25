@@ -1,0 +1,346 @@
+{
+ "candidate_id": "EFO_0001075__CHEMBL1908360",
+ "disease_id": "EFO_0001075",
+ "disease_name": "ovarian carcinoma",
+ "drug_id": "CHEMBL1908360",
+ "drug_name": "everolimus",
+ "explanation": "Everolimus targets MTOR. MTOR is associated with ovarian carcinoma. Everolimus inhibits FKBP1A. Everolimus treatment markedly delayed tumor development and reduced tumor burden in a transgenic mouse model of ovarian cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "everolimus",
+   "object": "MTOR",
+   "text": "Everolimus targets MTOR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MTOR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MTOR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MTOR",
+   "object": "ovarian carcinoma",
+   "text": "MTOR is associated with ovarian carcinoma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MTOR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MTOR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "everolimus",
+   "object": "FKBP1A",
+   "text": "Everolimus inhibits FKBP1A.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "everolimus",
+   "object": "delayed tumor development, reduced tumor burden",
+   "text": "Everolimus treatment markedly delayed tumor development and reduced tumor burden in a transgenic mouse model of ovarian cancer.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 17363557",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "17363557",
+    "quote": "RAD001 treatment markedly delayed tumor development. Tumor burden was reduced by approximately 84%.",
+    "detail": "exact match"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "everolimus",
+   "object": "synergistic with other drugs",
+   "text": "Everolimus can synergize with other drugs to induce cytotoxicity of ovarian cancer cells.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "38601768",
+    "quote": "",
+    "detail": "No evidence of synergism with other drugs."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "everolimus",
+   "object": "ovarian carcinoma",
+   "text": "Everolimus may be effective in treating ovarian carcinoma by targeting MTOR and potentially other pathways involved in drug resistance.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 17363557",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "17363557",
+    "quote": "RAD001 (Everolimus) delays tumor onset and progression in a transgenic mouse model of ovarian cancer.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "30274248",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "17363557",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "RAD001 (Everolimus) delays tumor onset and progression in a transgenic mouse model of ovarian cancer."
+     },
+     {
+      "id": "P3",
+      "pmid": "37505094",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "38601768",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "This case highlights the utility of targeted DNA sequencing in the management of ovarian carcinoma and demonstrates the value of tumor-agnostic targeted therapies."
+     },
+     {
+      "id": "P5",
+      "pmid": "22919067",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Phosphatidylinositol 3-kinase/AKT/mammalian target of rapamycin pathway plays a key role in the tumorigenesis of a variety of human cancers including ovarian cancer."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 17363557, 38601768, 22919067"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30274248",
+   "title": "Oncobox Bioinformatical Platform for Selecting Potentially Effective Combinations of Target Cancer Drugs Using High-Throughput Gene Expression Data.",
+   "journal": "Cancers",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30274248/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17363557",
+   "title": "RAD001 (Everolimus) delays tumor onset and progression in a transgenic mouse model of ovarian cancer.",
+   "journal": "Cancer research",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17363557/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37505094",
+   "title": "Starvation-inactivated MTOR triggers cell migration via a ULK1-SH3PXD2A/TKS5-MMP14 pathway in ovarian carcinoma.",
+   "journal": "Autophagy",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37505094/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38601768",
+   "title": "Case report: Response to everolimus in a patient with platinum resistant, high grade serous ovarian carcinoma with biallelic TSC2 inactivation.",
+   "journal": "Frontiers in oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38601768/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "22919067",
+   "title": "Arsenic trioxide synergizes with everolimus (Rad001) to induce cytotoxicity of ovarian cancer cells through increased autophagy and apoptosis.",
+   "journal": "Endocrine-related cancer",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22919067/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "39186679",
+   "title": "PTEN Loss Shapes Macrophage Dynamics in High-Grade Serous Ovarian Carcinoma.",
+   "journal": "Cancer research",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39186679/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38610698",
+   "title": "Endometriosis-Related Ovarian Cancer: Where Are We Now? A Narrative Review towards a Pragmatic Approach.",
+   "journal": "Journal of clinical medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38610698/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "24756805",
+   "title": "Everolimus.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24756805/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "37484811",
+   "title": "Integrated analysis of FKBP1A/SLC3A2 axis in everolimus inducing ferroptosis of breast cancer and anti-proliferation of T lymphocyte.",
+   "journal": "International journal of medical sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37484811/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "42427600",
+   "title": "Engineering CAR T Cells for Hepatocellular Carcinoma Recurrence after Liver Transplantation.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42427600/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38778348",
+   "title": "PARP1-DOT1L transcription axis drives acquired resistance to PARP inhibitor in ovarian cancer.",
+   "journal": "Molecular cancer",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38778348/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "33691261",
+   "title": "Therapeutic strategies to overcome taxane resistance in cancer.",
+   "journal": "Drug resistance updates : reviews and commentaries in antimicrobial and anticancer chemotherapy",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33691261/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T18:17:05+00:00"
+ }
+}

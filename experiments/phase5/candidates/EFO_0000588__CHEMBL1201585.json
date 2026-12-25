@@ -1,0 +1,250 @@
+{
+ "candidate_id": "EFO_0000588__CHEMBL1201585",
+ "disease_id": "EFO_0000588",
+ "disease_name": "mesothelioma",
+ "drug_id": "CHEMBL1201585",
+ "drug_name": "trastuzumab",
+ "explanation": "Trastuzumab inhibits ERBB2. Trastuzumab has been used in orthotopic models of mesothelioma for imaging purposes.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "trastuzumab",
+   "object": "ERBB2",
+   "text": "Trastuzumab inhibits ERBB2.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor ERBB2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor ERBB2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "ERBB2",
+   "object": "mesothelioma",
+   "text": "ERBB2 is associated with mesothelioma.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: ERBB2 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ERBB2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "trastuzumab",
+   "object": "mesothelioma",
+   "text": "Trastuzumab has shown synergistic effects with cisplatin in mesothelioma cell lines.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 12209878; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "12209878",
+    "quote": "Trastuzumab was able to inhibit cell proliferation in a time-dependent manner, with growth inhibition also obtained at low concentrations (0.1-1 microg/ml). Combined treatment with Trastuzumab (10 microg/ml) and CDDP (1 microg/ml) showed synergism.",
+    "detail": "The abstract directly states the synergistic effect of trastuzumab and cisplatin in mesothelioma cell lines."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "trastuzumab",
+   "object": "mesothelioma",
+   "text": "Trastuzumab has been used in orthotopic models of mesothelioma for imaging purposes.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 23329660",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "23329660",
+    "quote": "To evaluate the potential of anti-human epidermal growth factor receptor (HER)1- and anti-HER2-targeted radiolabeled antibodies and magnetic resonance (MR) imaging for imaging of orthotopic malignant pleural mesothelioma (MPM) in mouse models.",
+    "detail": "Abstract directly states the purpose of the study, which includes using trastuzumab for imaging orthotopic mesothelioma models."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "trastuzumab",
+   "object": "mesothelioma",
+   "text": "Trastuzumab may be effective in treating mesothelioma, especially in patients with HER2 overexpression.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: HER2",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "28361465",
+   "title": "Antibody-Drug Conjugates (ADCs) for Personalized Treatment of Solid Tumors: A Review.",
+   "journal": "Advances in therapy",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28361465/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17661041",
+   "title": "[Fluorescence in situ hybridization. A new diagnostic dimension in cytology].",
+   "journal": "Der Pathologe",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17661041/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12209878",
+   "title": "Synergistic effect of the anti-HER-2/neu antibody and cisplatin in immortalized and primary mesothelioma cell lines.",
+   "journal": "Journal of cellular physiology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12209878/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "23329660",
+   "title": "Orthotopic pleural mesothelioma in mice: SPECT/CT and MR imaging with HER1- and HER2-targeted radiolabeled antibodies.",
+   "journal": "Radiology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23329660/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36684194",
+   "title": "Diffuse malignant peritoneal mesothelioma: A review.",
+   "journal": "Frontiers in surgery",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36684194/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "36138075",
+   "title": "Genomic landscape of pleural and peritoneal mesothelioma tumours.",
+   "journal": "British journal of cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36138075/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39039196",
+   "title": "HER2-targeted therapies beyond breast cancer - an update.",
+   "journal": "Nature reviews. Clinical oncology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39039196/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31548601",
+   "title": "HER2-targeted therapies - a role beyond breast cancer.",
+   "journal": "Nature reviews. Clinical oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31548601/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T09:26:38+00:00"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "candidate_id": "EFO_0003032__CHEMBL1743041",
+ "disease_id": "EFO_0003032",
+ "disease_name": "anaplastic large cell lymphoma",
+ "drug_id": "CHEMBL1743041",
+ "drug_name": "mogamulizumab",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "mogamulizumab",
+   "object": "approved for treatment of primary cutaneous anaplastic large-cell lymphoma",
+   "text": "Mogamulizumab, an anti-CCR4 antibody, is approved for patients with primary cutaneous anaplastic large-cell lymphoma or S\u00e9zary syndrome for whom one prior systemic therapy has failed.",
+   "evidence": [
+    "P1",
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CCR4",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "mogamulizumab",
+   "object": "in phase 3 trials for CCR4-positive adult T-cell leukemia/lymphoma",
+   "text": "The treatment panorama may change with the advent of new targeted therapies, some of which (e.g., alisertib in PTCL and mogamulizumab in CCR4-positive adult T-cell leukemia/lymphoma) are already in phase 3 trials.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CCR4, PTCL",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "mogamulizumab",
+   "object": "anaplastic large cell lymphoma",
+   "text": "Given mogamulizumab's approval for primary cutaneous anaplastic large-cell lymphoma and its presence in phase 3 trials for CCR4-positive diseases, it may be worth investigating mogamulizumab for anaplastic large cell lymphoma.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CCR4",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "30430444",
+   "title": "Antibody-Based Therapies for Cutaneous T-Cell Lymphoma.",
+   "journal": "American journal of clinical dermatology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30430444/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30943788",
+   "title": "Existing and Emerging Therapies for Cutaneous T-Cell Lymphoma.",
+   "journal": "Journal of cutaneous medicine and surgery",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30943788/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26811013",
+   "title": "Panoptic clinical review of the current and future treatment of relapsed/refractory T-cell lymphomas: Peripheral T-cell lymphomas.",
+   "journal": "Critical reviews in oncology/hematology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26811013/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:44:40+00:00"
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "candidate_id": "MONDO_0002158__CHEMBL1789844",
+ "disease_id": "MONDO_0002158",
+ "disease_name": "fallopian tube cancer",
+ "drug_id": "CHEMBL1789844",
+ "drug_name": "ipilimumab",
+ "explanation": "Ipilimumab inhibits CTLA4.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ipilimumab",
+   "object": "CTLA4",
+   "text": "Ipilimumab inhibits CTLA4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor CTLA4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor CTLA4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "CTLA4",
+   "object": "fallopian tube cancer",
+   "text": "CTLA4 is associated with fallopian tube cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: CTLA4 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: CTLA4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "ipilimumab",
+   "object": "CTLA4",
+   "text": "The mechanism of ipilimumab is to inhibit CTLA4.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 26558876; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not match the recorded mechanism"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "26558876",
+    "quote": "Ipilimumab, an inhibitor of CTLA-4, is approved for the treatment of advanced or unresectable melanoma.",
+    "detail": "Directly states the mechanism of ipilimumab."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "ipilimumab",
+   "object": "nivolumab",
+   "text": "Ipilimumab, a CTLA-4 inhibitor, has been combined with nivolumab, a PD-1 inhibitor, in the treatment of metastatic melanoma.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CTLA-4, PD-1",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "ipilimumab",
+   "object": "fallopian tube cancer",
+   "text": "Ipilimumab may be worth investigating for the treatment of fallopian tube cancer due to its mechanism of inhibiting CTLA4, which is associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26558876",
+   "title": "CTLA-4 and PD-1 Pathways: Similarities, Differences, and Implications of Their Inhibition.",
+   "journal": "American journal of clinical oncology",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26558876/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "26027431",
+   "title": "Combined Nivolumab and Ipilimumab or Monotherapy in Untreated Melanoma.",
+   "journal": "The New England journal of medicine",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26027431/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:40:52+00:00"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "candidate_id": "EFO_0003047__CHEMBL64391",
+ "disease_id": "EFO_0003047",
+ "disease_name": "hepatitis C virus infection",
+ "drug_id": "CHEMBL64391",
+ "drug_name": "itraconazole",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "itraconazole",
+   "object": "hepatitis C virus infection",
+   "text": "Itraconazole was used in a patient with hepatitis C virus infection and liver cirrhosis, although the patient did not show improvement initially.",
+   "evidence": [
+    "P1",
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "19765473",
+    "quote": "",
+    "detail": "no relevant patient case found"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "itraconazole",
+   "object": "hepatitis C virus infection",
+   "text": "Itraconazole may warrant further investigation for managing skin fungal infections in patients with hepatitis C virus infection due to its use in such cases.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 22031647",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "22031647",
+    "quote": "A fungal culture showed Trichophyton rubrum. The patient was started on itraconazole with improvement in the eruption.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "22031647",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "A fungal culture showed Trichophyton rubrum. The patient was started on itraconazole with improvement in the eruption."
+     },
+     {
+      "id": "P2",
+      "pmid": "19765473",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: limited in PMID 22031647"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "22031647",
+   "title": "Deep dermatophytosis caused by Trichophyton rubrum.",
+   "journal": "Dermatology online journal",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22031647/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19765473",
+   "title": "Hyalohyphomycosis caused by Paecilomyces lilacinus after kidney transplantation.",
+   "journal": "Transplantation proceedings",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19765473/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:49:58+00:00"
+ }
+}

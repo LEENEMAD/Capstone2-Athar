@@ -1,0 +1,323 @@
+{
+ "candidate_id": "EFO_0001358__CHEMBL637",
+ "disease_id": "EFO_0001358",
+ "disease_name": "post-traumatic stress disorder",
+ "drug_id": "CHEMBL637",
+ "drug_name": "venlafaxine",
+ "explanation": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder. Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder. Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications. Venlafaxine is recommended as a second-line therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "venlafaxine",
+   "object": "SLC6A4",
+   "text": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC6A4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC6A4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "venlafaxine",
+   "object": "SLC6A2",
+   "text": "Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor SLC6A2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor SLC6A2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "venlafaxine",
+   "object": "post-traumatic stress disorder",
+   "text": "Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32345407",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32345407",
+    "quote": "Fluoxetine, paroxetine, sertraline and venlafaxine are the best-evidenced drugs, with lower-level evidence for other medications.",
+    "detail": "directly states venlafaxine is one of the best-evidenced drugs for PTSD"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "venlafaxine",
+   "object": "post-traumatic stress disorder",
+   "text": "Venlafaxine is recommended as a second-line therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 33766192",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "33766192",
+    "quote": "Current guidelines recommend prescribing one of 3 selective serotonin-reuptake inhibitors, either fluoxetine, paroxetine, or sertraline, or prescribing the serotonin norepinephrine reuptake inhibitor venlafaxine, for adult patients who do not have access to psychotherapy or prefer not to use psychotherapy.",
+    "detail": "The abstract directly states that venlafaxine is recommended as a second-line therapy for PTSD in adults who do not have access to psychotherapy or prefer not to use it."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "venlafaxine",
+   "object": "post-traumatic stress disorder",
+   "text": "Given the association of SLC6A4 and SLC6A2 with post-traumatic stress disorder and the evidence supporting venlafaxine's inhibition of these genes, further investigation of venlafaxine for treating post-traumatic stress disorder is warranted.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 34992738",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "34992738",
+    "quote": "For individual monotherapy agents compared to placebo in two or more studies, we found small statistically significant evidence for the antidepressants fluoxetine, paroxetine, sertraline, venlafaxine and the antipsychotic quetiapine.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34992738",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "For individual monotherapy agents compared to placebo in two or more studies, we found small statistically significant evidence for the antidepressants fluoxetine, paroxetine, sertraline, venlafaxine and the antipsychotic quetiapine."
+     },
+     {
+      "id": "P2",
+      "pmid": "21718580",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "19454111",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32345407",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "It is important that prescribing for PTSD is evidence-based."
+     },
+     {
+      "id": "P5",
+      "pmid": "33766192",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 34992738, 32345407"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34992738",
+   "title": "Pharmacological therapy for post-traumatic stress disorder: a systematic review and meta-analysis of monotherapy, augmentation and head-to-head approaches.",
+   "journal": "European journal of psychotraumatology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34992738/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "21718580",
+   "title": "Post-traumatic stress disorder.",
+   "journal": "BMJ clinical evidence",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21718580/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "19454111",
+   "title": "Post-traumatic stress disorder.",
+   "journal": "BMJ clinical evidence",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19454111/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32345407",
+   "title": "Evidence-based prescribing for post-traumatic stress disorder.",
+   "journal": "The British journal of psychiatry : the journal of mental science",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32345407/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "33766192",
+   "title": "Post-traumatic Stress Disorder in Middle Age and Beyond.",
+   "journal": "The Senior care pharmacist",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33766192/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41070359",
+   "title": "Epigenetic modifications and transgenerational inheritance in women victims of violence (EWVV).",
+   "journal": "Environmental epigenetics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41070359/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "25057194",
+   "title": "Additive gene-environment effects on hippocampal structure in healthy humans.",
+   "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25057194/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "37032427",
+   "title": "Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6, CYP2C19, CYP2B6, SLC6A4, and HTR2A Genotypes and Serotonin Reuptake Inhibitor Antidepressants.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37032427/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "31112844",
+   "title": "Antidepressant pharmacogenetics in children and young adults: A systematic review.",
+   "journal": "Journal of affective disorders",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31112844/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38166870",
+   "title": "Relationship between SLC6A2 gene polymorphisms and brain volume in Han Chinese adults who lost their sole child.",
+   "journal": "BMC psychiatry",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38166870/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "34650410",
+   "title": "Variable Response of Norepinephrine Transporter to Traumatic Stress and Relationship to Hyperarousal.",
+   "journal": "Frontiers in behavioral neuroscience",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34650410/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "25295552",
+   "title": "SLC6A2 and SLC6A4 variants interact with venlafaxine serum concentrations to influence therapy outcome.",
+   "journal": "Pharmacopsychiatry",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25295552/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:04:24+00:00"
+ }
+}

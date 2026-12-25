@@ -1,0 +1,345 @@
+{
+ "candidate_id": "MONDO_0002009__CHEMBL42",
+ "disease_id": "MONDO_0002009",
+ "disease_name": "major depressive disorder",
+ "drug_id": "CHEMBL42",
+ "drug_name": "clozapine",
+ "explanation": "Clozapine antagonizes the dopamine receptor D2 (DRD2). Clozapine antagonizes the serotonin receptor 2A (HTR2A). The dopamine receptor D2 (DRD2) is associated with major depressive disorder. The serotonin receptor 2A (HTR2A) is associated with major depressive disorder. Clozapine remains the only U.S. Food and Drug Administration (FDA) approved antisuicidal medication, predominantly for patients with schizophrenia and schizoaffective disorder.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "clozapine",
+   "object": "DRD2",
+   "text": "Clozapine antagonizes the dopamine receptor D2 (DRD2).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist DRD2 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist DRD2 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "clozapine",
+   "object": "HTR2A",
+   "text": "Clozapine antagonizes the serotonin receptor 2A (HTR2A).",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug antagonist HTR2A [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug antagonist HTR2A [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "DRD2",
+   "object": "major depressive disorder",
+   "text": "The dopamine receptor D2 (DRD2) is associated with major depressive disorder.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: DRD2 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: DRD2 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "HTR2A",
+   "object": "major depressive disorder",
+   "text": "The serotonin receptor 2A (HTR2A) is associated with major depressive disorder.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: HTR2A associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HTR2A associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "clozapine",
+   "object": "suicide prevention",
+   "text": "Clozapine remains the only U.S. Food and Drug Administration (FDA) approved antisuicidal medication, predominantly for patients with schizophrenia and schizoaffective disorder.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37201142",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37201142",
+    "quote": "clozapine remains the only U.S. Food and Drug Administration (FDA) approved antisuicidal medication, and its use is predominantly for patients with schizophrenia and schizoaffective disorder.",
+    "detail": "directly states the claim"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "clozapine",
+   "object": "major depressive disorder",
+   "text": "Given clozapine's antagonism of DRD2 and HTR2A, and their association with major depressive disorder, clozapine may be worth investigating for its potential in treating major depressive disorder.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 32918660",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "32918660",
+    "quote": "Other disorders identified but with a smaller number of cases were major depressive disorder (n = 3)",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "26407790",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37201142",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "40652744",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32918660",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Other disorders identified but with a smaller number of cases were major depressive disorder (n = 3)"
+     },
+     {
+      "id": "P5",
+      "pmid": "30257591",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 32918660"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "26407790",
+   "title": "Risk of metabolic syndrome and its components in people with schizophrenia and related psychotic disorders, bipolar disorder and major depressive disorder: a systematic review and meta-analysis.",
+   "journal": "World psychiatry : official journal of the World Psychiatric Association (WPA)",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26407790/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37201142",
+   "title": "Pharmacologic Approaches to Suicide Prevention.",
+   "journal": "Focus (American Psychiatric Publishing)",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37201142/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40652744",
+   "title": "Navigating the challenges of substance use and psychopathology in depression, bipolar disorder, and schizophrenia.",
+   "journal": "Comprehensive psychiatry",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40652744/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32918660",
+   "title": "Clozapine for Treatment-Refractory Aggressive Behavior.",
+   "journal": "The Psychiatric quarterly",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32918660/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30257591",
+   "title": "Pharmacotherapy of Down syndrome.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30257591/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37777856",
+   "title": "GWAS Meta-Analysis of Suicide Attempt: Identification of 12 Genome-Wide Significant Loci and Implication of Genetic Risks for Specific Health Factors.",
+   "journal": "The American journal of psychiatry",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37777856/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38806065",
+   "title": "Impact of gene-by-trauma interaction in MDD-related multimorbidity clusters.",
+   "journal": "Journal of affective disorders",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38806065/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "36980961",
+   "title": "Treatment-Resistant Schizophrenia, Clozapine Resistance, Genetic Associations, and Implications for Precision Psychiatry: A Scoping Review.",
+   "journal": "Genes",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36980961/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34129738",
+   "title": "Pharmacogenetics-Guided Advances in Antipsychotic Treatment.",
+   "journal": "Clinical pharmacology and therapeutics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34129738/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "40408492",
+   "title": "Hippocampal Zkscan4 confers resilience to chronic stress-induced depression-like behaviors.",
+   "journal": "Science advances",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40408492/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "36468359",
+   "title": "Effect of pharmacogenomic testing on pediatric mental health outcome: a 6-month follow-up.",
+   "journal": "Pharmacogenomics",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36468359/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "30600145",
+   "title": "5-HT2A deletion protects against Clozapine-induced hyperglycemia.",
+   "journal": "Journal of pharmacological sciences",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30600145/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.917,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:28:45+00:00"
+ }
+}

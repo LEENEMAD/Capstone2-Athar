@@ -1,0 +1,171 @@
+{
+ "candidate_id": "MONDO_0019004__CHEMBL3989514",
+ "disease_id": "MONDO_0019004",
+ "disease_name": "kidney Wilms tumor",
+ "drug_id": "CHEMBL3989514",
+ "drug_name": "irinotecan",
+ "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). Irinotecan acts as a DNA topoisomerase I inhibitor.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan inhibits TOP1 (DNA topoisomerase I).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP1",
+   "object": "kidney Wilms tumor",
+   "text": "TOP1 is associated with kidney Wilms tumor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: TOP1 associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan acts as a DNA topoisomerase I inhibitor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "irinotecan",
+   "object": "camptothecin derivatives",
+   "text": "Irinotecan is a camptothecin derivative, which binds at the interface of the TOP1-DNA complex.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: TOP1-DNA",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "irinotecan",
+   "object": "kidney Wilms tumor",
+   "text": "Irinotecan may be effective in treating kidney Wilms tumor due to its action on TOP1, the enzyme associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "16990856",
+   "title": "Topoisomerase I inhibitors: camptothecins and beyond.",
+   "journal": "Nature reviews. Cancer",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16990856/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T16:31:37+00:00"
+ }
+}

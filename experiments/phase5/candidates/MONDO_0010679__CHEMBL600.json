@@ -1,0 +1,206 @@
+{
+ "candidate_id": "MONDO_0010679__CHEMBL600",
+ "disease_id": "MONDO_0010679",
+ "disease_name": "Duchenne muscular dystrophy",
+ "drug_id": "CHEMBL600",
+ "drug_name": "acetylcysteine",
+ "explanation": "Acetylcysteine ameliorates skeletal muscle pathophysiology in Duchenne muscular dystrophy mouse models. Acetylcysteine may be effective in reducing oxidative stress and muscle degeneration in Duchenne muscular dystrophy patients.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "acetylcysteine",
+   "object": "Duchenne muscular dystrophy",
+   "text": "Acetylcysteine ameliorates skeletal muscle pathophysiology in Duchenne muscular dystrophy mouse models.",
+   "evidence": [
+    "P4",
+    "P5"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 18258657",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18258657",
+    "quote": "Duchenne muscular dystrophy (DMD) is a severe degenerative muscle disease caused by a mutation in the gene encoding dystrophin, a protein linking the cytoskeleton to the extracellular matrix.",
+    "detail": "The abstract directly states the amelioration of skeletal muscle pathophysiology in Duchenne muscular dystrophy mouse models through N-acetylcysteine treatment."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "acetylcysteine",
+   "object": "Duchenne muscular dystrophy",
+   "text": "Acetylcysteine reduces reactive oxygen species and nuclear factor kappaB activation in Duchenne muscular dystrophy mouse models.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 18258657; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "18258657",
+    "quote": "Dihydroethidium staining showed that NAC treatment reduced the concentration of reactive oxygen species (ROS) in mdx muscles.",
+    "detail": "The abstract directly states that NAC treatment reduced ROS concentration in Duchenne muscular dystrophy mouse models."
+   },
+   "recheck": {
+    "off_target_quote": "Dihydroethidium staining showed that NAC treatment reduced the concentration of reactive oxygen species (ROS) in mdx muscles."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "acetylcysteine",
+   "object": "Duchenne muscular dystrophy",
+   "text": "Acetylcysteine may be effective in reducing oxidative stress and muscle degeneration in Duchenne muscular dystrophy patients.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 37509672",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37509672",
+    "quote": "N-acetylcysteine, and taurine featuring among the most intensively investigated. Their beneficial effects include reduced inflammatory, oxidative, fibrotic, and necrotic damage to skeletal muscle tissues.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33002761",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "19679564",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Consistently, treatment with anti-oxidant N-acetylcysteine ameliorates muscle necrosis in Stra13-/- mice."
+     },
+     {
+      "id": "P3",
+      "pmid": "37509672",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "N-acetylcysteine, and taurine featuring among the most intensively investigated. Their beneficial effects include reduced inflammatory, oxidative, fibrotic, and necrotic damage to skeletal muscle tissues."
+     },
+     {
+      "id": "P4",
+      "pmid": "18258657",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Duchenne muscular dystrophy (DMD) is a severe degenerative muscle disease caused by a mutation in the gene encoding dystrophin, a protein linking the cytoskeleton to the extracellular matrix."
+     },
+     {
+      "id": "P5",
+      "pmid": "36866174",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 37509672; limited in PMID 19679564, 18258657"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33002761",
+   "title": "Rapid, redox-mediated mechanical susceptibility of the cortical microtubule lattice in skeletal muscle.",
+   "journal": "Redox biology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33002761/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19679564",
+   "title": "Stra13 regulates oxidative stress mediated skeletal muscle degeneration.",
+   "journal": "Human molecular genetics",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19679564/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37509672",
+   "title": "What Nutraceuticals Can Do for Duchenne Muscular Dystrophy: Lessons Learned from Amino Acid Supplementation in Mouse Models.",
+   "journal": "Biomedicines",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37509672/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "18258657",
+   "title": "N-Acetylcysteine ameliorates skeletal muscle pathophysiology in mdx mice.",
+   "journal": "The Journal of physiology",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18258657/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "36866174",
+   "title": "Six weeks of N-acetylcysteine antioxidant in drinking water decreases pathological fiber branching in MDX mouse dystrophic fast-twitch skeletal muscle.",
+   "journal": "Frontiers in physiology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36866174/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:00:09+00:00"
+ }
+}

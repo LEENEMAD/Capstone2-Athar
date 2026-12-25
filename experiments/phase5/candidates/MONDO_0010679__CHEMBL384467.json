@@ -1,0 +1,242 @@
+{
+ "candidate_id": "MONDO_0010679__CHEMBL384467",
+ "disease_id": "MONDO_0010679",
+ "disease_name": "Duchenne muscular dystrophy",
+ "drug_id": "CHEMBL384467",
+ "drug_name": "dexamethasone",
+ "explanation": "Dexamethasone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with Duchenne muscular dystrophy with an evidence score of 0.56 and 38 records.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "dexamethasone",
+   "object": "NR3C1",
+   "text": "Dexamethasone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist NR3C1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist NR3C1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "NR3C1",
+   "object": "Duchenne muscular dystrophy",
+   "text": "NR3C1 is associated with Duchenne muscular dystrophy with an evidence score of 0.56 and 38 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NR3C1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NR3C1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "dexamethasone",
+   "object": "NR3C1",
+   "text": "The mechanism of action of dexamethasone involves the glucocorticoid receptor (GR) agonism.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GR",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "dexamethasone",
+   "object": "myonectin",
+   "text": "Dexamethasone treatment inhibits the translocation of glucocorticoid receptor (GR) by up-regulating the proteins of GR inhibitory complexes, as seen in the myonectin study.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: GR",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "dexamethasone",
+   "object": "Duchenne muscular dystrophy",
+   "text": "Dexamethasone may be worth investigating for Duchenne muscular dystrophy due to its potential to modulate muscle atrophy through the glucocorticoid receptor pathway and its effects on myonectin and AMPK/PGC1\u03b1 signaling.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: AMPK",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31020810",
+   "title": "Amelioration of muscle wasting by glucagon-like peptide-1 receptor agonist in muscle atrophy.",
+   "journal": "Journal of cachexia, sarcopenia and muscle",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31020810/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37542026",
+   "title": "Myonectin protects against skeletal muscle dysfunction in male mice through activation of AMPK/PGC1\u03b1 pathway.",
+   "journal": "Nature communications",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37542026/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32210313",
+   "title": "Janus effect of glucocorticoids on differentiation of muscle fibro/adipogenic progenitors.",
+   "journal": "Scientific reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32210313/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41835116",
+   "title": "Rethinking Corticosteroid Therapy in Pediatric Neurology.",
+   "journal": "Journal of inflammation research",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41835116/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "32499563",
+   "title": "miR-379 links glucocorticoid treatment with mitochondrial response in Duchenne muscular dystrophy.",
+   "journal": "Scientific reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32499563/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "41265551",
+   "title": "Exposure-response of serum biomarkers to vamorolone, a dissociative corticosteroidal anti-inflammatory drug, in 4- to <7-year children.",
+   "journal": "Steroids",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41265551/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "38770680",
+   "title": "The glucocorticoid receptor acts locally to protect dystrophic muscle and heart during disease.",
+   "journal": "Disease models & mechanisms",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38770680/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "29685454",
+   "title": "Pathophysiology of Glucocorticoid Signaling.",
+   "journal": "Annales d'endocrinologie",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29685454/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:56:08+00:00"
+ }
+}

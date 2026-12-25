@@ -1,0 +1,49 @@
+[
+  {
+    "claim_id": "NEGATIVE_CONTROL",
+    "claim": "Losartan administration in obese rats significantly increased IL-6 levels compared with untreated obese rats.",
+    "source_pmid": "39280311",
+    "source_quote": "In addition, the treatment of perindopril and losartan in obese rats resulted in a significant reduction in IL-6 levels when compared to the positive control (perindopril vs positive control, p=0.020; losartan vs positive control, p=0.002, respectively).",
+    "claim_drugs": [
+      "losartan"
+    ],
+    "source_drugs": [
+      "losartan",
+      "perindopril"
+    ],
+    "judge": {
+      "drug_match": true,
+      "population_match": true,
+      "outcome_match": true,
+      "direction_match": false,
+      "verdict": "contradicts",
+      "reason": "The source reports that losartan administration in obese rats significantly reduced IL-6 levels compared to the untreated group, which contradicts the claim of an increase in IL-6 levels.",
+      "original_llm_verdict": "contradicts",
+      "deterministic_drug_match": true
+    }
+  },
+  {
+    "claim_id": "WRONG_DRUG_CONTROL",
+    "claim": "Metformin administration in obese rats resulted in a notable elevation in ACE2 levels compared to the perindopril group and the positive control.",
+    "source_pmid": "39280311",
+    "source_quote": "Losartan administration in obese rats resulted in a notable elevation in ACE2 levels compared to both the perindopril group (losartan vs perindopril, p=0.011) and the positive control (p=0.004).",
+    "claim_drugs": [
+      "metformin",
+      "perindopril"
+    ],
+    "source_drugs": [
+      "losartan",
+      "perindopril"
+    ],
+    "judge": {
+      "drug_match": false,
+      "population_match": true,
+      "outcome_match": true,
+      "direction_match": true,
+      "verdict": "no_support",
+      "reason": "Deterministic check: at least one drug named in the claim is missing from the source.",
+      "original_llm_verdict": "no_support",
+      "deterministic_drug_match": false
+    }
+  }
+]

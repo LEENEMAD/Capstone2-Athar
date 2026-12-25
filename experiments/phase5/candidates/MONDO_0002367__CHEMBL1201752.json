@@ -1,0 +1,234 @@
+{
+ "candidate_id": "MONDO_0002367__CHEMBL1201752",
+ "disease_id": "MONDO_0002367",
+ "disease_name": "kidney cancer",
+ "drug_id": "CHEMBL1201752",
+ "drug_name": "ixabepilone",
+ "explanation": "Ixabepilone inhibits TUBB3. TUBB3 is associated with kidney cancer. Ixabepilone inhibits TUBB6. TUBB6 is associated with kidney cancer. Ixabepilone's mechanism is a tubulin inhibitor.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "ixabepilone",
+   "object": "TUBB3",
+   "text": "Ixabepilone inhibits TUBB3.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB3 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB3 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TUBB3",
+   "object": "kidney cancer",
+   "text": "TUBB3 is associated with kidney cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB3 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB3 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "ixabepilone",
+   "object": "TUBB6",
+   "text": "Ixabepilone inhibits TUBB6.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TUBB6 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TUBB6 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "TUBB6",
+   "object": "kidney cancer",
+   "text": "TUBB6 is associated with kidney cancer.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: TUBB6 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TUBB6 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "mechanism",
+   "subject": "ixabepilone",
+   "object": "TUBB",
+   "text": "Ixabepilone's mechanism is a tubulin inhibitor.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "ixabepilone",
+   "object": "kidney cancer",
+   "text": "Ixabepilone was evaluated in a randomized phase II trial for platinum-resistant or refractory ovarian cancer, showing improved progression-free survival and overall survival.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 35149854; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "35149854",
+    "quote": "IXA + BEV is a well-tolerated, effective combination for platinum/taxane-resistant ovarian cancer that extends PFS and likely OS relative to IXA monotherapy.",
+    "detail": "Abstract directly states improved progression-free survival and overall survival for ixabepilone in combination with bevacizumab."
+   },
+   "recheck": {
+    "off_target_quote": "IXA + BEV is a well-tolerated, effective combination for platinum/taxane-resistant ovarian cancer that extends PFS and likely OS relative to IXA monotherapy."
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "ixabepilone",
+   "object": "kidney cancer",
+   "text": "Ixabepilone may be effective in treating kidney cancer due to its tubulin inhibitory action on TUBB3 and other tubulin beta isoforms associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35149854",
+   "title": "Randomised phase II trial of weekly ixabepilone \u00b1 biweekly bevacizumab for platinum-resistant or refractory ovarian/fallopian tube/primary peritoneal cancer.",
+   "journal": "British journal of cancer",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35149854/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "23935969",
+   "title": "Ixabepilone administered weekly or every three weeks in HER2-negative metastatic breast cancer patients; a randomized non-comparative phase II trial.",
+   "journal": "PloS one",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23935969/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34154646",
+   "title": "Systems pharmacogenomics identifies novel targets and clinically actionable therapeutics for medulloblastoma.",
+   "journal": "Genome medicine",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34154646/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.714,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T09:56:12+00:00"
+ }
+}

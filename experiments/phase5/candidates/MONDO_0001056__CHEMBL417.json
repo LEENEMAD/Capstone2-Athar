@@ -1,0 +1,334 @@
+{
+ "candidate_id": "MONDO_0001056__CHEMBL417",
+ "disease_id": "MONDO_0001056",
+ "disease_name": "gastric cancer",
+ "drug_id": "CHEMBL417",
+ "drug_name": "epirubicin",
+ "explanation": "Epirubicin targets TOP2A (DNA topoisomerase II alpha).",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "epirubicin",
+   "object": "TOP2A",
+   "text": "Epirubicin targets TOP2A (DNA topoisomerase II alpha).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target TOP2A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target TOP2A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP2A",
+   "object": "gastric cancer",
+   "text": "TOP2A is associated with gastric cancer.",
+   "evidence": [
+    "G1",
+    "G2",
+    "P6"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: TOP2A associated with disease [G1]; downgraded on recheck: evidence score 0.07 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP2A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "epirubicin",
+   "object": "gastric cancer",
+   "text": "Epirubicin was used in a randomized, phase III trial (TOPGEAR) for resectable gastric cancer, showing that adding preoperative chemoradiation to perioperative ECF did not significantly improve overall survival.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: ECF, TOPGEAR",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "epirubicin",
+   "object": "gastric cancer",
+   "text": "Epirubicin was used in a perioperative chemotherapy trial for resectable gastric cancer, demonstrating a higher likelihood of overall survival in the perioperative-chemotherapy group compared to surgery alone.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 16822992; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16822992",
+    "quote": "The resected tumors were significantly smaller and less advanced in the perioperative-chemotherapy group.",
+    "detail": "The abstract reports a higher likelihood of overall survival and progression-free survival in the perioperative-chemotherapy group."
+   },
+   "recheck": {
+    "off_target_quote": "The resected tumors were significantly smaller and less advanced in the perioperative-chemotherapy group."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "epirubicin",
+   "object": "gastric cancer",
+   "text": "Given the association of TOP2A with gastric cancer and the drug's targeting of this gene, epirubicin may be worth investigating for its efficacy in treating gastric cancer, especially in patients with high TOP2A expression.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39282905",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "29703791",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "16822992",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "28337660",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "33610734",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39282905",
+   "title": "Preoperative Chemoradiotherapy for Resectable Gastric Cancer.",
+   "journal": "The New England journal of medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39282905/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "29703791",
+   "title": "Human gastric cancer modelling using organoids.",
+   "journal": "Gut",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29703791/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "16822992",
+   "title": "Perioperative chemotherapy versus surgery alone for resectable gastroesophageal cancer.",
+   "journal": "The New England journal of medicine",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16822992/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28337660",
+   "title": "TOPGEAR: A Randomized, Phase III Trial of Perioperative ECF Chemotherapy with or Without Preoperative Chemoradiation for Resectable Gastric Cancer: Interim Results from an International, Intergroup Trial of the AGITG, TROG, EORTC and CCTG.",
+   "journal": "Annals of surgical oncology",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28337660/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "33610734",
+   "title": "FAST: a randomised phase II study of zolbetuximab (IMAB362) plus EOX versus EOX alone for first-line treatment of advanced CLDN18.2-positive gastric and gastro-oesophageal adenocarcinoma.",
+   "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33610734/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "32535049",
+   "title": "Mining topoisomerase isoforms in gastric cancer.",
+   "journal": "Gene",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32535049/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32086651",
+   "title": "Women with chronic follicular gastritis positive for Helicobacter pylori express lower levels of GKN1.",
+   "journal": "Gastric cancer : official journal of the International Gastric Cancer Association and the Japanese Gastric Cancer Association",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32086651/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "36225636",
+   "title": "TOP2A inhibition reverses drug resistance of hepatocellular carcinoma to regorafenib.",
+   "journal": "American journal of cancer research",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36225636/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "19657712",
+   "title": "Predictive factors for anthracycline-based chemotherapy for human breast cancer.",
+   "journal": "Breast cancer (Tokyo, Japan)",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19657712/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38102848",
+   "title": "Macrophages enhance cisplatin resistance in gastric cancer through the transfer of circTEX2.",
+   "journal": "Journal of cellular and molecular medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38102848/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "31852133",
+   "title": "Prognostic significance and molecular mechanisms of adenosine triphosphate-binding cassette subfamily C members in gastric cancer.",
+   "journal": "Medicine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31852133/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "28620450",
+   "title": "Predicting Outcomes of Hormone and Chemotherapy in the Molecular Taxonomy of Breast Cancer International Consortium (METABRIC) Study by Biochemically-inspired Machine Learning.",
+   "journal": "F1000Research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28620450/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.3,
+  "components": {
+   "tier": 1,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T15:18:36+00:00"
+ }
+}

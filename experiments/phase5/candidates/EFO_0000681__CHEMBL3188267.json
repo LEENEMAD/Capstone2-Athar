@@ -1,0 +1,324 @@
+{
+ "candidate_id": "EFO_0000681__CHEMBL3188267",
+ "disease_id": "EFO_0000681",
+ "disease_name": "renal cell carcinoma",
+ "drug_id": "CHEMBL3188267",
+ "drug_name": "capmatinib",
+ "explanation": "Capmatinib inhibits MET (proto-oncogene, receptor tyrosine kinase). MET is associated with renal cell carcinoma with an evidence score of 0.88. Capmatinib has shown activity in cancer models with various types of MET activation, including MET exon 14 skipping mutations and MET amplifications.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "capmatinib",
+   "object": "MET",
+   "text": "Capmatinib inhibits MET (proto-oncogene, receptor tyrosine kinase).",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor MET [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor MET [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MET",
+   "object": "renal cell carcinoma",
+   "text": "MET is associated with renal cell carcinoma with an evidence score of 0.88.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: MET associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MET associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "capmatinib",
+   "object": "MET",
+   "text": "Capmatinib has shown activity in cancer models with various types of MET activation, including MET exon 14 skipping mutations and MET amplifications.",
+   "evidence": [
+    "P8"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 32877583",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "32877583",
+    "quote": "Capmatinib, a selective inhibitor of the MET receptor, has shown activity in cancer models with various types of MET activation.",
+    "detail": "The abstract directly states that capmatinib has shown activity in cancer models with various types of MET activation."
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "capmatinib",
+   "object": "renal cell carcinoma",
+   "text": "Capmatinib was granted approval in China for the treatment of metastatic NSCLC with MET exon 14-skipping alterations.",
+   "evidence": [
+    "P7"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 34455538",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "34455538",
+    "quote": "This article summarizes the milestones in the development of savolitinib leading to this first approval.",
+    "detail": "Abstract discusses savolitinib, not capmatinib."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "capmatinib",
+   "object": "renal cell carcinoma",
+   "text": "Given the association of MET with renal cell carcinoma and the efficacy of capmatinib in MET-dysregulated cancers, capmatinib may be a valuable therapeutic option for renal cell carcinoma patients with MET alterations.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 40299443",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "40299443",
+    "quote": "Conclusions: Phosphorylation of MET was significantly upregulated in metastasis, which suggested the importance of downregulation in the treatment of mRCC.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35266116",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "33513356",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "34029144",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "34043966",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "40299443",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Conclusions: Phosphorylation of MET was significantly upregulated in metastasis, which suggested the importance of downregulation in the treatment of mRCC."
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 40299443"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35266116",
+   "title": "MET-Targeted Therapies and Clinical Outcomes: A Systematic Literature Review.",
+   "journal": "Molecular diagnosis & therapy",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35266116/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "33513356",
+   "title": "Properties of FDA-approved small molecule protein kinase inhibitors: A 2021 update.",
+   "journal": "Pharmacological research",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33513356/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "34029144",
+   "title": "Three-dimensional coculture provides an improved in vitro model for papillary renal cell carcinoma.",
+   "journal": "American journal of physiology. Renal physiology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34029144/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34043966",
+   "title": "A novel Apigenin derivative suppresses renal cell carcinoma via directly inhibiting wild-type and mutant MET.",
+   "journal": "Biochemical pharmacology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34043966/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "40299443",
+   "title": "Phosphorylation of MET Is Upregulated in Metastatic Sites of Renal Cell Carcinoma: Possible Role of MET and Hepatocyte Growth Factor Activation-Targeted Combined Therapy.",
+   "journal": "Biomedicines",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40299443/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "38390862",
+   "title": "Hereditary Renal Cancer Syndromes.",
+   "journal": "Medical sciences (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38390862/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "34455538",
+   "title": "Savolitinib: First Approval.",
+   "journal": "Drugs",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34455538/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "32877583",
+   "title": "Capmatinib in MET Exon 14-Mutated or MET-Amplified Non-Small-Cell Lung Cancer.",
+   "journal": "The New England journal of medicine",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32877583/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40359556",
+   "title": "Unraveling the molecular mechanisms of PFOA in clear cell renal cell carcinoma through network toxicology and molecular docking strategies.",
+   "journal": "International journal of surgery (London, England)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40359556/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "40789057",
+   "title": "Branched-Chain \u03b1 Keto-Acid Dehydrogenase Kinase-Mediated AKT Phosphorylation Promotes RCC Tumorigenesis and Drug Resistance.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40789057/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "40004228",
+   "title": "Application of an Integrated Single-Cell and Three-Dimensional Spheroid Culture Platform for Investigating Drug Resistance Heterogeneity and Epithelial-Mesenchymal Transition (EMT) in Lung Cancer Subclones.",
+   "journal": "International journal of molecular sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40004228/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "34290740",
+   "title": "Expression of AOX1 Predicts Prognosis of Clear Cell Renal Cell Carcinoma.",
+   "journal": "Frontiers in genetics",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34290740/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T11:53:52+00:00"
+ }
+}

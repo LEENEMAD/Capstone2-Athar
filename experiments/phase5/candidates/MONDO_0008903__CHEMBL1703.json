@@ -1,0 +1,298 @@
+{
+ "candidate_id": "MONDO_0008903__CHEMBL1703",
+ "disease_id": "MONDO_0008903",
+ "disease_name": "lung cancer",
+ "drug_id": "CHEMBL1703",
+ "drug_name": "metformin",
+ "explanation": "Metformin inhibits NDUFA4, a component of mitochondrial complex I. Metformin inhibits NDUFS8, a component of mitochondrial complex I. NDUFA4 is associated with lung cancer. Metformin has been observed to decrease lung cancer incidence and mortality, and to have synergistic effects with antitumoral agents in preclinical models.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "metformin",
+   "object": "NDUFA4",
+   "text": "Metformin inhibits NDUFA4, a component of mitochondrial complex I.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor NDUFA4 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor NDUFA4 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "metformin",
+   "object": "NDUFS8",
+   "text": "Metformin inhibits NDUFS8, a component of mitochondrial complex I.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor NDUFS8 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor NDUFS8 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "NDUFA4",
+   "object": "lung cancer",
+   "text": "NDUFA4 is associated with lung cancer.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: NDUFA4 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: NDUFA4 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "metformin",
+   "object": "lung cancer",
+   "text": "Metformin has been observed to decrease lung cancer incidence and mortality, and to have synergistic effects with antitumoral agents in preclinical models.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 29650275",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "29650275",
+    "quote": "Observational data suggest that use of the standard antidiabetic agent metformin decreases lung cancer incidence and mortality.",
+    "detail": "Directly states the claim about metformin decreasing lung cancer incidence and mortality."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "metformin",
+   "object": "lung cancer",
+   "text": "Metformin may be worth investigating for its potential to inhibit lung cancer by targeting mitochondrial complex I components such as NDUFA4 and NDUFS8.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 29650275",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "29650275",
+    "quote": "Several basic researches have shown various anticancer effects of metformin, acting both on the glycolytic metabolism and on the tumoral immune microenvironment.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "41059755",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "37733896",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "29650275",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Several basic researches have shown various anticancer effects of metformin, acting both on the glycolytic metabolism and on the tumoral immune microenvironment."
+     }
+    ],
+    "detail": "3 direct studies judged separately: limited in PMID 29650275"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "41059755",
+   "title": "Retraction Note.",
+   "journal": "European review for medical and pharmacological sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41059755/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "37733896",
+   "title": "Inhibition of PRKAA/AMPK (Ser485/491) phosphorylation by crizotinib induces cardiotoxicity via perturbing autophagosome-lysosome fusion.",
+   "journal": "Autophagy",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37733896/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "29650275",
+   "title": "Metformin for non-small cell lung cancer patients: Opportunities and pitfalls.",
+   "journal": "Critical reviews in oncology/hematology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29650275/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "38346527",
+   "title": "Promoter A1312C mutation leads to microRNA-7 downregulation in human non-small cell lung cancer.",
+   "journal": "Cellular signalling",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38346527/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "28325285",
+   "title": "Targeted Expression of miR-7 Operated by TTF-1 Promoter Inhibited the Growth of Human Lung Cancer through the NDUFA4 Pathway.",
+   "journal": "Molecular therapy. Nucleic acids",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28325285/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37602474",
+   "title": "NDUFA4 promotes the progression of head and neck paraganglioma by inhibiting ferroptosis.",
+   "journal": "Biochemistry and cell biology = Biochimie et biologie cellulaire",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37602474/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "40213235",
+   "title": "Comprehensive analysis the role of cuproptosis related genes in abdominal aortic aneurysm.",
+   "journal": "Annals of medicine and surgery (2012)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40213235/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40258810",
+   "title": "NADH:ubiquinone oxidoreductase core subunit S8 expression and functional significance in non-small cell lung cancer.",
+   "journal": "Cell death & disease",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40258810/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "27516145",
+   "title": "The opposite prognostic effect of NDUFS1 and NDUFS8 in lung cancer reflects the oncojanus role of mitochondrial complex I.",
+   "journal": "Scientific reports",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27516145/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "30710412",
+   "title": "Mitochondrial NDUFA4L2 protein promotes the vitality of lung cancer cells by repressing oxidative stress.",
+   "journal": "Thoracic cancer",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30710412/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "40008552",
+   "title": "Integrative Analysis of Cuproptosis-Related Mitochondrial Depolarisation Genes for Prognostic Prediction in Non-Small Cell Lung Cancer.",
+   "journal": "Journal of cellular and molecular medicine",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40008552/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 2,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T14:36:35+00:00"
+ }
+}

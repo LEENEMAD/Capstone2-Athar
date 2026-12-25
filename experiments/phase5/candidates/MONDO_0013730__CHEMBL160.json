@@ -1,0 +1,282 @@
+{
+ "candidate_id": "MONDO_0013730__CHEMBL160",
+ "disease_id": "MONDO_0013730",
+ "disease_name": "graft versus host disease",
+ "drug_id": "CHEMBL160",
+ "drug_name": "cyclosporine",
+ "explanation": "Cyclosporine modulates PPIA, a peptidylprolyl isomerase. PPIA is associated with graft versus host disease with an evidence score of 0.40 and 25 records. Cyclosporine ophthalmic drop is a well-tolerated and effective treatment for ocular graft versus host disease. Cyclosporine may be effective in managing chronic graft versus host disease due to its modulation of PPIA and its use in standard treatment protocols.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "cyclosporine",
+   "object": "PPIA",
+   "text": "Cyclosporine modulates PPIA, a peptidylprolyl isomerase.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug modulator PPIA [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug modulator PPIA [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "PPIA",
+   "object": "graft versus host disease",
+   "text": "PPIA is associated with graft versus host disease with an evidence score of 0.40 and 25 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: PPIA associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: PPIA associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "cyclosporine",
+   "object": "treatment for chronic graft versus host disease",
+   "text": "Cyclosporine is used in combination with prednisone as standard initial therapy for severe chronic graft versus host disease.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "supported by PMID 16426941; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "16426941",
+    "quote": "Standard treatment for severe chronic GVHD is a combination of cyclosporine and prednisone.",
+    "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "cyclosporine",
+   "object": "treatment for ocular graft versus host disease",
+   "text": "Cyclosporine ophthalmic drop is a well-tolerated and effective treatment for ocular graft versus host disease.",
+   "evidence": [
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 22892710",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22892710",
+    "quote": "Cyclosporine ophthalmic drop seems to be a well tolerated and effective treatment modality; favorable results have been demonstrated with increased dosage.",
+    "detail": "directly states the claim's content"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "cyclosporine",
+   "object": "graft versus host disease",
+   "text": "Cyclosporine may be effective in managing chronic graft versus host disease due to its modulation of PPIA and its use in standard treatment protocols.",
+   "evidence": [],
+   "status": "supported",
+   "reason": "published evidence of benefit in this disease: PMID 22892710",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "22892710",
+    "quote": "Cyclosporine ophthalmic drop seems to be a well tolerated and effective treatment modality; favorable results have been demonstrated with increased dosage.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "16426941",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Standard treatment for severe chronic GVHD is a combination of cyclosporine and prednisone."
+     },
+     {
+      "id": "P2",
+      "pmid": "16462180",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Corticosteroids and cyclosporine or tacrolimus remain the standard as initial therapy."
+     },
+     {
+      "id": "P3",
+      "pmid": "25030674",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "22892710",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "Cyclosporine ophthalmic drop seems to be a well tolerated and effective treatment modality; favorable results have been demonstrated with increased dosage."
+     },
+     {
+      "id": "P5",
+      "pmid": "9071814",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 22892710; limited in PMID 16426941, 16462180"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "16426941",
+   "title": "Chronic graft-versus-host disease.",
+   "journal": "Blood reviews",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16426941/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "16462180",
+   "title": "Chronic graft-versus-host disease.",
+   "journal": "Current opinion in oncology",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16462180/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "25030674",
+   "title": "[Not Available].",
+   "journal": "Revista brasileira de hematologia e hemoterapia",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25030674/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "22892710",
+   "title": "Ocular graft-versus-host disease.",
+   "journal": "Current opinion in allergy and clinical immunology",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22892710/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "9071814",
+   "title": "Autologous graft-versus-host disease.",
+   "journal": "International journal of hematology",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9071814/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "35443019",
+   "title": "Donor plasmacytoid dendritic cells limit graft-versus-host disease through vasoactive intestinal polypeptide expression.",
+   "journal": "Blood",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35443019/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "33339864",
+   "title": "Dynamic data-driven meta-analysis for prioritisation of host genes implicated in COVID-19.",
+   "journal": "Scientific reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33339864/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "40654979",
+   "title": "Precision Editing of Cyclophilin A Generates Cyclosporine and Voclosporin Resistant Cellular Therapies.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40654979/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.9,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T15:19:02+00:00"
+ }
+}

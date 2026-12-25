@@ -1,0 +1,275 @@
+{
+ "candidate_id": "EFO_0002916__CHEMBL3989514",
+ "disease_id": "EFO_0002916",
+ "disease_name": "esophageal carcinoma",
+ "drug_id": "CHEMBL3989514",
+ "drug_name": "irinotecan",
+ "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase I. TOP1 is associated with esophageal carcinoma with an evidence score of 0.46 and 36 records. Irinotecan acts as a DNA topoisomerase I inhibitor.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan inhibits TOP1, a DNA topoisomerase I.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor TOP1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor TOP1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "TOP1",
+   "object": "esophageal carcinoma",
+   "text": "TOP1 is associated with esophageal carcinoma with an evidence score of 0.46 and 36 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: TOP1 associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: TOP1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "irinotecan",
+   "object": "TOP1",
+   "text": "Irinotecan acts as a DNA topoisomerase I inhibitor.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "irinotecan",
+   "object": "esophageal carcinoma",
+   "text": "Irinotecan has been used as a single-agent therapy in patients with unresectable esophageal carcinoma, showing modest efficacy.",
+   "evidence": [
+    "P5"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 12774248; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "12774248",
+    "quote": "CPT-11 as single-agent therapy is modestly effective against squamous cell cancer of the esophagus.",
+    "detail": "The abstract directly states the efficacy of irinotecan in unresectable esophageal carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "CPT-11 as single-agent therapy is modestly effective against squamous cell cancer of the esophagus."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "irinotecan",
+   "object": "esophageal carcinoma",
+   "text": "Given irinotecan's inhibition of TOP1 and the association of TOP1 with esophageal carcinoma, irinotecan may be worth investigating further for treating esophageal carcinoma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 25778705; downgraded on recheck: the source reports a combination regimen, not this drug alone",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "25778705",
+    "quote": "TOP2A was high in 76% of cases, TOPO1 in 51% and SPARC in 25%; low IHC of ERCC1 was seen in 65%, RRM1 in 62%, TS in 61% and MGMT in 45%, indicating potential benefit from epirubicin, irinotecan, nab-paclitaxel, platinum-based agents, gemcitabine, 5FU/capecitabine and temozolomide, respectively.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "25778705",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "TOP2A was high in 76% of cases, TOPO1 in 51% and SPARC in 25%; low IHC of ERCC1 was seen in 65%, RRM1 in 62%, TS in 61% and MGMT in 45%, indicating potential benefit from epirubicin, irinotecan, nab-paclitaxel, platinum-based agents, gemcitabine, 5FU/capecitabine and temozolomide, respectively."
+     },
+     {
+      "id": "P2",
+      "pmid": "17033326",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "33776448",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "19820906",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "12774248",
+      "finding": "benefit",
+      "verdict": "supports",
+      "quote": "CPT-11 as single-agent therapy is modestly effective against squamous cell cancer of the esophagus."
+     }
+    ],
+    "detail": "5 direct studies judged separately: benefit in PMID 25778705, 12774248"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25778705",
+   "title": "Tumor profiling of gastric and esophageal carcinoma reveal different treatment options.",
+   "journal": "Cancer biology & therapy",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25778705/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "17033326",
+   "title": "Esophageal carcinoma: surgery, radiotherapy, and chemotherapy.",
+   "journal": "Current opinion in gastroenterology",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17033326/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "33776448",
+   "title": "Apatinib Combined with Irinotecan in the Treatment of Advanced Small-Cell Esophageal Carcinoma: A Case Report.",
+   "journal": "OncoTargets and therapy",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33776448/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "19820906",
+   "title": "[Neoadjuvant therapy of adenocarcinomas of the upper gastrointestinal tract. Status of radiotherapy].",
+   "journal": "Der Chirurg; Zeitschrift fur alle Gebiete der operativen Medizen",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19820906/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "12774248",
+   "title": "A pilot study of irinotecan (CPT-11) as single-agent therapy in patients with locally advanced or metastatic esophageal carcinoma.",
+   "journal": "International journal of colorectal disease",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12774248/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37664030",
+   "title": "Prognosis signature for predicting the survival and immunotherapy response in esophageal carcinoma based on cellular senescence-related genes.",
+   "journal": "Frontiers in oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37664030/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "16990856",
+   "title": "Topoisomerase I inhibitors: camptothecins and beyond.",
+   "journal": "Nature reviews. Cancer",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16990856/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "High",
+  "points": 4,
+  "support_ratio": 0.7,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 1,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "supported",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T21:00:18+00:00"
+ }
+}

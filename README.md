@@ -461,6 +461,27 @@ This work should be kept as part of the project history and dataset-selection ju
 ---
 
 
+# Phase 5: Explanations and Claim Validation
+
+Code in `src/phase5/`, full guide in `src/phase5/README.md`.
+
+For each Phase 4 candidate, a language model writes the explanation as short
+claims that cite graph facts and PubMed abstracts. Every claim is then checked
+against the knowledge graph (deterministic) and the literature (a judge whose
+quotes are verified in code), and marked supported, partially supported or
+unsupported. Only supported and partially supported claims form the explanation
+shown to the user; a High/Medium/Low confidence indicator summarises the evidence.
+Prompt-injection defenses and the two security experiments from Section 1.5.4
+(injection attack success rate, false-acceptance audit) are included.
+
+```bash
+python -m src.phase5.run --disease EFO_0000514 --limit 3   # pilot
+python -m src.phase5.run --all
+python -m pytest tests/test_phase5.py -q
+```
+
+Output: `experiments/phase5/athar_phase5.json` (copy to `ATHAR-web/backend/data/`).
+
 # Web Interface and API (ATHAR-web)
 
 Built by Rama Al-Shomali. Lives in `ATHAR-web/`.
@@ -487,9 +508,15 @@ runs or retrains the model.
 2. **Ranked candidates**: top 10 drugs with model score, known uses, shared genes and review flags.
 3. **Candidate details**: each shared gene shown as Drug → Gene ← Disease, with
    evidence score, supporting records, mechanism of action, sources and limitations.
+4. **Sign in**: every page needs an account. There is no sign-up page.
+5. **Profile**: change your own username and password.
+6. **Accounts** (admin only): create accounts with a temporary password, set roles,
+   disable, unlock or reset accounts.
+7. **Activity log** (admin only): sign-ins, failures, lockouts and account changes.
 
-Written explanations, claim validation and literature have reserved sections and
-will be filled in Phase 5.
+When `athar_phase5.json` is present, the candidate page also shows the written
+explanation, every claim with its validation status and evidence quote, the
+literature, and the overall confidence indicator.
 
 ## API
 
@@ -499,15 +526,39 @@ will be filled in Phase 5.
 | GET | `/api/diseases?search=` |
 | POST | `/api/predictions` |
 | GET | `/api/candidates/{disease_id}__{drug_id}` |
+| POST | `/api/auth/login`, `/api/auth/logout`, `/api/auth/change-password`, `/api/auth/change-username` |
+| GET | `/api/auth/me` |
+| GET, POST, PATCH | `/api/admin/users`, `/api/admin/users/{id}`, `/api/admin/users/{id}/reset-password` (admin) |
+| GET | `/api/admin/audit` (admin) |
+
+## Roles
+
+| | User | Admin |
+| --- | --- | --- |
+| Diseases, rankings, explanations, claims, literature | ✓ | ✓ |
+| Change own username and password | ✓ | ✓ |
+| Manage accounts | | ✓ |
+| Read the activity log | | ✓ |
+
+Drugs and diseases cannot be added from the website: they come from the model
+and the knowledge graph, and the website only reads those results.
 
 ## Security
 
 - Strict input validation (EFO/MONDO ID format, limit 1–10, candidate ID patterns).
-- CORS restricted to the local frontend; GET/POST only; no credentials.
-- `nosniff`, `X-Frame-Options: DENY` and `no-referrer` headers on every response.
+- Passwords hashed with Argon2id; each hash has its own random salt.
+- New and reset accounts must replace their temporary password at first sign-in.
+- Sessions: random token in an HttpOnly, Secure, SameSite=Strict cookie, 8 hours;
+  only its SHA-256 is stored, and sign-out deletes it on the server.
+- 5 wrong passwords lock an account for 15 minutes; 20 sign-in attempts per IP per
+  5 minutes; one error message for every failed sign-in.
+- Roles checked by the API on every request; an admin cannot demote or disable themselves.
+- Requests that change data from another origin are refused.
+- Audit log of sign-ins and account changes, without passwords.
+- CORS restricted to the local frontend.
+- `nosniff`, `X-Frame-Options: DENY`, `no-referrer` and `Cache-Control: no-store` on every response.
 - Frontend dependencies pinned to exact versions.
-- Before deployment: authentication, rate limiting, audit logging, and
-  prompt-injection defenses once Phase 5 connects literature and a language model.
+- Before deployment: HTTPS, and usage limits on anything that triggers Phase 5 model calls.
 
 ## Data issue found
 
@@ -525,6 +576,7 @@ cd ATHAR-web/backend
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+python -m app.create_admin      # first time only: create the first admin
 uvicorn app.main:app --reload --port 8000
 ```
 

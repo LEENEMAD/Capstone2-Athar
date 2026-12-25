@@ -1,0 +1,335 @@
+{
+ "candidate_id": "MONDO_0007254__CHEMBL343448",
+ "disease_id": "MONDO_0007254",
+ "disease_name": "breast cancer",
+ "drug_id": "CHEMBL343448",
+ "drug_name": "romidepsin",
+ "explanation": "Romidepsin inhibits HDAC1. Romidepsin inhibits HDAC2. HDAC1 is associated with breast cancer. HDAC2 is associated with breast cancer. Romidepsin is a histone deacetylase inhibitor that has shown promising results in the treatment of breast cancer.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "romidepsin",
+   "object": "HDAC1",
+   "text": "Romidepsin inhibits HDAC1.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC1 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC1 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "romidepsin",
+   "object": "HDAC2",
+   "text": "Romidepsin inhibits HDAC2.",
+   "evidence": [
+    "G3"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor HDAC2 [G3]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor HDAC2 [G3]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "HDAC1",
+   "object": "breast cancer",
+   "text": "HDAC1 is associated with breast cancer.",
+   "evidence": [
+    "G2",
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "graph: HDAC1 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HDAC1 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "HDAC2",
+   "object": "breast cancer",
+   "text": "HDAC2 is associated with breast cancer.",
+   "evidence": [
+    "G4"
+   ],
+   "status": "supported",
+   "reason": "graph: HDAC3 associated with disease [G4]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: HDAC3 associated with disease [G4]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "romidepsin",
+   "object": "breast cancer",
+   "text": "Romidepsin is a histone deacetylase inhibitor that has shown promising results in the treatment of breast cancer.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 37560925",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "37560925",
+    "quote": "These drugs have shown promising results in the treatment of multiple carcinoma including cervical cancer, T-cell lymphoma, brain cancer, and breast cancer.",
+    "detail": "mentions breast cancer and promising results"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "romidepsin",
+   "object": "breast cancer",
+   "text": "Romidepsin may be effective in treating breast cancer by inhibiting HDAC1 and HDAC2, which are associated with the disease.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37560925",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "38151817",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "36969235",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "25624882",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "26294743",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37560925",
+   "title": "Recent histone deacetylase inhibitors in cancer therapy.",
+   "journal": "Cancer",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37560925/",
+   "matched": [
+    "drug_disease",
+    "drug_gene",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "38151817",
+   "title": "The Methyltransferases METTL7A and METTL7B Confer Resistance to Thiol-Based Histone Deacetylase Inhibitors.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38151817/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "36969235",
+   "title": "Inhibition of histone deacetylases attenuates tumor progression and improves immunotherapy in breast cancer.",
+   "journal": "Frontiers in immunology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36969235/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "25624882",
+   "title": "HDAC inhibitor-induced drug resistance involving ATP-binding cassette transporters (Review).",
+   "journal": "Oncology letters",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25624882/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "26294743",
+   "title": "Differences in Expression of Key DNA Damage Repair Genes after Epigenetic-Induced BRCAness Dictate Synthetic Lethality with PARP1 Inhibition.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26294743/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28005280",
+   "title": "ABCG2/BCRP: Specific and Nonspecific Modulators.",
+   "journal": "Medicinal research reviews",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28005280/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "41422323",
+   "title": "Mechanisms of resistance to trastuzumab deruxtecan in breast cancer elucidated by multi-omic molecular profiling.",
+   "journal": "NPJ breast cancer",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41422323/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31913353",
+   "title": "ARID1A influences HDAC1/BRD4 activity, intrinsic proliferative capacity and breast cancer treatment response.",
+   "journal": "Nature genetics",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31913353/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "32013816",
+   "title": "Romidepsin (FK228), A Histone Deacetylase Inhibitor and its Analogues in Cancer Chemotherapy.",
+   "journal": "Current medicinal chemistry",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32013816/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "39950833",
+   "title": "HDAC2-Mediated METTL3 Delactylation Promotes DNA Damage Repair and Chemotherapy Resistance in Triple-Negative Breast Cancer.",
+   "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39950833/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "38890388",
+   "title": "Acetylation-dependent regulation of core spliceosome modulates hepatocellular carcinoma cassette exons and sensitivity to PARP inhibitors.",
+   "journal": "Nature communications",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38890388/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 2,
+  "support_ratio": 0.833,
+  "components": {
+   "tier": 0,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T13:18:45+00:00"
+ }
+}

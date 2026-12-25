@@ -1,0 +1,346 @@
+{
+ "candidate_id": "MONDO_0001056__CHEMBL1567",
+ "disease_id": "MONDO_0001056",
+ "disease_name": "gastric cancer",
+ "drug_id": "CHEMBL1567",
+ "drug_name": "sunitinib",
+ "explanation": "sunitinib inhibits KDR sunitinib inhibits FLT4 KDR is associated with gastric cancer FLT4 is associated with gastric cancer Sunitinib has been evaluated in phase II studies in esophagogastric cancer but appears to have only modest activity.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "sunitinib",
+   "object": "KDR",
+   "text": "sunitinib inhibits KDR",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor KDR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor KDR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "sunitinib",
+   "object": "FLT4",
+   "text": "sunitinib inhibits FLT4",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FLT4 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FLT4 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "KDR",
+   "object": "gastric cancer",
+   "text": "KDR is associated with gastric cancer",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: KDR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: KDR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "FLT4",
+   "object": "gastric cancer",
+   "text": "FLT4 is associated with gastric cancer",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: FLT4 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FLT4 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "sunitinib",
+   "object": "gastric cancer",
+   "text": "Sunitinib has been evaluated in phase II studies in esophagogastric cancer but appears to have only modest activity.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 21632459",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "21632459",
+    "quote": "The small-molecule tyrosine kinase inhibitors sunitinib and sorafenib have been evaluated in phase II studies in esophagogastric cancer but appear to have only modest activity.",
+    "detail": "directly states the claim's content"
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "sunitinib",
+   "object": "gastric cancer",
+   "text": "Combining sunitinib with other drugs, such as pterostilbene, may enhance its antitumor activity in gastric cancer.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 35409367",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "35409367",
+    "quote": "The combined use of SUN and PTE might be a new molecular-targeted therapy for gastric cancer.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "21632459",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "35409367",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The combined use of SUN and PTE might be a new molecular-targeted therapy for gastric cancer."
+     },
+     {
+      "id": "P3",
+      "pmid": "37384288",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "39051327",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "30557852",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: limited in PMID 35409367"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "21632459",
+   "title": "Targeting angiogenesis in esophagogastric adenocarcinoma.",
+   "journal": "The oncologist",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21632459/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "35409367",
+   "title": "Sunitinib and Pterostilbene Combination Treatment Exerts Antitumor Effects in Gastric Cancer via Suppression of PDZD8.",
+   "journal": "International journal of molecular sciences",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35409367/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37384288",
+   "title": "Clinical progress of anti-angiogenic targeted therapy and combination therapy for gastric cancer.",
+   "journal": "Frontiers in oncology",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37384288/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "39051327",
+   "title": "177Lu Anti-Angiogenic Radioimmunotherapy Targeting ATP Synthase in Gastric Cancer Model.",
+   "journal": "Antibodies (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39051327/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "30557852",
+   "title": "Apatinib inhibits tumor growth and angiogenesis in PNET models.",
+   "journal": "Endocrine connections",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30557852/",
+   "matched": [
+    "drug_disease",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "37591783",
+   "title": "Genomic and Transcriptomic Characterization of Gastric Cancer with Bone Metastasis.",
+   "journal": "Cancer research and treatment",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37591783/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "39477683",
+   "title": "Atractylenolide I inhibits angiogenesis and reverses sunitinib resistance in clear cell renal cell carcinoma through ATP6V0D2-mediated autophagic degradation of EPAS1/HIF2\u03b1.",
+   "journal": "Autophagy",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39477683/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31571972",
+   "title": "Personalized treatment options for thyroid cancer: current perspectives.",
+   "journal": "Pharmacogenomics and personalized medicine",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31571972/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "36092350",
+   "title": "Identification of 8-gene risk prediction signature associated with NOTCH1 in stomach adenocarcinoma based on bioinformatics analysis.",
+   "journal": "Journal of gastrointestinal oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36092350/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "26361417",
+   "title": "Contactin 1: A potential therapeutic target and biomarker in gastric cancer.",
+   "journal": "World journal of gastroenterology",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26361417/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "28423517",
+   "title": "Next generation sequencing of extraskeletal myxoid chondrosarcoma.",
+   "journal": "Oncotarget",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28423517/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "16685460",
+   "title": "Comparative integromics on VEGF family members.",
+   "journal": "International journal of oncology",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16685460/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.917,
+  "components": {
+   "tier": 1,
+   "claim_support": 2,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-10T08:14:15+00:00"
+ }
+}

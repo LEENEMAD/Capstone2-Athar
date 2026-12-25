@@ -1,0 +1,190 @@
+{
+ "candidate_id": "EFO_0003917__CHEMBL596",
+ "disease_id": "EFO_0003917",
+ "disease_name": "premature birth",
+ "drug_id": "CHEMBL596",
+ "drug_name": "fentanyl",
+ "explanation": "Fentanyl acts as an agonist on the OPRM1 gene. The mechanism of action of fentanyl is as a Mu opioid receptor agonist.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "fentanyl",
+   "object": "OPRM1",
+   "text": "Fentanyl acts as an agonist on the OPRM1 gene.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug agonist OPRM1 [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug agonist OPRM1 [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "OPRM1",
+   "object": "premature birth",
+   "text": "The OPRM1 gene is associated with premature birth.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: OPRM1 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: OPRM1 associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "mechanism",
+   "subject": "fentanyl",
+   "object": "Mu opioid receptor agonist",
+   "text": "The mechanism of action of fentanyl is as a Mu opioid receptor agonist.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "matches recorded mechanism (100% overlap)",
+   "graph_check": {
+    "result": "supports",
+    "detail": "matches recorded mechanism (100% overlap)"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "literature",
+   "subject": "fentanyl",
+   "object": "hypoglycemia",
+   "text": "Fentanyl can lower blood glucose levels in a dose-dependent manner, similar to methadone.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 23467779",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "23467779",
+    "quote": "Despite the robust decrease in blood glucose produced by methadone, a series of other mu-opioids, including morphine, fentanyl, levorphanol, oxycodone or morphine-6\u03b2-glucuronide failed to lower blood glucose levels.",
+    "detail": "Fentanyl does not lower blood glucose levels as claimed."
+   }
+  },
+  {
+   "id": "C5",
+   "type": "hypothesis",
+   "subject": "fentanyl",
+   "object": "premature birth",
+   "text": "Given the association of the OPRM1 gene with premature birth and the ability of fentanyl to modulate blood glucose levels, fentanyl may have a role in the pathogenesis of premature birth through its effects on the OPRM1 pathway.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "15071876",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "1 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C4",
+  "C5"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "15071876",
+   "title": "[Anesthetic management of three patients with myotonic dystrophy in a family].",
+   "journal": "Masui. The Japanese journal of anesthesiology",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15071876/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "23467779",
+   "title": "Methadone-induced hypoglycemia.",
+   "journal": "Cellular and molecular neurobiology",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23467779/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 1,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-07T00:33:58+00:00"
+ }
+}

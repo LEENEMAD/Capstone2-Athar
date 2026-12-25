@@ -1,0 +1,150 @@
+{
+ "candidate_id": "EFO_0002609__CHEMBL514800",
+ "disease_id": "EFO_0002609",
+ "disease_name": "juvenile idiopathic arthritis",
+ "drug_id": "CHEMBL514800",
+ "drug_name": "apremilast",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "apremilast",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Apremilast seems to be a promising option for the management of refractory juvenile idiopathic associated uveitis (JIAU) or childhood-onset chronic anterior uveitis (CAU).",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CAU, JIAU",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "apremilast",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Apremilast has also been thought to be partially effective in some refractory cases of JIAU and CAU.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: CAU, JIAU",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "apremilast",
+   "object": "juvenile idiopathic arthritis",
+   "text": "Given its promising nature and partial effectiveness, apremilast warrants further investigation for the treatment of refractory juvenile idiopathic arthritis.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37990508",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "27917631",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37990508",
+   "title": "How should we approach management of childhood onset chronic anterior uveitis refractory to adalimumab?",
+   "journal": "Expert review of clinical immunology",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37990508/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "27917631",
+   "title": "[15 years experience with biological therapy of inflammatory rheumatic diseases in Czech national register ATTRA].",
+   "journal": "Casopis lekaru ceskych",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27917631/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T19:52:13+00:00"
+ }
+}

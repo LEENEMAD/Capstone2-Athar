@@ -1,0 +1,344 @@
+{
+ "candidate_id": "EFO_0000519__CHEMBL554",
+ "disease_id": "EFO_0000519",
+ "disease_name": "glioblastoma multiforme",
+ "drug_id": "CHEMBL554",
+ "drug_name": "lapatinib",
+ "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with glioblastoma multiforme. ERBB2 is associated with glioblastoma multiforme.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "lapatinib",
+   "object": "EGFR",
+   "text": "Lapatinib inhibits EGFR.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor EGFR [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor EGFR [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "drug_gene",
+   "subject": "lapatinib",
+   "object": "ERBB2",
+   "text": "Lapatinib inhibits ERBB2.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor ERBB2 [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor ERBB2 [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "gene_disease",
+   "subject": "EGFR",
+   "object": "glioblastoma multiforme",
+   "text": "EGFR is associated with glioblastoma multiforme.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: EGFR associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: EGFR associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "ERBB2",
+   "object": "glioblastoma multiforme",
+   "text": "ERBB2 is associated with glioblastoma multiforme.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: ERBB2 associated with disease [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: ERBB2 associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "lapatinib",
+   "object": "glioblastoma multiforme",
+   "text": "A phase I/II trial of lapatinib in recurrent glioblastoma multiforme showed no significant activity, but suggested that lapatinib apparent oral clearance increased by approximately tenfold when given with EIAEDs.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "contradicted by PMID 19499221",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "19499221",
+    "quote": "Overall, lapatinib did not show significant activity in GBM patients.",
+    "detail": "The abstract states no significant activity, contradicting the claim of some activity."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "hypothesis",
+   "subject": "lapatinib",
+   "object": "glioblastoma multiforme",
+   "text": "Lapatinib may be worth investigating for glioblastoma multiforme, particularly in the context of enzyme-inducing anti-epileptic drugs, due to its increased clearance in such patients.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 19499221)",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "19499221",
+    "quote": "Overall, lapatinib did not show significant activity in GBM patients.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "19499221",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "Overall, lapatinib did not show significant activity in GBM patients."
+     },
+     {
+      "id": "P2",
+      "pmid": "41579171",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "17278710",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "27489862",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "21748051",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "5 direct studies judged separately: negative in PMID 19499221"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "19499221",
+   "title": "A phase I/II trial of GW572016 (lapatinib) in recurrent glioblastoma multiforme: clinical outcomes, pharmacokinetics and molecular correlation.",
+   "journal": "Cancer chemotherapy and pharmacology",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19499221/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "41579171",
+   "title": "Downregulation of SLC12A5 in glioblastoma multiforme: a novel prognostic biomarker associated with brain edema and radiomic features.",
+   "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41579171/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "17278710",
+   "title": "The molecular biology and immunology of glioblastoma multiforme (GBM) with the presentation of an immunotherapy protocol for a clinical trial.",
+   "journal": "Acta microbiologica et immunologica Hungarica",
+   "year": 2006,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17278710/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "27489862",
+   "title": "Durable response of glioblastoma to adjuvant therapy consisting of temozolomide and a weekly dose of AMD3100 (plerixafor), a CXCR4 inhibitor, together with lapatinib, metformin and niacinamide.",
+   "journal": "Oncoscience",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27489862/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "21748051",
+   "title": "Major Advances in the Treatment of Cancer: What does a Non-Oncologist need to know?",
+   "journal": "Sultan Qaboos University medical journal",
+   "year": 2008,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21748051/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "20129251",
+   "title": "Integrated genomic analysis identifies clinically relevant subtypes of glioblastoma characterized by abnormalities in PDGFRA, IDH1, EGFR, and NF1.",
+   "journal": "Cancer cell",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20129251/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "30258889",
+   "title": "Temozolomide resistance in glioblastoma multiforme.",
+   "journal": "Genes & diseases",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30258889/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "35027594",
+   "title": "Lapatinib as first-line treatment for muscle-invasive urothelial carcinoma in dogs.",
+   "journal": "Scientific reports",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35027594/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "34025026",
+   "title": "[Not Available].",
+   "journal": "Journal of clinical biochemistry and nutrition",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34025026/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "36169178",
+   "title": "Establishment and characteristics of GWH04, a new primary human glioblastoma cell line.",
+   "journal": "International journal of oncology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36169178/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "31548601",
+   "title": "HER2-targeted therapies - a role beyond breast cancer.",
+   "journal": "Nature reviews. Clinical oncology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31548601/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "24269963",
+   "title": "The ErbB/HER family of protein-tyrosine kinases and cancer.",
+   "journal": "Pharmacological research",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24269963/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.667,
+  "components": {
+   "tier": 0,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-05T02:56:30+00:00"
+ }
+}

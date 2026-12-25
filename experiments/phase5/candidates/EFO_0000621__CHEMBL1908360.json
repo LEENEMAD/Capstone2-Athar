@@ -1,0 +1,336 @@
+{
+ "candidate_id": "EFO_0000621__CHEMBL1908360",
+ "disease_id": "EFO_0000621",
+ "disease_name": "neuroblastoma",
+ "drug_id": "CHEMBL1908360",
+ "drug_name": "everolimus",
+ "explanation": "everolimus targets MTOR everolimus inhibits FKBP1A FKBP1A is associated with neuroblastoma",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "everolimus",
+   "object": "MTOR",
+   "text": "everolimus targets MTOR",
+   "evidence": [
+    "G2"
+   ],
+   "status": "supported",
+   "reason": "graph: drug target MTOR [G2]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug target MTOR [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "gene_disease",
+   "subject": "MTOR",
+   "object": "neuroblastoma",
+   "text": "MTOR is associated with neuroblastoma",
+   "evidence": [
+    "G2"
+   ],
+   "status": "partially_supported",
+   "reason": "graph: MTOR associated with disease [G2]; downgraded on recheck: evidence score 0.07 is below 0.10",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: MTOR associated with disease [G2]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "drug_gene",
+   "subject": "everolimus",
+   "object": "FKBP1A",
+   "text": "everolimus inhibits FKBP1A",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: drug inhibitor FKBP1A [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: drug inhibitor FKBP1A [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "gene_disease",
+   "subject": "FKBP1A",
+   "object": "neuroblastoma",
+   "text": "FKBP1A is associated with neuroblastoma",
+   "evidence": [
+    "G1"
+   ],
+   "status": "supported",
+   "reason": "graph: FKBP1A associated with disease [G1]",
+   "graph_check": {
+    "result": "supports",
+    "detail": "graph: FKBP1A associated with disease [G1]"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C5",
+   "type": "literature",
+   "subject": "everolimus",
+   "object": "neuroblastoma",
+   "text": "everolimus has shown potential in treating neuroblastoma, as evidenced by a case of dramatic response in a patient with olfactory neuroblastoma.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35733633",
+    "quote": "",
+    "detail": "The abstract does not mention everolimus or any response to everolimus in a patient with olfactory neuroblastoma."
+   }
+  },
+  {
+   "id": "C6",
+   "type": "literature",
+   "subject": "everolimus",
+   "object": "neuroblastoma",
+   "text": "everolimus can be effective in NRAS mutant neuroblastoma, as shown by in vitro studies.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NRAS",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  },
+  {
+   "id": "C7",
+   "type": "hypothesis",
+   "subject": "everolimus",
+   "object": "neuroblastoma",
+   "text": "Everolimus may be effective in treating neuroblastoma, particularly in NRAS mutant cases, due to its inhibition of MTOR and FKBP1A.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: NRAS",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "not_checked",
+    "pmid": null,
+    "quote": "",
+    "detail": "already decided"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C5",
+  "C6",
+  "C7"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35733633",
+   "title": "Dramatic response to targeted therapy in an aggressive olfactory neuroblastoma: illustrative case.",
+   "journal": "Journal of neurosurgery. Case lessons",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35733633/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "28495808",
+   "title": "Comprehensive Genomic Profiling of Esthesioneuroblastoma Reveals Additional Treatment Options.",
+   "journal": "The oncologist",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28495808/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "26821351",
+   "title": "Targeting the mTOR Complex by Everolimus in NRAS Mutant Neuroblastoma.",
+   "journal": "PloS one",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26821351/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "30274248",
+   "title": "Oncobox Bioinformatical Platform for Selecting Potentially Effective Combinations of Target Cancer Drugs Using High-Throughput Gene Expression Data.",
+   "journal": "Cancers",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30274248/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "37484811",
+   "title": "Integrated analysis of FKBP1A/SLC3A2 axis in everolimus inducing ferroptosis of breast cancer and anti-proliferation of T lymphocyte.",
+   "journal": "International journal of medical sciences",
+   "year": 2023,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37484811/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "42427600",
+   "title": "Engineering CAR T Cells for Hepatocellular Carcinoma Recurrence after Liver Transplantation.",
+   "journal": "bioRxiv : the preprint server for biology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42427600/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "33155698",
+   "title": "Molecular targeting therapies for neuroblastoma: Progress and challenges.",
+   "journal": "Medicinal research reviews",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33155698/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "33048248",
+   "title": "Neurocutaneous melanocytosis (melanosis).",
+   "journal": "Child's nervous system : ChNS : official journal of the International Society for Pediatric Neurosurgery",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33048248/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "24756805",
+   "title": "Everolimus.",
+   "journal": "Recent results in cancer research. Fortschritte der Krebsforschung. Progres dans les recherches sur le cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24756805/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "29660984",
+   "title": "Chemically Induced Degradation of Anaplastic Lymphoma Kinase (ALK).",
+   "journal": "Journal of medicinal chemistry",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29660984/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "29276047",
+   "title": "Overcoming Resistance to the THZ Series of Covalent Transcriptional CDK Inhibitors.",
+   "journal": "Cell chemical biology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29276047/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "34551970",
+   "title": "Repurposing Vandetanib plus Everolimus for the Treatment of ACVR1-Mutant Diffuse Intrinsic Pontine Glioma.",
+   "journal": "Cancer discovery",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34551970/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
+  "components": {
+   "tier": 2,
+   "claim_support": 1,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T10:06:04+00:00"
+ }
+}

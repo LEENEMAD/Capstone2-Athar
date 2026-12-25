@@ -1,0 +1,187 @@
+{
+ "candidate_id": "EFO_0000546__CHEMBL1222250",
+ "disease_id": "EFO_0000546",
+ "disease_name": "injury",
+ "drug_id": "CHEMBL1222250",
+ "drug_name": "dextrose",
+ "explanation": "Dextrose is used as a treatment for neonatal hypoglycemia, often in the form of buccal dextrose gel or intravenous dextrose.",
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "dextrose",
+   "object": "treatment for neonatal hypoglycemia",
+   "text": "Dextrose is used as a treatment for neonatal hypoglycemia, often in the form of buccal dextrose gel or intravenous dextrose.",
+   "evidence": [
+    "P1",
+    "P4"
+   ],
+   "status": "supported",
+   "reason": "supported by PMID 38618170",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "38618170",
+    "quote": "Treatment is usually initially more feeding, with buccal dextrose gel, followed by intravenous dextrose.",
+    "detail": "The abstract directly states the use of buccal dextrose gel as a treatment for neonatal hypoglycemia."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "dextrose",
+   "object": "risk of extravasation",
+   "text": "Dextrose solutions can cause extravasation, a potential complication associated with intravenous therapy administration.",
+   "evidence": [
+    "P3"
+   ],
+   "status": "unsupported",
+   "reason": "supported by PMID 24714850; discarded on recheck: quote names neither subject nor object",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "supports",
+    "pmid": "24714850",
+    "quote": "Extravasation is a potential complication associated with intravenous therapy administration.",
+    "detail": "Directly states the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Extravasation is a potential complication associated with intravenous therapy administration."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "dextrose",
+   "object": "injury",
+   "text": "Given dextrose's role in treating neonatal hypoglycemia and its potential to cause extravasation, dextrose may be worth investigating for its protective effects against injury in neonates.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "38618170",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "34508830",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "24714850",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "34353586",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "38618170",
+   "title": "Neonatal hypoglycaemia.",
+   "journal": "BMJ medicine",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38618170/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "34508830",
+   "title": "Hypertonic Saline for Hyponatremia: Meeting Goals and Avoiding Harm.",
+   "journal": "American journal of kidney diseases : the official journal of the National Kidney Foundation",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34508830/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "24714850",
+   "title": "Extravasation of Noncytotoxic Drugs: A Review of the Literature.",
+   "journal": "The Annals of pharmacotherapy",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24714850/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "34353586",
+   "title": "The Term Newborn: Hypoglycemia.",
+   "journal": "Clinics in perinatology",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34353586/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 0,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T08:06:50+00:00"
+ }
+}

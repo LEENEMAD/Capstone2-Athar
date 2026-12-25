@@ -1,0 +1,100 @@
+{
+  "purpose": "EXPERIMENTAL: grouped validation of added mechanistic overlap; not a clinical metric",
+  "split": "validation",
+  "no_test_used": true,
+  "method": "Original locked blend + w * standardized training-graph mechanism overlap",
+  "weights_tested": [
+    0.0,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "disease_group_folds": 5,
+  "fold_seed": 42,
+  "leakage_check": {
+    "checked_validation_queries": 1960,
+    "direct_training_edge_overlap": 0
+  },
+  "baseline_locked_validation_config": {
+    "queries": 1960,
+    "MRR": 0.24091014472993655,
+    "Hits@1": 0.16377551020408163,
+    "Hits@3": 0.2576530612244898,
+    "Hits@10": 0.39183673469387753,
+    "MeanRank": 157.940306122449,
+    "MedianRank": 21.0
+  },
+  "baseline_recomputed": {
+    "queries": 1960,
+    "MRR": 0.240913872331823,
+    "Hits@1": 0.16377551020408163,
+    "Hits@3": 0.2576530612244898,
+    "Hits@10": 0.39183673469387753,
+    "median_rank": 21.0
+  },
+  "candidate_grouped_cv": {
+    "queries": 1960,
+    "MRR": 0.2446913026286662,
+    "Hits@1": 0.16479591836734694,
+    "Hits@3": 0.2602040816326531,
+    "Hits@10": 0.40153061224489794,
+    "median_rank": 20.5
+  },
+  "delta_MRR_cv_minus_baseline": 0.003777430296843215,
+  "paired_disease_bootstrap_delta_MRR_95CI": [
+    -0.0004933541909132324,
+    0.00807304518358397
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "validation_queries": 312,
+      "diseases": 157,
+      "selected_weight": 0.02,
+      "baseline_MRR": 0.25418389772906075,
+      "candidate_MRR": 0.2556713940143266
+    },
+    {
+      "fold": 2,
+      "validation_queries": 433,
+      "diseases": 157,
+      "selected_weight": 0.02,
+      "baseline_MRR": 0.21617948552392036,
+      "candidate_MRR": 0.2158563882726322
+    },
+    {
+      "fold": 3,
+      "validation_queries": 384,
+      "diseases": 157,
+      "selected_weight": 0.02,
+      "baseline_MRR": 0.24060112278547843,
+      "candidate_MRR": 0.24152267153885007
+    },
+    {
+      "fold": 4,
+      "validation_queries": 396,
+      "diseases": 157,
+      "selected_weight": 0.02,
+      "baseline_MRR": 0.25163651760287575,
+      "candidate_MRR": 0.25607611412946857
+    },
+    {
+      "fold": 5,
+      "validation_queries": 435,
+      "diseases": 157,
+      "selected_weight": 0.02,
+      "baseline_MRR": 0.24653150419927838,
+      "candidate_MRR": 0.25795129892293833
+    }
+  ],
+  "all_validation_fit_best_weight_optimistic": 0.02,
+  "all_validation_fit_MRR_optimistic": 0.2446913026286662,
+  "limitations": [
+    "Original blend weights were chosen on this same validation set; CV is not fully independent.",
+    "Mechanistic overlap is a graph heuristic, not evidence of efficacy.",
+    "Raw graph-source provenance and independent disease links were not externally audited.",
+    "New weight cannot be called better without independent external/prospective evaluation."
+  ]
+}

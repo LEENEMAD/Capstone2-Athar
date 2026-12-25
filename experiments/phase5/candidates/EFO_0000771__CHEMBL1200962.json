@@ -1,0 +1,150 @@
+{
+ "candidate_id": "EFO_0000771__CHEMBL1200962",
+ "disease_id": "EFO_0000771",
+ "disease_name": "bacterial disease",
+ "drug_id": "CHEMBL1200962",
+ "drug_name": "cefepime",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "cefepime",
+   "object": "Klebsiella pneumoniae",
+   "text": "Cefepime showed sensitivity against Klebsiella pneumoniae, but was multidrug resistant to ceftazidime, ampicillin, rifampicin, ceftriaxone, trimethoprim-sulfamethoxazole, cefixime, and cefepime.",
+   "evidence": [
+    "P2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "42045333",
+    "quote": "",
+    "detail": "abstract does not mention cefepime sensitivity against Klebsiella pneumoniae"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "cefepime",
+   "object": "Salmonella",
+   "text": "Cefepime had the lowest resistance rate among the antibiotics tested, with only 1.9% of Salmonella isolates being resistant.",
+   "evidence": [
+    "P1"
+   ],
+   "status": "partially_supported",
+   "reason": "partly supported by PMID 33178296",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "33178296",
+    "quote": "The highest sensitivity was observed against imipenem, meropenem, and cefepime with 1.7%, 1.4%, and 1.9% of all isolates being resistant, respectively.",
+    "detail": "The abstract mentions cefepime's resistance rate but does not provide a direct comparison with other antibiotics."
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "cefepime",
+   "object": "bacterial disease",
+   "text": "Given cefepime's low resistance rate against Salmonella and its sensitivity against Klebsiella pneumoniae, cefepime may be worth investigating for treating bacterial diseases caused by these pathogens.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 33178296",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "33178296",
+    "quote": "The highest sensitivity was observed against imipenem, meropenem, and cefepime with 1.7%, 1.4%, and 1.9% of all isolates being resistant, respectively.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "33178296",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The highest sensitivity was observed against imipenem, meropenem, and cefepime with 1.7%, 1.4%, and 1.9% of all isolates being resistant, respectively."
+     },
+     {
+      "id": "P2",
+      "pmid": "42045333",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: limited in PMID 33178296"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "33178296",
+   "title": "Antibiotic resistance profiles of Salmonella serotypes isolated from animals in Iran: a meta-analysis.",
+   "journal": "Iranian journal of veterinary research",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33178296/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "42045333",
+   "title": "Molecular characterization and pathogenicity of Klebsiella pneumoniae species complex associated with mass mortality of Oncorhynchus mykiss in the Ladakh trans-himalayas.",
+   "journal": "Scientific reports",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42045333/",
+   "matched": [
+    "drug_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:7b",
+  "provider": "ollama",
+  "prompt_version": "d155df6d1bf8",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-11-06T13:55:25+00:00"
+ }
+}
