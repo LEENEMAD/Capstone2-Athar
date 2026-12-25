@@ -4,7 +4,7 @@
  "disease_name": "pneumonia",
  "drug_id": "CHEMBL1449",
  "drug_name": "ticarcillin",
- "explanation": "Ticarcillin is effective in the treatment of bacteremia, with 87% of patients responding favorably when treated with ticarcillin and tobramycin for bacteremia. Given ticarcillin's efficacy and safety profile in treating pneumonia and bacteremia, it may be worth investigating ticarcillin for the treatment of pneumonia in patients who are not neutropenic.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,9 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +185,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

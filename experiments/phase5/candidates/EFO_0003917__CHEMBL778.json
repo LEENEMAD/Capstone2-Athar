@@ -4,7 +4,7 @@
  "disease_name": "premature birth",
  "drug_id": "CHEMBL778",
  "drug_name": "dexmedetomidine",
- "explanation": "Dexmedetomidine is a potent neuroprotector that acts by stimulating the alpha(2) adrenoceptors and may be relevant to some forms of neonatal brain injury. Dexmedetomidine reduces the size of ibotenate-induced lesions in the cortex and white matter of five-day-old mice. Dexmedetomidine may reduce brain injury in premature infants by protecting neurons from excitotoxic damage.",
+ "explanation": "Dexmedetomidine is a potent neuroprotector that acts by stimulating the alpha(2) adrenoceptors and may be relevant to some forms of neonatal brain injury. Dexmedetomidine reduces the size of ibotenate-induced lesions in the cortex and white matter of five-day-old mice.",
  "claims": [
   {
    "id": "C1",
@@ -80,7 +80,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -109,7 +111,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

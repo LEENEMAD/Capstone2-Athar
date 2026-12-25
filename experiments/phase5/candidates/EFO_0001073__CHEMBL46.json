@@ -4,7 +4,7 @@
  "disease_name": "obesity",
  "drug_id": "CHEMBL46",
  "drug_name": "ondansetron",
- "explanation": "Ondansetron targets HTR1A. HTR1A is associated with obesity. Ondansetron targets OPRM1. OPRM1 is associated with obesity. Ondansetron is used perioperatively in adolescents with obesity.",
+ "explanation": "Ondansetron targets HTR1A. Ondansetron targets OPRM1. OPRM1 is associated with obesity.",
  "claims": [
   {
    "id": "C1",
@@ -39,8 +39,8 @@
     "P1",
     "P7"
    ],
-   "status": "supported",
-   "reason": "graph: HTR1A associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: HTR1A associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: HTR1A associated with disease [G1]"
@@ -50,6 +50,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -106,8 +109,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 32107710",
+   "status": "unsupported",
+   "reason": "supported by PMID 32107710; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -117,6 +120,9 @@
     "pmid": "32107710",
     "quote": "Additionally, all patients were given fentanyl, ondansetron, morphine, and acetaminophen perioperatively.",
     "detail": "The abstract directly states that ondansetron was given perioperatively to adolescents undergoing bariatric surgery."
+   },
+   "recheck": {
+    "off_target_quote": "Additionally, all patients were given fentanyl, ondansetron, morphine, and acetaminophen perioperatively."
    }
   },
   {
@@ -178,6 +184,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -316,12 +324,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.833,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.583,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

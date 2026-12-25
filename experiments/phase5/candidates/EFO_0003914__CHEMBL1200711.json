@@ -4,7 +4,7 @@
  "disease_name": "atherosclerosis",
  "drug_id": "CHEMBL1200711",
  "drug_name": "omega-3-acid ethyl esters",
- "explanation": "Omega-3 acid ethyl esters have shown promise in the prevention and management of atherosclerosis. Omega-3 acid ethyl esters are gaining attention for their antioxidant, anti-inflammatory, and cardioprotective effects, offering safer alternatives to synthetic drugs. Further investigation of omega-3 acid ethyl esters for their potential in reducing atherosclerosis progression and improving cardiovascular outcomes is warranted.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -17,8 +17,8 @@
     "P3",
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 41941296",
+   "status": "unsupported",
+   "reason": "supported by PMID 41941296; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -28,6 +28,9 @@
     "pmid": "41941296",
     "quote": "Compounds including exopolysaccharides, sulfated polysaccharides, phlorotannins, eicosapentaenoic acid, saringosterol, alginate, \u03b2- cryptoxanthin, macrolactin A, astaxanthin, and echinochrome A demonstrated significant antioxidant, lipid-lowering, anti-inflammatory, and vascular-protective actions in preclinical models.",
     "detail": "The abstract mentions that omega-3 acid ethyl esters have demonstrated significant actions in preclinical models, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Compounds including exopolysaccharides, sulfated polysaccharides, phlorotannins, eicosapentaenoic acid, saringosterol, alginate, \u03b2- cryptoxanthin, macrolactin A, astaxanthin, and echinochrome A demonstrated significant antioxidant, lipid-lowering, anti-inflammatory, and vascular-protective actions i"
    }
   },
   {
@@ -39,8 +42,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 41941296",
+   "status": "unsupported",
+   "reason": "supported by PMID 41941296; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -50,6 +53,9 @@
     "pmid": "41941296",
     "quote": "Compounds including exopolysaccharides, sulfated polysaccharides, phlorotannins, eicosapentaenoic acid, saringosterol, alginate, \u03b2- cryptoxanthin, macrolactin A, astaxanthin, and echinochrome A demonstrated significant antioxidant, lipid-lowering, anti-inflammatory, and vascular-protective actions in preclinical models.",
     "detail": "Abstract mentions omega-3-acid ethyl esters as a compound with cardioprotective effects, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Compounds including exopolysaccharides, sulfated polysaccharides, phlorotannins, eicosapentaenoic acid, saringosterol, alginate, \u03b2- cryptoxanthin, macrolactin A, astaxanthin, and echinochrome A demonstrated significant antioxidant, lipid-lowering, anti-inflammatory, and vascular-protective actions i"
    }
   },
   {
@@ -110,7 +116,11 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -170,12 +180,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -183,7 +193,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

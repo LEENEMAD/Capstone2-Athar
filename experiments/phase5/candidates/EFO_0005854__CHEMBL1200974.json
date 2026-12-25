@@ -4,7 +4,7 @@
  "disease_name": "allergic rhinitis",
  "drug_id": "CHEMBL1200974",
  "drug_name": "carbinoxamine",
- "explanation": "Carbinoxamine antagonizes the HRH1 receptor. HRH1 is associated with allergic rhinitis. Carbinoxamine is an antihistamine used to treat allergic rhinitis.",
+ "explanation": "Carbinoxamine antagonizes the HRH1 receptor. HRH1 is associated with allergic rhinitis.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 9270",
+   "status": "unsupported",
+   "reason": "supported by PMID 9270; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "9270",
     "quote": "Their use is frequently accompanied by undesirable side-effects, notably CNS depression, dryness of mucous membranes, and gastrointestinal effects.",
     "detail": "The abstract directly states that antihistamines, including carbinoxamine, are used to treat allergic rhinitis."
+   },
+   "recheck": {
+    "off_target_quote": "Their use is frequently accompanied by undesirable side-effects, notably CNS depression, dryness of mucous membranes, and gastrointestinal effects."
    }
   },
   {
@@ -133,6 +136,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -173,12 +177,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

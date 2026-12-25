@@ -4,7 +4,7 @@
  "disease_name": "endometrial carcinoma",
  "drug_id": "CHEMBL11359",
  "drug_name": "cisplatin",
- "explanation": "Cisplatin has shown significant activity in the treatment of endometrial carcinoma, with carboplatin (28% response) and ifosfamide (30%) also showing promise, but with significant side effects. Cisplatin-based regimens have been successful in the treatment of ovarian cancer, and their role in endometrial cancer remains controversial.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 2856338",
+   "status": "unsupported",
+   "reason": "supported by PMID 2856338; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "2856338",
     "quote": "In cervix carcinoma, trials have documented significant activity for the new drugs, carboplatin (28% response) and ifosfamide (30%), but each has significant side effects.",
     "detail": "Abstract reports significant activity for carboplatin and ifosfamide in cervix carcinoma, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "In cervix carcinoma, trials have documented significant activity for the new drugs, carboplatin (28% response) and ifosfamide (30%), but each has significant side effects."
    }
   },
   {
@@ -72,6 +75,8 @@
   }
  ],
  "flagged_claims": [
+  "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -133,12 +138,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -146,7 +151,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

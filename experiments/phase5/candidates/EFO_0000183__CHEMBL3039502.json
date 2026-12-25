@@ -4,7 +4,7 @@
  "disease_name": "Hodgkins lymphoma",
  "drug_id": "CHEMBL3039502",
  "drug_name": "duvelisib",
- "explanation": "Duvelisib inhibits PIK3CD. Duvelisib inhibits PIK3CG. PIK3CD is associated with Hodgkins lymphoma. PIK3CG is associated with Hodgkins lymphoma. Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax, which may have implications for Hodgkins lymphoma.",
+ "explanation": "Duvelisib inhibits PIK3CD. Duvelisib inhibits PIK3CG. PIK3CD is associated with Hodgkins lymphoma. Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax, which may have implications for Hodgkins lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: PIK3CG associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: PIK3CG associated with disease [G2]; downgraded on recheck: evidence score 0.07 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PIK3CG associated with disease [G2]"
@@ -92,6 +92,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
    }
   },
   {
@@ -183,6 +186,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5",
   "C7"
  ],
@@ -291,7 +295,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.714,
+  "support_ratio": 0.643,
   "components": {
    "tier": 1,
    "claim_support": 1,

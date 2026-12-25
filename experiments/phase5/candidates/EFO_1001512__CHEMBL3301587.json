@@ -4,7 +4,7 @@
  "disease_name": "endometrial carcinoma",
  "drug_id": "CHEMBL3301587",
  "drug_name": "durvalumab",
- "explanation": "Durvalumab inhibits CD274. CD274 is associated with endometrial carcinoma. Durvalumab may be effective in treating endometrial carcinoma, especially in mismatch repair proficient cases.",
+ "explanation": "Durvalumab inhibits CD274. CD274 is associated with endometrial carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -147,7 +147,8 @@
  ],
  "flagged_claims": [
   "C3",
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -242,7 +243,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

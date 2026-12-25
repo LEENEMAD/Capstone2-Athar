@@ -4,7 +4,7 @@
  "disease_name": "kidney cancer",
  "drug_id": "CHEMBL1201752",
  "drug_name": "ixabepilone",
- "explanation": "Ixabepilone inhibits TUBB3. TUBB3 is associated with kidney cancer. Ixabepilone inhibits TUBB6. TUBB6 is associated with kidney cancer. Ixabepilone's mechanism is a tubulin inhibitor. Ixabepilone was evaluated in a randomized phase II trial for platinum-resistant or refractory ovarian cancer, showing improved progression-free survival and overall survival.",
+ "explanation": "Ixabepilone inhibits TUBB3. TUBB3 is associated with kidney cancer. Ixabepilone inhibits TUBB6. TUBB6 is associated with kidney cancer. Ixabepilone's mechanism is a tubulin inhibitor.",
  "claims": [
   {
    "id": "C1",
@@ -125,8 +125,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 35149854",
+   "status": "unsupported",
+   "reason": "supported by PMID 35149854; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -136,6 +136,9 @@
     "pmid": "35149854",
     "quote": "IXA + BEV is a well-tolerated, effective combination for platinum/taxane-resistant ovarian cancer that extends PFS and likely OS relative to IXA monotherapy.",
     "detail": "Abstract directly states improved progression-free survival and overall survival for ixabepilone in combination with bevacizumab."
+   },
+   "recheck": {
+    "off_target_quote": "IXA + BEV is a well-tolerated, effective combination for platinum/taxane-resistant ovarian cancer that extends PFS and likely OS relative to IXA monotherapy."
    }
   },
   {
@@ -161,6 +164,7 @@
   }
  ],
  "flagged_claims": [
+  "C6",
   "C7"
  ],
  "literature": [
@@ -201,11 +205,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.857,
+  "points": 2,
+  "support_ratio": 0.714,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

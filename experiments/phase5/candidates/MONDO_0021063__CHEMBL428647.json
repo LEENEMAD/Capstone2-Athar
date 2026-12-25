@@ -4,7 +4,7 @@
  "disease_name": "malignant colon neoplasm",
  "drug_id": "CHEMBL428647",
  "drug_name": "paclitaxel",
- "explanation": "Paclitaxel inhibits TUBB3, a gene associated with malignant colon neoplasm. TUBB3 is associated with malignant colon neoplasm.",
+ "explanation": "Paclitaxel inhibits TUBB3, a gene associated with malignant colon neoplasm.",
  "claims": [
   {
    "id": "C1",
@@ -42,8 +42,8 @@
     "G7",
     "G8"
    ],
-   "status": "supported",
-   "reason": "graph: TUBB3 associated with disease [G3]",
+   "status": "partially_supported",
+   "reason": "graph: TUBB3 associated with disease [G3]; downgraded on recheck: evidence score 0.10 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: TUBB3 associated with disease [G3]"
@@ -53,6 +53,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.10 is below 0.10"
    }
   },
   {
@@ -122,6 +125,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C4",
   "C5"
@@ -198,7 +202,7 @@
  "confidence": {
   "level": "Low",
   "points": 2,
-  "support_ratio": 0.4,
+  "support_ratio": 0.3,
   "components": {
    "tier": 2,
    "claim_support": 0,

@@ -4,7 +4,7 @@
  "disease_name": "follicular lymphoma",
  "drug_id": "CHEMBL11359",
  "drug_name": "cisplatin",
- "explanation": "Cisplatin may be effective in treating follicular lymphoma due to its use in combination therapies with other drugs.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -103,7 +103,8 @@
  ],
  "flagged_claims": [
   "C1",
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -165,7 +166,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

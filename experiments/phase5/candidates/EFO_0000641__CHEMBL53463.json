@@ -4,7 +4,7 @@
  "disease_name": "papillary thyroid carcinoma",
  "drug_id": "CHEMBL53463",
  "drug_name": "doxorubicin",
- "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha. TOP2A is associated with papillary thyroid carcinoma. The mechanism of action of doxorubicin involves DNA topoisomerase II alpha inhibition.",
+ "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
     "G1",
     "P5"
    ],
-   "status": "supported",
-   "reason": "graph: TOP2A associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: TOP2A associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: TOP2A associated with disease [G1]"
@@ -49,6 +49,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -139,6 +142,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C3",
   "C4",
   "C5",
   "C6"
@@ -248,7 +253,7 @@
  "confidence": {
   "level": "Low",
   "points": 2,
-  "support_ratio": 0.417,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
    "claim_support": 0,
@@ -258,7 +263,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "HIV infection",
  "drug_id": "CHEMBL2108738",
  "drug_name": "nivolumab",
- "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with HIV infection.",
+ "explanation": "Nivolumab inhibits PDCD1.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: PDCD1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: PDCD1 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PDCD1 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C4",
   "C5"
@@ -262,7 +266,7 @@
  "confidence": {
   "level": "Low",
   "points": 0,
-  "support_ratio": 0.4,
+  "support_ratio": 0.3,
   "components": {
    "tier": 0,
    "claim_support": 0,

@@ -4,7 +4,7 @@
  "disease_name": "breast cancer",
  "drug_id": "CHEMBL514",
  "drug_name": "lomustine",
- "explanation": "Lomustine inhibits the enzyme CYP2D6. Lomustine inhibits the enzyme CYP3A4. CYP2D6 is associated with breast cancer. Lomustine can increase the clearance of vincristine, a chemotherapy drug used in breast cancer treatment.",
+ "explanation": "Lomustine inhibits the enzyme CYP2D6. Lomustine inhibits the enzyme CYP3A4. CYP2D6 is associated with breast cancer.",
  "claims": [
   {
    "id": "C1",
@@ -177,6 +177,7 @@
  ],
  "flagged_claims": [
   "C4",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -327,7 +328,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

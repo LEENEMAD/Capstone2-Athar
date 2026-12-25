@@ -4,7 +4,7 @@
  "disease_name": "atherosclerosis",
  "drug_id": "CHEMBL24",
  "drug_name": "atenolol",
- "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with atherosclerosis. Atenolol has no clear benefit in reducing cardiovascular morbidity and mortality in hypertension, as shown in recent meta-analyses. A study found that ADRB1 haplotype variation is associated with mortality risk, and beta-blockers may be preferred in subgroups of patients defined by ADRB1 or ADRB2 polymorphisms.",
+ "explanation": "Atenolol antagonizes ADRB1. Atenolol has no clear benefit in reducing cardiovascular morbidity and mortality in hypertension, as shown in recent meta-analyses.",
  "claims": [
   {
    "id": "C1",
@@ -40,8 +40,8 @@
     "G3",
     "P11"
    ],
-   "status": "supported",
-   "reason": "graph: ADRB1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: ADRB1 associated with disease [G1]; downgraded on recheck: evidence score 0.07 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: ADRB1 associated with disease [G1]"
@@ -51,6 +51,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
    }
   },
   {
@@ -84,8 +87,8 @@
    "evidence": [
     "P12"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 18615004",
+   "status": "unsupported",
+   "reason": "supported by PMID 18615004; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -95,6 +98,9 @@
     "pmid": "18615004",
     "quote": "ADRB1 haplotype variation is associated with mortality risk, and beta-blockers may be preferred in subgroups of patients defined by ADRB1 or ADRB2 polymorphisms.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "off_target_quote": "ADRB1 haplotype variation is associated with mortality risk, and beta-blockers may be preferred in subgroups of patients defined by ADRB1 or ADRB2 polymorphisms."
    }
   },
   {
@@ -156,6 +162,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -295,11 +303,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "points": 2,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1

@@ -4,7 +4,7 @@
  "disease_name": "bone fracture",
  "drug_id": "CHEMBL79",
  "drug_name": "lidocaine",
- "explanation": "Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 4 (SCN4A). Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 2 (SCN2A). Lidocaine was compared to pethidine for pain management in femoral bone fracture patients, showing a reduction in pain levels after one hour. Given lidocaine's role as a sodium channel blocker and its efficacy in managing pain in bone fracture-related conditions, it may be worth investigating lidocaine for its potential in managing bone fracture pain and recovery.",
+ "explanation": "Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 4 (SCN4A). Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 2 (SCN2A). Lidocaine was compared to pethidine for pain management in femoral bone fracture patients, showing a reduction in pain levels after one hour.",
  "claims": [
   {
    "id": "C1",
@@ -153,7 +153,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -260,7 +261,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+  "kept 5 of 6 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

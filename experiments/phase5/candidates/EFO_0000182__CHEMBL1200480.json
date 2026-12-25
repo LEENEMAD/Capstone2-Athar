@@ -4,7 +4,7 @@
  "disease_name": "hepatocellular carcinoma",
  "drug_id": "CHEMBL1200480",
  "drug_name": "octreotide",
- "explanation": "Octreotide acts as an agonist on SSTR2. Octreotide acts as an agonist on SSTR5. SSTR2 is associated with hepatocellular carcinoma. Octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma. Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells. Octreotide may be effective in treating hepatocellular carcinoma by targeting somatostatin receptors, particularly SSTR2 and SSTR5, leading to cell cycle arrest and apoptosis.",
+ "explanation": "Octreotide acts as an agonist on SSTR2. Octreotide acts as an agonist on SSTR5. SSTR2 is associated with hepatocellular carcinoma. Octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma. Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells.",
  "claims": [
   {
    "id": "C1",
@@ -176,7 +176,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -303,7 +305,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "mesothelioma",
  "drug_id": "CHEMBL1201585",
  "drug_name": "trastuzumab",
- "explanation": "Trastuzumab inhibits ERBB2. ERBB2 is associated with mesothelioma. Trastuzumab has shown synergistic effects with cisplatin in mesothelioma cell lines. Trastuzumab has been used in orthotopic models of mesothelioma for imaging purposes.",
+ "explanation": "Trastuzumab inhibits ERBB2. Trastuzumab has shown synergistic effects with cisplatin in mesothelioma cell lines. Trastuzumab has been used in orthotopic models of mesothelioma for imaging purposes.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: ERBB2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: ERBB2 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: ERBB2 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
    }
   },
   {
@@ -116,6 +119,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C5"
  ],
  "literature": [
@@ -210,12 +214,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

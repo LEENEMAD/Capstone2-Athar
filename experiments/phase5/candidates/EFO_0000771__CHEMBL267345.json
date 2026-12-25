@@ -4,7 +4,7 @@
  "disease_name": "bacterial disease",
  "drug_id": "CHEMBL267345",
  "drug_name": "amphotericin b",
- "explanation": "Amphotericin B interacts with CYP3A4. CYP3A4 is associated with bacterial disease.",
+ "explanation": "Amphotericin B interacts with CYP3A4.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: CYP3A4 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: CYP3A4 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CYP3A4 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
    }
   },
   {
@@ -95,6 +98,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C4"
  ],
@@ -135,12 +139,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.375,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

@@ -4,7 +4,7 @@
  "disease_name": "Langerhans Cell Histiocytosis",
  "drug_id": "CHEMBL44657",
  "drug_name": "etoposide",
- "explanation": "Etoposide inhibits PTGS2. Etoposide inhibits PTGS1. PTGS2 is associated with Langerhans Cell Histiocytosis. PTGS1 is associated with Langerhans Cell Histiocytosis. Etoposide is the most effective monochemotherapy for resistant single system Langerhans Cell Histiocytosis. Langerhans Cell Histiocytosis is associated with a high prevalence of hematologic and solid malignancies, possibly due to treatment with etoposide. Etoposide may be worth investigating for Langerhans Cell Histiocytosis due to its association with PTGS2 and PTGS1, and its effectiveness as a monochemotherapy.",
+ "explanation": "Etoposide inhibits PTGS2. Etoposide inhibits PTGS1. Etoposide is the most effective monochemotherapy for resistant single system Langerhans Cell Histiocytosis. Langerhans Cell Histiocytosis is associated with a high prevalence of hematologic and solid malignancies, possibly due to treatment with etoposide. Etoposide may be worth investigating for Langerhans Cell Histiocytosis due to its association with PTGS2 and PTGS1, and its effectiveness as a monochemotherapy.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: PTGS2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: PTGS2 associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PTGS2 associated with disease [G1]"
@@ -70,6 +70,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: PTGS1 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: PTGS1 associated with disease [G2]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PTGS1 associated with disease [G2]"
@@ -92,6 +95,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -175,7 +181,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -204,7 +213,7 @@
  "confidence": {
   "level": "High",
   "points": 5,
-  "support_ratio": 1.0,
+  "support_ratio": 0.857,
   "components": {
    "tier": 2,
    "claim_support": 2,

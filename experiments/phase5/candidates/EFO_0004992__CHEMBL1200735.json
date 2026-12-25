@@ -4,7 +4,7 @@
  "disease_name": "Otitis media",
  "drug_id": "CHEMBL1200735",
  "drug_name": "moxifloxacin",
- "explanation": "Moxifloxacin was effective in treating a brain abscess secondary to otitis media with Ureaplasma parvum in a patient with granulomatosis with polyangiitis. Moxifloxacin may be effective in treating otitis media, especially in cases involving Ureaplasma parvum or in immunocompromised patients.",
+ "explanation": "Moxifloxacin was effective in treating a brain abscess secondary to otitis media with Ureaplasma parvum in a patient with granulomatosis with polyangiitis.",
  "claims": [
   {
    "id": "C1",
@@ -104,7 +104,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -166,7 +167,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

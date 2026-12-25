@@ -4,7 +4,7 @@
  "disease_name": "systemic lupus erythematosus",
  "drug_id": "CHEMBL1201587",
  "drug_name": "alemtuzumab",
- "explanation": "Alemtuzumab is another proposition for lupus therapy. Alemtuzumab may be worth investigating for systemic lupus erythematosus due to its potential to disrupt B-T cell collaboration and induce rapid clinical improvement in refractory cases.",
+ "explanation": "Alemtuzumab is another proposition for lupus therapy.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

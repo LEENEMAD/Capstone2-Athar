@@ -4,7 +4,7 @@
  "disease_name": "sinusitis",
  "drug_id": "CHEMBL4",
  "drug_name": "ofloxacin",
- "explanation": "Ofloxacin is associated with SLC22A4, a transporter gene. Ofloxacin is associated with SLC22A5, a transporter gene. Ofloxacin has been approved for the treatment of acute and chronic sinusitis. Given ofloxacin's known efficacy in treating sinusitis and its association with transporters involved in drug absorption, ofloxacin may be effective in treating sinusitis through its interaction with these transporters.",
+ "explanation": "Ofloxacin is associated with SLC22A4, a transporter gene. Ofloxacin is associated with SLC22A5, a transporter gene. Ofloxacin has been approved for the treatment of acute and chronic sinusitis.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -208,7 +209,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

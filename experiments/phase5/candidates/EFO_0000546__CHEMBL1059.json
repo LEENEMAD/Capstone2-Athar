@@ -4,7 +4,7 @@
  "disease_name": "injury",
  "drug_id": "CHEMBL1059",
  "drug_name": "pregabalin",
- "explanation": "Pregabalin modulates CACNA2D1, a calcium voltage-gated channel auxiliary subunit. CACNA2D1 is associated with injury. Pregabalin is a first-line therapy for neuropathic pain, along with gabapentinoids. Given pregabalin's modulation of CACNA2D1 and its effectiveness in treating neuropathic pain, it may be worth investigating pregabalin for its potential in managing injury-related neuropathic symptoms.",
+ "explanation": "Pregabalin modulates CACNA2D1, a calcium voltage-gated channel auxiliary subunit. CACNA2D1 is associated with injury. Pregabalin is a first-line therapy for neuropathic pain, along with gabapentinoids.",
  "claims": [
   {
    "id": "C1",
@@ -132,7 +132,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -249,7 +250,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "esophageal carcinoma",
  "drug_id": "CHEMBL4297840",
  "drug_name": "tislelizumab",
- "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with esophageal carcinoma. Tislelizumab may be effective in improving survival and pathologic complete response in esophageal carcinoma patients.",
+ "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with esophageal carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -155,7 +155,8 @@
  ],
  "flagged_claims": [
   "C3",
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -272,7 +273,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

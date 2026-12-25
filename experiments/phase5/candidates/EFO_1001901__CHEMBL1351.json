@@ -4,7 +4,7 @@
  "disease_name": "neuroendocrine neoplasm",
  "drug_id": "CHEMBL1351",
  "drug_name": "carboplatin",
- "explanation": "Given its established use in treating neuroendocrine neoplasms, particularly in combination with etoposide, carboplatin warrants further investigation for its potential as a therapeutic agent in neuroendocrine neoplasm.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -110,7 +110,8 @@
  ],
  "flagged_claims": [
   "C1",
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -184,7 +185,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

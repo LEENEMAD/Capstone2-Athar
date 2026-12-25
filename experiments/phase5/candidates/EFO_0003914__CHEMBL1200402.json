@@ -4,7 +4,7 @@
  "disease_name": "atherosclerosis",
  "drug_id": "CHEMBL1200402",
  "drug_name": "amlodipine",
- "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit. CACNA1C is associated with atherosclerosis. Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings. Combining amlodipine with statins may have an additive or synergic effect on inhibiting the progression of established coronary atherosclerosis. Amlodipine may be worth investigating for its potential to inhibit the progression of atherosclerosis by targeting CACNA1C and other calcium voltage-gated channels.",
+ "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit. CACNA1C is associated with atherosclerosis. Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings. Combining amlodipine with statins may have an additive or synergic effect on inhibiting the progression of established coronary atherosclerosis.",
  "claims": [
   {
    "id": "C1",
@@ -168,7 +168,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -284,7 +286,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "urothelial carcinoma",
  "drug_id": "CHEMBL1201827",
  "drug_name": "panitumumab",
- "explanation": "Panitumumab inhibits EGFR. EGFR is associated with urothelial carcinoma. Panitumumab in combination with standard chemotherapy did not show improved efficacy in advanced urothelial cancer.",
+ "explanation": "Panitumumab inhibits EGFR. EGFR is associated with urothelial carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 33753043",
+   "status": "unsupported",
+   "reason": "supported by PMID 33753043; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "33753043",
     "quote": "dd-MVAC+Pmab was associated with more serious adverse events and no improvement in efficacy outcomes.",
     "detail": "The abstract directly states no improvement in efficacy outcomes."
+   },
+   "recheck": {
+    "off_target_quote": "dd-MVAC+Pmab was associated with more serious adverse events and no improvement in efficacy outcomes."
    }
   },
   {
@@ -103,6 +106,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4"
  ],
  "literature": [
@@ -155,7 +159,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.75,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,

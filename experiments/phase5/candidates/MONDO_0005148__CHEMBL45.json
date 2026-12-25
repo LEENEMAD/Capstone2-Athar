@@ -4,7 +4,7 @@
  "disease_name": "type 2 diabetes mellitus",
  "drug_id": "CHEMBL45",
  "drug_name": "melatonin",
- "explanation": "Melatonin acts as an agonist on MTNR1B. MTNR1B is associated with type 2 diabetes mellitus. Melatonin has anti-inflammatory and antioxidant properties. Melatonin may be beneficial in treating type 2 diabetes mellitus by improving glucose homeostasis and reducing inflammation.",
+ "explanation": "Melatonin acts as an agonist on MTNR1B. MTNR1B is associated with type 2 diabetes mellitus. Melatonin has anti-inflammatory and antioxidant properties.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "object": "type 2 diabetes mellitus",
    "text": "Melatonin may be beneficial in treating type 2 diabetes mellitus by improving glucose homeostasis and reducing inflammation.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 38851097",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 38851097; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -151,11 +151,15 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 38851097; limited in PMID 25450812, 35173531"
+   },
+   "recheck": {
+    "off_target_quote": "Treatment with Mlt not only improved T2DM-related metabolic disorders, as indicated by increased serum concentrations of fasting blood glucose (FBG), glycosylated hemoglobin (HbAlc), insulin (INS), total cholesterol (TC) and triglyceride (TG), improved glucose tolerance and liver and pancreas functi"
    }
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -295,11 +299,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "points": 2,
+  "support_ratio": 0.6,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

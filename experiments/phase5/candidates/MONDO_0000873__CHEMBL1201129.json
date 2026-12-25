@@ -4,7 +4,7 @@
  "disease_name": "lymphoblastic lymphoma",
  "drug_id": "CHEMBL1201129",
  "drug_name": "decitabine",
- "explanation": "Decitabine has shown favorable responses in treating T-cell lymphoblastic lymphoma, as evidenced by a case of a 19-year-old adolescent with relapsed T-cell lymphoblastic lymphoma who achieved a dramatic response to venetoclax and decitabine. Given the favorable responses in multiple clinical and preclinical settings, decitabine warrants further investigation as a potential therapeutic agent for T-cell lymphoblastic lymphoma.",
+ "explanation": "Decitabine has shown favorable responses in treating T-cell lymphoblastic lymphoma, as evidenced by a case of a 19-year-old adolescent with relapsed T-cell lymphoblastic lymphoma who achieved a dramatic response to venetoclax and decitabine.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

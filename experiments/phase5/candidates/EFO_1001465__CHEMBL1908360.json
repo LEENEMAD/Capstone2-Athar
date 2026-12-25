@@ -4,7 +4,7 @@
  "disease_name": "gliosarcoma",
  "drug_id": "CHEMBL1908360",
  "drug_name": "everolimus",
- "explanation": "Everolimus inhibits FKBP1A. FKBP1A is associated with gliosarcoma. Everolimus targets MTOR. MTOR is associated with gliosarcoma.",
+ "explanation": "Everolimus inhibits FKBP1A. FKBP1A is associated with gliosarcoma. Everolimus targets MTOR.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: MTOR associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: MTOR associated with disease [G2]; downgraded on recheck: evidence score 0.05 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: MTOR associated with disease [G2]"
@@ -92,6 +92,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.05 is below 0.10"
    }
   },
   {
@@ -161,6 +164,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5",
   "C6",
   "C7"
@@ -226,7 +230,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.571,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,

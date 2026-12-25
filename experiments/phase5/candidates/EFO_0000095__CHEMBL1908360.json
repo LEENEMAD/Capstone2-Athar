@@ -4,7 +4,7 @@
  "disease_name": "chronic lymphocytic leukemia",
  "drug_id": "CHEMBL1908360",
  "drug_name": "everolimus",
- "explanation": "Everolimus targets MTOR. Everolimus inhibits FKBP1A. MTOR is associated with chronic lymphocytic leukemia. Everolimus has biological activity in chronic lymphocytic leukemia and can mobilize CLL cells from lymphoid tissues into the circulation. Everolimus has modest antitumor activity against chronic lymphocytic leukemia and can mobilize malignant cells from nodal masses into the peripheral circulation in a subset of chronic lymphocytic leukemia patients. Everolimus may be effective in treating chronic lymphocytic leukemia by targeting MTOR and FKBP1A, and by mobilizing CLL cells into the circulation.",
+ "explanation": "Everolimus targets MTOR. Everolimus inhibits FKBP1A. MTOR is associated with chronic lymphocytic leukemia. Everolimus has modest antitumor activity against chronic lymphocytic leukemia and can mobilize malignant cells from nodal masses into the peripheral circulation in a subset of chronic lymphocytic leukemia patients. Everolimus may be effective in treating chronic lymphocytic leukemia by targeting MTOR and FKBP1A, and by mobilizing CLL cells into the circulation.",
  "claims": [
   {
    "id": "C1",
@@ -174,7 +174,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -290,7 +292,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

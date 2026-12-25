@@ -4,7 +4,7 @@
  "disease_name": "allergic rhinitis",
  "drug_id": "CHEMBL1200339",
  "drug_name": "phenylephrine",
- "explanation": "Phenylephrine acts as an agonist on ADRA1A. Phenylephrine acts as an agonist on ADRA1D. ADRA1A is associated with allergic rhinitis. ADRA1D is associated with allergic rhinitis. Phenylephrine is a decongestant used for nasal congestion, often in combination with antihistamines. Phenylephrine may be effective in treating allergic rhinitis due to its agonistic action on adrenergic receptors associated with the condition.",
+ "explanation": "Phenylephrine acts as an agonist on ADRA1A. Phenylephrine acts as an agonist on ADRA1D. ADRA1A is associated with allergic rhinitis. ADRA1D is associated with allergic rhinitis. Phenylephrine is a decongestant used for nasal congestion, often in combination with antihistamines.",
  "claims": [
   {
    "id": "C1",
@@ -154,7 +154,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -238,7 +240,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 6 of 8 claims (duplicates and per-type limits removed)"
+  "kept 6 of 8 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

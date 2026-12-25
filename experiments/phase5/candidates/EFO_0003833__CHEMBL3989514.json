@@ -4,7 +4,7 @@
  "disease_name": "brain neoplasm",
  "drug_id": "CHEMBL3989514",
  "drug_name": "irinotecan",
- "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with brain neoplasm. The mechanism of irinotecan is DNA topoisomerase I inhibition. Irinotecan may have beneficial effects on quality of life in relapsed glioblastoma patients.",
+ "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with brain neoplasm. The mechanism of irinotecan is DNA topoisomerase I inhibition.",
  "claims": [
   {
    "id": "C1",
@@ -125,7 +125,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -165,7 +166,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

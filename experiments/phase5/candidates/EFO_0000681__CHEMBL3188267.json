@@ -4,7 +4,7 @@
  "disease_name": "renal cell carcinoma",
  "drug_id": "CHEMBL3188267",
  "drug_name": "capmatinib",
- "explanation": "Capmatinib inhibits MET (proto-oncogene, receptor tyrosine kinase). MET is associated with renal cell carcinoma with an evidence score of 0.88. Capmatinib has shown activity in cancer models with various types of MET activation, including MET exon 14 skipping mutations and MET amplifications. Given the association of MET with renal cell carcinoma and the efficacy of capmatinib in MET-dysregulated cancers, capmatinib may be a valuable therapeutic option for renal cell carcinoma patients with MET alterations.",
+ "explanation": "Capmatinib inhibits MET (proto-oncogene, receptor tyrosine kinase). MET is associated with renal cell carcinoma with an evidence score of 0.88. Capmatinib has shown activity in cancer models with various types of MET activation, including MET exon 14 skipping mutations and MET amplifications.",
  "claims": [
   {
    "id": "C1",
@@ -153,7 +153,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -303,7 +304,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

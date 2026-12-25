@@ -4,7 +4,7 @@
  "disease_name": "osteosarcoma",
  "drug_id": "CHEMBL1789844",
  "drug_name": "ipilimumab",
- "explanation": "Ipilimumab showed some clinical activity in osteosarcoma, with two patients experiencing sustained partial responses and four patients having stable disease. Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma. Ipilimumab may be effective in treating osteosarcoma due to its ability to induce immune responses and stabilize tumor manifestations.",
+ "explanation": "Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma.",
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 36190525",
+   "status": "unsupported",
+   "reason": "supported by PMID 36190525; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "36190525",
     "quote": "Two patients had clinically significant sustained partial responses (1 rhabdomyosarcoma, 1 Ewing sarcoma) and 4 had stable disease.",
     "detail": "Abstract reports sustained partial responses and stable disease in osteosarcoma patients."
+   },
+   "recheck": {
+    "off_target_quote": "Two patients had clinically significant sustained partial responses (1 rhabdomyosarcoma, 1 Ewing sarcoma) and 4 had stable disease."
    }
   },
   {
@@ -101,7 +104,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -150,12 +156,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -163,7 +169,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

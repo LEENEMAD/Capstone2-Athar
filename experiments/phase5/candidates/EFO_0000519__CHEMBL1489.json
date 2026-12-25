@@ -4,7 +4,7 @@
  "disease_name": "glioblastoma multiforme",
  "drug_id": "CHEMBL1489",
  "drug_name": "azacitidine",
- "explanation": "Azacitidine inhibits DNMT3A. Azacitidine inhibits DNMT1. DNMT3A is associated with glioblastoma multiforme. DNMT1 is associated with glioblastoma multiforme. Azacitidine significantly reduces growth of glioblastoma xenografts and shows antiangiogenic effects. Azacitidine may be effective in treating glioblastoma multiforme by targeting DNMT3A and DNMT1, leading to reduced tumor growth and angiogenesis.",
+ "explanation": "Azacitidine inhibits DNMT3A. Azacitidine inhibits DNMT1. DNMT3A is associated with glioblastoma multiforme. Azacitidine significantly reduces growth of glioblastoma xenografts and shows antiangiogenic effects.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: DNMT1 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: DNMT1 associated with disease [G2]; downgraded on recheck: evidence score 0.06 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: DNMT1 associated with disease [G2]"
@@ -92,6 +92,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.06 is below 0.10"
    }
   },
   {
@@ -153,7 +156,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4",
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -259,7 +265,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.917,
+  "support_ratio": 0.833,
   "components": {
    "tier": 0,
    "claim_support": 2,
@@ -269,7 +275,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

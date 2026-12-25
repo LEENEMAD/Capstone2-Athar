@@ -4,7 +4,7 @@
  "disease_name": "Hodgkins lymphoma",
  "drug_id": "CHEMBL650",
  "drug_name": "methylprednisolone",
- "explanation": "Methylprednisolone acts as an agonist on NR3C1. NR3C1 is associated with Hodgkins lymphoma. Methylprednisolone was used in a desensitization protocol for brentuximab vedotin in patients with refractory Hodgkin's lymphoma. Methylprednisolone was associated with the resolution of complete heart block in a patient with coronavirus disease 2019 and Hodgkin's lymphoma. Methylprednisolone may be worth investigating for its potential in managing Hodgkin's lymphoma, given its association with NR3C1 and its use in desensitization protocols for patients with the disease.",
+ "explanation": "Methylprednisolone acts as an agonist on NR3C1. NR3C1 is associated with Hodgkins lymphoma. Methylprednisolone was used in a desensitization protocol for brentuximab vedotin in patients with refractory Hodgkin's lymphoma. Methylprednisolone was associated with the resolution of complete heart block in a patient with coronavirus disease 2019 and Hodgkin's lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -152,7 +152,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -290,7 +292,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

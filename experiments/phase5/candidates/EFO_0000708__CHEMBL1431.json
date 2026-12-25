@@ -4,7 +4,7 @@
  "disease_name": "squamous cell lung carcinoma",
  "drug_id": "CHEMBL1431",
  "drug_name": "metformin",
- "explanation": "Metformin is a transporter of SLC22A2. Metformin is a transporter of SLC22A1. SLC22A2 is associated with squamous cell lung carcinoma. SLC22A1 is associated with squamous cell lung carcinoma. Polymorphisms within SLC22A2 could potentially contribute to the inter-individual variable response to drugs.",
+ "explanation": "Metformin is a transporter of SLC22A2. Metformin is a transporter of SLC22A1. Polymorphisms within SLC22A2 could potentially contribute to the inter-individual variable response to drugs.",
  "claims": [
   {
    "id": "C1",
@@ -61,8 +61,8 @@
     "G2",
     "P1"
    ],
-   "status": "supported",
-   "reason": "graph: SLC22A2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: SLC22A2 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: SLC22A2 associated with disease [G1]"
@@ -72,6 +72,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -84,8 +87,8 @@
     "G2",
     "P4"
    ],
-   "status": "supported",
-   "reason": "graph: SLC22A1 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: SLC22A1 associated with disease [G2]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: SLC22A1 associated with disease [G2]"
@@ -95,6 +98,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -168,6 +174,8 @@
   }
  ],
  "flagged_claims": [
+  "C3",
+  "C4",
   "C5",
   "C7"
  ],
@@ -221,7 +229,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.714,
+  "support_ratio": 0.571,
   "components": {
    "tier": 2,
    "claim_support": 1,

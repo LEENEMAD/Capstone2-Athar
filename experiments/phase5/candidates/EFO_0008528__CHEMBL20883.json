@@ -4,7 +4,7 @@
  "disease_name": "urothelial carcinoma",
  "drug_id": "CHEMBL20883",
  "drug_name": "tegafur",
- "explanation": "Tegafur inhibits TYMS. TYMS is associated with urothelial carcinoma. Tegafur was used in combination chemotherapy for advanced urothelial carcinoma. Tegafur-uracil may be a candidate for the secondary treatment of advanced urothelial cancer patients after the treatment failure of platinum-based chemotherapy. Tegafur, by inhibiting TYMS, may be effective in treating urothelial carcinoma, especially in patients with high TYMS expression.",
+ "explanation": "Tegafur inhibits TYMS. TYMS is associated with urothelial carcinoma. Tegafur-uracil may be a candidate for the secondary treatment of advanced urothelial cancer patients after the treatment failure of platinum-based chemotherapy.",
  "claims": [
   {
    "id": "C1",
@@ -60,8 +60,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 1394820",
+   "status": "unsupported",
+   "reason": "supported by PMID 1394820; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -71,6 +71,9 @@
     "pmid": "1394820",
     "quote": "A total of 11 patients whose tumor had relapsed during the first-line treatment were given 60 mg/m2 cisplatin, 40 mg/m2 Adriamycin, and 40 mg/m2 methotrexate intravenously every 28 days (PAM regimen).",
     "detail": "The abstract describes the use of tegafur in combination chemotherapy for advanced urothelial carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "A total of 11 patients whose tumor had relapsed during the first-line treatment were given 60 mg/m2 cisplatin, 40 mg/m2 Adriamycin, and 40 mg/m2 methotrexate intravenously every 28 days (PAM regimen)."
    }
   },
   {
@@ -153,7 +156,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -246,19 +252,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.9,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

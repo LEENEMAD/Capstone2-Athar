@@ -4,7 +4,7 @@
  "disease_name": "gastric adenocarcinoma",
  "drug_id": "CHEMBL225072",
  "drug_name": "pemetrexed",
- "explanation": "Pemetrexed inhibits TYMS. Pemetrexed targets ATIC. TYMS is associated with gastric adenocarcinoma. Pemetrexed was successfully used to treat gastric adenocarcinoma in a patient with Meckel's diverticulum. Pemetrexed and carboplatin were effective in treating synchronous lung and gastric cancers. Given the association of TYMS and ATIC with gastric adenocarcinoma, and the successful use of pemetrexed in treating cases of gastric adenocarcinoma, further investigation of pemetrexed as a potential treatment for gastric adenocarcinoma is warranted.",
+ "explanation": "Pemetrexed inhibits TYMS. Pemetrexed targets ATIC. TYMS is associated with gastric adenocarcinoma. Pemetrexed was successfully used to treat gastric adenocarcinoma in a patient with Meckel's diverticulum. Pemetrexed and carboplatin were effective in treating synchronous lung and gastric cancers.",
  "claims": [
   {
    "id": "C1",
@@ -160,7 +160,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -276,7 +278,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

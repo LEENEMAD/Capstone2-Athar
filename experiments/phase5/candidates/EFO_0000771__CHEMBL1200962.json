@@ -4,7 +4,7 @@
  "disease_name": "bacterial disease",
  "drug_id": "CHEMBL1200962",
  "drug_name": "cefepime",
- "explanation": "Cefepime had the lowest resistance rate among the antibiotics tested, with only 1.9% of Salmonella isolates being resistant. Given cefepime's low resistance rate against Salmonella and its sensitivity against Klebsiella pneumoniae, cefepime may be worth investigating for treating bacterial diseases caused by these pathogens.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -88,7 +88,9 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -128,7 +130,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

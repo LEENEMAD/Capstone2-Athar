@@ -4,7 +4,7 @@
  "disease_name": "squamous cell lung carcinoma",
  "drug_id": "CHEMBL1908360",
  "drug_name": "everolimus",
- "explanation": "Everolimus targets the MTOR gene. MTOR is associated with squamous cell lung carcinoma. Everolimus is being evaluated in clinical trials for squamous cell lung carcinoma.",
+ "explanation": "Everolimus targets the MTOR gene. MTOR is associated with squamous cell lung carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -83,8 +83,8 @@
     "P1",
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 25037117",
+   "status": "unsupported",
+   "reason": "supported by PMID 25037117; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -94,6 +94,9 @@
     "pmid": "25037117",
     "quote": "Squamous cell lung carcinoma accounts for approximately 30% of all non-small cell lung cancers (NSCLCs).",
     "detail": "abstract discusses the evaluation of PI3K/AKT/mTOR pathway inhibitors in squamous cell lung carcinoma"
+   },
+   "recheck": {
+    "off_target_quote": "Squamous cell lung carcinoma accounts for approximately 30% of all non-small cell lung cancers (NSCLCs)."
    }
   },
   {
@@ -119,6 +122,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -180,12 +184,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

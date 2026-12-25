@@ -4,7 +4,7 @@
  "disease_name": "glaucoma",
  "drug_id": "CHEMBL1140",
  "drug_name": "niacinamide",
- "explanation": "Niacinamide supplementation for 6 months led to a statistically significant improvement in QoL scores among glaucoma patients, including central and near vision, peripheral vision, and glare and dark adaptation. Niacinamide resulted in a significant reduction in intraocular pressure in both eyes over 6 months. Niacinamide may be beneficial in managing glaucoma due to its potential to improve quality of life and reduce intraocular pressure.",
+ "explanation": "Niacinamide supplementation for 6 months led to a statistically significant improvement in QoL scores among glaucoma patients, including central and near vision, peripheral vision, and glare and dark adaptation. Niacinamide may be beneficial in managing glaucoma due to its potential to improve quality of life and reduce intraocular pressure.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 40944166",
+   "status": "unsupported",
+   "reason": "supported by PMID 40944166; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "40944166",
     "quote": "In addition, B3 treatment resulted in a significant reduction in intraocular pressure in both eyes over 6 months (mean difference = 0.53, 95% CI: [0.21, 0.86] in the left eye and mean difference = 0.36, 95% CI: [0.04, 0.68] in the right eye), indicating potential clinical benefits.",
     "detail": "The abstract directly states a significant reduction in intraocular pressure over 6 months, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "In addition, B3 treatment resulted in a significant reduction in intraocular pressure in both eyes over 6 months (mean difference = 0.53, 95% CI: [0.21, 0.86] in the left eye and mean difference = 0.36, 95% CI: [0.04, 0.68] in the right eye), indicating potential clinical benefits."
    }
   },
   {
@@ -96,7 +99,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -135,11 +140,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 1.0,
+  "points": 4,
+  "support_ratio": 0.667,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

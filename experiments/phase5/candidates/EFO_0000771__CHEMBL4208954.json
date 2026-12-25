@@ -4,7 +4,7 @@
  "disease_name": "bacterial disease",
  "drug_id": "CHEMBL4208954",
  "drug_name": "amikacin",
- "explanation": "Amikacin was used in the treatment of nocardiosis, a bacterial disease, in HIV-positive patients. Amikacin may be worth investigating for treating bacterial diseases in immunocompromised patients, given its use in treating nocardiosis and Staphylococcus aureus bacteraemia in HIV-infected individuals.",
+ "explanation": "Amikacin was used in the treatment of nocardiosis, a bacterial disease, in HIV-positive patients.",
  "claims": [
   {
    "id": "C1",
@@ -95,7 +95,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -146,7 +147,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

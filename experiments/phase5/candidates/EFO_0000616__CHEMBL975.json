@@ -4,7 +4,7 @@
  "disease_name": "neoplasm",
  "drug_id": "CHEMBL975",
  "drug_name": "mesna",
- "explanation": "Mesna was used in combination with doxorubicin, ifosfamide, vincristine sulfate, dexamethasone, methotrexate, cyclophosphamide, vincristine sulfate, doxorubicin hydrochloride, dexamethasone, and methotrexate/cytarabine in various chemotherapy regimens.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -18,8 +18,8 @@
     "P4",
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 37261141",
+   "status": "unsupported",
+   "reason": "supported by PMID 37261141; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -29,6 +29,9 @@
     "pmid": "37261141",
     "quote": "The patient has no signs or symptoms of recurrence to date. In this case, the combination of surgery and chemotherapy has shown to have a good clinical outcome.",
     "detail": "The abstract reports a good clinical outcome for the chemotherapy regimen including mesna."
+   },
+   "recheck": {
+    "off_target_quote": "The patient has no signs or symptoms of recurrence to date. In this case, the combination of surgery and chemotherapy has shown to have a good clinical outcome."
    }
   },
   {
@@ -112,6 +115,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C2",
   "C3"
  ],
@@ -176,7 +180,7 @@
  "confidence": {
   "level": "Low",
   "points": 0,
-  "support_ratio": 0.333,
+  "support_ratio": 0.0,
   "components": {
    "tier": 0,
    "claim_support": 0,

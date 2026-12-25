@@ -4,7 +4,7 @@
  "disease_name": "papillary thyroid carcinoma",
  "drug_id": "CHEMBL1201583",
  "drug_name": "bevacizumab",
- "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with papillary thyroid carcinoma. Bevacizumab may have antineoplastic effects against papillary thyroid carcinoma, as seen in a patient with advanced-stage, high-grade serous carcinoma of the ovary who also had papillary thyroid carcinoma, where bevacizumab was part of the treatment regimen. Bevacizumab may be effective in treating papillary thyroid carcinoma by inhibiting VEGFA, as supported by both in vitro and in vivo studies.",
+ "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with papillary thyroid carcinoma. Bevacizumab may have antineoplastic effects against papillary thyroid carcinoma, as seen in a patient with advanced-stage, high-grade serous carcinoma of the ovary who also had papillary thyroid carcinoma, where bevacizumab was part of the treatment regimen.",
  "claims": [
   {
    "id": "C1",
@@ -162,7 +162,8 @@
  ],
  "flagged_claims": [
   "C3",
-  "C5"
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -246,7 +247,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

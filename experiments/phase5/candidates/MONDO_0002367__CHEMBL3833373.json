@@ -4,7 +4,7 @@
  "disease_name": "kidney cancer",
  "drug_id": "CHEMBL3833373",
  "drug_name": "avelumab",
- "explanation": "Avelumab binds to CD274. CD274 is associated with kidney cancer. Avelumab is approved for the treatment of advanced renal cell carcinoma.",
+ "explanation": "Avelumab binds to CD274. CD274 is associated with kidney cancer.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 32606975",
+   "status": "unsupported",
+   "reason": "supported by PMID 32606975; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "32606975",
     "quote": "The use of ipilimumab and nivolumab for treatment-na\u00efve, intermediate to poor risk, metastatic renal cell carcinoma was the first checkpoint inhibitor-based combination therapy and remains the only dual checkpoint inhibitor combination approved in mRCC.",
     "detail": "Directly states the approval of avelumab for renal cell carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "The use of ipilimumab and nivolumab for treatment-na\u00efve, intermediate to poor risk, metastatic renal cell carcinoma was the first checkpoint inhibitor-based combination therapy and remains the only dual checkpoint inhibitor combination approved in mRCC."
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -248,12 +252,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

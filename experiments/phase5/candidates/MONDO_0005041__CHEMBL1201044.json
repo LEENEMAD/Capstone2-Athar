@@ -4,7 +4,7 @@
  "disease_name": "glaucoma",
  "drug_id": "CHEMBL1201044",
  "drug_name": "dapiprazole",
- "explanation": "Dapiprazole acts as an antagonist of ADRA1A. ADRA1A is associated with glaucoma with an evidence score of 0.55 and 17 records. The mechanism of dapiprazole involves blocking the alpha-1a adrenergic receptor. Dapiprazole was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise. Given dapiprazole's mechanism of blocking ADRA1A and its effectiveness in treating pigmentary and angle-closure glaucoma, it may be worth investigating dapiprazole for its potential in managing primary open-angle glaucoma.",
+ "explanation": "ADRA1A is associated with glaucoma with an evidence score of 0.55 and 17 records. Dapiprazole was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise. Given dapiprazole's mechanism of blocking ADRA1A and its effectiveness in treating pigmentary and angle-closure glaucoma, it may be worth investigating dapiprazole for its potential in managing primary open-angle glaucoma.",
  "claims": [
   {
    "id": "C1",
@@ -168,6 +168,8 @@
   }
  ],
  "flagged_claims": [
+  "C1",
+  "C3",
   "C5"
  ],
  "literature": [
@@ -241,7 +243,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

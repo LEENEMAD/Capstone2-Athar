@@ -4,7 +4,7 @@
  "disease_name": "neuroendocrine neoplasm",
  "drug_id": "CHEMBL2108738",
  "drug_name": "nivolumab",
- "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with neuroendocrine neoplasm. The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein. Nivolumab may be effective in treating neuroendocrine neoplasms, especially high-grade ones, due to its mechanism of inhibiting PDCD1.",
+ "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with neuroendocrine neoplasm.",
  "claims": [
   {
    "id": "C1",
@@ -154,7 +154,9 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C3",
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -271,7 +273,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

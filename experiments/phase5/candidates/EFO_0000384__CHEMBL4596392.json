@@ -4,7 +4,7 @@
  "disease_name": "Crohn's disease",
  "drug_id": "CHEMBL4596392",
  "drug_name": "cravacitinib",
- "explanation": "Cravacitinib inhibits TYK2. TYK2 is associated with Crohn's disease. Cravacitinib's mechanism involves inhibiting Tyrosine-protein kinase TYK2.",
+ "explanation": "Cravacitinib inhibits TYK2. TYK2 is associated with Crohn's disease.",
  "claims": [
   {
    "id": "C1",
@@ -117,6 +117,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -169,7 +170,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

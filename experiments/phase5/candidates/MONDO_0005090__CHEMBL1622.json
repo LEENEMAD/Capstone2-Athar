@@ -4,7 +4,7 @@
  "disease_name": "schizophrenia",
  "drug_id": "CHEMBL1622",
  "drug_name": "folic acid",
- "explanation": "Folic acid acts as an enzyme on MTHFR. MTHFR is associated with schizophrenia. Folic acid supplementation may improve negative symptoms in schizophrenia patients, according to a meta-analysis. Folic acid supplementation may be beneficial for schizophrenia patients, particularly those with MTHFR gene polymorphisms, by improving negative symptoms and addressing folate deficiency.",
+ "explanation": "Folic acid acts as an enzyme on MTHFR. Folic acid supplementation may improve negative symptoms in schizophrenia patients, according to a meta-analysis. Folic acid supplementation may be beneficial for schizophrenia patients, particularly those with MTHFR gene polymorphisms, by improving negative symptoms and addressing folate deficiency.",
  "claims": [
   {
    "id": "C1",
@@ -40,8 +40,8 @@
     "P6",
     "P7"
    ],
-   "status": "supported",
-   "reason": "graph: MTHFR associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: MTHFR associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: MTHFR associated with disease [G1]"
@@ -51,6 +51,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -150,6 +153,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C4"
  ],
  "literature": [
@@ -288,12 +292,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

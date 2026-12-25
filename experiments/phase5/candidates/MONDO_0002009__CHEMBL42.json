@@ -4,7 +4,7 @@
  "disease_name": "major depressive disorder",
  "drug_id": "CHEMBL42",
  "drug_name": "clozapine",
- "explanation": "Clozapine antagonizes the dopamine receptor D2 (DRD2). Clozapine antagonizes the serotonin receptor 2A (HTR2A). The dopamine receptor D2 (DRD2) is associated with major depressive disorder. The serotonin receptor 2A (HTR2A) is associated with major depressive disorder. Clozapine remains the only U.S. Food and Drug Administration (FDA) approved antisuicidal medication, predominantly for patients with schizophrenia and schizoaffective disorder. Given clozapine's antagonism of DRD2 and HTR2A, and their association with major depressive disorder, clozapine may be worth investigating for its potential in treating major depressive disorder.",
+ "explanation": "Clozapine antagonizes the dopamine receptor D2 (DRD2). Clozapine antagonizes the serotonin receptor 2A (HTR2A). The dopamine receptor D2 (DRD2) is associated with major depressive disorder. The serotonin receptor 2A (HTR2A) is associated with major depressive disorder. Clozapine remains the only U.S. Food and Drug Administration (FDA) approved antisuicidal medication, predominantly for patients with schizophrenia and schizoaffective disorder.",
  "claims": [
   {
    "id": "C1",
@@ -174,7 +174,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -323,7 +325,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

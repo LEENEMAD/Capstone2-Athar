@@ -4,7 +4,7 @@
  "disease_name": "lymphoblastic lymphoma",
  "drug_id": "CHEMBL820",
  "drug_name": "busulfan",
- "explanation": "Busulfan is effective in selected patients with non-Hodgkin's lymphoma who are not good candidates for autologous marrow transplantation. Busulfan-based conditioning regimen significantly increased the risk of grade II to IV acute graft-versus-host disease and relapse, but improved overall survival and relapse-free survival.",
+ "explanation": "Busulfan is effective in selected patients with non-Hodgkin's lymphoma who are not good candidates for autologous marrow transplantation.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 35801674",
+   "status": "unsupported",
+   "reason": "supported by PMID 35801674; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "35801674",
     "quote": "The 2-year probabilities of overall survival (OS) and relapse-free survival (RFS) were 83.0% [95% confidence interval, 63.4%-100%] and 74.0% (95% confidence interval, 54.4%-93.6%) in TBI-based group, which were higher than that of 35.0% (95% confidence interval, 0.0%-72.2%) and 50.0% (95% confidence interval, 24.5%-75.4%) in BU-based group, respectively (P = 0.020 for OS and P = 0.081 for RFS).",
     "detail": "The abstract reports improved overall survival and relapse-free survival for the TBI-based regimen compared to the busulfan-based regimen."
+   },
+   "recheck": {
+    "off_target_quote": "The 2-year probabilities of overall survival (OS) and relapse-free survival (RFS) were 83.0% [95% confidence interval, 63.4%-100%] and 74.0% (95% confidence interval, 54.4%-93.6%) in TBI-based group, which were higher than that of 35.0% (95% confidence interval, 0.0%-72.2%) and 50.0% (95% confidence"
    }
   },
   {
@@ -109,6 +112,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3"
  ],
  "literature": [
@@ -170,12 +174,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.667,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1

@@ -4,7 +4,7 @@
  "disease_name": "autism spectrum disorder",
  "drug_id": "CHEMBL641",
  "drug_name": "atomoxetine",
- "explanation": "Atomoxetine targets GRIN2B. Atomoxetine targets GRIN2A. GRIN2B is associated with autism spectrum disorder. Atomoxetine can improve repetitive behaviors in children with autism spectrum disorder. Atomoxetine may be effective in treating repetitive behaviors and hyperactivity in autism spectrum disorder due to its targeting of NMDA receptors involved in the disorder.",
+ "explanation": "Atomoxetine targets GRIN2B. Atomoxetine targets GRIN2A. GRIN2B is associated with autism spectrum disorder. Atomoxetine can improve repetitive behaviors in children with autism spectrum disorder.",
  "claims": [
   {
    "id": "C1",
@@ -175,7 +175,8 @@
   }
  ],
  "flagged_claims": [
-  "C5"
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -315,7 +316,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 6 of 7 claims (duplicates and per-type limits removed)"
+  "kept 6 of 7 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

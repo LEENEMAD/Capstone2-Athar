@@ -4,7 +4,7 @@
  "disease_name": "graft versus host disease",
  "drug_id": "CHEMBL451887",
  "drug_name": "carfilzomib",
- "explanation": "Carfilzomib inhibits PSMB5, a component of the proteasome. PSMB5 is associated with graft versus host disease. Carfilzomib combined with cyclosporine and methotrexate reduced the incidence of acute graft-versus-host disease (aGVHD) in patients after unrelated donor stem-cell transplantation. Carfilzomib may improve survival after unrelated donor stem-cell transplantation. Carfilzomib could be investigated for its potential to reduce the incidence and severity of graft-versus-host disease in stem-cell transplantation.",
+ "explanation": "Carfilzomib inhibits PSMB5, a component of the proteasome. PSMB5 is associated with graft versus host disease.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 32873915",
+   "status": "unsupported",
+   "reason": "supported by PMID 32873915; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "32873915",
     "quote": "The cumulative incidence of aGVHD grade II-IV, 6 months post transplant was 11% (95% CI, 4-32) and 39% (95% CI, 30-50), respectively (P = 0.01).",
     "detail": "reduced incidence of aGVHD grade II-IV"
+   },
+   "recheck": {
+    "off_target_quote": "The cumulative incidence of aGVHD grade II-IV, 6 months post transplant was 11% (95% CI, 4-32) and 39% (95% CI, 30-50), respectively (P = 0.01)."
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 32873915",
+   "status": "unsupported",
+   "reason": "supported by PMID 32873915; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +96,9 @@
     "quote": "Three-year survival was 81% (95%CI, 66-96) and 56% (95% CI, 46-66), respectively (P = 0.05).",
     "detail": "first quote was not exact; accepted on retry. reports improved survival",
     "rejected_quote": "Three-year survival was 81% (95CI, 66-96) and 56% (95 CI, 46-66), respectively (P = 0.05)."
+   },
+   "recheck": {
+    "off_target_quote": "Three-year survival was 81% (95%CI, 66-96) and 56% (95% CI, 46-66), respectively (P = 0.05)."
    }
   },
   {
@@ -153,7 +159,11 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -235,19 +245,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.9,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.5,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

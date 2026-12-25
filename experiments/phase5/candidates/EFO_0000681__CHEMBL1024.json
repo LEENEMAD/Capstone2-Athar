@@ -4,7 +4,7 @@
  "disease_name": "renal cell carcinoma",
  "drug_id": "CHEMBL1024",
  "drug_name": "ifosfamide",
- "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with renal cell carcinoma. NR1I2 is associated with renal cell carcinoma. Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%. Given the association of CYP2C8 and NR1I2 with renal cell carcinoma, and the demonstrated efficacy of ifosfamide in treating this disease, further investigation of ifosfamide as a potential therapeutic agent for renal cell carcinoma is warranted.",
+ "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with renal cell carcinoma. Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%.",
  "claims": [
   {
    "id": "C1",
@@ -64,8 +64,8 @@
     "P10",
     "P11"
    ],
-   "status": "supported",
-   "reason": "graph: NR1I2 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: NR1I2 associated with disease [G2]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: NR1I2 associated with disease [G2]"
@@ -75,6 +75,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -157,7 +160,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -285,7 +291,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 0.9,
+  "support_ratio": 0.8,
   "components": {
    "tier": 2,
    "claim_support": 2,
@@ -295,7 +301,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

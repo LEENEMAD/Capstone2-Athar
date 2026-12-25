@@ -4,7 +4,7 @@
  "disease_name": "Staphylococcus aureus infection",
  "drug_id": "CHEMBL1433",
  "drug_name": "doxycycline",
- "explanation": "Doxycycline-loaded coaxial nanofiber coating effectively inhibited bacterial growth up to 8 weeks in vivo. Given doxycycline's broad-spectrum antibacterial activity and anti-inflammatory properties, it may be effective in treating Staphylococcus aureus infection.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 28357996",
+   "status": "unsupported",
+   "reason": "supported by PMID 28357996; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "28357996",
     "quote": "Doxy released from NF coating inhibited bacterial growth up to 8 weeks in vivo.",
     "detail": "The abstract directly states the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Doxy released from NF coating inhibited bacterial growth up to 8 weeks in vivo."
    }
   },
   {
@@ -109,7 +112,9 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -170,12 +175,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -183,7 +188,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

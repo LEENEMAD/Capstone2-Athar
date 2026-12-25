@@ -4,7 +4,7 @@
  "disease_name": "malignant colon neoplasm",
  "drug_id": "CHEMBL3990044",
  "drug_name": "relatlimab",
- "explanation": "Relatlimab inhibits LAG3. LAG3 is associated with malignant colon neoplasm. The combination of relatlimab and nivolumab increased progression-free survival compared to nivolumab alone in patients with previously untreated metastatic or unresectable melanoma.",
+ "explanation": "Relatlimab inhibits LAG3. The combination of relatlimab and nivolumab increased progression-free survival compared to nivolumab alone in patients with previously untreated metastatic or unresectable melanoma.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: LAG3 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: LAG3 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: LAG3 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -117,6 +120,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C5"
  ],
@@ -148,7 +152,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,

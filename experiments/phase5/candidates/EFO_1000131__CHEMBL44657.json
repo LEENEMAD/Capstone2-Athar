@@ -4,7 +4,7 @@
  "disease_name": "Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
  "drug_id": "CHEMBL44657",
  "drug_name": "etoposide",
- "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive. Etoposide was found to synergistically decrease cell survival and enhance induction of DNA damage and apoptosis in osimertinib-resistant cells.",
+ "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 38451729",
+   "status": "unsupported",
+   "reason": "supported by PMID 38451729; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "38451729",
     "quote": "synergistically decreased cell survival, with enhanced induction of DNA damage and apoptosis in osimertinib-resistant cells;",
     "detail": "directly states the claim's content"
+   },
+   "recheck": {
+    "off_target_quote": "synergistically decreased cell survival, with enhanced induction of DNA damage and apoptosis in osimertinib-resistant cells;"
    }
   },
   {
@@ -95,6 +98,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4"
  ],
  "literature": [
@@ -125,7 +129,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.75,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,

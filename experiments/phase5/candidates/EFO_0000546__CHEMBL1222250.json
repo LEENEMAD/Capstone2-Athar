@@ -4,7 +4,7 @@
  "disease_name": "injury",
  "drug_id": "CHEMBL1222250",
  "drug_name": "dextrose",
- "explanation": "Dextrose is used as a treatment for neonatal hypoglycemia, often in the form of buccal dextrose gel or intravenous dextrose. Dextrose solutions can cause extravasation, a potential complication associated with intravenous therapy administration.",
+ "explanation": "Dextrose is used as a treatment for neonatal hypoglycemia, often in the form of buccal dextrose gel or intravenous dextrose.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 24714850",
+   "status": "unsupported",
+   "reason": "supported by PMID 24714850; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -49,6 +49,9 @@
     "pmid": "24714850",
     "quote": "Extravasation is a potential complication associated with intravenous therapy administration.",
     "detail": "Directly states the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Extravasation is a potential complication associated with intravenous therapy administration."
    }
   },
   {
@@ -103,6 +106,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3"
  ],
  "literature": [
@@ -154,11 +158,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Low",
-  "points": 1,
-  "support_ratio": 0.667,
+  "points": 0,
+  "support_ratio": 0.333,
   "components": {
    "tier": 0,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

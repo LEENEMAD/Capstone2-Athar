@@ -4,7 +4,7 @@
  "disease_name": "colorectal carcinoma",
  "drug_id": "CHEMBL1086863",
  "drug_name": "fludeoxyglucose",
- "explanation": "Fludeoxyglucose targets LCT. LCT is associated with colorectal carcinoma. Even small quantities of lactose in drugs could elicit intolerance symptoms due to individual susceptibility.",
+ "explanation": "Fludeoxyglucose targets LCT. LCT is associated with colorectal carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 26477616",
+   "status": "unsupported",
+   "reason": "supported by PMID 26477616; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "26477616",
     "quote": "Even small quantities of lactose in drugs (10-750 mg) could elicit intolerance symptoms due to individual susceptibility.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "off_target_quote": "Even small quantities of lactose in drugs (10-750 mg) could elicit intolerance symptoms due to individual susceptibility."
    }
   },
   {
@@ -118,6 +121,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -136,11 +140,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Low",
-  "points": 1,
-  "support_ratio": 0.6,
+  "points": 0,
+  "support_ratio": 0.4,
   "components": {
    "tier": 0,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

@@ -4,7 +4,7 @@
  "disease_name": "T-cell acute lymphoblastic leukemia",
  "drug_id": "CHEMBL3301574",
  "drug_name": "tisagenlecleucel",
- "explanation": "tisagenlecleucel binds to CD19. CD19 is associated with T-cell acute lymphoblastic leukemia. Tisagenlecleucel has produced high rates of complete remission in children and young adults with B-cell acute lymphoblastic leukemia. Tisagenlecleucel has been associated with serious but mainly reversible toxic effects in patients with T-cell acute lymphoblastic leukemia.",
+ "explanation": "tisagenlecleucel binds to CD19. Tisagenlecleucel has produced high rates of complete remission in children and young adults with B-cell acute lymphoblastic leukemia. Tisagenlecleucel has been associated with serious but mainly reversible toxic effects in patients with T-cell acute lymphoblastic leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
     "G1",
     "P1"
    ],
-   "status": "supported",
-   "reason": "graph: CD19 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: CD19 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CD19 associated with disease [G1]"
@@ -49,6 +49,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -117,6 +120,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C5"
  ],
  "literature": [
@@ -167,12 +171,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

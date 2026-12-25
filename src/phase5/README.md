@@ -105,6 +105,30 @@ citing the graph facts (G ids) or abstracts (P ids) it rests on.
 | Entities | Claims may only name the drug, the disease and the genes in the evidence pack. |
 | Wording | Clinical-certainty wording ("proven", "cure", "safe and effective") is rejected. |
 
+### Checks added after the first claim audit
+
+The first manual audit (`experiments/phase5/audit/`, 60 claims, false-acceptance
+rate 23.3%) showed two failure patterns the checks above did not catch: thin
+graph links accepted as full support, and the judge crediting one drug with a
+combination's result or quoting a true sentence that was not about the claim.
+Four deterministic checks address them, all in `verify.py` and all testable
+without a model:
+
+| Check | Rule | Effect on an accepted claim |
+| --- | --- | --- |
+| Weak graph link | A `gene_disease` edge needs ≥ 3 supporting records and an evidence score ≥ 0.10. | supported → partially supported |
+| Combination therapy | Sentences naming the drug are scanned for combination wording ("in combination with", "plus", "+") or a multi-drug product ("elexacaftor/tezacaftor/ivacaftor"). Comparison sentences ("atenolol/propranolol compared with...") are ignored, and a claim that is itself about combination therapy is exempt. | supported → partially supported |
+| Off-target quote | The verified quote must name the claim's subject or object. | discarded → no support |
+| Invented figures | Any percentage or decimal in the claim must appear in the cited abstract. | supported → partially supported |
+
+Replayed over the 60 audited claims, these catch **9 of the 14** wrongly
+accepted ones and downgrade 5 that the reviewer accepted. They cannot catch a
+claim whose graph link is well evidenced but clinically wrong (for example
+`RET` and follicular thyroid carcinoma, 2,837 records), nor one the cited paper
+genuinely states but a reviewer rejects on clinical grounds. Measuring the real
+effect needs a fresh audit sample, since these numbers come from the same 60
+claims the checks were designed against.
+
 Claims are de-duplicated and limited per type (2 drug-gene, 2 gene-disease,
 1 mechanism, 2 literature, 1 hypothesis), so a model cannot fill every slot with
 "drug inhibits gene X" variations. The hypothesis is always kept last; if the

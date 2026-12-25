@@ -4,7 +4,7 @@
  "disease_name": "major depressive disorder",
  "drug_id": "CHEMBL1201293",
  "drug_name": "acamprosate",
- "explanation": "Acamprosate is a positive modulator of GABRA1. GABRA1 is associated with major depressive disorder. Acamprosate is an antagonist of GRIN2A. GRIN2A is associated with major depressive disorder. Acamprosate is used in the treatment of major depressive disorder, particularly in the context of substance use disorders.",
+ "explanation": "GABRA1 is associated with major depressive disorder. GRIN2A is associated with major depressive disorder.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 26455758",
+   "status": "unsupported",
+   "reason": "supported by PMID 26455758; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "26455758",
     "quote": "Furthermore, it presents pharmacogenetics findings associated with these medications in an attempt to further the field of personalized medicine.",
     "detail": "abstract mentions acamprosate in the context of treatment for alcohol use disorders and comorbid conditions"
+   },
+   "recheck": {
+    "off_target_quote": "Furthermore, it presents pharmacogenetics findings associated with these medications in an attempt to further the field of personalized medicine."
    }
   },
   {
@@ -168,6 +171,9 @@
   }
  ],
  "flagged_claims": [
+  "C1",
+  "C3",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -286,7 +292,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.667,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -296,7 +302,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

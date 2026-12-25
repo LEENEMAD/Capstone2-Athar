@@ -4,7 +4,7 @@
  "disease_name": "emphysema",
  "drug_id": "CHEMBL1697744",
  "drug_name": "erdosteine",
- "explanation": "Erdosteine is a novel thiol derivative endowed with reducing properties, which can protect against the functional inactivation of alpha 1-antitrypsin induced by smoke. Given erdosteine's antioxidant properties and its ability to protect against alpha 1-antitrypsin inactivation, it may be worth investigating erdosteine as a potential therapeutic agent for emphysema.",
+ "explanation": "Erdosteine is a novel thiol derivative endowed with reducing properties, which can protect against the functional inactivation of alpha 1-antitrypsin induced by smoke.",
  "claims": [
   {
    "id": "C1",
@@ -95,7 +95,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -147,7 +148,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

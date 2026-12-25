@@ -4,7 +4,7 @@
  "disease_name": "colorectal carcinoma",
  "drug_id": "CHEMBL1289601",
  "drug_name": "lenvatinib",
- "explanation": "Lenvatinib targets FGFR3. Lenvatinib inhibits KDR. FGFR3 is associated with colorectal carcinoma. KDR is associated with colorectal carcinoma. Lenvatinib demonstrates antitumor activities against colorectal cancer xenografts.",
+ "explanation": "Lenvatinib targets FGFR3. Lenvatinib inhibits KDR. FGFR3 is associated with colorectal carcinoma. KDR is associated with colorectal carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 25425971",
+   "status": "unsupported",
+   "reason": "supported by PMID 25425971; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "25425971",
     "quote": "E7080 effectively disrupted CRC cell-mediated VEGF-stimulated growth of HUVEC in vitro.",
     "detail": "Abstract reports antitumor activities of lenvatinib against colorectal cancer xenografts."
+   },
+   "recheck": {
+    "off_target_quote": "E7080 effectively disrupted CRC cell-mediated VEGF-stimulated growth of HUVEC in vitro."
    }
   },
   {
@@ -160,6 +163,7 @@
   }
  ],
  "flagged_claims": [
+  "C5",
   "C6",
   "C7"
  ],
@@ -301,7 +305,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.714,
+  "support_ratio": 0.571,
   "components": {
    "tier": 0,
    "claim_support": 1,
