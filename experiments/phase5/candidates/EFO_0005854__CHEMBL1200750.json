@@ -4,7 +4,7 @@
  "disease_name": "allergic rhinitis",
  "drug_id": "CHEMBL1200750",
  "drug_name": "promethazine",
- "explanation": "Promethazine antagonizes the histamine receptor H1 (HRH1). The histamine receptor H1 (HRH1) is associated with allergic rhinitis. Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity. Promethazine can reduce mediator release from mast cells and basophils, and decrease inflammatory cell infiltration and the expression of adhesion molecules on epithelial cells.",
+ "explanation": "Promethazine antagonizes the histamine receptor H1 (HRH1). The histamine receptor H1 (HRH1) is associated with allergic rhinitis. Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 12113215",
+   "status": "unsupported",
+   "reason": "supported by PMID 12113215; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "12113215",
     "quote": "In vitro studies have shown that H1-antihistamines reduce the release of proinflammatory mediators from mast cells and basophils, the chemotaxis and activation of inflammatory cells (especially eosinophils), and the expression of adhesion molecules induced by immunological and nonimmunological stimuli in epithelial cell lines.",
     "detail": "Directly states the effects of H1-antihistamines on mediator release and adhesion molecules."
+   },
+   "recheck": {
+    "off_target_quote": "In vitro studies have shown that H1-antihistamines reduce the release of proinflammatory mediators from mast cells and basophils, the chemotaxis and activation of inflammatory cells (especially eosinophils), and the expression of adhesion molecules induced by immunological and nonimmunological stimu"
    }
   },
   {
@@ -146,6 +149,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -230,11 +234,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.9,
+  "points": 2,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": -1,
    "contradiction": 0

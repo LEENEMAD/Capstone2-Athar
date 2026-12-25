@@ -4,7 +4,7 @@
  "disease_name": "cocaine dependence",
  "drug_id": "CHEMBL54",
  "drug_name": "haloperidol",
- "explanation": "Haloperidol acts as an inverse agonist on DRD2. Haloperidol acts as an inverse agonist on DRD3. DRD2 is associated with cocaine dependence. Haloperidol has been evaluated for its efficacy in treating cocaine dependence, with some studies showing reduced dropout rates.",
+ "explanation": "Haloperidol acts as an inverse agonist on DRD2. Haloperidol acts as an inverse agonist on DRD3. DRD2 is associated with cocaine dependence.",
  "claims": [
   {
    "id": "C1",
@@ -84,8 +84,8 @@
     "P1",
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 26992929",
+   "status": "unsupported",
+   "reason": "supported by PMID 26992929; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -95,6 +95,9 @@
     "pmid": "26992929",
     "quote": "Comparing any antipsychotic drugs versus placebo, we found that antipsychotics reduced dropout: eight studies, 397 participants, risk ratio (RR) 0.75 (95% confidence interval (CI) 0.57 to 0.97), moderate quality of evidence.",
     "detail": "The abstract reports a reduced dropout rate for antipsychotic drugs compared to placebo."
+   },
+   "recheck": {
+    "off_target_quote": "Comparing any antipsychotic drugs versus placebo, we found that antipsychotics reduced dropout: eight studies, 397 participants, risk ratio (RR) 0.75 (95% confidence interval (CI) 0.57 to 0.97), moderate quality of evidence."
    }
   },
   {
@@ -156,6 +159,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -295,11 +299,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.9,
+  "points": 2,
+  "support_ratio": 0.7,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

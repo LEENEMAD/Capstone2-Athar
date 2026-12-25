@@ -4,7 +4,7 @@
  "disease_name": "glioblastoma multiforme",
  "drug_id": "CHEMBL848",
  "drug_name": "lenalidomide",
- "explanation": "Lenalidomide targets PTGS2, which is associated with glioblastoma multiforme. Lenalidomide targets CDH5, which is associated with glioblastoma multiforme. PTGS2 is associated with glioblastoma multiforme. CDH5 is associated with glioblastoma multiforme. Lenalidomide was tested in a pilot safety study for patients with newly diagnosed glioblastoma multiforme and was found to have common toxicities including venous thromboembolic disease, fatigue, and nausea. Lenalidomide has been associated with the development of glioblastoma multiforme as a secondary primary malignancy in patients with multiple myeloma.",
+ "explanation": "Lenalidomide targets PTGS2, which is associated with glioblastoma multiforme. Lenalidomide targets CDH5, which is associated with glioblastoma multiforme. PTGS2 is associated with glioblastoma multiforme. CDH5 is associated with glioblastoma multiforme. Lenalidomide has been associated with the development of glioblastoma multiforme as a secondary primary malignancy in patients with multiple myeloma.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 18513880",
+   "status": "unsupported",
+   "reason": "supported by PMID 18513880; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "18513880",
     "quote": "Common toxicities included venous thromboembolic disease, fatigue, and nausea.",
     "detail": "The abstract directly states the common toxicities observed in the study."
+   },
+   "recheck": {
+    "off_target_quote": "Common toxicities included venous thromboembolic disease, fatigue, and nausea."
    }
   },
   {
@@ -183,6 +186,7 @@
   }
  ],
  "flagged_claims": [
+  "C5",
   "C7"
  ],
  "literature": [
@@ -311,11 +315,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Low",
-  "points": 1,
-  "support_ratio": 0.857,
+  "points": 0,
+  "support_ratio": 0.714,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1

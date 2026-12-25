@@ -4,7 +4,7 @@
  "disease_name": "type 2 diabetes mellitus",
  "drug_id": "CHEMBL1200692",
  "drug_name": "olmesartan medoxomil",
- "explanation": "AGTR1 is associated with type 2 diabetes mellitus. Olmesartan medoxomil may be effective in managing arterial stiffness and blood pressure in patients with type 2 diabetes mellitus due to its antagonistic action on AGTR1.",
+ "explanation": "AGTR1 is associated with type 2 diabetes mellitus.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "object": "type 2 diabetes mellitus",
    "text": "Olmesartan medoxomil may be effective in managing arterial stiffness and blood pressure in patients with type 2 diabetes mellitus due to its antagonistic action on AGTR1.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 19907103",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 19907103; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -151,13 +151,17 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 19907103, 21777013"
+   },
+   "recheck": {
+    "off_target_quote": "Olmesartan, an ARB, improved arterial stiffness more than amlodipine, and this effect might be due to not only the blood pressure-lowering effect but also to reducing the potential of oxidative stress recognized in olmesartan."
    }
   }
  ],
  "flagged_claims": [
   "C1",
   "C3",
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -264,7 +268,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.4,
+  "support_ratio": 0.2,
   "components": {
    "tier": 0,
    "claim_support": 0,

@@ -4,7 +4,7 @@
  "disease_name": "esophageal carcinoma",
  "drug_id": "CHEMBL3989514",
  "drug_name": "irinotecan",
- "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase I. TOP1 is associated with esophageal carcinoma with an evidence score of 0.46 and 36 records. Irinotecan acts as a DNA topoisomerase I inhibitor. Irinotecan has been used as a single-agent therapy in patients with unresectable esophageal carcinoma, showing modest efficacy. Given irinotecan's inhibition of TOP1 and the association of TOP1 with esophageal carcinoma, irinotecan may be worth investigating further for treating esophageal carcinoma.",
+ "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase I. TOP1 is associated with esophageal carcinoma with an evidence score of 0.46 and 36 records. Irinotecan acts as a DNA topoisomerase I inhibitor. Given irinotecan's inhibition of TOP1 and the association of TOP1 with esophageal carcinoma, irinotecan may be worth investigating further for treating esophageal carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 12774248",
+   "status": "unsupported",
+   "reason": "supported by PMID 12774248; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "12774248",
     "quote": "CPT-11 as single-agent therapy is modestly effective against squamous cell cancer of the esophagus.",
     "detail": "The abstract directly states the efficacy of irinotecan in unresectable esophageal carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "CPT-11 as single-agent therapy is modestly effective against squamous cell cancer of the esophagus."
    }
   },
   {
@@ -152,7 +155,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -236,7 +241,7 @@
  "confidence": {
   "level": "High",
   "points": 5,
-  "support_ratio": 1.0,
+  "support_ratio": 0.8,
   "components": {
    "tier": 2,
    "claim_support": 2,

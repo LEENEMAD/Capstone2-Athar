@@ -4,7 +4,7 @@
  "disease_name": "vascular disease",
  "drug_id": "CHEMBL23",
  "drug_name": "diltiazem",
- "explanation": "Diltiazem acts as a blocker of CACNA1D, a calcium voltage-gated channel subunit. Diltiazem acts as a blocker of CACNA1C, a calcium voltage-gated channel subunit. CACNA1D is associated with vascular disease with an evidence score of 0.79. Diltiazem has been used to treat patients with Raynaud's phenomenon, a condition associated with vascular disease.",
+ "explanation": "Diltiazem acts as a blocker of CACNA1D, a calcium voltage-gated channel subunit. Diltiazem acts as a blocker of CACNA1C, a calcium voltage-gated channel subunit. CACNA1D is associated with vascular disease with an evidence score of 0.79.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 3881908",
+   "status": "unsupported",
+   "reason": "supported by PMID 3881908; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "3881908",
     "quote": "Raynaud's phenomenon: pathophysiologic features and treatment with calcium-channel blockers.",
     "detail": "abstract states the claim's content directly"
+   },
+   "recheck": {
+    "off_target_quote": "Raynaud's phenomenon: pathophysiologic features and treatment with calcium-channel blockers."
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -258,12 +262,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.8,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1

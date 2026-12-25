@@ -4,7 +4,7 @@
  "disease_name": "lung cancer",
  "drug_id": "CHEMBL554",
  "drug_name": "lapatinib",
- "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with lung cancer. ERBB2 is associated with lung cancer. Lapatinib inhibits EGFR, which is associated with lung cancer.",
+ "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with lung cancer. ERBB2 is associated with lung cancer.",
  "claims": [
   {
    "id": "C1",
@@ -106,8 +106,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 24269963",
+   "status": "unsupported",
+   "reason": "supported by PMID 24269963; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -117,6 +117,9 @@
     "pmid": "24269963",
     "quote": "Several malignancies are associated with the mutation or increased expression of members of the ErbB family including lung, breast, stomach, colorectal, head and neck, and pancreatic carcinomas and glioblastoma (a brain tumor).",
     "detail": "Directly states association with lung cancer."
+   },
+   "recheck": {
+    "off_target_quote": "Several malignancies are associated with the mutation or increased expression of members of the ErbB family including lung, breast, stomach, colorectal, head and neck, and pancreatic carcinomas and glioblastoma (a brain tumor)."
    }
   },
   {
@@ -178,6 +181,7 @@
   }
  ],
  "flagged_claims": [
+  "C5",
   "C6"
  ],
  "literature": [
@@ -317,12 +321,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

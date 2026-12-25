@@ -4,7 +4,7 @@
  "disease_name": "vascular disease",
  "drug_id": "CHEMBL1055",
  "drug_name": "chlorthalidone",
- "explanation": "Chlorthalidone inhibits SLC12A3. SLC12A3 is associated with vascular disease. Chlorthalidone does not exacerbate atherosclerotic plaque formation in rabbits.",
+ "explanation": "Chlorthalidone inhibits SLC12A3. SLC12A3 is associated with vascular disease.",
  "claims": [
   {
    "id": "C1",
@@ -84,8 +84,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 836350",
+   "status": "unsupported",
+   "reason": "supported by PMID 836350; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -95,6 +95,9 @@
     "pmid": "836350",
     "quote": "No significant increase in total atherosclerotic plaque area was produced by either of the drugs tested singly or in combination.",
     "detail": "The abstract directly states that chlorthalidone did not increase atherosclerotic plaque formation."
+   },
+   "recheck": {
+    "off_target_quote": "No significant increase in total atherosclerotic plaque area was produced by either of the drugs tested singly or in combination."
    }
   },
   {
@@ -157,6 +160,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -251,12 +255,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

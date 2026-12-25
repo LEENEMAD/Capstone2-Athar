@@ -4,7 +4,7 @@
  "disease_name": "breast cancer",
  "drug_id": "CHEMBL1622",
  "drug_name": "folic acid",
- "explanation": "Folic acid acts as an enzyme on DHFR. DHFR is associated with breast cancer. Folic acid acts as a transporter on ABCG2. Folic acid-conjugated nanoparticles can enhance the uptake of drugs by breast cancer cells and improve the anti-tumor effect.",
+ "explanation": "Folic acid acts as an enzyme on DHFR. DHFR is associated with breast cancer. Folic acid acts as a transporter on ABCG2.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 36345958",
+   "status": "unsupported",
+   "reason": "supported by PMID 36345958; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "36345958",
     "quote": "Finally, in comparison to lone SFN, the targeted therapy showed enhanced uptake by the intestinal villi indicating a suitable oral targeted therapy against breast carcinoma.",
     "detail": "The abstract directly states the enhanced uptake of the targeted therapy by breast cancer cells, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Finally, in comparison to lone SFN, the targeted therapy showed enhanced uptake by the intestinal villi indicating a suitable oral targeted therapy against breast carcinoma."
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -291,12 +295,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.9,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

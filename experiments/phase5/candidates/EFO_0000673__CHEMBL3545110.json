@@ -4,7 +4,7 @@
  "disease_name": "prostate adenocarcinoma",
  "drug_id": "CHEMBL3545110",
  "drug_name": "ribociclib",
- "explanation": "Ribociclib inhibits CDK6. Ribociclib inhibits CDK4. CDK6 is associated with prostate adenocarcinoma. Ribociclib has been shown to improve progression-free survival in hormone receptor-positive, human epidermal growth factor receptor 2-negative metastatic breast cancer, suggesting its potential in prostate cancer treatment.",
+ "explanation": "Ribociclib inhibits CDK6. Ribociclib inhibits CDK4. CDK6 is associated with prostate adenocarcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P6"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 37207300",
+   "status": "unsupported",
+   "reason": "supported by PMID 37207300; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "37207300",
     "quote": "In this randomized trial, there was a significant PFS benefit for patients with HR+/HER2- MBC who [...]",
     "detail": "The abstract directly states a significant PFS benefit for patients with hormone receptor-positive, human epidermal growth factor receptor 2-negative metastatic breast cancer, which supports the claim."
+   },
+   "recheck": {
+    "off_target_quote": "In this randomized trial, there was a significant PFS benefit for patients with HR+/HER2- MBC who [...]"
    }
   },
   {
@@ -117,6 +120,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -201,11 +205,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "points": 2,
+  "support_ratio": 0.6,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

@@ -4,7 +4,7 @@
  "disease_name": "premature birth",
  "drug_id": "CHEMBL596",
  "drug_name": "fentanyl",
- "explanation": "Fentanyl acts as an agonist on the OPRM1 gene. The OPRM1 gene is associated with premature birth. The mechanism of action of fentanyl is as a Mu opioid receptor agonist.",
+ "explanation": "Fentanyl acts as an agonist on the OPRM1 gene. The mechanism of action of fentanyl is as a Mu opioid receptor agonist.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: OPRM1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: OPRM1 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: OPRM1 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
    }
   },
   {
@@ -125,6 +128,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C4",
   "C5"
  ],
@@ -156,7 +160,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,

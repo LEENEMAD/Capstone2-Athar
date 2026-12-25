@@ -4,7 +4,7 @@
  "disease_name": "Crohn's disease",
  "drug_id": "CHEMBL413",
  "drug_name": "sirolimus",
- "explanation": "Sirolimus inhibits FKBP1A. FKBP1A is associated with Crohn's disease. Sirolimus upregulates autophagy, a process implicated in Crohn's disease pathogenesis. Sirolimus may be worth investigating for its potential to induce autophagy and treat Crohn's disease, given its known effects on FKBP1A and autophagy's role in the disease.",
+ "explanation": "Sirolimus inhibits FKBP1A. Sirolimus upregulates autophagy, a process implicated in Crohn's disease pathogenesis. Sirolimus may be worth investigating for its potential to induce autophagy and treat Crohn's disease, given its known effects on FKBP1A and autophagy's role in the disease.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
     "G1",
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: FKBP1A associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: FKBP1A associated with disease [G1]; downgraded on recheck: evidence score 0.07 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: FKBP1A associated with disease [G1]"
@@ -49,6 +49,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
    }
   },
   {
@@ -154,6 +157,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3"
  ],
  "literature": [
@@ -272,7 +276,7 @@
  "confidence": {
   "level": "High",
   "points": 5,
-  "support_ratio": 0.9,
+  "support_ratio": 0.8,
   "components": {
    "tier": 2,
    "claim_support": 2,

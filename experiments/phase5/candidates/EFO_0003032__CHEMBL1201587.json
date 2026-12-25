@@ -4,7 +4,7 @@
  "disease_name": "anaplastic large cell lymphoma",
  "drug_id": "CHEMBL1201587",
  "drug_name": "alemtuzumab",
- "explanation": "Alemtuzumab was used in allogeneic hematopoietic cell transplant following crizotinib monotherapy for relapsed/refractory anaplastic large cell lymphoma.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29719098",
+   "status": "unsupported",
+   "reason": "supported by PMID 29719098; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "29719098",
     "quote": "Ultimately, allogeneic HCT appears safe and potentially curative after remission induction with CRZ.",
     "detail": "The abstract supports the claim by stating that allogeneic HCT is potentially curative after remission induction with crizotinib."
+   },
+   "recheck": {
+    "off_target_quote": "Ultimately, allogeneic HCT appears safe and potentially curative after remission induction with CRZ."
    }
   },
   {
@@ -110,6 +113,7 @@
  ],
  "flagged_claims": [
   "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -173,7 +177,7 @@
  "confidence": {
   "level": "Low",
   "points": 2,
-  "support_ratio": 0.333,
+  "support_ratio": 0.0,
   "components": {
    "tier": 2,
    "claim_support": 0,

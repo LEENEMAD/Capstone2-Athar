@@ -4,7 +4,7 @@
  "disease_name": "germ cell tumor",
  "drug_id": "CHEMBL92",
  "drug_name": "docetaxel",
- "explanation": "Docetaxel inhibits TUBB3, a gene associated with germ cell tumor. Docetaxel inhibits TUBB, a gene associated with germ cell tumor. Docetaxel acts as a tubulin inhibitor targeting TUBB3. Docetaxel was used in a regimen with ifosfamide and nedaplatin for treating advanced germ cell tumors, achieving favorable responses in 91% of patients. Docetaxel, targeting TUBB3 and TUBB, may be effective in treating germ cell tumors due to its tubulin-inhibiting mechanism.",
+ "explanation": "Docetaxel inhibits TUBB3, a gene associated with germ cell tumor. Docetaxel inhibits TUBB, a gene associated with germ cell tumor. Docetaxel acts as a tubulin inhibitor targeting TUBB3.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 23619987",
+   "status": "unsupported",
+   "reason": "supported by PMID 23619987; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "23619987",
     "quote": "Ten (91%) of the 11 patients achieved favorable responses, including complete response in one case and partial response in nine cases.",
     "detail": "The abstract directly states the favorable response rate."
+   },
+   "recheck": {
+    "off_target_quote": "Ten (91%) of the 11 patients achieved favorable responses, including complete response in one case and partial response in nine cases."
    }
   },
   {
@@ -101,8 +104,8 @@
    "object": "germ cell tumor",
    "text": "Docetaxel, targeting TUBB3 and TUBB, may be effective in treating germ cell tumors due to its tubulin-inhibiting mechanism.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 23619987",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 23619987; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -142,10 +145,16 @@
      }
     ],
     "detail": "4 direct studies judged separately: benefit in PMID 23619987"
+   },
+   "recheck": {
+    "off_target_quote": "Ten (91%) of the 11 patients achieved favorable responses, including complete response in one case and partial response in nine cases."
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -217,11 +226,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 1.0,
+  "points": 4,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

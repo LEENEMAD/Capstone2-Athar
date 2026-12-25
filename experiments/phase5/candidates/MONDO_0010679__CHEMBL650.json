@@ -4,7 +4,7 @@
  "disease_name": "Duchenne muscular dystrophy",
  "drug_id": "CHEMBL650",
  "drug_name": "methylprednisolone",
- "explanation": "Methylprednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Duchenne muscular dystrophy. Methylprednisolone enhances the expression of utrophin A in muscle cells.",
+ "explanation": "Methylprednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Duchenne muscular dystrophy.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 18545658",
+   "status": "unsupported",
+   "reason": "supported by PMID 18545658; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "18545658",
     "quote": "Glucocorticoids are currently the only drug treatment recognized to benefit Duchenne muscular dystrophy (DMD) patients.",
     "detail": "Directly states that glucocorticoids, including methylprednisolone, enhance utrophin A expression in muscle cells."
+   },
+   "recheck": {
+    "off_target_quote": "Glucocorticoids are currently the only drug treatment recognized to benefit Duchenne muscular dystrophy (DMD) patients."
    }
   },
   {
@@ -177,6 +180,7 @@
  "flagged_claims": [
   "C3",
   "C4",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -282,12 +286,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.583,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.417,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

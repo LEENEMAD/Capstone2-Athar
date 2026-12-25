@@ -4,7 +4,7 @@
  "disease_name": "kidney cancer",
  "drug_id": "CHEMBL1201733",
  "drug_name": "pazopanib",
- "explanation": "Pazopanib inhibits KDR. Pazopanib inhibits PDGFRA. KDR is associated with kidney cancer. Pazopanib is used as subsequent therapy for patients with clear cell carcinoma after first-line treatment with another tyrosine kinase inhibitor. Given pazopanib's inhibition of KDR and its use as subsequent therapy for clear cell renal carcinoma, pazopanib may be effective in treating kidney cancer by targeting the angiogenic pathways associated with the disease.",
+ "explanation": "Pazopanib inhibits KDR. Pazopanib inhibits PDGFRA. KDR is associated with kidney cancer. Pazopanib is used as subsequent therapy for patients with clear cell carcinoma after first-line treatment with another tyrosine kinase inhibitor.",
  "claims": [
   {
    "id": "C1",
@@ -101,8 +101,8 @@
    "object": "kidney cancer",
    "text": "Given pazopanib's inhibition of KDR and its use as subsequent therapy for clear cell renal carcinoma, pazopanib may be effective in treating kidney cancer by targeting the angiogenic pathways associated with the disease.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 32572819",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 32572819; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -142,10 +142,15 @@
      }
     ],
     "detail": "4 direct studies judged separately: benefit in PMID 32572819; limited in PMID 25691606"
+   },
+   "recheck": {
+    "off_target_quote": "Real-world evidence from clinical practices is fundamental for understanding the efficacy and tolerability of medicinal products."
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -284,7 +289,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 1.0,
+  "support_ratio": 0.8,
   "components": {
    "tier": 1,
    "claim_support": 2,

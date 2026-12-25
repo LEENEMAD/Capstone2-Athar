@@ -4,7 +4,7 @@
  "disease_name": "skin disease",
  "drug_id": "CHEMBL3988900",
  "drug_name": "zinc oxide",
- "explanation": "Zinc oxide nanoparticles were prepared and used in a semi-solid gel formulation for the treatment of skin diseases, specifically Malassezia infections. Zinc oxide nanoparticles were shown to have strong anti-fungal activity against Malassezia, a common cause of skin diseases.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 30964020",
+   "status": "unsupported",
+   "reason": "supported by PMID 30964020; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "30964020",
     "quote": "The veterinary clinical studies indicated that the prepared gel is highly suitable for treatment of Malassezia.",
     "detail": "The abstract directly states the suitability of the gel for treating Malassezia infections."
+   },
+   "recheck": {
+    "off_target_quote": "The veterinary clinical studies indicated that the prepared gel is highly suitable for treatment of Malassezia."
    }
   },
   {
@@ -37,8 +40,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 30964020",
+   "status": "unsupported",
+   "reason": "supported by PMID 30964020; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +51,9 @@
     "pmid": "30964020",
     "quote": "The anti-fungal studies indicated that the prepared nanoparticles exhibit strong anti-fungal activity and the minimum concentration needed is 10 mg/ml.",
     "detail": "The abstract directly states the strong anti-fungal activity of the nanoparticles against the specified fungus."
+   },
+   "recheck": {
+    "off_target_quote": "The anti-fungal studies indicated that the prepared nanoparticles exhibit strong anti-fungal activity and the minimum concentration needed is 10 mg/ml."
    }
   },
   {
@@ -109,6 +115,8 @@
   }
  ],
  "flagged_claims": [
+  "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -170,12 +178,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

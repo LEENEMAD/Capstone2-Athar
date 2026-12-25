@@ -4,7 +4,7 @@
  "disease_name": "autism spectrum disorder",
  "drug_id": "CHEMBL196",
  "drug_name": "ascorbic acid",
- "explanation": "Ascorbic acid targets TMLHE. Ascorbic acid targets PAM. TMLHE is associated with autism spectrum disorder. Children with autism spectrum disorder may have selective eating habits leading to ascorbic acid deficiency.",
+ "explanation": "Ascorbic acid targets TMLHE. Ascorbic acid targets PAM. TMLHE is associated with autism spectrum disorder.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 33214786",
+   "status": "unsupported",
+   "reason": "supported by PMID 33214786; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "33214786",
     "quote": "However, oral supplementation may pose unique challenges in this patient population.",
     "detail": "The abstract supports the claim by indicating that selective eating in children with autism spectrum disorder can lead to ascorbic acid deficiency, which is a form of scurvy."
+   },
+   "recheck": {
+    "off_target_quote": "However, oral supplementation may pose unique challenges in this patient population."
    }
   },
   {
@@ -176,6 +179,7 @@
  ],
  "flagged_claims": [
   "C4",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -305,7 +309,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.667,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,

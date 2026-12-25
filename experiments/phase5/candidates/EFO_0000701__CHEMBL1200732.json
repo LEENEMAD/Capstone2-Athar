@@ -4,7 +4,7 @@
  "disease_name": "skin disease",
  "drug_id": "CHEMBL1200732",
  "drug_name": "amcinonide",
- "explanation": "Amcinonide acts as an agonist on NR3C1. NR3C1 is associated with skin disease. Amcinonide caused contact dermatitis in 10 patients.",
+ "explanation": "Amcinonide acts as an agonist on NR3C1. NR3C1 is associated with skin disease.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 1834432",
+   "status": "unsupported",
+   "reason": "supported by PMID 1834432; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "1834432",
     "quote": "Between 1987 and 1989, 10 cases of contact dermatitis due to topical corticosteroids were detected in this way.",
     "detail": "Directly states the number of patients who experienced contact dermatitis due to amcinonide."
+   },
+   "recheck": {
+    "off_target_quote": "Between 1987 and 1989, 10 cases of contact dermatitis due to topical corticosteroids were detected in this way."
    }
   },
   {
@@ -125,6 +128,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -198,12 +202,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

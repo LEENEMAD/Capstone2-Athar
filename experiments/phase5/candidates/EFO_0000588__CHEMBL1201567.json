@@ -4,7 +4,7 @@
  "disease_name": "mesothelioma",
  "drug_id": "CHEMBL1201567",
  "drug_name": "filgrastim",
- "explanation": "Filgrastim acts as an agonist on CSF3R. CSF3R is associated with mesothelioma. Filgrastim was used in combination with paclitaxel in a phase II study for treating mesothelioma. Paclitaxel showed some activity in treating mesothelioma in the phase II study.",
+ "explanation": "Filgrastim acts as an agonist on CSF3R. CSF3R is associated with mesothelioma. Filgrastim was used in combination with paclitaxel in a phase II study for treating mesothelioma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 10416012",
+   "status": "unsupported",
+   "reason": "supported by PMID 10416012; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "10416012",
     "quote": "There were three (9%) regressions of evaluable disease.",
     "detail": "The abstract reports objective responses in mesothelioma."
+   },
+   "recheck": {
+    "off_target_quote": "There were three (9%) regressions of evaluable disease."
    }
   },
   {
@@ -139,6 +142,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -200,12 +204,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.9,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

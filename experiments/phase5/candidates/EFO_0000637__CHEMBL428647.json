@@ -4,7 +4,7 @@
  "disease_name": "osteosarcoma",
  "drug_id": "CHEMBL428647",
  "drug_name": "paclitaxel",
- "explanation": "Paclitaxel inhibits TUBB1, a gene associated with osteosarcoma. Paclitaxel inhibits TUBB, a gene associated with osteosarcoma. Paclitaxel, by inhibiting tubulin genes and showing preclinical activity, may be effective in treating osteosarcoma.",
+ "explanation": "Paclitaxel inhibits TUBB1, a gene associated with osteosarcoma. Paclitaxel inhibits TUBB, a gene associated with osteosarcoma.",
  "claims": [
   {
    "id": "C1",
@@ -79,8 +79,8 @@
    "object": "osteosarcoma",
    "text": "Paclitaxel, by inhibiting tubulin genes and showing preclinical activity, may be effective in treating osteosarcoma.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 25880868",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 25880868; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -127,11 +127,15 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 25880868"
+   },
+   "recheck": {
+    "off_target_quote": "The results clearly showed that combinational drugs remarkably improved the therapeutic index of chemotherapeutic drugs."
    }
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C4"
  ],
  "literature": [
   {
@@ -270,11 +274,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 0.875,
+  "points": 4,
+  "support_ratio": 0.625,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

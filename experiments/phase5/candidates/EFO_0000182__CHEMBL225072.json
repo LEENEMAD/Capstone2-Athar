@@ -4,7 +4,7 @@
  "disease_name": "hepatocellular carcinoma",
  "drug_id": "CHEMBL225072",
  "drug_name": "pemetrexed",
- "explanation": "pemetrexed inhibits TYMS, a gene associated with hepatocellular carcinoma. TYMS is associated with hepatocellular carcinoma. pemetrexed acts as a thymidylate synthase inhibitor. Pemetrexed treatment in vitro exerted weak but significant cytotoxic activity against HepG2 cells.",
+ "explanation": "pemetrexed inhibits TYMS, a gene associated with hepatocellular carcinoma. pemetrexed acts as a thymidylate synthase inhibitor. Pemetrexed treatment in vitro exerted weak but significant cytotoxic activity against HepG2 cells.",
  "claims": [
   {
    "id": "C1",
@@ -44,8 +44,8 @@
     "P7",
     "P11"
    ],
-   "status": "supported",
-   "reason": "graph: TYMS associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: TYMS associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: TYMS associated with disease [G1]"
@@ -55,6 +55,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
    }
   },
   {
@@ -145,6 +148,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C5",
   "C6"
  ],
@@ -286,7 +290,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.667,
+  "support_ratio": 0.583,
   "components": {
    "tier": 2,
    "claim_support": 1,

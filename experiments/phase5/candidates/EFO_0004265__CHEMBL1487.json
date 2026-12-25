@@ -4,7 +4,7 @@
  "disease_name": "peripheral arterial disease",
  "drug_id": "CHEMBL1487",
  "drug_name": "atorvastatin",
- "explanation": "Atorvastatin inhibits HMGCR. HMGCR is associated with peripheral arterial disease. Atorvastatin is used in patients with peripheral arterial disease, with 82% of patients receiving statins, but only 39% receiving high-intensity statins. High-dose atorvastatin significantly reduces the incidence of peripheral arterial disease compared to usual-dose statin therapy with simvastatin. Atorvastatin may be effective in preventing and treating peripheral arterial disease by inhibiting HMGCR, a key enzyme in cholesterol biosynthesis, thus reducing the risk of atherosclerosis and associated vascular complications.",
+ "explanation": "Atorvastatin inhibits HMGCR. High-dose atorvastatin significantly reduces the incidence of peripheral arterial disease compared to usual-dose statin therapy with simvastatin. Atorvastatin may be effective in preventing and treating peripheral arterial disease by inhibiting HMGCR, a key enzyme in cholesterol biosynthesis, thus reducing the risk of atherosclerosis and associated vascular complications.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: HMGCR associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: HMGCR associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: HMGCR associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -59,8 +62,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 38881136",
+   "status": "unsupported",
+   "reason": "supported by PMID 38881136; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +73,9 @@
     "pmid": "38881136",
     "quote": "Statins were used in 82% of patients, among whom only 39% were on high-intensity statins.",
     "detail": "The abstract directly states the percentage of patients receiving statins and high-intensity statins, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Statins were used in 82% of patients, among whom only 39% were on high-intensity statins."
    }
   },
   {
@@ -152,7 +158,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -290,11 +299,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 1.0,
+  "points": 2,
+  "support_ratio": 0.7,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

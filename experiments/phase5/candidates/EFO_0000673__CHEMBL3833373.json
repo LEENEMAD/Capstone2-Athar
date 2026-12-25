@@ -4,7 +4,7 @@
  "disease_name": "prostate adenocarcinoma",
  "drug_id": "CHEMBL3833373",
  "drug_name": "avelumab",
- "explanation": "CD274 is associated with prostate adenocarcinoma. Avelumab, an immune checkpoint inhibitor, has shown promise in the treatment of genitourinary malignancies, including prostate adenocarcinoma.",
+ "explanation": "CD274 is associated with prostate adenocarcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 31484560",
+   "status": "unsupported",
+   "reason": "supported by PMID 31484560; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "31484560",
     "quote": "The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment.",
     "detail": "mentions avelumab as an immune checkpoint inhibitor with potential in genitourinary malignancies"
+   },
+   "recheck": {
+    "off_target_quote": "The early success of immune checkpoint inhibitors has led to further drug development with the emergence of novel agents which modulate the immune system within the tumor microenvironment."
    }
   },
   {
@@ -126,6 +129,7 @@
  ],
  "flagged_claims": [
   "C1",
+  "C3",
   "C4",
   "C5"
  ],
@@ -177,12 +181,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.3,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

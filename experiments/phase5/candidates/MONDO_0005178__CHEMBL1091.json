@@ -4,7 +4,7 @@
  "disease_name": "osteoarthritis",
  "drug_id": "CHEMBL1091",
  "drug_name": "hydrocortisone",
- "explanation": "Hydrocortisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with osteoarthritis with an evidence score of 0.61. Hydrocortisone was used in an injectable thermo-ultrasound-triggered drug carrier to treat osteoarthritis in a rat model. Intra-articular corticosteroid injections, including hydrocortisone, carry a high risk of secondary central adrenal suppression. Hydrocortisone may be worth investigating for osteoarthritis due to its association with NR3C1, a gene linked to the disease, and its potential as a treatment in animal models.",
+ "explanation": "Hydrocortisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with osteoarthritis with an evidence score of 0.61. Hydrocortisone was used in an injectable thermo-ultrasound-triggered drug carrier to treat osteoarthritis in a rat model. Hydrocortisone may be worth investigating for osteoarthritis due to its association with NR3C1, a gene linked to the disease, and its potential as a treatment in animal models.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 39430736",
+   "status": "unsupported",
+   "reason": "supported by PMID 39430736; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "39430736",
     "quote": "Secondary adrenal insufficiency is a life-threatening condition that may arise in the setting of iatrogenic Cushing syndrome.",
     "detail": "Directly states the risk of secondary central adrenal suppression from intra-articular corticosteroid injections."
+   },
+   "recheck": {
+    "off_target_quote": "Secondary adrenal insufficiency is a life-threatening condition that may arise in the setting of iatrogenic Cushing syndrome."
    }
   },
   {
@@ -138,7 +141,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -277,7 +282,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 1.0,
+  "support_ratio": 0.8,
   "components": {
    "tier": 1,
    "claim_support": 2,

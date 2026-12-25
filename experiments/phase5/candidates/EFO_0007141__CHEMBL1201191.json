@@ -4,7 +4,7 @@
  "disease_name": "allergic conjunctivitis",
  "drug_id": "CHEMBL1201191",
  "drug_name": "levocetirizine",
- "explanation": "Levocetirizine antagonizes the HRH1 receptor. HRH1 is associated with allergic conjunctivitis. Levocetirizine is a second-generation antihistamine with a low potential for drug interactions and a low risk of sedation. Levocetirizine does not significantly increase the risk of injury compared to other second-generation antihistamines.",
+ "explanation": "Levocetirizine antagonizes the HRH1 receptor. HRH1 is associated with allergic conjunctivitis. Levocetirizine is a second-generation antihistamine with a low potential for drug interactions and a low risk of sedation.",
  "claims": [
   {
    "id": "C1",
@@ -82,8 +82,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 41724883",
+   "status": "unsupported",
+   "reason": "supported by PMID 41724883; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "pmid": "41724883",
     "quote": "In this large nationwide cohort of patients with allergic rhinitis, second-generation antihistamines with higher vs. lower sedative potential showed no difference in injury risk during Japan's pollen season.",
     "detail": "The abstract directly states that there is no difference in injury risk between second-generation antihistamines with higher and lower sedative potential."
+   },
+   "recheck": {
+    "off_target_quote": "In this large nationwide cohort of patients with allergic rhinitis, second-generation antihistamines with higher vs. lower sedative potential showed no difference in injury risk during Japan's pollen season."
    }
   },
   {
@@ -133,6 +136,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -172,12 +176,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

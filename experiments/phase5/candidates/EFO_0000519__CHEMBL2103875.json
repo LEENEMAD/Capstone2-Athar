@@ -4,7 +4,7 @@
  "disease_name": "glioblastoma multiforme",
  "drug_id": "CHEMBL2103875",
  "drug_name": "trametinib",
- "explanation": "Trametinib inhibits MAP2K1. Trametinib inhibits MAP2K2. MAP2K1 is associated with glioblastoma multiforme. MAP2K2 is associated with glioblastoma multiforme.",
+ "explanation": "Trametinib inhibits MAP2K1. Trametinib inhibits MAP2K2. MAP2K1 is associated with glioblastoma multiforme.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: MAP2K2 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: MAP2K2 associated with disease [G2]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: MAP2K2 associated with disease [G2]"
@@ -92,6 +92,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -161,6 +164,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5",
   "C6",
   "C7"
@@ -281,7 +285,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.571,
+  "support_ratio": 0.5,
   "components": {
    "tier": 0,
    "claim_support": 1,

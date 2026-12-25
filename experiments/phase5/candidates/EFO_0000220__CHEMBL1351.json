@@ -4,7 +4,7 @@
  "disease_name": "acute lymphoblastic leukemia",
  "drug_id": "CHEMBL1351",
  "drug_name": "carboplatin",
- "explanation": "Carboplatin was administered in a phase II study for acute leukemia, including acute lymphoblastic leukemia, with some patients achieving complete remission.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 8233301",
+   "status": "unsupported",
+   "reason": "supported by PMID 8233301; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "8233301",
     "quote": "Of 46 eligible patients enrolled in the study (36 AML and 10 ALL), 8 (17%) achieved a CR (6 AML and 2 ALL).",
     "detail": "Reports 17% complete remission in acute leukemia patients, including acute lymphoblastic leukemia."
+   },
+   "recheck": {
+    "off_target_quote": "Of 46 eligible patients enrolled in the study (36 AML and 10 ALL), 8 (17%) achieved a CR (6 AML and 2 ALL)."
    }
   },
   {
@@ -109,6 +112,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C2",
   "C3"
  ],
@@ -171,12 +175,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

@@ -4,7 +4,7 @@
  "disease_name": "hypertension",
  "drug_id": "CHEMBL1751",
  "drug_name": "digoxin",
- "explanation": "Digoxin is a transporter of SLCO1A2. Digoxin is an enzyme of CYP11A1. SLCO1A2 is associated with hypertension. CYP11A1 is associated with hypertension. Digoxin can interact with herbs that may oppose its effect, potentially affecting blood pressure. Digoxin can cause syncope, which may be related to cardiovascular diseases including hypertension.",
+ "explanation": "Digoxin is a transporter of SLCO1A2. Digoxin is an enzyme of CYP11A1.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: SLCO1A2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: SLCO1A2 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: SLCO1A2 associated with disease [G1]"
@@ -70,6 +70,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: CYP11A1 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: CYP11A1 associated with disease [G2]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CYP11A1 associated with disease [G2]"
@@ -92,6 +95,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -103,8 +109,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 10675182",
+   "status": "unsupported",
+   "reason": "supported by PMID 10675182; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +120,9 @@
     "pmid": "10675182",
     "quote": "Concurrent use of herbs may mimic, magnify, or oppose the effect of drugs.",
     "detail": "states the interaction between herbs and drugs in general"
+   },
+   "recheck": {
+    "off_target_quote": "Concurrent use of herbs may mimic, magnify, or oppose the effect of drugs."
    }
   },
   {
@@ -125,8 +134,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 2805462",
+   "status": "unsupported",
+   "reason": "supported by PMID 2805462; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -136,6 +145,9 @@
     "pmid": "2805462",
     "quote": "Thirty-nine experienced syncope related to drugs administered for cardiovascular disease.",
     "detail": "mentions syncope related to cardiovascular diseases including hypertension"
+   },
+   "recheck": {
+    "off_target_quote": "Thirty-nine experienced syncope related to drugs administered for cardiovascular disease."
    }
   },
   {
@@ -197,6 +209,10 @@
   }
  ],
  "flagged_claims": [
+  "C3",
+  "C4",
+  "C5",
+  "C6",
   "C7"
  ],
  "literature": [
@@ -335,12 +351,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.857,
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.429,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

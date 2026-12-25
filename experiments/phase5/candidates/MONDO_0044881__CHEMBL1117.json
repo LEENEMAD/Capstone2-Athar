@@ -4,7 +4,7 @@
  "disease_name": "hematopoietic and lymphoid cell neoplasm",
  "drug_id": "CHEMBL1117",
  "drug_name": "idarubicin",
- "explanation": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with hematopoietic and lymphoid cell neoplasm. Proteasome inhibition potentiates the growth inhibition by idarubicin targeting TOP2A.",
+ "explanation": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with hematopoietic and lymphoid cell neoplasm.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 26794000",
+   "status": "unsupported",
+   "reason": "supported by PMID 26794000; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "26794000",
     "quote": "Proteasomal inhibition potentiates drugs targeting DNA topoisomerase II.",
     "detail": "Directly states the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Proteasomal inhibition potentiates drugs targeting DNA topoisomerase II."
    }
   },
   {
@@ -144,6 +147,7 @@
  "flagged_claims": [
   "C3",
   "C4",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -196,7 +200,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.667,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,

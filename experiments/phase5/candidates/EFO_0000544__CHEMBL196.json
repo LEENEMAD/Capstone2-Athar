@@ -4,7 +4,7 @@
  "disease_name": "infection",
  "drug_id": "CHEMBL196",
  "drug_name": "ascorbic acid",
- "explanation": "Ascorbic acid is a transporter of SLC2A1. SLC2A1 is associated with infection. Vitamin C, a form of ascorbic acid, contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system. Supplementation with vitamin C appears to be able to both prevent and treat respiratory and systemic infections.",
+ "explanation": "Ascorbic acid is a transporter of SLC2A1. Vitamin C, a form of ascorbic acid, contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: SLC2A1 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: SLC2A1 associated with disease [G2]; downgraded on recheck: evidence score 0.05 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: SLC2A1 associated with disease [G2]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.05 is below 0.10"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29099763",
+   "status": "unsupported",
+   "reason": "supported by PMID 29099763; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "29099763",
     "quote": "supplementation with vitamin C appears to be able to both prevent and treat respiratory and systemic infections.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "off_target_quote": "supplementation with vitamin C appears to be able to both prevent and treat respiratory and systemic infections."
    }
   },
   {
@@ -153,6 +159,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -281,11 +289,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.9,
+  "points": 2,
+  "support_ratio": 0.6,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

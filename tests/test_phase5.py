@@ -602,3 +602,67 @@ def test_reexplain_leaves_an_explanation_empty_when_nothing_passed():
     record = {"explanation": "Only a partial claim.", "flagged_claims": [], "notes": [],
               "claims": [{"id": "C1", "status": "partially_supported", "text": "Only a partial claim."}]}
     assert restate(record)["explanation"] is None
+
+
+def _record_for_recheck(**claim):
+    base = {"id": "C1", "type": "literature", "status": "supported", "text": "A claim.",
+            "subject": "capmatinib", "object": "lung cancer", "evidence": ["P1"],
+            "reason": "judge: supports", "graph_check": {"result": "supports", "detail": ""},
+            "literature_check": {"verdict": "supports", "pmid": "1", "quote": "", "detail": ""}}
+    base.update(claim)
+    return {"candidate_id": "D__X", "drug_name": "capmatinib", "notes": [], "claims": [base],
+            "literature": [_paper("1", "Capmatinib in lung cancer", "")],
+            "explanation": base["text"], "flagged_claims": []}
+
+
+def test_recheck_downgrades_a_thin_graph_link_in_a_saved_record():
+    from src.phase5 import recheck
+    from collections import Counter
+    pack = {"genes": [{"id": "G1", "symbol": "MET", "disease_evidence_score": 0.4,
+                       "disease_evidence_count": 1}], "confidence_tier": "A", "warnings": []}
+    record = _record_for_recheck(id="C1", type="gene_disease", evidence=["G1"],
+                                 text="MET is associated with lung cancer.")
+    counts = Counter()
+    assert recheck.recheck_record(record, pack, counts) is True
+    assert record["claims"][0]["status"] == "partially_supported"
+    assert record["flagged_claims"] == ["C1"] and record["explanation"] is None
+    assert counts["downgraded: thin graph link"] == 1
+
+
+def test_recheck_discards_an_off_target_quote_in_a_saved_record():
+    from src.phase5 import recheck
+    from collections import Counter
+    record = _record_for_recheck()
+    record["claims"][0]["literature_check"]["quote"] = "The CR rate for the entire group was 12/20."
+    counts = Counter()
+    assert recheck.recheck_record(record, {"genes": [], "confidence_tier": "A", "warnings": []},
+                                  counts) is True
+    assert record["claims"][0]["status"] == "unsupported"
+    assert counts["discarded: off-target quote"] == 1
+
+
+def test_recheck_never_guesses_when_the_abstract_is_missing(tmp_path):
+    """Without the cached abstract the figure check is counted, not assumed."""
+    from src.phase5 import recheck
+    from collections import Counter
+    record = _record_for_recheck(text="Capmatinib produced a 68.0% response in lung cancer.")
+    record["claims"][0]["literature_check"]["quote"] = "Capmatinib was given to lung cancer patients."
+    record["literature"][0].pop("abstract")
+    counts = Counter()
+    assert recheck.recheck_record(record, {"genes": [], "confidence_tier": "A", "warnings": []},
+                                  counts, cache_dir=tmp_path) is False
+    assert record["claims"][0]["status"] == "supported"
+    assert counts["unchecked: abstract not cached (checks 3 and 4)"] == 1
+
+
+def test_recheck_downgrades_an_invented_figure_when_the_abstract_is_there():
+    from src.phase5 import recheck
+    from collections import Counter
+    record = _record_for_recheck(text="Capmatinib produced a 68.0% response in lung cancer.")
+    record["claims"][0]["literature_check"]["quote"] = "Capmatinib was given to lung cancer patients."
+    record["literature"][0]["abstract"] = "Capmatinib was given to lung cancer patients. 41.0% responded."
+    counts = Counter()
+    assert recheck.recheck_record(record, {"genes": [], "confidence_tier": "A", "warnings": []},
+                                  counts) is True
+    assert record["claims"][0]["status"] == "partially_supported"
+    assert counts["downgraded: figure absent from the abstract"] == 1

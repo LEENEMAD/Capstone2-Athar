@@ -4,7 +4,7 @@
  "disease_name": "emphysema",
  "drug_id": "CHEMBL1201335",
  "drug_name": "glycopyrronium",
- "explanation": "Glycopyrronium antagonizes CHRM3. CHRM3 is associated with emphysema. Glycopyrronium improves lung function, dyspnea, and health-related quality of life in COPD patients.",
+ "explanation": "Glycopyrronium antagonizes CHRM3. CHRM3 is associated with emphysema.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 27143870",
+   "status": "unsupported",
+   "reason": "supported by PMID 27143870; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "27143870",
     "quote": "The benefits of new LAMA/LABA combinations include improved pulmonary function, dyspnea, and health-related quality of life, and in some cases, reduced exacerbations.",
     "detail": "abstract states the benefits directly"
+   },
+   "recheck": {
+    "off_target_quote": "The benefits of new LAMA/LABA combinations include improved pulmonary function, dyspnea, and health-related quality of life, and in some cases, reduced exacerbations."
    }
   },
   {
@@ -146,6 +149,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -208,12 +212,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

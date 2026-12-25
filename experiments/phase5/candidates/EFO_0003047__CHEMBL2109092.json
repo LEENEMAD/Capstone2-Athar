@@ -4,7 +4,7 @@
  "disease_name": "hepatitis C virus infection",
  "drug_id": "CHEMBL2109092",
  "drug_name": "epoetin beta",
- "explanation": "Epoetin beta acts as an agonist on EPOR. EPOR is associated with hepatitis C virus infection with an evidence score of 0.35 and 3 records. Epoetin beta was compared with daprodustat in a 52-week randomized open-label phase 3 trial for anemia in Japanese patients not on dialysis.",
+ "explanation": "Epoetin beta acts as an agonist on EPOR. EPOR is associated with hepatitis C virus infection with an evidence score of 0.35 and 3 records.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 33561857",
+   "status": "unsupported",
+   "reason": "supported by PMID 33561857; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "33561857",
     "quote": "Daprodustat is an oral agent that stimulates erythropoiesis by inhibiting the prolyl hydroxylases which mark hypoxia-inducible factor for degradation through hydroxylation.",
     "detail": "The abstract directly states the comparison between daprodustat and epoetin beta in a 52-week randomized open-label phase 3 trial for anemia in Japanese patients not on dialysis."
+   },
+   "recheck": {
+    "off_target_quote": "Daprodustat is an oral agent that stimulates erythropoiesis by inhibiting the prolyl hydroxylases which mark hypoxia-inducible factor for degradation through hydroxylation."
    }
   },
   {
@@ -95,6 +98,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4"
  ],
  "literature": [
@@ -114,7 +118,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.75,
+  "support_ratio": 0.5,
   "components": {
    "tier": 0,
    "claim_support": 1,

@@ -4,7 +4,7 @@
  "disease_name": "type 2 diabetes mellitus",
  "drug_id": "CHEMBL1201570",
  "drug_name": "anakinra",
- "explanation": "Anakinra reduced markers of systemic inflammation, including interleukin-6 and C-reactive protein. Anakinra may be effective in improving glycemic control and \u03b2-cell function in type 2 diabetes mellitus by reducing systemic inflammation.",
+ "explanation": "Anakinra may be effective in improving glycemic control and \u03b2-cell function in type 2 diabetes mellitus by reducing systemic inflammation.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 17429083",
+   "status": "unsupported",
+   "reason": "supported by PMID 17429083; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "17429083",
     "quote": "and there were reductions in the ratio of proinsulin to insulin (P=0.005) and in levels of interleukin-6 (P<0.001) and C-reactive protein (P=0.002).",
     "detail": "abstract reports reductions in interleukin-6 and C-reactive protein"
+   },
+   "recheck": {
+    "off_target_quote": "and there were reductions in the ratio of proinsulin to insulin (P=0.005) and in levels of interleukin-6 (P<0.001) and C-reactive protein (P=0.002)."
    }
   },
   {
@@ -109,7 +112,8 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C2"
  ],
  "literature": [
   {
@@ -170,12 +174,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.667,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.333,
   "components": {
    "tier": 0,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

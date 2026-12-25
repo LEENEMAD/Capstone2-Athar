@@ -4,7 +4,7 @@
  "disease_name": "acute lymphoblastic leukemia",
  "drug_id": "CHEMBL1200863",
  "drug_name": "melphalan",
- "explanation": "Melphalan has been used in autologous peripheral blood stem cell transplantation for Philadelphia chromosome-positive acute lymphoblastic leukemia. Melphalan has been used in conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies, including acute lymphoblastic leukemia.",
+ "explanation": "Melphalan has been used in autologous peripheral blood stem cell transplantation for Philadelphia chromosome-positive acute lymphoblastic leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 32440015",
+   "status": "unsupported",
+   "reason": "supported by PMID 32440015; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "32440015",
     "quote": "Comparison of reduced-intensity/toxicity conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies.",
     "detail": "The abstract directly states the use of melphalan in conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies, including acute lymphoblastic leukemia."
+   },
+   "recheck": {
+    "off_target_quote": "Comparison of reduced-intensity/toxicity conditioning regimens for umbilical cord blood transplantation for lymphoid malignancies."
    }
   },
   {
@@ -109,6 +112,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3"
  ],
  "literature": [
@@ -170,12 +174,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.667,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

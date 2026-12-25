@@ -4,7 +4,7 @@
  "disease_name": "follicular thyroid carcinoma",
  "drug_id": "CHEMBL3349607",
  "drug_name": "pasireotide",
- "explanation": "Pasireotide acts as an agonist on SSTR2. Pasireotide acts as an agonist on SSTR5. SSTR2 is associated with follicular thyroid carcinoma. SSTR5 is associated with follicular thyroid carcinoma.",
+ "explanation": "Pasireotide acts as an agonist on SSTR2. Pasireotide acts as an agonist on SSTR5.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: SSTR2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: SSTR2 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: SSTR2 associated with disease [G1]"
@@ -70,6 +70,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: SSTR5 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: SSTR5 associated with disease [G2]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: SSTR5 associated with disease [G2]"
@@ -92,6 +95,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -147,6 +153,8 @@
   }
  ],
  "flagged_claims": [
+  "C3",
+  "C4",
   "C5",
   "C6"
  ],
@@ -244,7 +252,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.667,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,

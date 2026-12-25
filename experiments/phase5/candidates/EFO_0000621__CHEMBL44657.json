@@ -4,7 +4,7 @@
  "disease_name": "neuroblastoma",
  "drug_id": "CHEMBL44657",
  "drug_name": "etoposide",
- "explanation": "Etoposide inhibits TOP2B (DNA topoisomerase II beta). Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2B is associated with neuroblastoma. Etoposide was used in combination chemotherapy for neuroblastoma, with some patients achieving treatment failure. Etoposide acts as a DNA topoisomerase II inhibitor, which is relevant to neuroblastoma. Etoposide may be worth investigating for neuroblastoma due to its established use in combination chemotherapy and its mechanism of action targeting DNA topoisomerase II.",
+ "explanation": "Etoposide inhibits TOP2B (DNA topoisomerase II beta). Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2B is associated with neuroblastoma. Etoposide acts as a DNA topoisomerase II inhibitor, which is relevant to neuroblastoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 11573111",
+   "status": "unsupported",
+   "reason": "supported by PMID 11573111; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "11573111",
     "quote": "Out of the 27 evaluable patients with stage IV, 4 patients achieved [...]",
     "detail": "The abstract states that 4 out of 27 evaluable patients with stage IV disease achieved treatment, supporting the claim of some patients achieving treatment failure."
+   },
+   "recheck": {
+    "off_target_quote": "Out of the 27 evaluable patients with stage IV, 4 patients achieved [...]"
    }
   },
   {
@@ -146,8 +149,8 @@
    "object": "neuroblastoma",
    "text": "Etoposide may be worth investigating for neuroblastoma due to its established use in combination chemotherapy and its mechanism of action targeting DNA topoisomerase II.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 35233973",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 35233973; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -194,11 +197,16 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 35233973; limited in PMID 11573111, 41643518"
+   },
+   "recheck": {
+    "off_target_quote": "IREC showed an objective response rate of 15% including 1 case with partial response."
    }
   }
  ],
  "flagged_claims": [
-  "C5"
+  "C4",
+  "C5",
+  "C7"
  ],
  "literature": [
   {
@@ -337,11 +345,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 0.857,
+  "points": 4,
+  "support_ratio": 0.571,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

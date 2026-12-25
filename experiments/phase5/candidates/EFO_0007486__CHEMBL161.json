@@ -4,7 +4,7 @@
  "disease_name": "sinusitis",
  "drug_id": "CHEMBL161",
  "drug_name": "ceftriaxone",
- "explanation": "Ceftriaxone was used in the treatment of a pituitary abscess associated with sinusitis. Ceftriaxone was part of the antibiotic therapy for a brain abscess, a rare manifestation of Aggregatibacter aphrophilus and Eikenella corrodens, which can cause sinusitis.",
+ "explanation": "Ceftriaxone was used in the treatment of a pituitary abscess associated with sinusitis.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 37247244",
+   "status": "unsupported",
+   "reason": "supported by PMID 37247244; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "37247244",
     "quote": "Our case is unique because the rarity of the infection site appeared apparently in absence of risk factors.",
     "detail": "The abstract describes a case where ceftriaxone was part of the antibiotic therapy for a brain abscess caused by A. aphrophilus and E. corrodens."
+   },
+   "recheck": {
+    "off_target_quote": "Our case is unique because the rarity of the infection site appeared apparently in absence of risk factors."
    }
   },
   {
@@ -102,6 +105,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3"
  ],
  "literature": [
@@ -153,11 +157,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.833,
+  "points": 2,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

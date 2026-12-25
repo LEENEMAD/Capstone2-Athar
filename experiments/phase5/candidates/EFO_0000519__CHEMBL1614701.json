@@ -4,7 +4,7 @@
  "disease_name": "glioblastoma multiforme",
  "drug_id": "CHEMBL1614701",
  "drug_name": "selumetinib",
- "explanation": "Selumetinib inhibits MAP2K1. Selumetinib inhibits MAP2K2. MAP2K1 is associated with glioblastoma multiforme. MAP2K2 is associated with glioblastoma multiforme. Selumetinib was tested in a 3D microtumor model of glioblastoma multiforme and showed synergistic effects in combination therapy. Selumetinib may be effective in treating glioblastoma multiforme through inhibition of MAP2K1 and MAP2K2, given their association with the disease and synergistic effects observed in 3D microtumor models.",
+ "explanation": "Selumetinib inhibits MAP2K1. Selumetinib inhibits MAP2K2. MAP2K1 is associated with glioblastoma multiforme. Selumetinib was tested in a 3D microtumor model of glioblastoma multiforme and showed synergistic effects in combination therapy. Selumetinib may be effective in treating glioblastoma multiforme through inhibition of MAP2K1 and MAP2K2, given their association with the disease and synergistic effects observed in 3D microtumor models.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: MAP2K2 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: MAP2K2 associated with disease [G2]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: MAP2K2 associated with disease [G2]"
@@ -92,6 +92,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -146,7 +149,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -186,7 +191,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 1.0,
+  "support_ratio": 0.917,
   "components": {
    "tier": 0,
    "claim_support": 2,

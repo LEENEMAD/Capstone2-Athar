@@ -4,7 +4,7 @@
  "disease_name": "infection",
  "drug_id": "CHEMBL635",
  "drug_name": "prednisone",
- "explanation": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). The nuclear receptor subfamily 3 group C member 1 (NR3C1) is associated with infection. Prednisone was used successfully in treating a case of toxocariasis-associated nephrotic syndrome. Prednisone was used in combination with other treatments to manage pemphigus vulgaris and pemphigus foliaceus. Prednisone may be effective in managing infections through its interaction with the glucocorticoid receptor (NR3C1) and potential anti-inflammatory effects.",
+ "explanation": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). The nuclear receptor subfamily 3 group C member 1 (NR3C1) is associated with infection. Prednisone was used successfully in treating a case of toxocariasis-associated nephrotic syndrome. Prednisone may be effective in managing infections through its interaction with the glucocorticoid receptor (NR3C1) and potential anti-inflammatory effects.",
  "claims": [
   {
    "id": "C1",
@@ -85,8 +85,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 2001906",
+   "status": "unsupported",
+   "reason": "supported by PMID 2001906; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -96,6 +96,9 @@
     "pmid": "2001906",
     "quote": "Sixty-one cases were pemphigus vulgaris (PV), 22 cases were pemphigus foliaceus, generalized type (PFG) in which one case developed pemphigus vegetans, 11 cases were pemphigus foliaceus localized type (PFL), and four cases were pemphigus erythematosus (PE).",
     "detail": "The abstract directly states the number of cases for pemphigus vulgaris and pemphigus foliaceus."
+   },
+   "recheck": {
+    "off_target_quote": "Sixty-one cases were pemphigus vulgaris (PV), 22 cases were pemphigus foliaceus, generalized type (PFG) in which one case developed pemphigus vegetans, 11 cases were pemphigus foliaceus localized type (PFL), and four cases were pemphigus erythematosus (PE)."
    }
   },
   {
@@ -156,7 +159,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -295,7 +300,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 1.0,
+  "support_ratio": 0.8,
   "components": {
    "tier": 1,
    "claim_support": 2,

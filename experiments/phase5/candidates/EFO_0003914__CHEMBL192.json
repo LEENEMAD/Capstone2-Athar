@@ -4,7 +4,7 @@
  "disease_name": "atherosclerosis",
  "drug_id": "CHEMBL192",
  "drug_name": "sildenafil",
- "explanation": "Sildenafil inhibits PDE5A. PDE5A is associated with atherosclerosis. Sildenafil's mechanism of action includes vasodilation. Sildenafil improves microcirculatory function and exercise work tolerance in diet-induced obesity. Sildenafil may improve microcirculatory function and exercise tolerance, potentially benefiting atherosclerosis.",
+ "explanation": "Sildenafil inhibits PDE5A. Sildenafil's mechanism of action includes vasodilation. Sildenafil improves microcirculatory function and exercise work tolerance in diet-induced obesity. Sildenafil may improve microcirculatory function and exercise tolerance, potentially benefiting atherosclerosis.",
  "claims": [
   {
    "id": "C1",
@@ -39,8 +39,8 @@
     "G2",
     "G3"
    ],
-   "status": "supported",
-   "reason": "graph: PDE5A associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: PDE5A associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PDE5A associated with disease [G1]"
@@ -50,6 +50,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -156,7 +159,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -296,7 +301,7 @@
  "confidence": {
   "level": "High",
   "points": 5,
-  "support_ratio": 1.0,
+  "support_ratio": 0.9,
   "components": {
    "tier": 2,
    "claim_support": 2,
