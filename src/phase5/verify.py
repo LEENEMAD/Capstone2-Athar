@@ -195,7 +195,11 @@ def weak_gene_disease(gene: dict) -> str | None:
 # combination ("ixabepilone + bevacizumab", "elexacaftor/tezacaftor/ivacaftor").
 COMBINATION_MARKER = re.compile(
     r"\b(in combination with|combined with|combination(s)? (with|of|therapy)|combination therapy|"
-    r"co[- ]administ\w*|added to|plus)\b|\+", re.IGNORECASE)
+    r"co[- ]administ\w*|added to|plus)\b", re.IGNORECASE)
+# A bare '+' is not a combination marker: abstracts carry ions (Na+), cell
+# markers (CD20+, Gabra6+) and plain words (Global+Local). The sign counts only
+# where it joins this drug to another agent, which combination_evidence checks.
+DRUG_PLUS = r"\b{name}\s*\+|\+\s*{name}\b"
 # "atenolol/propranolol compared with ..." lists alternatives, it is not a
 # combination product, so comparison sentences are skipped.
 COMPARISON_MARKER = re.compile(r"\b(compared with|compared to|versus|vs\.?|rather than|instead of)\b",
@@ -225,6 +229,9 @@ def combination_evidence(quote: str, paper: dict, drug: str) -> str | None:
         # A multi-drug product: the drug name joined to others by / or -
         if re.search(rf"\w+[/-]\s*{name}\b|\b{name}\s*[/-]\w+", sentence.lower()):
             return "the source describes a combination product containing this drug"
+        # "ixabepilone + bevacizumab": the plus must touch the drug itself.
+        if re.search(DRUG_PLUS.format(name=name), sentence.lower()):
+            return "the source reports a combination regimen, not this drug alone"
         if COMBINATION_MARKER.search(sentence):
             return "the source reports a combination regimen, not this drug alone"
     return None

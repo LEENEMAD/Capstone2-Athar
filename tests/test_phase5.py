@@ -469,6 +469,36 @@ def test_combination_result_is_not_credited_to_one_drug():
     assert verify.combination_evidence("Capmatinib has shown activity.", single, "capmatinib") is None
 
 
+def test_plus_sign_in_ion_or_marker_names_is_not_a_combination():
+    """A '+' that belongs to an ion, a cell marker or a word is not a regimen.
+
+    All four sentences are taken from papers cited in the first 500 Phase 5
+    records; each names the drug, so a bare '+' match would downgrade them."""
+    ion = _paper("1", "Furosemide and the loop of Henle",
+                 "Furosemide, a loop diuretic that inhibits Na+-K+-2Cl- cotransporters, "
+                 "induced a dose-dependent diuresis.")
+    assert verify.combination_evidence("", ion, "furosemide") is None
+    marker = _paper("2", "Rituximab in CD20+ lymphoma",
+                    "Rituximab was given to children with recurrent CD20+ non-Hodgkin lymphoma.")
+    assert verify.combination_evidence("", marker, "rituximab") is None
+    neurons = _paper("3", "Gabra6+ neurons in prefrontal cortex",
+                     "Diazepam acts on Gabra6+ neurons that promote recovery.")
+    assert verify.combination_evidence("", neurons, "diazepam") is None
+    word = _paper("4", "Pharmacogenomics of rosuvastatin",
+                  "Rosuvastatin response: a Glocal (Global+Local) African perspective.")
+    assert verify.combination_evidence("", word, "rosuvastatin") is None
+
+
+def test_plus_joined_to_the_drug_is_still_a_combination():
+    """The '+' must still be caught when it attaches to the drug itself."""
+    after = _paper("5", "Regimen study",
+                   "Participants received ixabepilone + bevacizumab every 28 days.")
+    assert verify.combination_evidence("", after, "ixabepilone")
+    before = _paper("6", "Regimen study",
+                    "Participants received bevacizumab+ixabepilone every 28 days.")
+    assert verify.combination_evidence("", before, "ixabepilone")
+
+
 def test_off_target_quote_is_discarded():
     """A true sentence that names neither subject nor object is not evidence."""
     # With no subject or object recorded there is nothing to check, so the
