@@ -4,7 +4,7 @@
  "disease_name": "endometrial carcinoma",
  "drug_id": "CHEMBL11359",
  "drug_name": "cisplatin",
- "explanation": "Cisplatin has shown significant activity in the treatment of endometrial carcinoma, with carboplatin (28% response) and ifosfamide (30%) also showing promise, but with significant side effects. Cisplatin-based regimens have been successful in the treatment of ovarian cancer, and their role in endometrial cancer remains controversial.",
+ "explanation": "Cisplatin has shown significant activity in the treatment of endometrial carcinoma, with carboplatin (28% response) and ifosfamide (30%) also showing promise, but with significant side effects.",
  "claims": [
   {
    "id": "C1",
@@ -72,6 +72,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3"
  ],
  "literature": [
@@ -146,7 +147,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

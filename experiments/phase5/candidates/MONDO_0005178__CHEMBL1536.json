@@ -4,7 +4,7 @@
  "disease_name": "osteoarthritis",
  "drug_id": "CHEMBL1536",
  "drug_name": "ergocalciferol",
- "explanation": "Ergocalciferol targets VDR, which is associated with osteoarthritis. Ergocalciferol targets CACNA1S, which is associated with osteoarthritis. CACNA1S is associated with osteoarthritis. Ergocalciferol may be worth investigating for osteoarthritis due to its effect on autophagy and potential impact on inflammation and physical performance.",
+ "explanation": "Ergocalciferol targets CACNA1S, which is associated with osteoarthritis. CACNA1S is associated with osteoarthritis. Ergocalciferol may be worth investigating for osteoarthritis due to its effect on autophagy and potential impact on inflammation and physical performance.",
  "claims": [
   {
    "id": "C1",
@@ -155,6 +155,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C4"
  ],
  "literature": [
@@ -250,7 +251,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

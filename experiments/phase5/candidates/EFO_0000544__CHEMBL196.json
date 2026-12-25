@@ -4,7 +4,7 @@
  "disease_name": "infection",
  "drug_id": "CHEMBL196",
  "drug_name": "ascorbic acid",
- "explanation": "Ascorbic acid is a transporter of SLC2A1. SLC2A1 is associated with infection. Vitamin C, a form of ascorbic acid, contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system. Supplementation with vitamin C appears to be able to both prevent and treat respiratory and systemic infections. Ascorbic acid may be worth investigating for its potential to modulate immune responses and prevent or treat infections by supporting cellular functions and antioxidant properties.",
+ "explanation": "Ascorbic acid is a transporter of SLC2A1. SLC2A1 is associated with infection. Vitamin C, a form of ascorbic acid, contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system. Supplementation with vitamin C appears to be able to both prevent and treat respiratory and systemic infections.",
  "claims": [
   {
    "id": "C1",
@@ -152,7 +152,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -290,7 +292,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

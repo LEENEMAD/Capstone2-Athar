@@ -4,7 +4,7 @@
  "disease_name": "skin disease",
  "drug_id": "CHEMBL3988900",
  "drug_name": "zinc oxide",
- "explanation": "Zinc oxide nanoparticles were prepared and used in a semi-solid gel formulation for the treatment of skin diseases, specifically Malassezia infections. Zinc oxide nanoparticles were shown to have strong anti-fungal activity against Malassezia, a common cause of skin diseases. Given zinc oxide's demonstrated anti-fungal activity and its use in treating various skin conditions, zinc oxide may be effective in treating other types of skin diseases beyond Malassezia infections and psoriasis.",
+ "explanation": "Zinc oxide nanoparticles were prepared and used in a semi-solid gel formulation for the treatment of skin diseases, specifically Malassezia infections. Zinc oxide nanoparticles were shown to have strong anti-fungal activity against Malassezia, a common cause of skin diseases.",
  "claims": [
   {
    "id": "C1",
@@ -108,7 +108,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -181,7 +183,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

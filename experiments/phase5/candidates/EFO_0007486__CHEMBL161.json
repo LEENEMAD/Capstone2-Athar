@@ -4,7 +4,7 @@
  "disease_name": "sinusitis",
  "drug_id": "CHEMBL161",
  "drug_name": "ceftriaxone",
- "explanation": "Ceftriaxone was used in the treatment of a pituitary abscess associated with sinusitis. Ceftriaxone was part of the antibiotic therapy for a brain abscess, a rare manifestation of Aggregatibacter aphrophilus and Eikenella corrodens, which can cause sinusitis. Ceftriaxone may be effective in treating sinusitis due to its broad-spectrum antibacterial activity and successful use in treating related infections such as pituitary abscess, brain abscess, and aspergillosis.",
+ "explanation": "Ceftriaxone was used in the treatment of a pituitary abscess associated with sinusitis. Ceftriaxone was part of the antibiotic therapy for a brain abscess, a rare manifestation of Aggregatibacter aphrophilus and Eikenella corrodens, which can cause sinusitis.",
  "claims": [
   {
    "id": "C1",
@@ -101,7 +101,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -163,7 +165,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

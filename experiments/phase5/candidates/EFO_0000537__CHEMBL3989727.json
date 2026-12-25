@@ -4,7 +4,7 @@
  "disease_name": "hypertension",
  "drug_id": "CHEMBL3989727",
  "drug_name": "vitamin e",
- "explanation": "There was a significant negative association between vitamin E intake and both systolic and diastolic blood pressure in US adults. Given the inverse association between vitamin E intake and the risk of hypertension and blood pressure, vitamin E may be worth investigating for its potential to prevent or manage hypertension.",
+ "explanation": "There was a significant negative association between vitamin E intake and both systolic and diastolic blood pressure in US adults.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

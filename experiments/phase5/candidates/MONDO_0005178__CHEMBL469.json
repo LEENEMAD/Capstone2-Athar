@@ -4,7 +4,7 @@
  "disease_name": "osteoarthritis",
  "drug_id": "CHEMBL469",
  "drug_name": "ketorolac",
- "explanation": "Ketorolac inhibits PTGS2, which is associated with osteoarthritis. Ketorolac inhibits PTGS1, which is associated with osteoarthritis. Ketorolac has strong anti-inflammatory and analgesic potency for treating inflammatory pain, including osteoarthritis. Given its inhibition of PTGS2 and PTGS1, ketorolac may be effective for treating osteoarthritis by reducing inflammation and pain.",
+ "explanation": "Ketorolac inhibits PTGS2, which is associated with osteoarthritis. Ketorolac inhibits PTGS1, which is associated with osteoarthritis. Ketorolac has strong anti-inflammatory and analgesic potency for treating inflammatory pain, including osteoarthritis.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -252,7 +253,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "cocaine dependence",
  "drug_id": "CHEMBL54",
  "drug_name": "haloperidol",
- "explanation": "Haloperidol acts as an inverse agonist on DRD2. Haloperidol acts as an inverse agonist on DRD3. DRD2 is associated with cocaine dependence. Haloperidol has been evaluated for its efficacy in treating cocaine dependence, with some studies showing reduced dropout rates. Haloperidol may be effective in treating cocaine dependence by modulating dopamine receptor activity, particularly DRD2 and DRD3.",
+ "explanation": "Haloperidol acts as an inverse agonist on DRD2. Haloperidol acts as an inverse agonist on DRD3. DRD2 is associated with cocaine dependence. Haloperidol has been evaluated for its efficacy in treating cocaine dependence, with some studies showing reduced dropout rates.",
  "claims": [
   {
    "id": "C1",
@@ -155,7 +155,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -304,7 +306,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

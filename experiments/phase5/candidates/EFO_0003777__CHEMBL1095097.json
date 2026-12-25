@@ -4,7 +4,7 @@
  "disease_name": "heart disease",
  "drug_id": "CHEMBL1095097",
  "drug_name": "eplerenone",
- "explanation": "Eplerenone antagonizes the mineralocorticoid receptor NR3C2. NR3C2 is associated with heart disease. Eplerenone may be effective in treating heart failure with preserved ejection fraction due to its ability to antagonize the mineralocorticoid receptor NR3C2.",
+ "explanation": "Eplerenone antagonizes the mineralocorticoid receptor NR3C2. NR3C2 is associated with heart disease.",
  "claims": [
   {
    "id": "C1",
@@ -156,7 +156,8 @@
  ],
  "flagged_claims": [
   "C3",
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -306,7 +307,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

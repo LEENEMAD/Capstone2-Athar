@@ -4,7 +4,7 @@
  "disease_name": "allergic rhinitis",
  "drug_id": "CHEMBL1200750",
  "drug_name": "promethazine",
- "explanation": "Promethazine antagonizes the histamine receptor H1 (HRH1). The histamine receptor H1 (HRH1) is associated with allergic rhinitis. Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity. Promethazine can reduce mediator release from mast cells and basophils, and decrease inflammatory cell infiltration and the expression of adhesion molecules on epithelial cells. Promethazine may be worth investigating for its potential to reduce allergic inflammation in allergic rhinitis due to its antiallergic and anti-inflammatory properties.",
+ "explanation": "Promethazine antagonizes the histamine receptor H1 (HRH1). The histamine receptor H1 (HRH1) is associated with allergic rhinitis. Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity. Promethazine can reduce mediator release from mast cells and basophils, and decrease inflammatory cell infiltration and the expression of adhesion molecules on epithelial cells.",
  "claims": [
   {
    "id": "C1",
@@ -145,7 +145,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -239,7 +241,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

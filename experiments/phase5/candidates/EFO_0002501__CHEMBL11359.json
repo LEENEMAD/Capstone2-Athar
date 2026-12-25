@@ -4,7 +4,7 @@
  "disease_name": "anaplastic oligodendroglioma",
  "drug_id": "CHEMBL11359",
  "drug_name": "cisplatin",
- "explanation": "Cisplatin was part of the chemotherapy regimen used for anaplastic oligodendroglioma in a patient with a history of childhood acute lymphoblastic leukemia. Given its use in multiple treatment regimens for anaplastic oligodendroglioma, cisplatin warrants further investigation for its efficacy in treating this disease.",
+ "explanation": "Cisplatin was part of the chemotherapy regimen used for anaplastic oligodendroglioma in a patient with a history of childhood acute lymphoblastic leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 6 claims (duplicates and per-type limits removed)"
+  "kept 3 of 6 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

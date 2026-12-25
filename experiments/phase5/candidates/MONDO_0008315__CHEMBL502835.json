@@ -4,7 +4,7 @@
  "disease_name": "prostate cancer",
  "drug_id": "CHEMBL502835",
  "drug_name": "nintedanib",
- "explanation": "Nintedanib inhibits FGFR2, a gene associated with prostate cancer. Nintedanib targets SRC, a gene associated with prostate cancer. FGFR2 is associated with prostate cancer. Nintedanib has shown promising clinical efficacy in combination with docetaxel for treating patients with locally advanced and metastatic non-small-cell lung cancer, and has been found to be clinically promising in several other solid tumors including prostate cancer. Nintedanib may be effective in treating prostate cancer by targeting FGFR2 and SRC, and potentially inducing entosis.",
+ "explanation": "Nintedanib inhibits FGFR2, a gene associated with prostate cancer. Nintedanib targets SRC, a gene associated with prostate cancer. FGFR2 is associated with prostate cancer. Nintedanib has shown promising clinical efficacy in combination with docetaxel for treating patients with locally advanced and metastatic non-small-cell lung cancer, and has been found to be clinically promising in several other solid tumors including prostate cancer.",
  "claims": [
   {
    "id": "C1",
@@ -176,7 +176,8 @@
   }
  ],
  "flagged_claims": [
-  "C5"
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -326,7 +327,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

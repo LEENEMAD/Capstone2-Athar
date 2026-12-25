@@ -4,7 +4,7 @@
  "disease_name": "COVID-19",
  "drug_id": "CHEMBL1434",
  "drug_name": "minocycline",
- "explanation": "Minocycline targets VEGFA, which is associated with COVID-19. Minocycline targets MMP9, which is associated with COVID-19. Minocycline has significant anti-inflammatory, immunomodulatory, and antiviral properties as potential mechanisms for efficacy against the novel coronavirus. Minocycline may be effective in managing moderate to severe COVID-19 infection due to its anti-inflammatory and anticytokine properties.",
+ "explanation": "Minocycline targets VEGFA, which is associated with COVID-19. Minocycline targets MMP9, which is associated with COVID-19. Minocycline has significant anti-inflammatory, immunomodulatory, and antiviral properties as potential mechanisms for efficacy against the novel coronavirus.",
  "claims": [
   {
    "id": "C1",
@@ -125,7 +125,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -274,7 +276,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

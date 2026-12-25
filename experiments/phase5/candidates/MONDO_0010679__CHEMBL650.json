@@ -4,7 +4,7 @@
  "disease_name": "Duchenne muscular dystrophy",
  "drug_id": "CHEMBL650",
  "drug_name": "methylprednisolone",
- "explanation": "Methylprednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Duchenne muscular dystrophy. Methylprednisolone enhances the expression of utrophin A in muscle cells. Methylprednisolone may be effective in treating Duchenne muscular dystrophy by reducing inflammation and enhancing utrophin A expression.",
+ "explanation": "Methylprednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Duchenne muscular dystrophy. Methylprednisolone enhances the expression of utrophin A in muscle cells.",
  "claims": [
   {
    "id": "C1",
@@ -176,7 +176,8 @@
  ],
  "flagged_claims": [
   "C3",
-  "C4"
+  "C4",
+  "C6"
  ],
  "literature": [
   {
@@ -293,7 +294,9 @@
   }
  },
  "literature_evidence": "mixed",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

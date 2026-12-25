@@ -4,7 +4,7 @@
  "disease_name": "diffuse large B-cell lymphoma",
  "drug_id": "CHEMBL2141296",
  "drug_name": "ixazomib",
- "explanation": "Ixazomib inhibits PSMB5, a proteasome subunit. PSMB5 is associated with diffuse large B-cell lymphoma. Ixazomib is a 26S proteasome inhibitor. Ixazomib exhibits anti-tumor activities in diffuse large B-cell lymphoma cell lines and primary samples, and in a double hit lymphoma xenotransplant mouse model. Ixazomib may be effective in treating diffuse large B-cell lymphoma, including double hit lymphoma, due to its anti-tumor activities and potential synergistic effects with other therapies.",
+ "explanation": "Ixazomib inhibits PSMB5, a proteasome subunit. PSMB5 is associated with diffuse large B-cell lymphoma. Ixazomib is a 26S proteasome inhibitor. Ixazomib exhibits anti-tumor activities in diffuse large B-cell lymphoma cell lines and primary samples, and in a double hit lymphoma xenotransplant mouse model.",
  "claims": [
   {
    "id": "C1",
@@ -154,7 +154,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -259,7 +261,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "post-traumatic stress disorder",
  "drug_id": "CHEMBL637",
  "drug_name": "venlafaxine",
- "explanation": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder. Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder. Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications. Venlafaxine is recommended as a second-line therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy. Given the association of SLC6A4 and SLC6A2 with post-traumatic stress disorder and the evidence supporting venlafaxine's inhibition of these genes, further investigation of venlafaxine for treating post-traumatic stress disorder is warranted.",
+ "explanation": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder. Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder. Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications. Venlafaxine is recommended as a second-line therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy.",
  "claims": [
   {
    "id": "C1",
@@ -152,7 +152,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -301,7 +303,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

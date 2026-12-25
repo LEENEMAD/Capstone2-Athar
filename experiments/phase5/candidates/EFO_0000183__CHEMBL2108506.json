@@ -4,7 +4,7 @@
  "disease_name": "Hodgkins lymphoma",
  "drug_id": "CHEMBL2108506",
  "drug_name": "interferon alfa",
- "explanation": "Interferon alfa-2b in combination with chlorambucil showed efficacy in treating non-Hodgkin's lymphoma, including follicular and diffuse lymphoma. Combination therapy with interferon alfa-2b and cyclophosphamide was evaluated for its efficacy and safety in treating follicular non-Hodgkin's lymphoma. Interferon alfa may be worth investigating further for treating Hodgkins lymphoma due to its demonstrated efficacy in combination therapies for non-Hodgkin's lymphoma.",
+ "explanation": "Interferon alfa-2b in combination with chlorambucil showed efficacy in treating non-Hodgkin's lymphoma, including follicular and diffuse lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -94,7 +94,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -144,7 +147,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

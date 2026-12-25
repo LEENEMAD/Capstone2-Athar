@@ -4,7 +4,7 @@
  "disease_name": "premature birth",
  "drug_id": "CHEMBL650",
  "drug_name": "methylprednisolone",
- "explanation": "Methylprednisolone acts as an agonist on the glucocorticoid receptor encoded by NR3C1. NR3C1 is associated with premature birth with an evidence score of 0.34 and 7 records. Methylprednisolone was used in a case of \u03b2-thalassemia in a pregnant woman, leading to a spontaneous delivery of a baby girl. Methylprednisolone may be worth investigating as a treatment for premature birth.",
+ "explanation": "Methylprednisolone acts as an agonist on the glucocorticoid receptor encoded by NR3C1. NR3C1 is associated with premature birth with an evidence score of 0.34 and 7 records. Methylprednisolone was used in a case of \u03b2-thalassemia in a pregnant woman, leading to a spontaneous delivery of a baby girl.",
  "claims": [
   {
    "id": "C1",
@@ -142,7 +142,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -227,7 +228,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "model wrote no hypothesis claim; a standard one was added by the code"
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

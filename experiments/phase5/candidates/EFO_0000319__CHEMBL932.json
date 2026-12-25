@@ -4,7 +4,7 @@
  "disease_name": "cardiovascular disease",
  "drug_id": "CHEMBL932",
  "drug_name": "dipyridamole",
- "explanation": "Dipyridamole inhibits PDE3A. Dipyridamole inhibits PDE5A. PDE3A is associated with cardiovascular disease. Dipyridamole is used as an antiplatelet therapy for cardiovascular disease, and its addition to aspirin further reduces the risk of cardiovascular events in patients with acute coronary syndromes and those who undergo percutaneous coronary intervention.",
+ "explanation": "Dipyridamole inhibits PDE3A. Dipyridamole inhibits PDE5A. PDE3A is associated with cardiovascular disease.",
  "claims": [
   {
    "id": "C1",
@@ -154,6 +154,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -304,7 +305,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

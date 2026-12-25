@@ -4,7 +4,7 @@
  "disease_name": "hypertension",
  "drug_id": "CHEMBL573",
  "drug_name": "niacin",
- "explanation": "Niacin is associated with SLC16A1, a transporter gene. Niacin is associated with SLC22A5, a transporter gene. Given the association of niacin with SLC16A1, SLC22A5, and CYP3A4, and its potential to modulate vascular remodeling and inflammation, niacin may be worth investigating for its role in the prevention or treatment of hypertension.",
+ "explanation": "Niacin is associated with SLC16A1, a transporter gene. Niacin is associated with SLC22A5, a transporter gene.",
  "claims": [
   {
    "id": "C1",
@@ -154,7 +154,8 @@
  ],
  "flagged_claims": [
   "C3",
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -305,7 +306,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+  "kept 5 of 6 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

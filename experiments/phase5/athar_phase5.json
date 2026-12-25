@@ -221,7 +221,7 @@
   "disease_name": "B-cell acute lymphoblastic leukemia",
   "drug_id": "CHEMBL1421",
   "drug_name": "dasatinib",
-  "explanation": "Dasatinib inhibits ABL1, a gene associated with B-cell acute lymphoblastic leukemia. Dasatinib inhibits BCR, a gene associated with B-cell acute lymphoblastic leukemia. Dasatinib may be effective in treating B-cell acute lymphoblastic leukemia, especially in overcoming glucocorticoid resistance.",
+  "explanation": "Dasatinib inhibits ABL1, a gene associated with B-cell acute lymphoblastic leukemia. Dasatinib inhibits BCR, a gene associated with B-cell acute lymphoblastic leukemia.",
   "claims": [
    {
     "id": "C1",
@@ -348,7 +348,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C4"
   ],
   "literature": [
    {
@@ -499,7 +500,8 @@
   },
   "literature_evidence": "mixed",
   "notes": [
-   "kept 4 of 5 claims (duplicates and per-type limits removed)"
+   "kept 4 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -1729,7 +1731,7 @@
   "disease_name": "chronic lymphocytic leukemia",
   "drug_id": "CHEMBL1908360",
   "drug_name": "everolimus",
-  "explanation": "Everolimus targets MTOR. Everolimus inhibits FKBP1A. MTOR is associated with chronic lymphocytic leukemia. Everolimus has biological activity in chronic lymphocytic leukemia and can mobilize CLL cells from lymphoid tissues into the circulation. Everolimus has modest antitumor activity against chronic lymphocytic leukemia and can mobilize malignant cells from nodal masses into the peripheral circulation in a subset of chronic lymphocytic leukemia patients. Everolimus may be effective in treating chronic lymphocytic leukemia by targeting MTOR and FKBP1A, and by mobilizing CLL cells into the circulation.",
+  "explanation": "Everolimus targets MTOR. Everolimus inhibits FKBP1A. MTOR is associated with chronic lymphocytic leukemia. Everolimus has modest antitumor activity against chronic lymphocytic leukemia and can mobilize malignant cells from nodal masses into the peripheral circulation in a subset of chronic lymphocytic leukemia patients. Everolimus may be effective in treating chronic lymphocytic leukemia by targeting MTOR and FKBP1A, and by mobilizing CLL cells into the circulation.",
   "claims": [
    {
     "id": "C1",
@@ -1899,7 +1901,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C4"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -2015,7 +2019,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -2645,7 +2651,7 @@
   "disease_name": "hepatocellular carcinoma",
   "drug_id": "CHEMBL1200480",
   "drug_name": "octreotide",
-  "explanation": "Octreotide acts as an agonist on SSTR2. Octreotide acts as an agonist on SSTR5. SSTR2 is associated with hepatocellular carcinoma. Octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma. Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells. Octreotide may be effective in treating hepatocellular carcinoma by targeting somatostatin receptors, particularly SSTR2 and SSTR5, leading to cell cycle arrest and apoptosis.",
+  "explanation": "Octreotide acts as an agonist on SSTR2. Octreotide acts as an agonist on SSTR5. SSTR2 is associated with hepatocellular carcinoma. Octreotide has shown improved survival and quality of life in patients with advanced hepatocellular carcinoma. Octreotide inhibits proliferation and induces apoptosis of hepatocellular carcinoma cells.",
   "claims": [
    {
     "id": "C1",
@@ -2817,7 +2823,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -2944,7 +2952,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -2966,7 +2976,7 @@
   "disease_name": "hepatocellular carcinoma",
   "drug_id": "CHEMBL1637",
   "drug_name": "gemcitabine",
-  "explanation": "Gemcitabine inhibits POLD1, the catalytic subunit of DNA polymerase delta. Gemcitabine inhibits POLE, the catalytic subunit of DNA polymerase epsilon. POLD1 is associated with hepatocellular carcinoma. POLE is associated with hepatocellular carcinoma. Gemcitabine may be effective in treating hepatocellular carcinoma by targeting DNA polymerase enzymes involved in DNA replication and repair.",
+  "explanation": "Gemcitabine inhibits POLD1, the catalytic subunit of DNA polymerase delta. Gemcitabine inhibits POLE, the catalytic subunit of DNA polymerase epsilon. POLD1 is associated with hepatocellular carcinoma. POLE is associated with hepatocellular carcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -3140,7 +3150,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -3290,7 +3301,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -3626,7 +3639,7 @@
   "disease_name": "hepatocellular carcinoma",
   "drug_id": "CHEMBL3989514",
   "drug_name": "irinotecan",
-  "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase. TOP1 is associated with hepatocellular carcinoma. Irinotecan in combination with mitomycin improves progression-free survival in hepatocellular carcinoma patients. Irinotecan may be effective in treating hepatocellular carcinoma by targeting TOP1 and enhancing radiosensitivity.",
+  "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase. TOP1 is associated with hepatocellular carcinoma. Irinotecan in combination with mitomycin improves progression-free survival in hepatocellular carcinoma patients.",
   "claims": [
    {
     "id": "C1",
@@ -3775,7 +3788,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -3881,7 +3895,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -3903,7 +3919,7 @@
   "disease_name": "hepatocellular carcinoma",
   "drug_id": "CHEMBL98",
   "drug_name": "vorinostat",
-  "explanation": "Vorinostat inhibits HDAC2. Vorinostat inhibits HDAC6. HDAC2 is associated with hepatocellular carcinoma. Vorinostat combined with oxaliplatin exhibits synergistic effects in hepatocellular carcinoma cells. Combining vorinostat with other drugs that target hypoxia or HDAC2 expression may enhance its therapeutic efficacy in hepatocellular carcinoma.",
+  "explanation": "Vorinostat inhibits HDAC2. Vorinostat inhibits HDAC6. HDAC2 is associated with hepatocellular carcinoma. Vorinostat combined with oxaliplatin exhibits synergistic effects in hepatocellular carcinoma cells.",
   "claims": [
    {
     "id": "C1",
@@ -4052,7 +4068,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -4202,7 +4220,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 5 of 7 claims (duplicates and per-type limits removed)"
+   "kept 5 of 7 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -4225,7 +4244,7 @@
   "disease_name": "Hodgkins lymphoma",
   "drug_id": "CHEMBL2108506",
   "drug_name": "interferon alfa",
-  "explanation": "Interferon alfa-2b in combination with chlorambucil showed efficacy in treating non-Hodgkin's lymphoma, including follicular and diffuse lymphoma. Combination therapy with interferon alfa-2b and cyclophosphamide was evaluated for its efficacy and safety in treating follicular non-Hodgkin's lymphoma. Interferon alfa may be worth investigating further for treating Hodgkins lymphoma due to its demonstrated efficacy in combination therapies for non-Hodgkin's lymphoma.",
+  "explanation": "Interferon alfa-2b in combination with chlorambucil showed efficacy in treating non-Hodgkin's lymphoma, including follicular and diffuse lymphoma.",
   "claims": [
    {
     "id": "C1",
@@ -4315,7 +4334,10 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C2",
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -4365,7 +4387,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -5284,7 +5308,7 @@
   "disease_name": "Hodgkins lymphoma",
   "drug_id": "CHEMBL650",
   "drug_name": "methylprednisolone",
-  "explanation": "Methylprednisolone acts as an agonist on NR3C1. NR3C1 is associated with Hodgkins lymphoma. Methylprednisolone was used in a desensitization protocol for brentuximab vedotin in patients with refractory Hodgkin's lymphoma. Methylprednisolone was associated with the resolution of complete heart block in a patient with coronavirus disease 2019 and Hodgkin's lymphoma. Methylprednisolone may be worth investigating for its potential in managing Hodgkin's lymphoma, given its association with NR3C1 and its use in desensitization protocols for patients with the disease.",
+  "explanation": "Methylprednisolone acts as an agonist on NR3C1. NR3C1 is associated with Hodgkins lymphoma. Methylprednisolone was used in a desensitization protocol for brentuximab vedotin in patients with refractory Hodgkin's lymphoma. Methylprednisolone was associated with the resolution of complete heart block in a patient with coronavirus disease 2019 and Hodgkin's lymphoma.",
   "claims": [
    {
     "id": "C1",
@@ -5432,7 +5456,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -5570,7 +5596,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -7077,7 +7105,7 @@
   "disease_name": "acute lymphoblastic leukemia",
   "drug_id": "CHEMBL1201734",
   "drug_name": "bendamustine",
-  "explanation": "Given the synergistic effect of bendamustine with venetoclax and its established use in pediatric B-ALL, bendamustine may be effective in treating acute lymphoblastic leukemia, particularly in combination therapies.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -7183,7 +7211,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -7257,7 +7286,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -7280,7 +7310,7 @@
   "disease_name": "acute lymphoblastic leukemia",
   "drug_id": "CHEMBL1351",
   "drug_name": "carboplatin",
-  "explanation": "Carboplatin was administered in a phase II study for acute leukemia, including acute lymphoblastic leukemia, with some patients achieving complete remission. Given the encouraging response rates and the potential of carboplatin in high-dose regimens, further investigation of carboplatin for acute lymphoblastic leukemia is warranted.",
+  "explanation": "Carboplatin was administered in a phase II study for acute leukemia, including acute lymphoblastic leukemia, with some patients achieving complete remission.",
   "claims": [
    {
     "id": "C1",
@@ -7385,7 +7415,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -7459,7 +7490,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -7797,7 +7829,7 @@
   "disease_name": "acute promyelocytic leukemia",
   "drug_id": "CHEMBL1200796",
   "drug_name": "cyclophosphamide",
-  "explanation": "Cyclophosphamide may be effective in treating acute promyelocytic leukemia, including therapy-related cases.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -7896,7 +7928,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -7959,7 +7992,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -8453,7 +8487,7 @@
   "disease_name": "acute promyelocytic leukemia",
   "drug_id": "CHEMBL44657",
   "drug_name": "etoposide",
-  "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with acute promyelocytic leukemia. Etoposide is associated with the development of therapy-related acute promyelocytic leukemia (tAPL) after treatment of other malignancies. Etoposide may be worth investigating for the treatment of acute promyelocytic leukemia due to its association with the development of therapy-related acute promyelocytic leukemia and its role as a DNA topoisomerase II inhibitor.",
+  "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with acute promyelocytic leukemia. Etoposide may be worth investigating for the treatment of acute promyelocytic leukemia due to its association with the development of therapy-related acute promyelocytic leukemia and its role as a DNA topoisomerase II inhibitor.",
   "claims": [
    {
     "id": "C1",
@@ -8596,6 +8630,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C4"
   ],
   "literature": [
@@ -8691,7 +8726,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -8867,7 +8904,7 @@
   "disease_name": "atopic eczema",
   "drug_id": "CHEMBL1200574",
   "drug_name": "sodium chloride",
-  "explanation": "Sodium chloride may influence atopic eczema through its interaction with acetylcholine pathways, given the role of acetylcholine in pruritus and cutaneous reactions.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -8952,7 +8989,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -8992,7 +9030,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -10226,7 +10266,7 @@
   "disease_name": "Burkitts lymphoma",
   "drug_id": "CHEMBL487253",
   "drug_name": "bendamustine",
-  "explanation": "In-vivo pharmacokinetics showed the oral bioavailability of bendamustine in mice to be 51.4%. The novel oral bendamustine agent tested exhibits good oral bioavailability and systemic exposure for in-vivo antitumor efficacy comparable to IV bendamustine. Given bendamustine's efficacy in treating Burkitts lymphoma and its comparable in-vivo antitumor activity to intravenous administration, further investigation into its use as a monotherapy or in combination with other agents is warranted.",
+  "explanation": "In-vivo pharmacokinetics showed the oral bioavailability of bendamustine in mice to be 51.4%. The novel oral bendamustine agent tested exhibits good oral bioavailability and systemic exposure for in-vivo antitumor efficacy comparable to IV bendamustine.",
   "claims": [
    {
     "id": "C1",
@@ -10325,7 +10365,8 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C3"
   ],
   "literature": [
    {
@@ -10387,7 +10428,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -10409,7 +10452,7 @@
   "disease_name": "Burkitts lymphoma",
   "drug_id": "CHEMBL803",
   "drug_name": "cytarabine",
-  "explanation": "Cytarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. Cytarabine inhibits POLE3, a DNA polymerase epsilon 3, accessory subunit. POLE is associated with Burkitts lymphoma. Liposomal cytarabine is effective and tolerable in the treatment of central nervous system relapse of Burkitt's lymphoma.",
+  "explanation": "Cytarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. Cytarabine inhibits POLE3, a DNA polymerase epsilon 3, accessory subunit. POLE is associated with Burkitts lymphoma.",
   "claims": [
    {
     "id": "C1",
@@ -10558,6 +10601,7 @@
    }
   ],
   "flagged_claims": [
+   "C4",
    "C5"
   ],
   "literature": [
@@ -10675,7 +10719,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -11590,7 +11636,7 @@
   "disease_name": "cardiovascular disease",
   "drug_id": "CHEMBL2356097",
   "drug_name": "metoprolol",
-  "explanation": "Metoprolol acts as an antagonist to ADRB1. ADRB1 is associated with cardiovascular disease. The mechanism of metoprolol is Beta-1 adrenergic receptor antagonism. Low-dose metoprolol and aspirin reduce physiological and psychological surrogate measures of cardiovascular risk in early bereavement. Metoprolol may be worth investigating for its potential to reduce cardiovascular risk in early bereavement scenarios.",
+  "explanation": "ADRB1 is associated with cardiovascular disease. The mechanism of metoprolol is Beta-1 adrenergic receptor antagonism. Low-dose metoprolol and aspirin reduce physiological and psychological surrogate measures of cardiovascular risk in early bereavement. Metoprolol may be worth investigating for its potential to reduce cardiovascular risk in early bereavement scenarios.",
   "claims": [
    {
     "id": "C1",
@@ -11738,7 +11784,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C1"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -11843,7 +11891,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -11865,7 +11915,7 @@
   "disease_name": "cardiovascular disease",
   "drug_id": "CHEMBL932",
   "drug_name": "dipyridamole",
-  "explanation": "Dipyridamole inhibits PDE3A. Dipyridamole inhibits PDE5A. PDE3A is associated with cardiovascular disease. Dipyridamole is used as an antiplatelet therapy for cardiovascular disease, and its addition to aspirin further reduces the risk of cardiovascular events in patients with acute coronary syndromes and those who undergo percutaneous coronary intervention.",
+  "explanation": "Dipyridamole inhibits PDE3A. Dipyridamole inhibits PDE5A. PDE3A is associated with cardiovascular disease.",
   "claims": [
    {
     "id": "C1",
@@ -12015,6 +12065,7 @@
    }
   ],
   "flagged_claims": [
+   "C4",
    "C5"
   ],
   "literature": [
@@ -12165,7 +12216,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -13068,7 +13121,7 @@
   "disease_name": "congestive heart failure",
   "drug_id": "CHEMBL24",
   "drug_name": "atenolol",
-  "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with congestive heart failure. Atenolol's mechanism involves antagonizing the beta-1 adrenergic receptor.",
+  "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with congestive heart failure.",
   "claims": [
    {
     "id": "C1",
@@ -13212,6 +13265,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C4",
    "C5"
   ],
@@ -13352,7 +13406,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -13374,7 +13430,7 @@
   "disease_name": "congestive heart failure",
   "drug_id": "CHEMBL25",
   "drug_name": "aspirin",
-  "explanation": "Aspirin targets PRKAG2. Aspirin targets EDNRA. PRKAG2 is associated with congestive heart failure. Aspirin may have beneficial effects on mortality in patients with congestive heart failure of all etiologies. Aspirin may be beneficial in reducing mortality in patients with congestive heart failure, possibly through its effects on PRKAG2 and EDNRA.",
+  "explanation": "Aspirin targets PRKAG2. Aspirin targets EDNRA. PRKAG2 is associated with congestive heart failure. Aspirin may have beneficial effects on mortality in patients with congestive heart failure of all etiologies.",
   "claims": [
    {
     "id": "C1",
@@ -13515,7 +13571,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -13620,7 +13678,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -13982,7 +14042,7 @@
   "disease_name": "Crohn's disease",
   "drug_id": "CHEMBL413",
   "drug_name": "sirolimus",
-  "explanation": "Sirolimus inhibits FKBP1A. FKBP1A is associated with Crohn's disease. Sirolimus may have clinical utility in treating refractory Crohn's disease, as shown in pediatric case series. Sirolimus upregulates autophagy, a process implicated in Crohn's disease pathogenesis. Sirolimus may be worth investigating for its potential to induce autophagy and treat Crohn's disease, given its known effects on FKBP1A and autophagy's role in the disease.",
+  "explanation": "Sirolimus inhibits FKBP1A. FKBP1A is associated with Crohn's disease. Sirolimus upregulates autophagy, a process implicated in Crohn's disease pathogenesis. Sirolimus may be worth investigating for its potential to induce autophagy and treat Crohn's disease, given its known effects on FKBP1A and autophagy's role in the disease.",
   "claims": [
    {
     "id": "C1",
@@ -14131,7 +14191,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -14258,7 +14320,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -14280,7 +14344,7 @@
   "disease_name": "Crohn's disease",
   "drug_id": "CHEMBL4596392",
   "drug_name": "cravacitinib",
-  "explanation": "Cravacitinib inhibits TYK2. TYK2 is associated with Crohn's disease. Cravacitinib's mechanism involves inhibiting Tyrosine-protein kinase TYK2.",
+  "explanation": "Cravacitinib inhibits TYK2. TYK2 is associated with Crohn's disease.",
   "claims": [
    {
     "id": "C1",
@@ -14393,6 +14457,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C4",
    "C5"
   ],
@@ -14445,7 +14510,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -14807,7 +14874,7 @@
   "disease_name": "diffuse large B-cell lymphoma",
   "drug_id": "CHEMBL2141296",
   "drug_name": "ixazomib",
-  "explanation": "Ixazomib inhibits PSMB5, a proteasome subunit. PSMB5 is associated with diffuse large B-cell lymphoma. Ixazomib is a 26S proteasome inhibitor. Ixazomib exhibits anti-tumor activities in diffuse large B-cell lymphoma cell lines and primary samples, and in a double hit lymphoma xenotransplant mouse model. Ixazomib may be effective in treating diffuse large B-cell lymphoma, including double hit lymphoma, due to its anti-tumor activities and potential synergistic effects with other therapies.",
+  "explanation": "Ixazomib inhibits PSMB5, a proteasome subunit. PSMB5 is associated with diffuse large B-cell lymphoma. Ixazomib is a 26S proteasome inhibitor. Ixazomib exhibits anti-tumor activities in diffuse large B-cell lymphoma cell lines and primary samples, and in a double hit lymphoma xenotransplant mouse model.",
   "claims": [
    {
     "id": "C1",
@@ -14957,7 +15024,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -15062,7 +15131,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -16238,7 +16309,7 @@
   "disease_name": "emphysema",
   "drug_id": "CHEMBL1201027",
   "drug_name": "glycopyrrolate",
-  "explanation": "Glycopyrrolate acts as an antagonist to CHRM3. CHRM3 is associated with emphysema.",
+  "explanation": "CHRM3 is associated with emphysema.",
   "claims": [
    {
     "id": "C1",
@@ -16388,6 +16459,7 @@
    }
   ],
   "flagged_claims": [
+   "C1",
    "C3",
    "C4",
    "C5"
@@ -16474,7 +16546,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -16734,7 +16808,7 @@
   "disease_name": "emphysema",
   "drug_id": "CHEMBL1697744",
   "drug_name": "erdosteine",
-  "explanation": "Erdosteine is a novel thiol derivative endowed with reducing properties, which can protect against the functional inactivation of alpha 1-antitrypsin induced by smoke. Given erdosteine's antioxidant properties and its ability to protect against alpha 1-antitrypsin inactivation, it may be worth investigating erdosteine as a potential therapeutic agent for emphysema.",
+  "explanation": "Erdosteine is a novel thiol derivative endowed with reducing properties, which can protect against the functional inactivation of alpha 1-antitrypsin induced by smoke.",
   "claims": [
    {
     "id": "C1",
@@ -16825,7 +16899,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -16877,7 +16952,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 5 claims (duplicates and per-type limits removed)"
+   "kept 3 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -18396,7 +18472,7 @@
   "disease_name": "gastric adenocarcinoma",
   "drug_id": "CHEMBL1351",
   "drug_name": "carboplatin",
-  "explanation": "Carboplatin and paclitaxel are active in both advanced gastric and esophageal cancer. Given the activity of carboplatin in advanced gastric cancer and its combination with paclitaxel, carboplatin may be worth investigating further for gastric adenocarcinoma.",
+  "explanation": "Carboplatin and paclitaxel are active in both advanced gastric and esophageal cancer.",
   "claims": [
    {
     "id": "C1",
@@ -18501,7 +18577,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -18575,7 +18652,8 @@
   },
   "literature_evidence": "mixed",
   "notes": [
-   "kept 3 of 6 claims (duplicates and per-type limits removed)"
+   "kept 3 of 6 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -18823,7 +18901,7 @@
   "disease_name": "gastric adenocarcinoma",
   "drug_id": "CHEMBL2105717",
   "drug_name": "cabozantinib",
-  "explanation": "Cabozantinib inhibits KDR. Cabozantinib inhibits MET. KDR is associated with gastric adenocarcinoma. MET is associated with gastric adenocarcinoma. Cabozantinib in combination with nab-paclitaxel improved animal survival in preclinical models of gastric adenocarcinoma. Cabozantinib may be effective in treating gastric adenocarcinoma by inhibiting KDR and MET, which are associated with the disease.",
+  "explanation": "Cabozantinib inhibits KDR. Cabozantinib inhibits MET. KDR is associated with gastric adenocarcinoma. MET is associated with gastric adenocarcinoma. Cabozantinib in combination with nab-paclitaxel improved animal survival in preclinical models of gastric adenocarcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -18967,7 +19045,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -19105,7 +19185,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -19127,7 +19209,7 @@
   "disease_name": "gastric adenocarcinoma",
   "drug_id": "CHEMBL225072",
   "drug_name": "pemetrexed",
-  "explanation": "Pemetrexed inhibits TYMS. Pemetrexed targets ATIC. TYMS is associated with gastric adenocarcinoma. Pemetrexed was successfully used to treat gastric adenocarcinoma in a patient with Meckel's diverticulum. Pemetrexed and carboplatin were effective in treating synchronous lung and gastric cancers. Given the association of TYMS and ATIC with gastric adenocarcinoma, and the successful use of pemetrexed in treating cases of gastric adenocarcinoma, further investigation of pemetrexed as a potential treatment for gastric adenocarcinoma is warranted.",
+  "explanation": "Pemetrexed inhibits TYMS. Pemetrexed targets ATIC. TYMS is associated with gastric adenocarcinoma. Pemetrexed was successfully used to treat gastric adenocarcinoma in a patient with Meckel's diverticulum. Pemetrexed and carboplatin were effective in treating synchronous lung and gastric cancers.",
   "claims": [
    {
     "id": "C1",
@@ -19283,7 +19365,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -19399,7 +19483,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -20981,7 +21067,7 @@
   "disease_name": "glioblastoma multiforme",
   "drug_id": "CHEMBL1489",
   "drug_name": "azacitidine",
-  "explanation": "Azacitidine inhibits DNMT3A. Azacitidine inhibits DNMT1. DNMT3A is associated with glioblastoma multiforme. DNMT1 is associated with glioblastoma multiforme. Azacitidine significantly reduces growth of glioblastoma xenografts and shows antiangiogenic effects. Azacitidine may be effective in treating glioblastoma multiforme by targeting DNMT3A and DNMT1, leading to reduced tumor growth and angiogenesis.",
+  "explanation": "Azacitidine inhibits DNMT3A. Azacitidine inhibits DNMT1. DNMT3A is associated with glioblastoma multiforme. DNMT1 is associated with glioblastoma multiforme. Azacitidine significantly reduces growth of glioblastoma xenografts and shows antiangiogenic effects.",
   "claims": [
    {
     "id": "C1",
@@ -21130,7 +21216,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -21246,7 +21334,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -23501,7 +23591,7 @@
   "disease_name": "hypertension",
   "drug_id": "CHEMBL3989727",
   "drug_name": "vitamin e",
-  "explanation": "There was a significant negative association between vitamin E intake and both systolic and diastolic blood pressure in US adults. Given the inverse association between vitamin E intake and the risk of hypertension and blood pressure, vitamin E may be worth investigating for its potential to prevent or manage hypertension.",
+  "explanation": "There was a significant negative association between vitamin E intake and both systolic and diastolic blood pressure in US adults.",
   "claims": [
    {
     "id": "C1",
@@ -23606,7 +23696,8 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C3"
   ],
   "literature": [
    {
@@ -23680,7 +23771,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -23703,7 +23795,7 @@
   "disease_name": "hypertension",
   "drug_id": "CHEMBL573",
   "drug_name": "niacin",
-  "explanation": "Niacin is associated with SLC16A1, a transporter gene. Niacin is associated with SLC22A5, a transporter gene. Given the association of niacin with SLC16A1, SLC22A5, and CYP3A4, and its potential to modulate vascular remodeling and inflammation, niacin may be worth investigating for its role in the prevention or treatment of hypertension.",
+  "explanation": "Niacin is associated with SLC16A1, a transporter gene. Niacin is associated with SLC22A5, a transporter gene.",
   "claims": [
    {
     "id": "C1",
@@ -23853,7 +23945,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -24004,7 +24097,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 5 of 6 claims (duplicates and per-type limits removed)"
+   "kept 5 of 6 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -24227,7 +24321,7 @@
   "disease_name": "infection",
   "drug_id": "CHEMBL196",
   "drug_name": "ascorbic acid",
-  "explanation": "Ascorbic acid is a transporter of SLC2A1. SLC2A1 is associated with infection. Vitamin C, a form of ascorbic acid, contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system. Supplementation with vitamin C appears to be able to both prevent and treat respiratory and systemic infections. Ascorbic acid may be worth investigating for its potential to modulate immune responses and prevent or treat infections by supporting cellular functions and antioxidant properties.",
+  "explanation": "Ascorbic acid is a transporter of SLC2A1. SLC2A1 is associated with infection. Vitamin C, a form of ascorbic acid, contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system. Supplementation with vitamin C appears to be able to both prevent and treat respiratory and systemic infections.",
   "claims": [
    {
     "id": "C1",
@@ -24375,7 +24469,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -24513,7 +24609,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -25420,7 +25518,7 @@
   "disease_name": "injury",
   "drug_id": "CHEMBL1059",
   "drug_name": "pregabalin",
-  "explanation": "Pregabalin modulates CACNA2D1, a calcium voltage-gated channel auxiliary subunit. CACNA2D1 is associated with injury. Pregabalin is a first-line therapy for neuropathic pain, along with gabapentinoids. Given pregabalin's modulation of CACNA2D1 and its effectiveness in treating neuropathic pain, it may be worth investigating pregabalin for its potential in managing injury-related neuropathic symptoms.",
+  "explanation": "Pregabalin modulates CACNA2D1, a calcium voltage-gated channel auxiliary subunit. CACNA2D1 is associated with injury. Pregabalin is a first-line therapy for neuropathic pain, along with gabapentinoids.",
   "claims": [
    {
     "id": "C1",
@@ -25548,7 +25646,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C5"
   ],
   "literature": [
    {
@@ -25665,7 +25764,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -25687,7 +25788,7 @@
   "disease_name": "injury",
   "drug_id": "CHEMBL1077896",
   "drug_name": "ropivacaine",
-  "explanation": "Ropivacaine blocks SCN9A. Ropivacaine blocks SCN7A. SCN9A is associated with injury. Ropivacaine is used in spinal anesthesia. Ropivacaine may be effective in treating injury by modulating sodium voltage-gated channels.",
+  "explanation": "Ropivacaine blocks SCN9A. Ropivacaine blocks SCN7A. SCN9A is associated with injury. Ropivacaine is used in spinal anesthesia.",
   "claims": [
    {
     "id": "C1",
@@ -25828,7 +25929,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -25934,7 +26037,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 5 of 11 claims (duplicates and per-type limits removed)"
+   "kept 5 of 11 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -25957,7 +26061,7 @@
   "disease_name": "injury",
   "drug_id": "CHEMBL1201621",
   "drug_name": "somatropin",
-  "explanation": "Somatropin acts as an agonist on the growth hormone receptor (GHR). The growth hormone receptor (GHR) is associated with injury. Somatropin administration did not improve immunoglobulin function in burned patients. Chronic somatropin administration may contribute to clinically significant osteophyte formation in the context of cervical injury.",
+  "explanation": "Somatropin acts as an agonist on the growth hormone receptor (GHR). The growth hormone receptor (GHR) is associated with injury. Somatropin administration did not improve immunoglobulin function in burned patients.",
   "claims": [
    {
     "id": "C1",
@@ -26099,7 +26203,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C5"
   ],
   "literature": [
    {
@@ -26205,7 +26310,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -26410,7 +26517,7 @@
   "disease_name": "injury",
   "drug_id": "CHEMBL1536",
   "drug_name": "ergocalciferol",
-  "explanation": "Ergocalciferol targets CACNA2D1, which is associated with injury. Ergocalciferol is an agonist of VDR, which is associated with injury. CACNA2D1 is associated with injury. Ergocalciferol significantly increased axogenesis and axon diameter, improved sensory neuron responses, and induced a fast-to-slow fiber type transition in a rat model of peripheral nerve injury. Ergocalciferol may be effective in promoting axon regeneration and functional recovery in injury.",
+  "explanation": "Ergocalciferol targets CACNA2D1, which is associated with injury. Ergocalciferol is an agonist of VDR, which is associated with injury. CACNA2D1 is associated with injury. Ergocalciferol significantly increased axogenesis and axon diameter, improved sensory neuron responses, and induced a fast-to-slow fiber type transition in a rat model of peripheral nerve injury.",
   "claims": [
    {
     "id": "C1",
@@ -26552,7 +26659,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -26690,7 +26799,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -27035,7 +27146,7 @@
   "disease_name": "leukemia",
   "drug_id": "CHEMBL1789844",
   "drug_name": "ipilimumab",
-  "explanation": "Ipilimumab inhibits CTLA4. CTLA4 is associated with leukemia. The mechanism of action of ipilimumab is through inhibition of CTLA4. Ipilimumab may be effective in treating leukemia by modulating T-cell activity and potentially overcoming immune escape mechanisms observed in leukemia cutis.",
+  "explanation": "Ipilimumab inhibits CTLA4. CTLA4 is associated with leukemia. The mechanism of action of ipilimumab is through inhibition of CTLA4.",
   "claims": [
    {
     "id": "C1",
@@ -27187,7 +27298,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -27304,7 +27416,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -28393,7 +28507,7 @@
   "disease_name": "lymphoma",
   "drug_id": "CHEMBL1201585",
   "drug_name": "trastuzumab",
-  "explanation": "Trastuzumab inhibits ERBB2. ERBB2 is associated with lymphoma. Trastuzumab is used in the treatment of leptomeningeal metastasis, a complication of lymphoma. Trastuzumab may be effective in treating lymphoma, especially leptomeningeal metastasis, due to its targeting of ERBB2.",
+  "explanation": "Trastuzumab inhibits ERBB2. ERBB2 is associated with lymphoma. Trastuzumab is used in the treatment of leptomeningeal metastasis, a complication of lymphoma.",
   "claims": [
    {
     "id": "C1",
@@ -28512,7 +28626,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C4"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -28617,7 +28733,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -28639,7 +28757,7 @@
   "disease_name": "lymphoma",
   "drug_id": "CHEMBL1456",
   "drug_name": "mycophenolate mofetil",
-  "explanation": "Mycophenolate mofetil inhibits IMPDH2. Mycophenolate mofetil inhibits IMPDH1. IMPDH2 is associated with lymphoma. Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer. Mycophenolate mofetil may be effective in treating lymphoma due to its inhibition of IMPDH2 and IMPDH1, which are associated with lymphoma development.",
+  "explanation": "Mycophenolate mofetil inhibits IMPDH2. Mycophenolate mofetil inhibits IMPDH1. IMPDH2 is associated with lymphoma. Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer.",
   "claims": [
    {
     "id": "C1",
@@ -28787,7 +28905,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -28936,7 +29056,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -29557,7 +29679,7 @@
   "disease_name": "mesothelioma",
   "drug_id": "CHEMBL1201567",
   "drug_name": "filgrastim",
-  "explanation": "Filgrastim acts as an agonist on CSF3R. CSF3R is associated with mesothelioma. Filgrastim was used in combination with paclitaxel in a phase II study for treating mesothelioma. Paclitaxel showed some activity in treating mesothelioma in the phase II study. Filgrastim, in combination with paclitaxel, may be worth investigating for treating mesothelioma due to its known activity and the association of CSF3R with the disease.",
+  "explanation": "Filgrastim acts as an agonist on CSF3R. CSF3R is associated with mesothelioma. Filgrastim was used in combination with paclitaxel in a phase II study for treating mesothelioma. Paclitaxel showed some activity in treating mesothelioma in the phase II study.",
   "claims": [
    {
     "id": "C1",
@@ -29691,7 +29813,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -29763,7 +29887,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -30468,7 +30594,7 @@
   "disease_name": "mesothelioma",
   "drug_id": "CHEMBL3989514",
   "drug_name": "irinotecan",
-  "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase I. TOP1 is associated with mesothelioma. Irinotecan's mechanism is as a DNA topoisomerase I inhibitor. Irinotecan in combination with p53 activator may be effective in treating mesothelioma.",
+  "explanation": "Irinotecan inhibits TOP1, a DNA topoisomerase I. TOP1 is associated with mesothelioma. Irinotecan's mechanism is as a DNA topoisomerase I inhibitor.",
   "claims": [
    {
     "id": "C1",
@@ -30618,7 +30744,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -30702,7 +30829,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -31383,7 +31512,7 @@
   "disease_name": "neoplasm",
   "drug_id": "CHEMBL196",
   "drug_name": "ascorbic acid",
-  "explanation": "ascorbic acid targets PLOD2 ascorbic acid acts as an enzyme on TXNRD1 PLOD2 is associated with neoplasm Ascorbic acid may be investigated for its potential to modulate neoplasm progression through its effects on PLOD2 and TXNRD1.",
+  "explanation": "ascorbic acid targets PLOD2 ascorbic acid acts as an enzyme on TXNRD1 PLOD2 is associated with neoplasm",
   "claims": [
    {
     "id": "C1",
@@ -31526,7 +31655,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -31654,7 +31784,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -31880,7 +32012,7 @@
   "disease_name": "neuroblastoma",
   "drug_id": "CHEMBL1201138",
   "drug_name": "leucovorin",
-  "explanation": "Given its use in combination with other drugs in the treatment of olfactory neuroblastoma, leucovorin may be worth investigating for neuroblastoma.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -31988,7 +32120,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -32061,7 +32194,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -34068,7 +34203,7 @@
   "disease_name": "osteosarcoma",
   "drug_id": "CHEMBL1789844",
   "drug_name": "ipilimumab",
-  "explanation": "Ipilimumab showed some clinical activity in osteosarcoma, with two patients experiencing sustained partial responses and four patients having stable disease. Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma. Ipilimumab may be effective in treating osteosarcoma due to its ability to induce immune responses and stabilize tumor manifestations.",
+  "explanation": "Ipilimumab showed some clinical activity in osteosarcoma, with two patients experiencing sustained partial responses and four patients having stable disease. Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma.",
   "claims": [
    {
     "id": "C1",
@@ -34165,7 +34300,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -34227,7 +34364,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -34250,7 +34388,7 @@
   "disease_name": "osteosarcoma",
   "drug_id": "CHEMBL428647",
   "drug_name": "paclitaxel",
-  "explanation": "Paclitaxel inhibits TUBB1, a gene associated with osteosarcoma. Paclitaxel inhibits TUBB, a gene associated with osteosarcoma. Paclitaxel has preclinical activity against osteosarcoma and is potentially less myelosuppressive than docetaxel. Paclitaxel, by inhibiting tubulin genes and showing preclinical activity, may be effective in treating osteosarcoma.",
+  "explanation": "Paclitaxel inhibits TUBB1, a gene associated with osteosarcoma. Paclitaxel inhibits TUBB, a gene associated with osteosarcoma. Paclitaxel, by inhibiting tubulin genes and showing preclinical activity, may be effective in treating osteosarcoma.",
   "claims": [
    {
     "id": "C1",
@@ -34376,7 +34514,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -34526,7 +34666,8 @@
   },
   "literature_evidence": "supported",
   "notes": [
-   "kept 4 of 5 claims (duplicates and per-type limits removed)"
+   "kept 4 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -34549,7 +34690,7 @@
   "disease_name": "papillary thyroid carcinoma",
   "drug_id": "CHEMBL1201583",
   "drug_name": "bevacizumab",
-  "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with papillary thyroid carcinoma. Bevacizumab may have antineoplastic effects against papillary thyroid carcinoma, as seen in a patient with advanced-stage, high-grade serous carcinoma of the ovary who also had papillary thyroid carcinoma, where bevacizumab was part of the treatment regimen. Bevacizumab may be effective in treating papillary thyroid carcinoma by inhibiting VEGFA, as supported by both in vitro and in vivo studies.",
+  "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with papillary thyroid carcinoma. Bevacizumab may have antineoplastic effects against papillary thyroid carcinoma, as seen in a patient with advanced-stage, high-grade serous carcinoma of the ovary who also had papillary thyroid carcinoma, where bevacizumab was part of the treatment regimen.",
   "claims": [
    {
     "id": "C1",
@@ -34707,7 +34848,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -34791,7 +34933,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -35082,7 +35226,7 @@
   "disease_name": "papillary thyroid carcinoma",
   "drug_id": "CHEMBL3137343",
   "drug_name": "pembrolizumab",
-  "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with papillary thyroid carcinoma. Pembrolizumab has shown efficacy in the treatment of papillary thyroid carcinoma. Pembrolizumab may be effective in treating papillary thyroid carcinoma due to its inhibition of PDCD1 and its demonstrated efficacy in other cancers.",
+  "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with papillary thyroid carcinoma. Pembrolizumab may be effective in treating papillary thyroid carcinoma due to its inhibition of PDCD1 and its demonstrated efficacy in other cancers.",
   "claims": [
    {
     "id": "C1",
@@ -35231,7 +35375,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C4"
   ],
   "literature": [
    {
@@ -35348,7 +35493,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -35659,7 +35806,7 @@
   "disease_name": "papillary thyroid carcinoma",
   "drug_id": "CHEMBL53463",
   "drug_name": "doxorubicin",
-  "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha. TOP2A is associated with papillary thyroid carcinoma. The mechanism of action of doxorubicin involves DNA topoisomerase II alpha inhibition.",
+  "explanation": "Doxorubicin inhibits TOP2A, a DNA topoisomerase II alpha. TOP2A is associated with papillary thyroid carcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -35794,6 +35941,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C4",
    "C5",
    "C6"
@@ -35913,7 +36061,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -36981,7 +37131,7 @@
   "disease_name": "prostate adenocarcinoma",
   "drug_id": "CHEMBL3833373",
   "drug_name": "avelumab",
-  "explanation": "CD274 is associated with prostate adenocarcinoma. Avelumab, an immune checkpoint inhibitor, has shown promise in the treatment of genitourinary malignancies, including prostate adenocarcinoma. Avelumab may be effective in treating prostate adenocarcinoma by targeting CD274, given its association with the disease and the success of immune checkpoint inhibitors in genitourinary malignancies.",
+  "explanation": "CD274 is associated with prostate adenocarcinoma. Avelumab, an immune checkpoint inhibitor, has shown promise in the treatment of genitourinary malignancies, including prostate adenocarcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -37103,7 +37253,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -37165,7 +37316,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -37187,7 +37340,7 @@
   "disease_name": "renal cell carcinoma",
   "drug_id": "CHEMBL1024",
   "drug_name": "ifosfamide",
-  "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with renal cell carcinoma. NR1I2 is associated with renal cell carcinoma. Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%. Given the association of CYP2C8 and NR1I2 with renal cell carcinoma, and the demonstrated efficacy of ifosfamide in treating this disease, further investigation of ifosfamide as a potential therapeutic agent for renal cell carcinoma is warranted.",
+  "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with renal cell carcinoma. NR1I2 is associated with renal cell carcinoma. Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%.",
   "claims": [
    {
     "id": "C1",
@@ -37340,7 +37493,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -37478,7 +37633,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -37848,7 +38005,7 @@
   "disease_name": "renal cell carcinoma",
   "drug_id": "CHEMBL3188267",
   "drug_name": "capmatinib",
-  "explanation": "Capmatinib inhibits MET (proto-oncogene, receptor tyrosine kinase). MET is associated with renal cell carcinoma with an evidence score of 0.88. Capmatinib has shown activity in cancer models with various types of MET activation, including MET exon 14 skipping mutations and MET amplifications. Given the association of MET with renal cell carcinoma and the efficacy of capmatinib in MET-dysregulated cancers, capmatinib may be a valuable therapeutic option for renal cell carcinoma patients with MET alterations.",
+  "explanation": "Capmatinib inhibits MET (proto-oncogene, receptor tyrosine kinase). MET is associated with renal cell carcinoma with an evidence score of 0.88. Capmatinib has shown activity in cancer models with various types of MET activation, including MET exon 14 skipping mutations and MET amplifications.",
   "claims": [
    {
     "id": "C1",
@@ -37997,7 +38154,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -38147,7 +38305,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -39889,7 +40049,7 @@
   "disease_name": "sarcoma",
   "drug_id": "CHEMBL414804",
   "drug_name": "oxaliplatin",
-  "explanation": "Oxaliplatin is used in the treatment of colorectal cancer and other solid tumors. Oxaliplatin suppresses autophagy in colorectal cancer cells. Oxaliplatin may be effective in treating sarcoma by targeting autophagy pathways.",
+  "explanation": "Oxaliplatin is used in the treatment of colorectal cancer and other solid tumors. Oxaliplatin suppresses autophagy in colorectal cancer cells.",
   "claims": [
    {
     "id": "C1",
@@ -39994,7 +40154,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -40067,7 +40229,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -40090,7 +40253,7 @@
   "disease_name": "skin disease",
   "drug_id": "CHEMBL112",
   "drug_name": "acetaminophen",
-  "explanation": "Acetaminophen inhibits PTGS2, which is associated with skin disease. Acetaminophen inhibits PTGS1, which is associated with skin disease. Acetaminophen acts as a Cyclooxygenase inhibitor with its mechanism of action involving PTGS2 and PTGS1 inhibition. Acetaminophen has shown promise in treating skin diseases such as congenital ichthyoses, psychodermatological conditions, acne vulgaris, and wound healing.",
+  "explanation": "Acetaminophen inhibits PTGS2, which is associated with skin disease. Acetaminophen inhibits PTGS1, which is associated with skin disease. Acetaminophen acts as a Cyclooxygenase inhibitor with its mechanism of action involving PTGS2 and PTGS1 inhibition.",
   "claims": [
    {
     "id": "C1",
@@ -40240,6 +40403,7 @@
    }
   ],
   "flagged_claims": [
+   "C4",
    "C5"
   ],
   "literature": [
@@ -40390,7 +40554,9 @@
    }
   },
   "literature_evidence": "contradicted",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -40846,7 +41012,7 @@
   "disease_name": "skin disease",
   "drug_id": "CHEMBL3039597",
   "drug_name": "gentamicin",
-  "explanation": "Gentamicin sulphate was positive in 6 of 75 (8%) patients with rosacea, indicating a high prevalence of contact allergy to gentamicin in this population. Topical gentamicin may be effective in treating skin infections associated with conditions like rosacea due to its known efficacy in resolving cutaneous infections in cats.",
+  "explanation": "Gentamicin sulphate was positive in 6 of 75 (8%) patients with rosacea, indicating a high prevalence of contact allergy to gentamicin in this population.",
   "claims": [
    {
     "id": "C1",
@@ -40951,7 +41117,8 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C3"
   ],
   "literature": [
    {
@@ -41024,7 +41191,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -41046,7 +41215,7 @@
   "disease_name": "skin disease",
   "drug_id": "CHEMBL3988900",
   "drug_name": "zinc oxide",
-  "explanation": "Zinc oxide nanoparticles were prepared and used in a semi-solid gel formulation for the treatment of skin diseases, specifically Malassezia infections. Zinc oxide nanoparticles were shown to have strong anti-fungal activity against Malassezia, a common cause of skin diseases. Given zinc oxide's demonstrated anti-fungal activity and its use in treating various skin conditions, zinc oxide may be effective in treating other types of skin diseases beyond Malassezia infections and psoriasis.",
+  "explanation": "Zinc oxide nanoparticles were prepared and used in a semi-solid gel formulation for the treatment of skin diseases, specifically Malassezia infections. Zinc oxide nanoparticles were shown to have strong anti-fungal activity against Malassezia, a common cause of skin diseases.",
   "claims": [
    {
     "id": "C1",
@@ -41150,7 +41319,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -41223,7 +41394,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 5 claims (duplicates and per-type limits removed)"
+   "kept 3 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -44070,7 +44242,7 @@
   "disease_name": "bacterial disease",
   "drug_id": "CHEMBL1200962",
   "drug_name": "cefepime",
-  "explanation": "Cefepime had the lowest resistance rate among the antibiotics tested, with only 1.9% of Salmonella isolates being resistant. Given cefepime's low resistance rate against Salmonella and its sensitivity against Klebsiella pneumoniae, cefepime may be worth investigating for treating bacterial diseases caused by these pathogens.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -44154,7 +44326,9 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -44194,7 +44368,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -44584,7 +44760,7 @@
   "disease_name": "bacterial disease",
   "drug_id": "CHEMBL4208954",
   "drug_name": "amikacin",
-  "explanation": "Amikacin was used in the treatment of nocardiosis, a bacterial disease, in HIV-positive patients. Amikacin may be worth investigating for treating bacterial diseases in immunocompromised patients, given its use in treating nocardiosis and Staphylococcus aureus bacteraemia in HIV-infected individuals.",
+  "explanation": "Amikacin was used in the treatment of nocardiosis, a bacterial disease, in HIV-positive patients.",
   "claims": [
    {
     "id": "C1",
@@ -44675,7 +44851,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -44726,7 +44903,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -45971,7 +46150,7 @@
   "disease_name": "obesity",
   "drug_id": "CHEMBL796",
   "drug_name": "methylphenidate",
-  "explanation": "Methylphenidate inhibits the solute carrier family 6 member 3 (SLC6A3), which is associated with obesity. Methylphenidate inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with obesity. Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity. Given methylphenidate's effects on neurotransmitter transporters and appetite suppression, it may be worth investigating for its potential to treat obesity by modulating brain pathways involved in energy homeostasis and feeding behavior.",
+  "explanation": "Methylphenidate inhibits the solute carrier family 6 member 3 (SLC6A3), which is associated with obesity. Methylphenidate inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with obesity. Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity.",
   "claims": [
    {
     "id": "C1",
@@ -46113,7 +46292,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -46264,7 +46444,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 5 of 6 claims (duplicates and per-type limits removed)"
+   "kept 5 of 6 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -46287,7 +46468,7 @@
   "disease_name": "ovarian carcinoma",
   "drug_id": "CHEMBL1201182",
   "drug_name": "temsirolimus",
-  "explanation": "Temsirolimus targets MTOR. MTOR is associated with ovarian carcinoma. Temsirolimus is an inhibitor of FKBP1A. Temsirolimus can induce pyroptosis in combination with 5-fluorouracil in ovarian carcinoma cells. Temsirolimus may be effective in treating ovarian carcinoma by inducing pyroptosis and preventing acquired resistance.",
+  "explanation": "Temsirolimus targets MTOR. MTOR is associated with ovarian carcinoma. Temsirolimus is an inhibitor of FKBP1A. Temsirolimus can induce pyroptosis in combination with 5-fluorouracil in ovarian carcinoma cells.",
   "claims": [
    {
     "id": "C1",
@@ -46458,7 +46639,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C6"
   ],
   "literature": [
    {
@@ -46608,7 +46790,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -47163,7 +47347,7 @@
   "disease_name": "ovarian carcinoma",
   "drug_id": "CHEMBL1908360",
   "drug_name": "everolimus",
-  "explanation": "Everolimus targets MTOR. MTOR is associated with ovarian carcinoma. Everolimus inhibits FKBP1A. Everolimus treatment markedly delayed tumor development and reduced tumor burden in a transgenic mouse model of ovarian cancer. Everolimus may be effective in treating ovarian carcinoma by targeting MTOR and potentially other pathways involved in drug resistance.",
+  "explanation": "Everolimus targets MTOR. MTOR is associated with ovarian carcinoma. Everolimus inhibits FKBP1A. Everolimus treatment markedly delayed tumor development and reduced tumor burden in a transgenic mouse model of ovarian cancer.",
   "claims": [
    {
     "id": "C1",
@@ -47334,7 +47518,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -47484,7 +47669,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -47830,7 +48017,7 @@
   "disease_name": "post-traumatic stress disorder",
   "drug_id": "CHEMBL1201066",
   "drug_name": "venlafaxine",
-  "explanation": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder. Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder. Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications. Venlafaxine is recommended as a second-line pharmacological therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy. Given the association of SLC6A4 and SLC6A2 with post-traumatic stress disorder and the evidence supporting venlafaxine's efficacy, further investigation of venlafaxine for treating post-traumatic stress disorder is warranted.",
+  "explanation": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder. Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder. Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications. Venlafaxine is recommended as a second-line pharmacological therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy.",
   "claims": [
    {
     "id": "C1",
@@ -47978,7 +48165,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -48127,7 +48316,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -48442,7 +48633,7 @@
   "disease_name": "post-traumatic stress disorder",
   "drug_id": "CHEMBL41",
   "drug_name": "fluoxetine",
-  "explanation": "Fluoxetine inhibits SLC6A4, a gene associated with post-traumatic stress disorder. Fluoxetine targets HTR2C, a gene associated with post-traumatic stress disorder. Fluoxetine is used for the treatment of post-traumatic stress disorder, as reported in a review of PTSD treatments. Fluoxetine has small but statistically significant evidence for reducing PTSD symptoms, according to a systematic review. Fluoxetine may be effective in treating post-traumatic stress disorder due to its action on serotonin transporter and 5-hydroxytryptamine receptors.",
+  "explanation": "Fluoxetine inhibits SLC6A4, a gene associated with post-traumatic stress disorder. Fluoxetine targets HTR2C, a gene associated with post-traumatic stress disorder. Fluoxetine is used for the treatment of post-traumatic stress disorder, as reported in a review of PTSD treatments. Fluoxetine has small but statistically significant evidence for reducing PTSD symptoms, according to a systematic review.",
   "claims": [
    {
     "id": "C1",
@@ -48591,7 +48782,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -48729,7 +48922,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -49013,7 +49208,7 @@
   "disease_name": "post-traumatic stress disorder",
   "drug_id": "CHEMBL637",
   "drug_name": "venlafaxine",
-  "explanation": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder. Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder. Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications. Venlafaxine is recommended as a second-line therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy. Given the association of SLC6A4 and SLC6A2 with post-traumatic stress disorder and the evidence supporting venlafaxine's inhibition of these genes, further investigation of venlafaxine for treating post-traumatic stress disorder is warranted.",
+  "explanation": "Venlafaxine inhibits the solute carrier family 6 member 4 (SLC6A4), which is associated with post-traumatic stress disorder. Venlafaxine inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with post-traumatic stress disorder. Venlafaxine is one of the best-evidenced drugs for the pharmacological treatment of post-traumatic stress disorder, with lower-level evidence for other medications. Venlafaxine is recommended as a second-line therapy for post-traumatic stress disorder in adults who do not have access to psychotherapy or prefer not to use psychotherapy.",
   "claims": [
    {
     "id": "C1",
@@ -49161,7 +49356,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -49310,7 +49507,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -49332,7 +49531,7 @@
   "disease_name": "anaplastic oligodendroglioma",
   "drug_id": "CHEMBL11359",
   "drug_name": "cisplatin",
-  "explanation": "Cisplatin was part of the chemotherapy regimen used for anaplastic oligodendroglioma in a patient with a history of childhood acute lymphoblastic leukemia. Given its use in multiple treatment regimens for anaplastic oligodendroglioma, cisplatin warrants further investigation for its efficacy in treating this disease.",
+  "explanation": "Cisplatin was part of the chemotherapy regimen used for anaplastic oligodendroglioma in a patient with a history of childhood acute lymphoblastic leukemia.",
   "claims": [
    {
     "id": "C1",
@@ -49437,7 +49636,8 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C3"
   ],
   "literature": [
    {
@@ -49511,7 +49711,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 6 claims (duplicates and per-type limits removed)"
+   "kept 3 of 6 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -49959,7 +50160,7 @@
   "disease_name": "anaplastic oligodendroglioma",
   "drug_id": "CHEMBL3137343",
   "drug_name": "pembrolizumab",
-  "explanation": "Pembrolizumab was tolerated with few serious toxicities in anaplastic oligodendroglioma patients. Pembrolizumab showed no apparent benefit in anaplastic oligodendroglioma patients with mismatch repair deficiency. Pembrolizumab may be worth investigating as a treatment for anaplastic oligodendroglioma.",
+  "explanation": "Pembrolizumab was tolerated with few serious toxicities in anaplastic oligodendroglioma patients. Pembrolizumab showed no apparent benefit in anaplastic oligodendroglioma patients with mismatch repair deficiency.",
   "claims": [
    {
     "id": "C1",
@@ -50050,7 +50251,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -50102,7 +50305,8 @@
   "literature_evidence": "mixed",
   "notes": [
    "kept 2 of 3 claims (duplicates and per-type limits removed)",
-   "model wrote no hypothesis claim; a standard one was added by the code"
+   "model wrote no hypothesis claim; a standard one was added by the code",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -50577,7 +50781,7 @@
   "disease_name": "juvenile idiopathic arthritis",
   "drug_id": "CHEMBL1535",
   "drug_name": "hydroxychloroquine",
-  "explanation": "Hydroxychloroquine may help prevent the high morbidity of systemic lupus erythematosus in children with anti-nuclear antibody-associated immune thrombocytopenic purpura, a pre-lupus condition.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -50685,6 +50889,7 @@
   ],
   "flagged_claims": [
    "C1",
+   "C2",
    "C3"
   ],
   "literature": [
@@ -50759,7 +50964,8 @@
   },
   "literature_evidence": "none_found",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -50782,7 +50988,7 @@
   "disease_name": "juvenile idiopathic arthritis",
   "drug_id": "CHEMBL1743068",
   "drug_name": "secukinumab",
-  "explanation": "Secukinumab inhibits IL17A. Secukinumab demonstrated significantly longer time to disease flare than placebo in children with enthesitis-related arthritis and juvenile psoriatic arthritis. IL17A is associated with juvenile idiopathic arthritis. Secukinumab may be effective in treating juvenile idiopathic arthritis due to its mechanism of inhibiting IL17A, which is associated with the disease.",
+  "explanation": "Secukinumab inhibits IL17A. Secukinumab demonstrated significantly longer time to disease flare than placebo in children with enthesitis-related arthritis and juvenile psoriatic arthritis. IL17A is associated with juvenile idiopathic arthritis.",
   "claims": [
    {
     "id": "C1",
@@ -50932,7 +51138,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C5"
   ],
   "literature": [
    {
@@ -51038,7 +51245,9 @@
    }
   },
   "literature_evidence": "mixed",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -51743,7 +51952,7 @@
   "disease_name": "cocaine dependence",
   "drug_id": "CHEMBL490",
   "drug_name": "paroxetine",
-  "explanation": "Paroxetine targets SLC6A2, a gene associated with cocaine dependence. Paroxetine is an inhibitor of SLC6A4, a gene associated with cocaine dependence. SLC6A2 is associated with cocaine dependence. SLC6A4 is associated with cocaine dependence. Platelet serotonin transporter sites, measured using tritiated paroxetine binding, were found to be associated with treatment outcome in cocaine-dependent individuals. Given the association of paroxetine with SLC6A2 and SLC6A4, and its reported efficacy in treating cocaine dependence, further investigation of paroxetine for treating cocaine dependence is warranted.",
+  "explanation": "Paroxetine targets SLC6A2, a gene associated with cocaine dependence. Paroxetine is an inhibitor of SLC6A4, a gene associated with cocaine dependence. SLC6A2 is associated with cocaine dependence. SLC6A4 is associated with cocaine dependence. Platelet serotonin transporter sites, measured using tritiated paroxetine binding, were found to be associated with treatment outcome in cocaine-dependent individuals.",
   "claims": [
    {
     "id": "C1",
@@ -51945,7 +52154,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C7"
   ],
   "literature": [
    {
@@ -52095,7 +52305,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -52117,7 +52329,7 @@
   "disease_name": "cocaine dependence",
   "drug_id": "CHEMBL54",
   "drug_name": "haloperidol",
-  "explanation": "Haloperidol acts as an inverse agonist on DRD2. Haloperidol acts as an inverse agonist on DRD3. DRD2 is associated with cocaine dependence. Haloperidol has been evaluated for its efficacy in treating cocaine dependence, with some studies showing reduced dropout rates. Haloperidol may be effective in treating cocaine dependence by modulating dopamine receptor activity, particularly DRD2 and DRD3.",
+  "explanation": "Haloperidol acts as an inverse agonist on DRD2. Haloperidol acts as an inverse agonist on DRD3. DRD2 is associated with cocaine dependence. Haloperidol has been evaluated for its efficacy in treating cocaine dependence, with some studies showing reduced dropout rates.",
   "claims": [
    {
     "id": "C1",
@@ -52268,7 +52480,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -52417,7 +52631,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -54518,7 +54734,7 @@
   "disease_name": "esophageal carcinoma",
   "drug_id": "CHEMBL4297840",
   "drug_name": "tislelizumab",
-  "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with esophageal carcinoma. Tislelizumab may be effective in improving survival and pathologic complete response in esophageal carcinoma patients.",
+  "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with esophageal carcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -54669,7 +54885,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -54786,7 +55003,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -54808,7 +55027,7 @@
   "disease_name": "rhabdomyosarcoma",
   "drug_id": "CHEMBL1201182",
   "drug_name": "temsirolimus",
-  "explanation": "Temsirolimus inhibits FKBP1A (FKBP prolyl isomerase 1A). FKBP1A is associated with rhabdomyosarcoma. Temsirolimus targets MTOR (mechanistic target of rapamycin kinase). Temsirolimus has shown promising activity in patients with relapsed or refractory rhabdomyosarcoma. Temsirolimus may be effective in treating rhabdomyosarcoma due to its inhibition of MTOR and FKBP1A, which are associated with the disease.",
+  "explanation": "Temsirolimus inhibits FKBP1A (FKBP prolyl isomerase 1A). FKBP1A is associated with rhabdomyosarcoma. Temsirolimus targets MTOR (mechanistic target of rapamycin kinase). Temsirolimus has shown promising activity in patients with relapsed or refractory rhabdomyosarcoma.",
   "claims": [
    {
     "id": "C1",
@@ -54972,7 +55191,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -55067,7 +55287,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -55533,7 +55755,7 @@
   "disease_name": "rhabdomyosarcoma",
   "drug_id": "CHEMBL852",
   "drug_name": "melphalan",
-  "explanation": "High-dose melphalan has yielded both high response rates and improved survival in poor-prognosis patients with rhabdomyosarcoma. Striking activity has been observed in previously untreated patients with rhabdomyosarcoma, a disease not generally considered responsive to alkylating agents. Given melphalan's high response rates and improved survival in rhabdomyosarcoma, further investigation of its use as a treatment for this disease is warranted.",
+  "explanation": "Striking activity has been observed in previously untreated patients with rhabdomyosarcoma, a disease not generally considered responsive to alkylating agents.",
   "claims": [
    {
     "id": "C1",
@@ -55637,7 +55859,10 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C1",
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -55710,7 +55935,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -55733,7 +55959,7 @@
   "disease_name": "rhabdomyosarcoma",
   "drug_id": "CHEMBL975",
   "drug_name": "mesna",
-  "explanation": "Mesna may be worth investigating for its potential to mitigate chemotherapy-induced complications in rhabdomyosarcoma patients.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -55840,7 +56066,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -55914,7 +56141,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -56140,7 +56368,7 @@
   "disease_name": "anaplastic large cell lymphoma",
   "drug_id": "CHEMBL160",
   "drug_name": "cyclosporine",
-  "explanation": "Cyclosporine may be associated with the development of anaplastic large cell lymphoma. Cyclosporine therapy may be effective and safe for patients with anaplastic large cell lymphoma at early stages. Cyclosporine may contribute to the development or progression of anaplastic large cell lymphoma through chronic immunosuppression.",
+  "explanation": "Cyclosporine may be associated with the development of anaplastic large cell lymphoma. Cyclosporine therapy may be effective and safe for patients with anaplastic large cell lymphoma at early stages.",
   "claims": [
    {
     "id": "C1",
@@ -56245,7 +56473,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -56318,7 +56548,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -57677,7 +57908,7 @@
   "disease_name": "hepatitis C virus infection",
   "drug_id": "CHEMBL64391",
   "drug_name": "itraconazole",
-  "explanation": "Itraconazole may warrant further investigation for managing skin fungal infections in patients with hepatitis C virus infection due to its use in such cases.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -57740,7 +57971,8 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C2"
   ],
   "literature": [
    {
@@ -57780,7 +58012,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -57802,7 +58036,7 @@
   "disease_name": "pneumonia",
   "drug_id": "CHEMBL1449",
   "drug_name": "ticarcillin",
-  "explanation": "Ticarcillin is effective in the treatment of bacteremia, with 87% of patients responding favorably when treated with ticarcillin and tobramycin for bacteremia. Given ticarcillin's efficacy and safety profile in treating pneumonia and bacteremia, it may be worth investigating ticarcillin for the treatment of pneumonia in patients who are not neutropenic.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -57907,7 +58141,9 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -57981,7 +58217,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -58188,7 +58425,7 @@
   "disease_name": "pneumonia",
   "drug_id": "CHEMBL1757",
   "drug_name": "fosfomycin",
-  "explanation": "Fosfomycin is an option for treating infections caused by extended-spectrum \u03b2-lactamase and AmpC producers, and is considered in some specific situations. Fosfomycin is active against carbapenemase-producing Enterobacteriaceae, but double carbapenems can also be considered in specific situations. Given fosfomycin's activity against multidrug-resistant Enterobacteriaceae and its potential use in treating infections caused by Pseudomonas aeruginosa, it may be worth investigating fosfomycin for treating pneumonia caused by multidrug-resistant Gram-negative bacilli.",
+  "explanation": "Fosfomycin is an option for treating infections caused by extended-spectrum \u03b2-lactamase and AmpC producers, and is considered in some specific situations. Fosfomycin is active against carbapenemase-producing Enterobacteriaceae, but double carbapenems can also be considered in specific situations.",
   "claims": [
    {
     "id": "C1",
@@ -58292,7 +58529,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -58365,7 +58604,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 5 claims (duplicates and per-type limits removed)"
+   "kept 3 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -58590,7 +58830,7 @@
   "disease_name": "pneumonia",
   "drug_id": "CHEMBL474579",
   "drug_name": "cefotetan",
-  "explanation": "Cefotetan alone is as effective as triple antibiotics for prophylaxis in primary colorectal cancer patients undergoing elective surgery. Cefotetan may be effective in treating pneumonia, given its efficacy in surgical prophylaxis and its activity against gram-negative rods.",
+  "explanation": "Cefotetan alone is as effective as triple antibiotics for prophylaxis in primary colorectal cancer patients undergoing elective surgery.",
   "claims": [
    {
     "id": "C1",
@@ -58695,7 +58935,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -58768,7 +59009,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -59123,7 +59366,7 @@
   "disease_name": "autism spectrum disorder",
   "drug_id": "CHEMBL641",
   "drug_name": "atomoxetine",
-  "explanation": "Atomoxetine targets GRIN2B. Atomoxetine targets GRIN2A. GRIN2B is associated with autism spectrum disorder. Atomoxetine can improve repetitive behaviors in children with autism spectrum disorder. Atomoxetine may be effective in treating repetitive behaviors and hyperactivity in autism spectrum disorder due to its targeting of NMDA receptors involved in the disorder.",
+  "explanation": "Atomoxetine targets GRIN2B. Atomoxetine targets GRIN2A. GRIN2B is associated with autism spectrum disorder. Atomoxetine can improve repetitive behaviors in children with autism spectrum disorder.",
   "claims": [
    {
     "id": "C1",
@@ -59294,7 +59537,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -59434,7 +59678,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 6 of 7 claims (duplicates and per-type limits removed)"
+   "kept 6 of 7 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -60300,7 +60545,7 @@
   "disease_name": "heart disease",
   "drug_id": "CHEMBL1095097",
   "drug_name": "eplerenone",
-  "explanation": "Eplerenone antagonizes the mineralocorticoid receptor NR3C2. NR3C2 is associated with heart disease. Eplerenone may be effective in treating heart failure with preserved ejection fraction due to its ability to antagonize the mineralocorticoid receptor NR3C2.",
+  "explanation": "Eplerenone antagonizes the mineralocorticoid receptor NR3C2. NR3C2 is associated with heart disease.",
   "claims": [
    {
     "id": "C1",
@@ -60452,7 +60697,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -60602,7 +60848,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -61231,7 +61479,7 @@
   "disease_name": "heart disease",
   "drug_id": "CHEMBL23",
   "drug_name": "diltiazem",
-  "explanation": "Diltiazem acts as a blocker of the calcium voltage-gated channel subunit alpha1 C (CACNA1C). CACNA1C is associated with heart disease with an evidence score of 0.90. Diltiazem is used in the management of hypertension, ischaemic heart disease, and, in certain instances, arrhythmias, including hypertrophic cardiomyopathy. Given diltiazem's role as a blocker of CACNA1C and its association with heart disease, diltiazem may be worth investigating for its potential in treating hypertrophic cardiomyopathy and other forms of heart disease related to calcium channel dysfunction.",
+  "explanation": "Diltiazem acts as a blocker of the calcium voltage-gated channel subunit alpha1 C (CACNA1C). CACNA1C is associated with heart disease with an evidence score of 0.90. Diltiazem is used in the management of hypertension, ischaemic heart disease, and, in certain instances, arrhythmias, including hypertrophic cardiomyopathy.",
   "claims": [
    {
     "id": "C1",
@@ -61373,7 +61621,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -61523,7 +61772,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -62514,7 +62765,7 @@
   "disease_name": "brain neoplasm",
   "drug_id": "CHEMBL3989514",
   "drug_name": "irinotecan",
-  "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with brain neoplasm. The mechanism of irinotecan is DNA topoisomerase I inhibition. Irinotecan may have beneficial effects on quality of life in relapsed glioblastoma patients.",
+  "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with brain neoplasm. The mechanism of irinotecan is DNA topoisomerase I inhibition.",
   "claims": [
    {
     "id": "C1",
@@ -62635,7 +62886,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -62675,7 +62927,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -62949,7 +63203,7 @@
   "disease_name": "pancreatic neoplasm",
   "drug_id": "CHEMBL1351",
   "drug_name": "carboplatin",
-  "explanation": "Carboplatin can induce apoptosis in human pancreatic carcinoma cell lines. Carboplatin may be effective in treating pancreatic neoplasm through inducing apoptosis.",
+  "explanation": "Carboplatin can induce apoptosis in human pancreatic carcinoma cell lines.",
   "claims": [
    {
     "id": "C1",
@@ -63003,7 +63257,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C2"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -63031,7 +63287,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -63241,7 +63499,7 @@
   "disease_name": "pancreatic neoplasm",
   "drug_id": "CHEMBL2108738",
   "drug_name": "nivolumab",
-  "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with pancreatic neoplasm. The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein.",
+  "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with pancreatic neoplasm.",
   "claims": [
    {
     "id": "C1",
@@ -63353,6 +63611,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C4",
    "C5"
   ],
@@ -63405,7 +63664,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -64521,7 +64782,7 @@
   "disease_name": "atherosclerosis",
   "drug_id": "CHEMBL1200402",
   "drug_name": "amlodipine",
-  "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit. CACNA1C is associated with atherosclerosis. Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings. Combining amlodipine with statins may have an additive or synergic effect on inhibiting the progression of established coronary atherosclerosis. Amlodipine may be worth investigating for its potential to inhibit the progression of atherosclerosis by targeting CACNA1C and other calcium voltage-gated channels.",
+  "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit. CACNA1C is associated with atherosclerosis. Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings. Combining amlodipine with statins may have an additive or synergic effect on inhibiting the progression of established coronary atherosclerosis.",
   "claims": [
    {
     "id": "C1",
@@ -64685,7 +64946,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -64801,7 +65064,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -64977,7 +65242,7 @@
   "disease_name": "atherosclerosis",
   "drug_id": "CHEMBL1200711",
   "drug_name": "omega-3-acid ethyl esters",
-  "explanation": "Omega-3 acid ethyl esters have shown promise in the prevention and management of atherosclerosis. Omega-3 acid ethyl esters are gaining attention for their antioxidant, anti-inflammatory, and cardioprotective effects, offering safer alternatives to synthetic drugs. Further investigation of omega-3 acid ethyl esters for their potential in reducing atherosclerosis progression and improving cardiovascular outcomes is warranted.",
+  "explanation": "Omega-3 acid ethyl esters have shown promise in the prevention and management of atherosclerosis. Omega-3 acid ethyl esters are gaining attention for their antioxidant, anti-inflammatory, and cardioprotective effects, offering safer alternatives to synthetic drugs.",
   "claims": [
    {
     "id": "C1",
@@ -65083,7 +65348,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -65156,7 +65423,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -66218,7 +66486,7 @@
   "disease_name": "premature birth",
   "drug_id": "CHEMBL650",
   "drug_name": "methylprednisolone",
-  "explanation": "Methylprednisolone acts as an agonist on the glucocorticoid receptor encoded by NR3C1. NR3C1 is associated with premature birth with an evidence score of 0.34 and 7 records. Methylprednisolone was used in a case of \u03b2-thalassemia in a pregnant woman, leading to a spontaneous delivery of a baby girl. Methylprednisolone may be worth investigating as a treatment for premature birth.",
+  "explanation": "Methylprednisolone acts as an agonist on the glucocorticoid receptor encoded by NR3C1. NR3C1 is associated with premature birth with an evidence score of 0.34 and 7 records. Methylprednisolone was used in a case of \u03b2-thalassemia in a pregnant woman, leading to a spontaneous delivery of a baby girl.",
   "claims": [
    {
     "id": "C1",
@@ -66356,7 +66624,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -66441,7 +66710,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "model wrote no hypothesis claim; a standard one was added by the code"
+   "model wrote no hypothesis claim; a standard one was added by the code",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -66464,7 +66734,7 @@
   "disease_name": "premature birth",
   "drug_id": "CHEMBL778",
   "drug_name": "dexmedetomidine",
-  "explanation": "Dexmedetomidine is a potent neuroprotector that acts by stimulating the alpha(2) adrenoceptors and may be relevant to some forms of neonatal brain injury. Dexmedetomidine reduces the size of ibotenate-induced lesions in the cortex and white matter of five-day-old mice. Dexmedetomidine may reduce brain injury in premature infants by protecting neurons from excitotoxic damage.",
+  "explanation": "Dexmedetomidine is a potent neuroprotector that acts by stimulating the alpha(2) adrenoceptors and may be relevant to some forms of neonatal brain injury. Dexmedetomidine reduces the size of ibotenate-induced lesions in the cortex and white matter of five-day-old mice.",
   "claims": [
    {
     "id": "C1",
@@ -66540,7 +66810,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -66569,7 +66841,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -66592,7 +66865,7 @@
   "disease_name": "bone fracture",
   "drug_id": "CHEMBL1200539",
   "drug_name": "carbonate",
-  "explanation": "Lanthanum carbonate was not associated with increased risk of bone fractures in patients with end-stage renal disease. Given the safety profile and potential bone health benefits of carbonate, it may be worth investigating its efficacy in promoting bone fracture healing.",
+  "explanation": "Lanthanum carbonate was not associated with increased risk of bone fractures in patients with end-stage renal disease.",
   "claims": [
    {
     "id": "C1",
@@ -66697,7 +66970,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -66770,7 +67044,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -67277,7 +67553,7 @@
   "disease_name": "bone fracture",
   "drug_id": "CHEMBL79",
   "drug_name": "lidocaine",
-  "explanation": "Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 4 (SCN4A). Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 2 (SCN2A). Lidocaine was compared to pethidine for pain management in femoral bone fracture patients, showing a reduction in pain levels after one hour. Given lidocaine's role as a sodium channel blocker and its efficacy in managing pain in bone fracture-related conditions, it may be worth investigating lidocaine for its potential in managing bone fracture pain and recovery.",
+  "explanation": "Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 4 (SCN4A). Lidocaine acts as a blocker of the sodium voltage-gated channel alpha subunit 2 (SCN2A). Lidocaine was compared to pethidine for pain management in femoral bone fracture patients, showing a reduction in pain levels after one hour.",
   "claims": [
    {
     "id": "C1",
@@ -67426,7 +67702,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C5"
   ],
   "literature": [
    {
@@ -67533,7 +67810,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 5 of 6 claims (duplicates and per-type limits removed)"
+   "kept 5 of 6 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -67556,7 +67834,7 @@
   "disease_name": "bone fracture",
   "drug_id": "CHEMBL923",
   "drug_name": "risedronic acid",
-  "explanation": "Risedronic acid inhibits PTGS2. PTGS2 is associated with bone fracture. Risedronic acid has been shown to reduce the risk of fracture at the femoral level in patients with established osteoporosis. Risedronic acid may be effective in preventing bone fractures by inhibiting PTGS2 and FDPS.",
+  "explanation": "Risedronic acid inhibits PTGS2. PTGS2 is associated with bone fracture. Risedronic acid has been shown to reduce the risk of fracture at the femoral level in patients with established osteoporosis.",
   "claims": [
    {
     "id": "C1",
@@ -67680,7 +67958,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C5"
   ],
   "literature": [
    {
@@ -67753,7 +68032,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -68412,7 +68693,7 @@
   "disease_name": "colorectal neoplasm",
   "drug_id": "CHEMBL941",
   "drug_name": "imatinib",
-  "explanation": "Imatinib inhibits KIT. Imatinib inhibits PDGFRA. KIT is associated with colorectal neoplasm. PDGFRA is associated with colorectal neoplasm. Imatinib may be effective in treating colorectal neoplasm by targeting KIT and PDGFRA.",
+  "explanation": "Imatinib inhibits KIT. Imatinib inhibits PDGFRA. KIT is associated with colorectal neoplasm. PDGFRA is associated with colorectal neoplasm.",
   "claims": [
    {
     "id": "C1",
@@ -68561,7 +68842,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -68678,7 +68960,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -68742,7 +69026,7 @@
   "disease_name": "nasopharyngeal neoplasm",
   "drug_id": "CHEMBL3301587",
   "drug_name": "durvalumab",
-  "explanation": "Durvalumab inhibits CD274. CD274 is associated with nasopharyngeal neoplasm. The mechanism of action of durvalumab involves inhibiting the Programmed cell death 1 ligand. Durvalumab shows modest accuracy in predicting immune checkpoint inhibitor response in triple-negative breast cancer.",
+  "explanation": "Durvalumab inhibits CD274. CD274 is associated with nasopharyngeal neoplasm. Durvalumab shows modest accuracy in predicting immune checkpoint inhibitor response in triple-negative breast cancer.",
   "claims": [
    {
     "id": "C1",
@@ -68855,6 +69139,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C5"
   ],
   "literature": [
@@ -68884,7 +69169,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -68906,7 +69193,7 @@
   "disease_name": "nasopharyngeal neoplasm",
   "drug_id": "CHEMBL359744",
   "drug_name": "doxorubicin",
-  "explanation": "Doxorubicin inhibits TOP2A, a gene associated with nasopharyngeal neoplasm. TOP2A is associated with nasopharyngeal neoplasm. The mechanism of action of doxorubicin involves inhibiting DNA topoisomerase II alpha (TOP2A). Doxorubicin inhibits TOP2A, leading to enhanced induction of DNA damage and apoptosis in osimertinib-resistant cells.",
+  "explanation": "Doxorubicin inhibits TOP2A, a gene associated with nasopharyngeal neoplasm. TOP2A is associated with nasopharyngeal neoplasm. Doxorubicin inhibits TOP2A, leading to enhanced induction of DNA damage and apoptosis in osimertinib-resistant cells.",
   "claims": [
    {
     "id": "C1",
@@ -69019,6 +69306,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C5"
   ],
   "literature": [
@@ -69059,7 +69347,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -70249,7 +70539,7 @@
   "disease_name": "vascular disease",
   "drug_id": "CHEMBL35",
   "drug_name": "furosemide",
-  "explanation": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport. SLC12A1 is associated with vascular disease with an evidence score of 0.62. Furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease. Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease. Furosemide's inhibition of SLC12A1 may influence vascular fluid dynamics, warranting further investigation for its potential role in vascular disease management.",
+  "explanation": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport. SLC12A1 is associated with vascular disease with an evidence score of 0.62. Furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease. Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease.",
   "claims": [
    {
     "id": "C1",
@@ -70397,7 +70687,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -70535,7 +70827,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -71912,7 +72206,7 @@
   "disease_name": "peripheral arterial disease",
   "drug_id": "CHEMBL573",
   "drug_name": "niacin",
-  "explanation": "Niacin has not been shown to reduce all-cause mortality in secondary prevention, but may be useful adjuncts when statins alone cannot adequately control lipid levels. Given niacin's potential to improve lipid profiles, it may be worth investigating whether niacin can reduce the risk or progression of peripheral arterial disease.",
+  "explanation": "Niacin has not been shown to reduce all-cause mortality in secondary prevention, but may be useful adjuncts when statins alone cannot adequately control lipid levels.",
   "claims": [
    {
     "id": "C1",
@@ -72017,7 +72311,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -72091,7 +72386,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -72114,7 +72410,7 @@
   "disease_name": "Otitis media",
   "drug_id": "CHEMBL1200735",
   "drug_name": "moxifloxacin",
-  "explanation": "Moxifloxacin was effective in treating a brain abscess secondary to otitis media with Ureaplasma parvum in a patient with granulomatosis with polyangiitis. Moxifloxacin may be effective in treating otitis media, especially in cases involving Ureaplasma parvum or in immunocompromised patients.",
+  "explanation": "Moxifloxacin was effective in treating a brain abscess secondary to otitis media with Ureaplasma parvum in a patient with granulomatosis with polyangiitis.",
   "claims": [
    {
     "id": "C1",
@@ -72214,7 +72510,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -72276,7 +72573,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -72298,7 +72597,7 @@
   "disease_name": "Otitis media",
   "drug_id": "CHEMBL174",
   "drug_name": "ampicillin",
-  "explanation": "Ampicillin is still considered appropriate empiric therapy for otitis media. However, occasional treatment failures with ampicillin may necessitate use of alternative therapeutic strategies. Given the increasing resistance of Haemophilus influenzae to ampicillin, ampicillin may not be the most effective treatment for otitis media caused by this pathogen.",
+  "explanation": "Ampicillin is still considered appropriate empiric therapy for otitis media. However, occasional treatment failures with ampicillin may necessitate use of alternative therapeutic strategies.",
   "claims": [
    {
     "id": "C1",
@@ -72402,7 +72701,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -72475,7 +72776,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -72498,7 +72800,7 @@
   "disease_name": "Otitis media",
   "drug_id": "CHEMBL443",
   "drug_name": "sulfamethoxazole",
-  "explanation": "Sulfamethoxazole is used as an alternative to ampicillin and amoxicillin and is preferred when the infection is caused by beta-lactamase-producing Haemophilus influenzae in children with otitis media. Sulfamethoxazole is the drug of choice for treatment of otitis media in children.",
+  "explanation": "Sulfamethoxazole is used as an alternative to ampicillin and amoxicillin and is preferred when the infection is caused by beta-lactamase-producing Haemophilus influenzae in children with otitis media.",
   "claims": [
    {
     "id": "C1",
@@ -72589,6 +72891,7 @@
    }
   ],
   "flagged_claims": [
+   "C2",
    "C3"
   ],
   "literature": [
@@ -72641,7 +72944,8 @@
   },
   "literature_evidence": "none_found",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -72869,7 +73173,7 @@
   "disease_name": "Otitis media",
   "drug_id": "CHEMBL9",
   "drug_name": "norfloxacin",
-  "explanation": "Given norfloxacin's effectiveness against common bacterial isolates in otitis media and its favorable susceptibilities in resistant strains, norfloxacin may be a valuable adjunct or alternative in the treatment of otitis media.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -72977,7 +73281,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -73050,7 +73355,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -73072,7 +73379,7 @@
   "disease_name": "Staphylococcus aureus infection",
   "drug_id": "CHEMBL1433",
   "drug_name": "doxycycline",
-  "explanation": "Doxycycline-loaded coaxial nanofiber coating effectively inhibited bacterial growth up to 8 weeks in vivo. Given doxycycline's broad-spectrum antibacterial activity and anti-inflammatory properties, it may be effective in treating Staphylococcus aureus infection.",
+  "explanation": "Doxycycline-loaded coaxial nanofiber coating effectively inhibited bacterial growth up to 8 weeks in vivo.",
   "claims": [
    {
     "id": "C1",
@@ -73177,7 +73484,8 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C3"
   ],
   "literature": [
    {
@@ -73251,7 +73559,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -74212,7 +74521,7 @@
   "disease_name": "fibromyalgia",
   "drug_id": "CHEMBL395429",
   "drug_name": "oxytocin",
-  "explanation": "Intrathecal injection of 0.5 \u03bcg Oxytocin attenuated hindpaw hyperalgesia in a rat model of orofacial inflammation combined with stress, suggesting its potential role in pain modulation. Given the analgesic and mood-regulating effects of oxytocin, it is hypothesized that oxytocin may be beneficial in managing pain and associated symptoms in fibromyalgia patients.",
+  "explanation": "Intrathecal injection of 0.5 \u03bcg Oxytocin attenuated hindpaw hyperalgesia in a rat model of orofacial inflammation combined with stress, suggesting its potential role in pain modulation.",
   "claims": [
    {
     "id": "C1",
@@ -74317,7 +74626,8 @@
    }
   ],
   "flagged_claims": [
-   "C1"
+   "C1",
+   "C3"
   ],
   "literature": [
    {
@@ -74391,7 +74701,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 5 claims (duplicates and per-type limits removed)"
+   "kept 3 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -74713,7 +75024,7 @@
   "disease_name": "fibromyalgia",
   "drug_id": "CHEMBL655",
   "drug_name": "midazolam",
-  "explanation": "Given midazolam's effects on respiratory variability and fatigue, it may be worth investigating its potential for managing fibromyalgia symptoms, particularly in aspects related to respiratory function and fatigue reduction.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -74812,7 +75123,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -74874,7 +75186,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -74896,7 +75210,7 @@
   "disease_name": "allergic rhinitis",
   "drug_id": "CHEMBL1200339",
   "drug_name": "phenylephrine",
-  "explanation": "Phenylephrine acts as an agonist on ADRA1A. Phenylephrine acts as an agonist on ADRA1D. ADRA1A is associated with allergic rhinitis. ADRA1D is associated with allergic rhinitis. Phenylephrine is a decongestant used for nasal congestion, often in combination with antihistamines. Phenylephrine may be effective in treating allergic rhinitis due to its agonistic action on adrenergic receptors associated with the condition.",
+  "explanation": "Phenylephrine acts as an agonist on ADRA1A. Phenylephrine acts as an agonist on ADRA1D. ADRA1A is associated with allergic rhinitis. ADRA1D is associated with allergic rhinitis. Phenylephrine is a decongestant used for nasal congestion, often in combination with antihistamines.",
   "claims": [
    {
     "id": "C1",
@@ -75046,7 +75360,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -75130,7 +75446,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 6 of 8 claims (duplicates and per-type limits removed)"
+   "kept 6 of 8 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -75153,7 +75470,7 @@
   "disease_name": "allergic rhinitis",
   "drug_id": "CHEMBL1200750",
   "drug_name": "promethazine",
-  "explanation": "Promethazine antagonizes the histamine receptor H1 (HRH1). The histamine receptor H1 (HRH1) is associated with allergic rhinitis. Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity. Promethazine can reduce mediator release from mast cells and basophils, and decrease inflammatory cell infiltration and the expression of adhesion molecules on epithelial cells. Promethazine may be worth investigating for its potential to reduce allergic inflammation in allergic rhinitis due to its antiallergic and anti-inflammatory properties.",
+  "explanation": "Promethazine antagonizes the histamine receptor H1 (HRH1). The histamine receptor H1 (HRH1) is associated with allergic rhinitis. Promethazine has antiallergic, anti-inflammatory properties that can be independent of its H1-blockade activity. Promethazine can reduce mediator release from mast cells and basophils, and decrease inflammatory cell infiltration and the expression of adhesion molecules on epithelial cells.",
   "claims": [
    {
     "id": "C1",
@@ -75294,7 +75611,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -75388,7 +75707,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -75410,7 +75731,7 @@
   "disease_name": "allergic rhinitis",
   "drug_id": "CHEMBL1200961",
   "drug_name": "brompheniramine",
-  "explanation": "Brompheniramine antagonizes HRH1. HRH1 is associated with allergic rhinitis. Brompheniramine was significantly better than loratadine and placebo in treating allergic rhinitis symptoms. Brompheniramine was significantly better than terfenadine and placebo in treating allergic rhinitis symptoms. Brompheniramine may be effective in treating allergic rhinitis due to its antagonistic action on HRH1.",
+  "explanation": "Brompheniramine antagonizes HRH1. HRH1 is associated with allergic rhinitis. Brompheniramine was significantly better than loratadine and placebo in treating allergic rhinitis symptoms. Brompheniramine was significantly better than terfenadine and placebo in treating allergic rhinitis symptoms.",
   "claims": [
    {
     "id": "C1",
@@ -75551,7 +75872,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -75623,7 +75946,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -76757,7 +77082,7 @@
   "disease_name": "allergic conjunctivitis",
   "drug_id": "CHEMBL1200795",
   "drug_name": "clemastine",
-  "explanation": "Clemastine acts as an antagonist to HRH1. HRH1 is associated with allergic conjunctivitis. Emedastine, a potent and selective histamine H1 antagonist, has been shown to be effective in treating allergic conjunctivitis. Astemizole, a histamine H1 antagonist, is superior to clemastine in treating allergic conjunctivitis.",
+  "explanation": "HRH1 is associated with allergic conjunctivitis. Emedastine, a potent and selective histamine H1 antagonist, has been shown to be effective in treating allergic conjunctivitis. Astemizole, a histamine H1 antagonist, is superior to clemastine in treating allergic conjunctivitis.",
   "claims": [
    {
     "id": "C1",
@@ -76885,6 +77210,7 @@
    }
   ],
   "flagged_claims": [
+   "C1",
    "C5"
   ],
   "literature": [
@@ -76947,7 +77273,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -77657,7 +77985,7 @@
   "disease_name": "sinusitis",
   "drug_id": "CHEMBL1201018",
   "drug_name": "cefaclor",
-  "explanation": "Cefaclor is an alternative drug for treating sinusitis, especially when it is recurrent or chronic. Given cefaclor's effectiveness against bacteria causing sinusitis and its use as an alternative treatment, cefaclor may be worth investigating further for sinusitis management.",
+  "explanation": "Cefaclor is an alternative drug for treating sinusitis, especially when it is recurrent or chronic.",
   "claims": [
    {
     "id": "C1",
@@ -77762,7 +78090,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -77835,7 +78164,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -78033,7 +78364,7 @@
   "disease_name": "sinusitis",
   "drug_id": "CHEMBL161",
   "drug_name": "ceftriaxone",
-  "explanation": "Ceftriaxone was used in the treatment of a pituitary abscess associated with sinusitis. Ceftriaxone was part of the antibiotic therapy for a brain abscess, a rare manifestation of Aggregatibacter aphrophilus and Eikenella corrodens, which can cause sinusitis. Ceftriaxone may be effective in treating sinusitis due to its broad-spectrum antibacterial activity and successful use in treating related infections such as pituitary abscess, brain abscess, and aspergillosis.",
+  "explanation": "Ceftriaxone was used in the treatment of a pituitary abscess associated with sinusitis. Ceftriaxone was part of the antibiotic therapy for a brain abscess, a rare manifestation of Aggregatibacter aphrophilus and Eikenella corrodens, which can cause sinusitis.",
   "claims": [
    {
     "id": "C1",
@@ -78130,7 +78461,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -78192,7 +78525,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -78215,7 +78549,7 @@
   "disease_name": "sinusitis",
   "drug_id": "CHEMBL4",
   "drug_name": "ofloxacin",
-  "explanation": "Ofloxacin is associated with SLC22A4, a transporter gene. Ofloxacin is associated with SLC22A5, a transporter gene. Ofloxacin has been approved for the treatment of acute and chronic sinusitis. Given ofloxacin's known efficacy in treating sinusitis and its association with transporters involved in drug absorption, ofloxacin may be effective in treating sinusitis through its interaction with these transporters.",
+  "explanation": "Ofloxacin is associated with SLC22A4, a transporter gene. Ofloxacin is associated with SLC22A5, a transporter gene. Ofloxacin has been approved for the treatment of acute and chronic sinusitis.",
   "claims": [
    {
     "id": "C1",
@@ -78357,7 +78691,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -78419,7 +78754,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -78885,7 +79222,7 @@
   "disease_name": "urothelial carcinoma",
   "drug_id": "CHEMBL20883",
   "drug_name": "tegafur",
-  "explanation": "Tegafur inhibits TYMS. TYMS is associated with urothelial carcinoma. Tegafur was used in combination chemotherapy for advanced urothelial carcinoma. Tegafur-uracil may be a candidate for the secondary treatment of advanced urothelial cancer patients after the treatment failure of platinum-based chemotherapy. Tegafur, by inhibiting TYMS, may be effective in treating urothelial carcinoma, especially in patients with high TYMS expression.",
+  "explanation": "Tegafur inhibits TYMS. TYMS is associated with urothelial carcinoma. Tegafur was used in combination chemotherapy for advanced urothelial carcinoma. Tegafur-uracil may be a candidate for the secondary treatment of advanced urothelial cancer patients after the treatment failure of platinum-based chemotherapy.",
   "claims": [
    {
     "id": "C1",
@@ -79034,7 +79371,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -79139,7 +79478,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -80716,7 +81057,7 @@
   "disease_name": "Central Nervous System Neoplasm",
   "drug_id": "CHEMBL2108738",
   "drug_name": "nivolumab",
-  "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with Central Nervous System Neoplasm. The mechanism of nivolumab is to inhibit the programmed cell death protein PDCD1.",
+  "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with Central Nervous System Neoplasm.",
   "claims": [
    {
     "id": "C1",
@@ -80829,6 +81170,7 @@
    }
   ],
   "flagged_claims": [
+   "C3",
    "C4",
    "C5"
   ],
@@ -80870,7 +81212,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -80892,7 +81236,7 @@
   "disease_name": "Central Nervous System Neoplasm",
   "drug_id": "CHEMBL3137343",
   "drug_name": "pembrolizumab",
-  "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.44. Given the association of PDCD1 with Central Nervous System Neoplasm and the efficacy of pembrolizumab in immunotherapy for colorectal cancer, pembrolizumab may be worth investigating for Central Nervous System Neoplasm.",
+  "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.44.",
   "claims": [
    {
     "id": "C1",
@@ -80993,7 +81337,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C4"
   ],
   "literature": [
    {
@@ -81044,7 +81389,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -81515,7 +81862,7 @@
   "disease_name": "Langerhans Cell Histiocytosis",
   "drug_id": "CHEMBL389621",
   "drug_name": "hydrocortisone",
-  "explanation": "Hydrocortisone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Langerhans Cell Histiocytosis. Hydrocortisone may be worth investigating as a treatment for Langerhans Cell Histiocytosis.",
+  "explanation": "Hydrocortisone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Langerhans Cell Histiocytosis.",
   "claims": [
    {
     "id": "C1",
@@ -81643,7 +81990,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -81695,7 +82043,8 @@
   },
   "literature_evidence": "none_found",
   "notes": [
-   "model wrote no hypothesis claim; a standard one was added by the code"
+   "model wrote no hypothesis claim; a standard one was added by the code",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -81950,7 +82299,7 @@
   "disease_name": "Langerhans Cell Histiocytosis",
   "drug_id": "CHEMBL501867",
   "drug_name": "vincristine",
-  "explanation": "Vincristine inhibits TUBB1. Vincristine inhibits TUBB2A. TUBB1 is associated with Langerhans Cell Histiocytosis. Vincristine may be effective in treating Langerhans Cell Histiocytosis due to its tubulin-inhibiting mechanism and its use in clinical cases.",
+  "explanation": "Vincristine inhibits TUBB1. Vincristine inhibits TUBB2A. TUBB1 is associated with Langerhans Cell Histiocytosis.",
   "claims": [
    {
     "id": "C1",
@@ -82099,7 +82448,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -82205,7 +82555,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -82597,7 +82949,7 @@
   "disease_name": "acute respiratory distress syndrome",
   "drug_id": "CHEMBL107",
   "drug_name": "colchicine",
-  "explanation": "Colchicine was associated with a lower risk of death and a better survival rate in patients with acute respiratory distress syndrome. Colchicine reduced the area of histological lung injury by 61% and improved oxygenation in a rat model of acute respiratory distress syndrome. Colchicine may be effective in treating acute respiratory distress syndrome due to its anti-inflammatory and potential antiviral properties.",
+  "explanation": "Colchicine was associated with a lower risk of death and a better survival rate in patients with acute respiratory distress syndrome. Colchicine reduced the area of histological lung injury by 61% and improved oxygenation in a rat model of acute respiratory distress syndrome.",
   "claims": [
    {
     "id": "C1",
@@ -82687,7 +83039,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -82737,7 +83091,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -83371,7 +83727,7 @@
   "disease_name": "acute respiratory distress syndrome",
   "drug_id": "CHEMBL778",
   "drug_name": "dexmedetomidine",
-  "explanation": "Dexmedetomidine acts as an agonist on ADRA2B. ADRA2B is associated with acute respiratory distress syndrome. Dexmedetomidine acts as an agonist on ADRA2A. Dexmedetomidine may have a role in weaning for agitated patients in acute respiratory distress syndrome, though further investigation is needed. Dexmedetomidine may be investigated for its potential to facilitate weaning in acute respiratory distress syndrome patients.",
+  "explanation": "Dexmedetomidine acts as an agonist on ADRA2B. ADRA2B is associated with acute respiratory distress syndrome. Dexmedetomidine acts as an agonist on ADRA2A. Dexmedetomidine may have a role in weaning for agitated patients in acute respiratory distress syndrome, though further investigation is needed.",
   "claims": [
    {
     "id": "C1",
@@ -83498,7 +83854,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -83614,7 +83972,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -83678,7 +84038,7 @@
   "disease_name": "inflammatory breast carcinoma",
   "drug_id": "CHEMBL1908360",
   "drug_name": "everolimus",
-  "explanation": "Everolimus was used in a male patient with inflammatory breast carcinoma, showing some improvement in metastatic lesions.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -83733,6 +84093,7 @@
    }
   ],
   "flagged_claims": [
+   "C1",
    "C2"
   ],
   "literature": [
@@ -83762,7 +84123,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -85270,7 +85633,7 @@
   "disease_name": "endometrial carcinoma",
   "drug_id": "CHEMBL11359",
   "drug_name": "cisplatin",
-  "explanation": "Cisplatin has shown significant activity in the treatment of endometrial carcinoma, with carboplatin (28% response) and ifosfamide (30%) also showing promise, but with significant side effects. Cisplatin-based regimens have been successful in the treatment of ovarian cancer, and their role in endometrial cancer remains controversial.",
+  "explanation": "Cisplatin has shown significant activity in the treatment of endometrial carcinoma, with carboplatin (28% response) and ifosfamide (30%) also showing promise, but with significant side effects.",
   "claims": [
    {
     "id": "C1",
@@ -85338,6 +85701,7 @@
    }
   ],
   "flagged_claims": [
+   "C2",
    "C3"
   ],
   "literature": [
@@ -85412,7 +85776,8 @@
   },
   "literature_evidence": "none_found",
   "notes": [
-   "kept 3 of 5 claims (duplicates and per-type limits removed)"
+   "kept 3 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -85435,7 +85800,7 @@
   "disease_name": "endometrial carcinoma",
   "drug_id": "CHEMBL3301587",
   "drug_name": "durvalumab",
-  "explanation": "Durvalumab inhibits CD274. CD274 is associated with endometrial carcinoma. Durvalumab may be effective in treating endometrial carcinoma, especially in mismatch repair proficient cases.",
+  "explanation": "Durvalumab inhibits CD274. CD274 is associated with endometrial carcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -85578,7 +85943,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -85673,7 +86039,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -85959,7 +86327,7 @@
   "disease_name": "endometrial carcinoma",
   "drug_id": "CHEMBL428647",
   "drug_name": "paclitaxel",
-  "explanation": "Paclitaxel inhibits TUBB (tubulin beta class I), which is associated with endometrial carcinoma. Paclitaxel inhibits TUBB1 (tubulin beta 1 class VI), which is associated with endometrial carcinoma. CYP19A1 (cytochrome P450 family 19 subfamily A member 1) is associated with endometrial carcinoma. Paclitaxel may be effective in treating endometrial carcinoma due to its inhibition of tubulin and association with key genes involved in the disease.",
+  "explanation": "Paclitaxel inhibits TUBB (tubulin beta class I), which is associated with endometrial carcinoma. Paclitaxel inhibits TUBB1 (tubulin beta 1 class VI), which is associated with endometrial carcinoma. CYP19A1 (cytochrome P450 family 19 subfamily A member 1) is associated with endometrial carcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -86109,7 +86477,8 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -86259,7 +86628,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -86281,7 +86652,7 @@
   "disease_name": "endometrial carcinoma",
   "drug_id": "CHEMBL83",
   "drug_name": "tamoxifen",
-  "explanation": "Tamoxifen modulates CYP19A1, which is associated with endometrial carcinoma. Tamoxifen modulates ESR1, which is associated with endometrial carcinoma. Tamoxifen may be worth investigating as a treatment for endometrial carcinoma.",
+  "explanation": "Tamoxifen modulates CYP19A1, which is associated with endometrial carcinoma. Tamoxifen modulates ESR1, which is associated with endometrial carcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -86389,7 +86760,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -86539,7 +86912,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "model wrote no hypothesis claim; a standard one was added by the code"
+   "model wrote no hypothesis claim; a standard one was added by the code",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -86728,7 +87102,7 @@
   "disease_name": "neuroendocrine neoplasm",
   "drug_id": "CHEMBL1351",
   "drug_name": "carboplatin",
-  "explanation": "Given its established use in treating neuroendocrine neoplasms, particularly in combination with etoposide, carboplatin warrants further investigation for its potential as a therapeutic agent in neuroendocrine neoplasm.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -86834,7 +87208,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -86908,7 +87283,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -86931,7 +87307,7 @@
   "disease_name": "neuroendocrine neoplasm",
   "drug_id": "CHEMBL2108738",
   "drug_name": "nivolumab",
-  "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with neuroendocrine neoplasm. The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein. Nivolumab may be effective in treating neuroendocrine neoplasms, especially high-grade ones, due to its mechanism of inhibiting PDCD1.",
+  "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with neuroendocrine neoplasm.",
   "claims": [
    {
     "id": "C1",
@@ -87081,7 +87457,9 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C3",
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -87198,7 +87576,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -87220,7 +87600,7 @@
   "disease_name": "neuroendocrine neoplasm",
   "drug_id": "CHEMBL3989514",
   "drug_name": "irinotecan",
-  "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with neuroendocrine neoplasm. Irinotecan is used in first-line chemotherapy for advanced gastrointestinal neuroendocrine carcinoma. Irinotecan is considered an alternative first-line regimen for advanced gastrointestinal neuroendocrine carcinoma. Irinotecan may be effective in treating neuroendocrine neoplasm due to its inhibition of TOP1, a gene associated with the disease.",
+  "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with neuroendocrine neoplasm. Irinotecan is used in first-line chemotherapy for advanced gastrointestinal neuroendocrine carcinoma. Irinotecan is considered an alternative first-line regimen for advanced gastrointestinal neuroendocrine carcinoma.",
   "claims": [
    {
     "id": "C1",
@@ -87368,7 +87748,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -87451,7 +87833,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -87917,7 +88301,7 @@
   "disease_name": "colorectal carcinoma",
   "drug_id": "CHEMBL1201182",
   "drug_name": "temsirolimus",
-  "explanation": "Temsirolimus inhibits MTOR. MTOR is associated with colorectal carcinoma. Temsirolimus is a transporter of ABCB1. Temsirolimus and everolimus have been tested in combination in colorectal cancer.",
+  "explanation": "Temsirolimus inhibits MTOR. MTOR is associated with colorectal carcinoma. Temsirolimus is a transporter of ABCB1.",
   "claims": [
    {
     "id": "C1",
@@ -88038,6 +88422,7 @@
    }
   ],
   "flagged_claims": [
+   "C4",
    "C5"
   ],
   "literature": [
@@ -88144,7 +88529,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -88988,7 +89375,7 @@
   "disease_name": "lymphoblastic lymphoma",
   "drug_id": "CHEMBL1201129",
   "drug_name": "decitabine",
-  "explanation": "Decitabine has shown favorable responses in treating T-cell lymphoblastic lymphoma, as evidenced by a case of a 19-year-old adolescent with relapsed T-cell lymphoblastic lymphoma who achieved a dramatic response to venetoclax and decitabine. Given the favorable responses in multiple clinical and preclinical settings, decitabine warrants further investigation as a potential therapeutic agent for T-cell lymphoblastic lymphoma.",
+  "explanation": "Decitabine has shown favorable responses in treating T-cell lymphoblastic lymphoma, as evidenced by a case of a 19-year-old adolescent with relapsed T-cell lymphoblastic lymphoma who achieved a dramatic response to venetoclax and decitabine.",
   "claims": [
    {
     "id": "C1",
@@ -89093,7 +89480,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -89167,7 +89555,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 5 claims (duplicates and per-type limits removed)"
+   "kept 3 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -90102,7 +90491,7 @@
   "disease_name": "gastric cancer",
   "drug_id": "CHEMBL1567",
   "drug_name": "sunitinib",
-  "explanation": "sunitinib inhibits KDR sunitinib inhibits FLT4 KDR is associated with gastric cancer FLT4 is associated with gastric cancer Sunitinib has been evaluated in phase II studies in esophagogastric cancer but appears to have only modest activity. Combining sunitinib with other drugs, such as pterostilbene, may enhance its antitumor activity in gastric cancer.",
+  "explanation": "sunitinib inhibits KDR sunitinib inhibits FLT4 KDR is associated with gastric cancer FLT4 is associated with gastric cancer Sunitinib has been evaluated in phase II studies in esophagogastric cancer but appears to have only modest activity.",
   "claims": [
    {
     "id": "C1",
@@ -90272,7 +90661,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -90422,7 +90813,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -92632,7 +93025,7 @@
   "disease_name": "major depressive disorder",
   "drug_id": "CHEMBL1042",
   "drug_name": "cholecalciferol",
-  "explanation": "Cholecalciferol binds to the vitamin D binding protein GC. Cholecalciferol may be effective in treating major depressive disorder by modulating the glucocorticoid receptor signaling pathway and reducing oxidative stress.",
+  "explanation": "Cholecalciferol binds to the vitamin D binding protein GC.",
   "claims": [
    {
     "id": "C1",
@@ -92760,7 +93153,8 @@
   ],
   "flagged_claims": [
    "C2",
-   "C3"
+   "C3",
+   "C4"
   ],
   "literature": [
    {
@@ -92878,7 +93272,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 4 of 5 claims (duplicates and per-type limits removed)"
+   "kept 4 of 5 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -92901,7 +93296,7 @@
   "disease_name": "major depressive disorder",
   "drug_id": "CHEMBL1201293",
   "drug_name": "acamprosate",
-  "explanation": "Acamprosate is a positive modulator of GABRA1. GABRA1 is associated with major depressive disorder. Acamprosate is an antagonist of GRIN2A. GRIN2A is associated with major depressive disorder. Acamprosate is used in the treatment of major depressive disorder, particularly in the context of substance use disorders.",
+  "explanation": "GABRA1 is associated with major depressive disorder. GRIN2A is associated with major depressive disorder. Acamprosate is used in the treatment of major depressive disorder, particularly in the context of substance use disorders.",
   "claims": [
    {
     "id": "C1",
@@ -93065,6 +93460,8 @@
    }
   ],
   "flagged_claims": [
+   "C1",
+   "C3",
    "C6"
   ],
   "literature": [
@@ -93193,7 +93590,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -93548,7 +93947,7 @@
   "disease_name": "major depressive disorder",
   "drug_id": "CHEMBL42",
   "drug_name": "clozapine",
-  "explanation": "Clozapine antagonizes the dopamine receptor D2 (DRD2). Clozapine antagonizes the serotonin receptor 2A (HTR2A). The dopamine receptor D2 (DRD2) is associated with major depressive disorder. The serotonin receptor 2A (HTR2A) is associated with major depressive disorder. Clozapine remains the only U.S. Food and Drug Administration (FDA) approved antisuicidal medication, predominantly for patients with schizophrenia and schizoaffective disorder. Given clozapine's antagonism of DRD2 and HTR2A, and their association with major depressive disorder, clozapine may be worth investigating for its potential in treating major depressive disorder.",
+  "explanation": "Clozapine antagonizes the dopamine receptor D2 (DRD2). Clozapine antagonizes the serotonin receptor 2A (HTR2A). The dopamine receptor D2 (DRD2) is associated with major depressive disorder. The serotonin receptor 2A (HTR2A) is associated with major depressive disorder. Clozapine remains the only U.S. Food and Drug Administration (FDA) approved antisuicidal medication, predominantly for patients with schizophrenia and schizoaffective disorder.",
   "claims": [
    {
     "id": "C1",
@@ -93718,7 +94117,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -93867,7 +94268,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -94674,7 +95077,7 @@
   "disease_name": "fallopian tube cancer",
   "drug_id": "CHEMBL554",
   "drug_name": "lapatinib",
-  "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with fallopian tube cancer. ERBB2 is associated with fallopian tube cancer. Lapatinib may be worth investigating as a treatment for fallopian tube cancer.",
+  "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with fallopian tube cancer. ERBB2 is associated with fallopian tube cancer.",
   "claims": [
    {
     "id": "C1",
@@ -94810,7 +95213,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -94917,7 +95321,8 @@
   },
   "literature_evidence": "none_found",
   "notes": [
-   "model wrote no hypothesis claim; a standard one was added by the code"
+   "model wrote no hypothesis claim; a standard one was added by the code",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -97215,7 +97620,7 @@
   "disease_name": "glaucoma",
   "drug_id": "CHEMBL1201044",
   "drug_name": "dapiprazole",
-  "explanation": "Dapiprazole acts as an antagonist of ADRA1A. ADRA1A is associated with glaucoma with an evidence score of 0.55 and 17 records. The mechanism of dapiprazole involves blocking the alpha-1a adrenergic receptor. Dapiprazole was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise. Given dapiprazole's mechanism of blocking ADRA1A and its effectiveness in treating pigmentary and angle-closure glaucoma, it may be worth investigating dapiprazole for its potential in managing primary open-angle glaucoma.",
+  "explanation": "ADRA1A is associated with glaucoma with an evidence score of 0.55 and 17 records. Dapiprazole was found to be effective in treating pigmentary glaucoma and in preventing pressure spikes after exercise. Given dapiprazole's mechanism of blocking ADRA1A and its effectiveness in treating pigmentary and angle-closure glaucoma, it may be worth investigating dapiprazole for its potential in managing primary open-angle glaucoma.",
   "claims": [
    {
     "id": "C1",
@@ -97379,6 +97784,8 @@
    }
   ],
   "flagged_claims": [
+   "C1",
+   "C3",
    "C5"
   ],
   "literature": [
@@ -97452,7 +97859,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -97474,7 +97883,7 @@
   "disease_name": "glaucoma",
   "drug_id": "CHEMBL1691",
   "drug_name": "betaxolol",
-  "explanation": "Betaxolol antagonizes ADRB1. ADRB1 is associated with glaucoma. Betaxolol was used in the Early Manifest Glaucoma Trial to reduce intraocular pressure and slow glaucoma progression. Brimonidine, a drug similar to betaxolol, is effective in lowering intraocular pressure and has neuroprotective properties in glaucoma. Given the association of ADRB1 with glaucoma and the effectiveness of betaxolol in reducing intraocular pressure, betaxolol may be worth investigating for its potential to slow glaucoma progression through modulation of ADRB1 activity.",
+  "explanation": "Betaxolol antagonizes ADRB1. ADRB1 is associated with glaucoma. Betaxolol was used in the Early Manifest Glaucoma Trial to reduce intraocular pressure and slow glaucoma progression. Brimonidine, a drug similar to betaxolol, is effective in lowering intraocular pressure and has neuroprotective properties in glaucoma.",
   "claims": [
    {
     "id": "C1",
@@ -97615,7 +98024,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -97720,7 +98131,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -98045,7 +98458,7 @@
   "disease_name": "glaucoma",
   "drug_id": "CHEMBL807",
   "drug_name": "memantine",
-  "explanation": "Memantine acts as a negative allosteric modulator of GRIN2B. Memantine acts as a negative allosteric modulator of GRIN2A. GRIN2B is associated with glaucoma. Memantine has been considered for the potential treatment of glaucoma, but the results of clinical trials have not been conclusive. Memantine may be worth investigating for its neuroprotective effects in glaucoma, given its modulation of NMDA receptors associated with the disease.",
+  "explanation": "Memantine acts as a negative allosteric modulator of GRIN2B. Memantine acts as a negative allosteric modulator of GRIN2A. GRIN2B is associated with glaucoma. Memantine has been considered for the potential treatment of glaucoma, but the results of clinical trials have not been conclusive.",
   "claims": [
    {
     "id": "C1",
@@ -98187,7 +98600,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -98337,7 +98752,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 5 of 7 claims (duplicates and per-type limits removed)"
+   "kept 5 of 7 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -99292,7 +99708,7 @@
   "disease_name": "schizophrenia",
   "drug_id": "CHEMBL45",
   "drug_name": "melatonin",
-  "explanation": "Melatonin acts as an agonist on MTNR1A. Melatonin acts as an agonist on MTNR1B. MTNR1A is associated with schizophrenia. Melatonin has been involved in schizophrenia since the first decades of the twentieth century. Given the association of melatonin receptors with schizophrenia and the involvement of melatonin in the disease, further investigation of melatonin's therapeutic potential for schizophrenia is warranted.",
+  "explanation": "Melatonin acts as an agonist on MTNR1A. Melatonin acts as an agonist on MTNR1B. MTNR1A is associated with schizophrenia. Melatonin has been involved in schizophrenia since the first decades of the twentieth century.",
   "claims": [
    {
     "id": "C1",
@@ -99441,7 +99857,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -99590,7 +100008,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -101615,7 +102035,7 @@
   "disease_name": "osteoarthritis",
   "drug_id": "CHEMBL1536",
   "drug_name": "ergocalciferol",
-  "explanation": "Ergocalciferol targets VDR, which is associated with osteoarthritis. Ergocalciferol targets CACNA1S, which is associated with osteoarthritis. CACNA1S is associated with osteoarthritis. Ergocalciferol may be worth investigating for osteoarthritis due to its effect on autophagy and potential impact on inflammation and physical performance.",
+  "explanation": "Ergocalciferol targets CACNA1S, which is associated with osteoarthritis. CACNA1S is associated with osteoarthritis. Ergocalciferol may be worth investigating for osteoarthritis due to its effect on autophagy and potential impact on inflammation and physical performance.",
   "claims": [
    {
     "id": "C1",
@@ -101766,6 +102186,7 @@
    }
   ],
   "flagged_claims": [
+   "C1",
    "C4"
   ],
   "literature": [
@@ -101861,7 +102282,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -101883,7 +102306,7 @@
   "disease_name": "osteoarthritis",
   "drug_id": "CHEMBL469",
   "drug_name": "ketorolac",
-  "explanation": "Ketorolac inhibits PTGS2, which is associated with osteoarthritis. Ketorolac inhibits PTGS1, which is associated with osteoarthritis. Ketorolac has strong anti-inflammatory and analgesic potency for treating inflammatory pain, including osteoarthritis. Given its inhibition of PTGS2 and PTGS1, ketorolac may be effective for treating osteoarthritis by reducing inflammation and pain.",
+  "explanation": "Ketorolac inhibits PTGS2, which is associated with osteoarthritis. Ketorolac inhibits PTGS1, which is associated with osteoarthritis. Ketorolac has strong anti-inflammatory and analgesic potency for treating inflammatory pain, including osteoarthritis.",
   "claims": [
    {
     "id": "C1",
@@ -102025,7 +102448,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C5"
   ],
   "literature": [
    {
@@ -102131,7 +102555,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -104094,7 +104520,7 @@
   "disease_name": "Parkinson disease",
   "drug_id": "CHEMBL894",
   "drug_name": "bupropion",
-  "explanation": "Bupropion inhibits SLC6A2, the norepinephrine transporter. Bupropion inhibits SLC6A3, the dopamine transporter. SLC6A2 is associated with Parkinson disease. SLC6A3 is associated with Parkinson disease. Bupropion is mildly efficacious in Parkinson's disease, alleviating Parkinsonism in half of the patients. Bupropion may be effective in treating Parkinson's disease by modulating the activity of SLC6A2 and SLC6A3, the norepinephrine and dopamine transporters, respectively.",
+  "explanation": "Bupropion inhibits SLC6A2, the norepinephrine transporter. Bupropion inhibits SLC6A3, the dopamine transporter. SLC6A2 is associated with Parkinson disease. SLC6A3 is associated with Parkinson disease. Bupropion is mildly efficacious in Parkinson's disease, alleviating Parkinsonism in half of the patients.",
   "claims": [
    {
     "id": "C1",
@@ -104266,7 +104692,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C6"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -104415,7 +104843,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -104744,7 +105174,7 @@
   "disease_name": "breast cancer",
   "drug_id": "CHEMBL1622",
   "drug_name": "folic acid",
-  "explanation": "Folic acid acts as an enzyme on DHFR. DHFR is associated with breast cancer. Folic acid acts as a transporter on ABCG2. Folic acid-conjugated nanoparticles can enhance the uptake of drugs by breast cancer cells and improve the anti-tumor effect. Folic acid may be repurposed to enhance the delivery and efficacy of drugs targeting breast cancer through receptor-mediated uptake.",
+  "explanation": "Folic acid acts as an enzyme on DHFR. DHFR is associated with breast cancer. Folic acid acts as a transporter on ABCG2. Folic acid-conjugated nanoparticles can enhance the uptake of drugs by breast cancer cells and improve the anti-tumor effect.",
   "claims": [
    {
     "id": "C1",
@@ -104892,7 +105322,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -105041,7 +105473,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -105398,7 +105832,7 @@
   "disease_name": "breast cancer",
   "drug_id": "CHEMBL514",
   "drug_name": "lomustine",
-  "explanation": "Lomustine inhibits the enzyme CYP2D6. Lomustine inhibits the enzyme CYP3A4. CYP2D6 is associated with breast cancer. Lomustine can increase the clearance of vincristine, a chemotherapy drug used in breast cancer treatment.",
+  "explanation": "Lomustine inhibits the enzyme CYP2D6. Lomustine inhibits the enzyme CYP3A4. CYP2D6 is associated with breast cancer.",
   "claims": [
    {
     "id": "C1",
@@ -105571,6 +106005,7 @@
   ],
   "flagged_claims": [
    "C4",
+   "C5",
    "C6"
   ],
   "literature": [
@@ -105721,7 +106156,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -106322,7 +106759,7 @@
   "disease_name": "systemic lupus erythematosus",
   "drug_id": "CHEMBL1201587",
   "drug_name": "alemtuzumab",
-  "explanation": "Alemtuzumab is another proposition for lupus therapy. Alemtuzumab may be worth investigating for systemic lupus erythematosus due to its potential to disrupt B-T cell collaboration and induce rapid clinical improvement in refractory cases.",
+  "explanation": "Alemtuzumab is another proposition for lupus therapy.",
   "claims": [
    {
     "id": "C1",
@@ -106427,7 +106864,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -106501,7 +106939,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -106524,7 +106963,7 @@
   "disease_name": "systemic lupus erythematosus",
   "drug_id": "CHEMBL1201836",
   "drug_name": "ofatumumab",
-  "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with systemic lupus erythematosus. Given the association of MS4A1 with systemic lupus erythematosus and the mechanism of action of ofatumumab, ofatumumab may be effective in treating systemic lupus erythematosus by targeting B cells involved in the disease.",
+  "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with systemic lupus erythematosus.",
   "claims": [
    {
     "id": "C1",
@@ -106677,7 +107116,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C4"
+   "C4",
+   "C5"
   ],
   "literature": [
    {
@@ -106794,7 +107234,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -107089,7 +107531,7 @@
   "disease_name": "systemic lupus erythematosus",
   "drug_id": "CHEMBL34259",
   "drug_name": "methotrexate",
-  "explanation": "Methotrexate inhibits DHFR. DHFR is associated with systemic lupus erythematosus. Methotrexate is recommended as an immunosuppressive drug for systemic lupus erythematosus. Methotrexate may be effective in managing systemic lupus erythematosus by targeting DHFR, a gene associated with the disease.",
+  "explanation": "Methotrexate inhibits DHFR. DHFR is associated with systemic lupus erythematosus. Methotrexate is recommended as an immunosuppressive drug for systemic lupus erythematosus.",
   "claims": [
    {
     "id": "C1",
@@ -107231,7 +107673,8 @@
    }
   ],
   "flagged_claims": [
-   "C3"
+   "C3",
+   "C5"
   ],
   "literature": [
    {
@@ -107337,7 +107780,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -107912,7 +108357,7 @@
   "disease_name": "prostate cancer",
   "drug_id": "CHEMBL34259",
   "drug_name": "methotrexate",
-  "explanation": "Methotrexate inhibits ATIC, an enzyme associated with prostate cancer. ATIC is associated with prostate cancer. Methotrexate is a transporter of ABCC4, a gene associated with prostate cancer. ABCC4 is associated with prostate cancer. Methotrexate may be worth investigating for its potential to modulate prostate cancer progression through its effects on ATIC and ABCC4, given their associations with the disease and methotrexate's known mechanisms of action.",
+  "explanation": "Methotrexate inhibits ATIC, an enzyme associated with prostate cancer. ATIC is associated with prostate cancer. Methotrexate is a transporter of ABCC4, a gene associated with prostate cancer. ABCC4 is associated with prostate cancer.",
   "claims": [
    {
     "id": "C1",
@@ -108076,7 +108521,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -108226,7 +108672,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -108507,7 +108955,7 @@
   "disease_name": "prostate cancer",
   "drug_id": "CHEMBL502835",
   "drug_name": "nintedanib",
-  "explanation": "Nintedanib inhibits FGFR2, a gene associated with prostate cancer. Nintedanib targets SRC, a gene associated with prostate cancer. FGFR2 is associated with prostate cancer. Nintedanib has shown promising clinical efficacy in combination with docetaxel for treating patients with locally advanced and metastatic non-small-cell lung cancer, and has been found to be clinically promising in several other solid tumors including prostate cancer. Nintedanib may be effective in treating prostate cancer by targeting FGFR2 and SRC, and potentially inducing entosis.",
+  "explanation": "Nintedanib inhibits FGFR2, a gene associated with prostate cancer. Nintedanib targets SRC, a gene associated with prostate cancer. FGFR2 is associated with prostate cancer. Nintedanib has shown promising clinical efficacy in combination with docetaxel for treating patients with locally advanced and metastatic non-small-cell lung cancer, and has been found to be clinically promising in several other solid tumors including prostate cancer.",
   "claims": [
    {
     "id": "C1",
@@ -108679,7 +109127,8 @@
    }
   ],
   "flagged_claims": [
-   "C5"
+   "C5",
+   "C6"
   ],
   "literature": [
    {
@@ -108829,7 +109278,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -108851,7 +109302,7 @@
   "disease_name": "lung cancer",
   "drug_id": "CHEMBL160",
   "drug_name": "cyclosporine",
-  "explanation": "Cyclosporine is a transporter of ABCB1. Cyclosporine is a transporter of ABCG2. ABCB1 is associated with lung cancer. Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis. Cyclosporine may be effective in treating lung cancer, particularly in cases of steroid-resistant immune checkpoint inhibitor-related pneumonitis.",
+  "explanation": "Cyclosporine is a transporter of ABCB1. Cyclosporine is a transporter of ABCG2. ABCB1 is associated with lung cancer. Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis.",
   "claims": [
    {
     "id": "C1",
@@ -109000,7 +109451,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -109149,7 +109602,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -109171,7 +109626,7 @@
   "disease_name": "lung cancer",
   "drug_id": "CHEMBL1679",
   "drug_name": "leucovorin",
-  "explanation": "Leucovorin is used in combination with paclitaxel and 5-fluorouracil in the treatment of non-small cell lung cancer. Leucovorin is used in combination with edatrexate in the treatment of non-small cell lung cancer. Leucovorin may be effective in treating lung cancer when combined with other chemotherapeutic agents due to its role in enhancing the activity of these drugs.",
+  "explanation": "Leucovorin is used in combination with paclitaxel and 5-fluorouracil in the treatment of non-small cell lung cancer. Leucovorin is used in combination with edatrexate in the treatment of non-small cell lung cancer.",
   "claims": [
    {
     "id": "C1",
@@ -109275,7 +109730,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C3"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -109348,7 +109805,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -109371,7 +109829,7 @@
   "disease_name": "lung cancer",
   "drug_id": "CHEMBL1703",
   "drug_name": "metformin",
-  "explanation": "Metformin inhibits NDUFA4, a component of mitochondrial complex I. Metformin inhibits NDUFS8, a component of mitochondrial complex I. NDUFA4 is associated with lung cancer. Metformin has been observed to decrease lung cancer incidence and mortality, and to have synergistic effects with antitumoral agents in preclinical models. Metformin may be worth investigating for its potential to inhibit lung cancer by targeting mitochondrial complex I components such as NDUFA4 and NDUFS8.",
+  "explanation": "Metformin inhibits NDUFA4, a component of mitochondrial complex I. Metformin inhibits NDUFS8, a component of mitochondrial complex I. NDUFA4 is associated with lung cancer. Metformin has been observed to decrease lung cancer incidence and mortality, and to have synergistic effects with antitumoral agents in preclinical models.",
   "claims": [
    {
     "id": "C1",
@@ -109505,7 +109963,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -109643,7 +110103,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -111163,7 +111625,7 @@
   "disease_name": "Duchenne muscular dystrophy",
   "drug_id": "CHEMBL650",
   "drug_name": "methylprednisolone",
-  "explanation": "Methylprednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Duchenne muscular dystrophy. Methylprednisolone enhances the expression of utrophin A in muscle cells. Methylprednisolone may be effective in treating Duchenne muscular dystrophy by reducing inflammation and enhancing utrophin A expression.",
+  "explanation": "Methylprednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Duchenne muscular dystrophy. Methylprednisolone enhances the expression of utrophin A in muscle cells.",
   "claims": [
    {
     "id": "C1",
@@ -111335,7 +111797,8 @@
   ],
   "flagged_claims": [
    "C3",
-   "C4"
+   "C4",
+   "C6"
   ],
   "literature": [
    {
@@ -111452,7 +111915,9 @@
    }
   },
   "literature_evidence": "mixed",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -111474,7 +111939,7 @@
   "disease_name": "graft versus host disease",
   "drug_id": "CHEMBL1201836",
   "drug_name": "ofatumumab",
-  "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with graft versus host disease. Ofatumumab in combination with prednisone showed an overall response rate of 62.5% in chronic graft-versus-host disease. The use of ofatumumab in combination with prednisone demonstrated a failure-free survival rate of 64.2% at 6 months and 53.1% at 12 months. Given the association of MS4A1 with graft versus host disease and the observed efficacy of ofatumumab in chronic graft-versus-host disease, further investigation of ofatumumab for treating graft versus host disease is warranted.",
+  "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with graft versus host disease. Ofatumumab in combination with prednisone showed an overall response rate of 62.5% in chronic graft-versus-host disease. Given the association of MS4A1 with graft versus host disease and the observed efficacy of ofatumumab in chronic graft-versus-host disease, further investigation of ofatumumab for treating graft versus host disease is warranted.",
   "claims": [
    {
     "id": "C1",
@@ -111608,7 +112073,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C4"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -111680,7 +112147,9 @@
    }
   },
   "literature_evidence": "supported",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -112346,7 +112815,7 @@
   "disease_name": "graft versus host disease",
   "drug_id": "CHEMBL451887",
   "drug_name": "carfilzomib",
-  "explanation": "Carfilzomib inhibits PSMB5, a component of the proteasome. PSMB5 is associated with graft versus host disease. Carfilzomib combined with cyclosporine and methotrexate reduced the incidence of acute graft-versus-host disease (aGVHD) in patients after unrelated donor stem-cell transplantation. Carfilzomib may improve survival after unrelated donor stem-cell transplantation. Carfilzomib could be investigated for its potential to reduce the incidence and severity of graft-versus-host disease in stem-cell transplantation.",
+  "explanation": "Carfilzomib inhibits PSMB5, a component of the proteasome. PSMB5 is associated with graft versus host disease. Carfilzomib combined with cyclosporine and methotrexate reduced the incidence of acute graft-versus-host disease (aGVHD) in patients after unrelated donor stem-cell transplantation. Carfilzomib may improve survival after unrelated donor stem-cell transplantation.",
   "claims": [
    {
     "id": "C1",
@@ -112495,7 +112964,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C5"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -112589,7 +113060,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -113470,7 +113943,7 @@
   "disease_name": "tuberculosis",
   "drug_id": "CHEMBL1644",
   "drug_name": "cefadroxil",
-  "explanation": "Cefadroxil shows good bactericidal activity against Mycobacterium tuberculosis H37Rv and some clinical isolates. Cefadroxil, due to its bactericidal activity and synergistic interactions, may be a promising oral treatment option for tuberculosis.",
+  "explanation": "Cefadroxil shows good bactericidal activity against Mycobacterium tuberculosis H37Rv and some clinical isolates.",
   "claims": [
    {
     "id": "C1",
@@ -113561,7 +114034,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -113613,7 +114087,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -113914,7 +114389,7 @@
   "disease_name": "tuberculosis",
   "drug_id": "CHEMBL8",
   "drug_name": "ciprofloxacin",
-  "explanation": "Ciprofloxacin may be worth investigating for tuberculosis due to its in vitro activity and clinical testing for the disease.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -114020,7 +114495,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -114094,7 +114570,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -114117,7 +114594,7 @@
   "disease_name": "follicular lymphoma",
   "drug_id": "CHEMBL11359",
   "drug_name": "cisplatin",
-  "explanation": "Cisplatin may be effective in treating follicular lymphoma due to its use in combination therapies with other drugs.",
+  "explanation": null,
   "claims": [
    {
     "id": "C1",
@@ -114216,7 +114693,8 @@
   ],
   "flagged_claims": [
    "C1",
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -114278,7 +114756,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -114557,7 +115037,7 @@
   "disease_name": "follicular lymphoma",
   "drug_id": "CHEMBL1201587",
   "drug_name": "alemtuzumab",
-  "explanation": "Alemtuzumab has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy. Given its efficacy in treating chronic lymphocytic leukemia and its potential in treating B cell non-Hodgkin's lymphoma, alemtuzumab may be worth investigating for the treatment of follicular lymphoma.",
+  "explanation": "Alemtuzumab has shown impressive results both in refractory chronic lymphocytic leukemia and as up-front therapy.",
   "claims": [
    {
     "id": "C1",
@@ -114664,7 +115144,8 @@
    }
   ],
   "flagged_claims": [
-   "C2"
+   "C2",
+   "C3"
   ],
   "literature": [
    {
@@ -114738,7 +115219,8 @@
   },
   "literature_evidence": "limited",
   "notes": [
-   "kept 3 of 4 claims (duplicates and per-type limits removed)"
+   "kept 3 of 4 claims (duplicates and per-type limits removed)",
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
   ],
   "status": "ok",
   "meta": {
@@ -115986,7 +116468,7 @@
   "disease_name": "malignant colon neoplasm",
   "drug_id": "CHEMBL554",
   "drug_name": "lapatinib",
-  "explanation": "Lapatinib inhibits ERBB2 (erb-b2 receptor tyrosine kinase 2). Lapatinib inhibits EGFR (epidermal growth factor receptor). ERBB2 is associated with malignant colon neoplasm. EGFR is associated with malignant colon neoplasm. The mechanism of lapatinib is to inhibit the receptor protein-tyrosine kinase activity of ERBB2.",
+  "explanation": "Lapatinib inhibits ERBB2 (erb-b2 receptor tyrosine kinase 2). Lapatinib inhibits EGFR (epidermal growth factor receptor). ERBB2 is associated with malignant colon neoplasm. EGFR is associated with malignant colon neoplasm.",
   "claims": [
    {
     "id": "C1",
@@ -116144,6 +116626,7 @@
    }
   ],
   "flagged_claims": [
+   "C5",
    "C6",
    "C7"
   ],
@@ -116218,7 +116701,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -116282,7 +116767,7 @@
   "disease_name": "hematopoietic and lymphoid cell neoplasm",
   "drug_id": "CHEMBL1117",
   "drug_name": "idarubicin",
-  "explanation": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with hematopoietic and lymphoid cell neoplasm. The mechanism of action of idarubicin involves inhibiting DNA topoisomerase II alpha. Proteasome inhibition potentiates the growth inhibition by idarubicin targeting TOP2A. Given the association of TOP2A with hematopoietic and lymphoid cell neoplasm and the potentiation of idarubicin's effect by proteasome inhibition, idarubicin may be effective in treating hematopoietic and lymphoid cell neoplasm by targeting TOP2A.",
+  "explanation": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with hematopoietic and lymphoid cell neoplasm. Proteasome inhibition potentiates the growth inhibition by idarubicin targeting TOP2A.",
   "claims": [
    {
     "id": "C1",
@@ -116420,7 +116905,9 @@
    }
   ],
   "flagged_claims": [
-   "C4"
+   "C3",
+   "C4",
+   "C6"
   ],
   "literature": [
    {
@@ -116482,7 +116969,9 @@
    }
   },
   "literature_evidence": "none_found",
-  "notes": [],
+  "notes": [
+   "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",
@@ -117791,7 +118280,7 @@
   "disease_name": "COVID-19",
   "drug_id": "CHEMBL1434",
   "drug_name": "minocycline",
-  "explanation": "Minocycline targets VEGFA, which is associated with COVID-19. Minocycline targets MMP9, which is associated with COVID-19. Minocycline has significant anti-inflammatory, immunomodulatory, and antiviral properties as potential mechanisms for efficacy against the novel coronavirus. Minocycline may be effective in managing moderate to severe COVID-19 infection due to its anti-inflammatory and anticytokine properties.",
+  "explanation": "Minocycline targets VEGFA, which is associated with COVID-19. Minocycline targets MMP9, which is associated with COVID-19. Minocycline has significant anti-inflammatory, immunomodulatory, and antiviral properties as potential mechanisms for efficacy against the novel coronavirus.",
   "claims": [
    {
     "id": "C1",
@@ -117912,7 +118401,9 @@
     }
    }
   ],
-  "flagged_claims": [],
+  "flagged_claims": [
+   "C4"
+  ],
   "literature": [
    {
     "id": "P1",
@@ -118061,7 +118552,9 @@
    }
   },
   "literature_evidence": "limited",
-  "notes": [],
+  "notes": [
+   "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  ],
   "status": "ok",
   "meta": {
    "model": "qwen2.5:7b",

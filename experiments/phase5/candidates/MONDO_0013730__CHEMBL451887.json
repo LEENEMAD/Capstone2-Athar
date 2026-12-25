@@ -4,7 +4,7 @@
  "disease_name": "graft versus host disease",
  "drug_id": "CHEMBL451887",
  "drug_name": "carfilzomib",
- "explanation": "Carfilzomib inhibits PSMB5, a component of the proteasome. PSMB5 is associated with graft versus host disease. Carfilzomib combined with cyclosporine and methotrexate reduced the incidence of acute graft-versus-host disease (aGVHD) in patients after unrelated donor stem-cell transplantation. Carfilzomib may improve survival after unrelated donor stem-cell transplantation. Carfilzomib could be investigated for its potential to reduce the incidence and severity of graft-versus-host disease in stem-cell transplantation.",
+ "explanation": "Carfilzomib inhibits PSMB5, a component of the proteasome. PSMB5 is associated with graft versus host disease. Carfilzomib combined with cyclosporine and methotrexate reduced the incidence of acute graft-versus-host disease (aGVHD) in patients after unrelated donor stem-cell transplantation. Carfilzomib may improve survival after unrelated donor stem-cell transplantation.",
  "claims": [
   {
    "id": "C1",
@@ -153,7 +153,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -247,7 +249,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

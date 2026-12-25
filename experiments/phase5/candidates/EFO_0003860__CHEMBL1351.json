@@ -4,7 +4,7 @@
  "disease_name": "pancreatic neoplasm",
  "drug_id": "CHEMBL1351",
  "drug_name": "carboplatin",
- "explanation": "Carboplatin can induce apoptosis in human pancreatic carcinoma cell lines. Carboplatin may be effective in treating pancreatic neoplasm through inducing apoptosis.",
+ "explanation": "Carboplatin can induce apoptosis in human pancreatic carcinoma cell lines.",
  "claims": [
   {
    "id": "C1",
@@ -58,7 +58,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -86,7 +88,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

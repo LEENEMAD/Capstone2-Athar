@@ -4,7 +4,7 @@
  "disease_name": "Staphylococcus aureus infection",
  "drug_id": "CHEMBL1433",
  "drug_name": "doxycycline",
- "explanation": "Doxycycline-loaded coaxial nanofiber coating effectively inhibited bacterial growth up to 8 weeks in vivo. Given doxycycline's broad-spectrum antibacterial activity and anti-inflammatory properties, it may be effective in treating Staphylococcus aureus infection.",
+ "explanation": "Doxycycline-loaded coaxial nanofiber coating effectively inhibited bacterial growth up to 8 weeks in vivo.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

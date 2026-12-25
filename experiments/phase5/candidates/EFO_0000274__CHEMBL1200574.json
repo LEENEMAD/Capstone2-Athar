@@ -4,7 +4,7 @@
  "disease_name": "atopic eczema",
  "drug_id": "CHEMBL1200574",
  "drug_name": "sodium chloride",
- "explanation": "Sodium chloride may influence atopic eczema through its interaction with acetylcholine pathways, given the role of acetylcholine in pruritus and cutaneous reactions.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -89,7 +89,8 @@
  ],
  "flagged_claims": [
   "C1",
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -129,7 +130,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

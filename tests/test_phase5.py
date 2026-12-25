@@ -227,7 +227,12 @@ def test_end_to_end_with_honest_model():
     status = {c["id"]: c["status"] for c in record["claims"]}
     assert record["status"] == "ok"
     assert status == {"C1": "supported", "C2": "supported", "C3": "supported", "C4": "partially_supported"}
-    assert record["explanation"] and record["flagged_claims"] == []
+    # C4 is only partially supported, so it is flagged and its sentence is kept
+    # out of the written explanation.
+    assert record["flagged_claims"] == ["C4"]
+    c4 = next(c for c in record["claims"] if c["id"] == "C4")
+    assert record["explanation"] and c4["text"] not in record["explanation"]
+    assert any("partially supported" in n for n in record["notes"])
     assert record["confidence"]["level"] in ("High", "Medium", "Low")
     assert [p["id"] for p in record["literature"]] == ["P1", "P2"]
 
@@ -571,3 +576,29 @@ if __name__ == "__main__":
         t()
         print(f"ok  {t.__name__}")
     print(f"\n{len(tests)} passed")
+
+
+def test_reexplain_rebuilds_an_explanation_from_supported_claims_only():
+    """The migration drops downgraded sentences and records why."""
+    from src.phase5.reexplain import restate
+    record = {
+        "explanation": "A passed. B was downgraded.",
+        "flagged_claims": [],
+        "notes": [],
+        "claims": [{"id": "C1", "status": "supported", "text": "A passed."},
+                   {"id": "C2", "status": "partially_supported", "text": "B was downgraded."}],
+    }
+    changed = restate(record)
+    assert changed["explanation"] == "A passed."
+    assert changed["flagged_claims"] == ["C2"]
+    assert "Excluded 1 partially supported claim(s)" in changed["notes"][0]
+    # Running it twice must not change anything again or repeat the note.
+    record.update(changed)
+    assert restate(record) == {}
+
+
+def test_reexplain_leaves_an_explanation_empty_when_nothing_passed():
+    from src.phase5.reexplain import restate
+    record = {"explanation": "Only a partial claim.", "flagged_claims": [], "notes": [],
+              "claims": [{"id": "C1", "status": "partially_supported", "text": "Only a partial claim."}]}
+    assert restate(record)["explanation"] is None

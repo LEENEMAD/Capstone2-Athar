@@ -4,7 +4,7 @@
  "disease_name": "glaucoma",
  "drug_id": "CHEMBL807",
  "drug_name": "memantine",
- "explanation": "Memantine acts as a negative allosteric modulator of GRIN2B. Memantine acts as a negative allosteric modulator of GRIN2A. GRIN2B is associated with glaucoma. Memantine has been considered for the potential treatment of glaucoma, but the results of clinical trials have not been conclusive. Memantine may be worth investigating for its neuroprotective effects in glaucoma, given its modulation of NMDA receptors associated with the disease.",
+ "explanation": "Memantine acts as a negative allosteric modulator of GRIN2B. Memantine acts as a negative allosteric modulator of GRIN2A. GRIN2B is associated with glaucoma. Memantine has been considered for the potential treatment of glaucoma, but the results of clinical trials have not been conclusive.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -296,7 +298,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 5 of 7 claims (duplicates and per-type limits removed)"
+  "kept 5 of 7 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

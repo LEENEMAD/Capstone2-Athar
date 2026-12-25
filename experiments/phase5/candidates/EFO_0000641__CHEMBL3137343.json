@@ -4,7 +4,7 @@
  "disease_name": "papillary thyroid carcinoma",
  "drug_id": "CHEMBL3137343",
  "drug_name": "pembrolizumab",
- "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with papillary thyroid carcinoma. Pembrolizumab has shown efficacy in the treatment of papillary thyroid carcinoma. Pembrolizumab may be effective in treating papillary thyroid carcinoma due to its inhibition of PDCD1 and its demonstrated efficacy in other cancers.",
+ "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with papillary thyroid carcinoma. Pembrolizumab may be effective in treating papillary thyroid carcinoma due to its inhibition of PDCD1 and its demonstrated efficacy in other cancers.",
  "claims": [
   {
    "id": "C1",
@@ -153,7 +153,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C4"
  ],
  "literature": [
   {
@@ -270,7 +271,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

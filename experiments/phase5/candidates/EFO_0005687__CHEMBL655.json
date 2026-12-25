@@ -4,7 +4,7 @@
  "disease_name": "fibromyalgia",
  "drug_id": "CHEMBL655",
  "drug_name": "midazolam",
- "explanation": "Given midazolam's effects on respiratory variability and fatigue, it may be worth investigating its potential for managing fibromyalgia symptoms, particularly in aspects related to respiratory function and fatigue reduction.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -103,7 +103,8 @@
  ],
  "flagged_claims": [
   "C1",
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -165,7 +166,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

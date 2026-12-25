@@ -4,7 +4,7 @@
  "disease_name": "malignant colon neoplasm",
  "drug_id": "CHEMBL554",
  "drug_name": "lapatinib",
- "explanation": "Lapatinib inhibits ERBB2 (erb-b2 receptor tyrosine kinase 2). Lapatinib inhibits EGFR (epidermal growth factor receptor). ERBB2 is associated with malignant colon neoplasm. EGFR is associated with malignant colon neoplasm. The mechanism of lapatinib is to inhibit the receptor protein-tyrosine kinase activity of ERBB2.",
+ "explanation": "Lapatinib inhibits ERBB2 (erb-b2 receptor tyrosine kinase 2). Lapatinib inhibits EGFR (epidermal growth factor receptor). ERBB2 is associated with malignant colon neoplasm. EGFR is associated with malignant colon neoplasm.",
  "claims": [
   {
    "id": "C1",
@@ -162,6 +162,7 @@
   }
  ],
  "flagged_claims": [
+  "C5",
   "C6",
   "C7"
  ],
@@ -236,7 +237,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

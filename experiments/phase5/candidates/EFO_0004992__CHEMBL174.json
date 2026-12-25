@@ -4,7 +4,7 @@
  "disease_name": "Otitis media",
  "drug_id": "CHEMBL174",
  "drug_name": "ampicillin",
- "explanation": "Ampicillin is still considered appropriate empiric therapy for otitis media. However, occasional treatment failures with ampicillin may necessitate use of alternative therapeutic strategies. Given the increasing resistance of Haemophilus influenzae to ampicillin, ampicillin may not be the most effective treatment for otitis media caused by this pathogen.",
+ "explanation": "Ampicillin is still considered appropriate empiric therapy for otitis media. However, occasional treatment failures with ampicillin may necessitate use of alternative therapeutic strategies.",
  "claims": [
   {
    "id": "C1",
@@ -108,7 +108,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -181,7 +183,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

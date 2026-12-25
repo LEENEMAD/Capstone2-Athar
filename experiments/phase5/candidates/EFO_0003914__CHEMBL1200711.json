@@ -4,7 +4,7 @@
  "disease_name": "atherosclerosis",
  "drug_id": "CHEMBL1200711",
  "drug_name": "omega-3-acid ethyl esters",
- "explanation": "Omega-3 acid ethyl esters have shown promise in the prevention and management of atherosclerosis. Omega-3 acid ethyl esters are gaining attention for their antioxidant, anti-inflammatory, and cardioprotective effects, offering safer alternatives to synthetic drugs. Further investigation of omega-3 acid ethyl esters for their potential in reducing atherosclerosis progression and improving cardiovascular outcomes is warranted.",
+ "explanation": "Omega-3 acid ethyl esters have shown promise in the prevention and management of atherosclerosis. Omega-3 acid ethyl esters are gaining attention for their antioxidant, anti-inflammatory, and cardioprotective effects, offering safer alternatives to synthetic drugs.",
  "claims": [
   {
    "id": "C1",
@@ -110,7 +110,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -183,7 +185,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

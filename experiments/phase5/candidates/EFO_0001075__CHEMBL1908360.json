@@ -4,7 +4,7 @@
  "disease_name": "ovarian carcinoma",
  "drug_id": "CHEMBL1908360",
  "drug_name": "everolimus",
- "explanation": "Everolimus targets MTOR. MTOR is associated with ovarian carcinoma. Everolimus inhibits FKBP1A. Everolimus treatment markedly delayed tumor development and reduced tumor burden in a transgenic mouse model of ovarian cancer. Everolimus may be effective in treating ovarian carcinoma by targeting MTOR and potentially other pathways involved in drug resistance.",
+ "explanation": "Everolimus targets MTOR. MTOR is associated with ovarian carcinoma. Everolimus inhibits FKBP1A. Everolimus treatment markedly delayed tumor development and reduced tumor burden in a transgenic mouse model of ovarian cancer.",
  "claims": [
   {
    "id": "C1",
@@ -175,7 +175,8 @@
   }
  ],
  "flagged_claims": [
-  "C5"
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -325,7 +326,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

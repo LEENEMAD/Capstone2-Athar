@@ -4,7 +4,7 @@
  "disease_name": "sinusitis",
  "drug_id": "CHEMBL1201018",
  "drug_name": "cefaclor",
- "explanation": "Cefaclor is an alternative drug for treating sinusitis, especially when it is recurrent or chronic. Given cefaclor's effectiveness against bacteria causing sinusitis and its use as an alternative treatment, cefaclor may be worth investigating further for sinusitis management.",
+ "explanation": "Cefaclor is an alternative drug for treating sinusitis, especially when it is recurrent or chronic.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -182,7 +183,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

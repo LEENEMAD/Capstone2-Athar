@@ -4,7 +4,7 @@
  "disease_name": "major depressive disorder",
  "drug_id": "CHEMBL1201293",
  "drug_name": "acamprosate",
- "explanation": "Acamprosate is a positive modulator of GABRA1. GABRA1 is associated with major depressive disorder. Acamprosate is an antagonist of GRIN2A. GRIN2A is associated with major depressive disorder. Acamprosate is used in the treatment of major depressive disorder, particularly in the context of substance use disorders.",
+ "explanation": "GABRA1 is associated with major depressive disorder. GRIN2A is associated with major depressive disorder. Acamprosate is used in the treatment of major depressive disorder, particularly in the context of substance use disorders.",
  "claims": [
   {
    "id": "C1",
@@ -168,6 +168,8 @@
   }
  ],
  "flagged_claims": [
+  "C1",
+  "C3",
   "C6"
  ],
  "literature": [
@@ -296,7 +298,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "acute lymphoblastic leukemia",
  "drug_id": "CHEMBL1351",
  "drug_name": "carboplatin",
- "explanation": "Carboplatin was administered in a phase II study for acute leukemia, including acute lymphoblastic leukemia, with some patients achieving complete remission. Given the encouraging response rates and the potential of carboplatin in high-dose regimens, further investigation of carboplatin for acute lymphoblastic leukemia is warranted.",
+ "explanation": "Carboplatin was administered in a phase II study for acute leukemia, including acute lymphoblastic leukemia, with some patients achieving complete remission.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

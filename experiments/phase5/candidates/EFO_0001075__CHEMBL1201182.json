@@ -4,7 +4,7 @@
  "disease_name": "ovarian carcinoma",
  "drug_id": "CHEMBL1201182",
  "drug_name": "temsirolimus",
- "explanation": "Temsirolimus targets MTOR. MTOR is associated with ovarian carcinoma. Temsirolimus is an inhibitor of FKBP1A. Temsirolimus can induce pyroptosis in combination with 5-fluorouracil in ovarian carcinoma cells. Temsirolimus may be effective in treating ovarian carcinoma by inducing pyroptosis and preventing acquired resistance.",
+ "explanation": "Temsirolimus targets MTOR. MTOR is associated with ovarian carcinoma. Temsirolimus is an inhibitor of FKBP1A. Temsirolimus can induce pyroptosis in combination with 5-fluorouracil in ovarian carcinoma cells.",
  "claims": [
   {
    "id": "C1",
@@ -175,7 +175,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C6"
  ],
  "literature": [
   {
@@ -325,7 +326,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

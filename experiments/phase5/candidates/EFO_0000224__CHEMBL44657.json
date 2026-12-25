@@ -4,7 +4,7 @@
  "disease_name": "acute promyelocytic leukemia",
  "drug_id": "CHEMBL44657",
  "drug_name": "etoposide",
- "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with acute promyelocytic leukemia. Etoposide is associated with the development of therapy-related acute promyelocytic leukemia (tAPL) after treatment of other malignancies. Etoposide may be worth investigating for the treatment of acute promyelocytic leukemia due to its association with the development of therapy-related acute promyelocytic leukemia and its role as a DNA topoisomerase II inhibitor.",
+ "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with acute promyelocytic leukemia. Etoposide may be worth investigating for the treatment of acute promyelocytic leukemia due to its association with the development of therapy-related acute promyelocytic leukemia and its role as a DNA topoisomerase II inhibitor.",
  "claims": [
   {
    "id": "C1",
@@ -147,6 +147,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4"
  ],
  "literature": [
@@ -242,7 +243,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

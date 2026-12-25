@@ -4,7 +4,7 @@
  "disease_name": "schizophrenia",
  "drug_id": "CHEMBL45",
  "drug_name": "melatonin",
- "explanation": "Melatonin acts as an agonist on MTNR1A. Melatonin acts as an agonist on MTNR1B. MTNR1A is associated with schizophrenia. Melatonin has been involved in schizophrenia since the first decades of the twentieth century. Given the association of melatonin receptors with schizophrenia and the involvement of melatonin in the disease, further investigation of melatonin's therapeutic potential for schizophrenia is warranted.",
+ "explanation": "Melatonin acts as an agonist on MTNR1A. Melatonin acts as an agonist on MTNR1B. MTNR1A is associated with schizophrenia. Melatonin has been involved in schizophrenia since the first decades of the twentieth century.",
  "claims": [
   {
    "id": "C1",
@@ -153,7 +153,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -302,7 +304,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

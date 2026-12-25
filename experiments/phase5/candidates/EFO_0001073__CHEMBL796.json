@@ -4,7 +4,7 @@
  "disease_name": "obesity",
  "drug_id": "CHEMBL796",
  "drug_name": "methylphenidate",
- "explanation": "Methylphenidate inhibits the solute carrier family 6 member 3 (SLC6A3), which is associated with obesity. Methylphenidate inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with obesity. Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity. Given methylphenidate's effects on neurotransmitter transporters and appetite suppression, it may be worth investigating for its potential to treat obesity by modulating brain pathways involved in energy homeostasis and feeding behavior.",
+ "explanation": "Methylphenidate inhibits the solute carrier family 6 member 3 (SLC6A3), which is associated with obesity. Methylphenidate inhibits the solute carrier family 6 member 2 (SLC6A2), which is associated with obesity. Two-month administration of methylphenidate improves olfactory sensitivity and suppresses appetite in individuals with obesity.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -297,7 +298,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+  "kept 5 of 6 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

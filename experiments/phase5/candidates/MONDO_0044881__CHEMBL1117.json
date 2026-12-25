@@ -4,7 +4,7 @@
  "disease_name": "hematopoietic and lymphoid cell neoplasm",
  "drug_id": "CHEMBL1117",
  "drug_name": "idarubicin",
- "explanation": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with hematopoietic and lymphoid cell neoplasm. The mechanism of action of idarubicin involves inhibiting DNA topoisomerase II alpha. Proteasome inhibition potentiates the growth inhibition by idarubicin targeting TOP2A. Given the association of TOP2A with hematopoietic and lymphoid cell neoplasm and the potentiation of idarubicin's effect by proteasome inhibition, idarubicin may be effective in treating hematopoietic and lymphoid cell neoplasm by targeting TOP2A.",
+ "explanation": "Idarubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with hematopoietic and lymphoid cell neoplasm. Proteasome inhibition potentiates the growth inhibition by idarubicin targeting TOP2A.",
  "claims": [
   {
    "id": "C1",
@@ -142,7 +142,9 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C3",
+  "C4",
+  "C6"
  ],
  "literature": [
   {
@@ -204,7 +206,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

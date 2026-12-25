@@ -4,7 +4,7 @@
  "disease_name": "Burkitts lymphoma",
  "drug_id": "CHEMBL487253",
  "drug_name": "bendamustine",
- "explanation": "In-vivo pharmacokinetics showed the oral bioavailability of bendamustine in mice to be 51.4%. The novel oral bendamustine agent tested exhibits good oral bioavailability and systemic exposure for in-vivo antitumor efficacy comparable to IV bendamustine. Given bendamustine's efficacy in treating Burkitts lymphoma and its comparable in-vivo antitumor activity to intravenous administration, further investigation into its use as a monotherapy or in combination with other agents is warranted.",
+ "explanation": "In-vivo pharmacokinetics showed the oral bioavailability of bendamustine in mice to be 51.4%. The novel oral bendamustine agent tested exhibits good oral bioavailability and systemic exposure for in-vivo antitumor efficacy comparable to IV bendamustine.",
  "claims": [
   {
    "id": "C1",
@@ -103,7 +103,8 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C3"
  ],
  "literature": [
   {
@@ -165,7 +166,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

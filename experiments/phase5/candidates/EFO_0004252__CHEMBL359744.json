@@ -4,7 +4,7 @@
  "disease_name": "nasopharyngeal neoplasm",
  "drug_id": "CHEMBL359744",
  "drug_name": "doxorubicin",
- "explanation": "Doxorubicin inhibits TOP2A, a gene associated with nasopharyngeal neoplasm. TOP2A is associated with nasopharyngeal neoplasm. The mechanism of action of doxorubicin involves inhibiting DNA topoisomerase II alpha (TOP2A). Doxorubicin inhibits TOP2A, leading to enhanced induction of DNA damage and apoptosis in osimertinib-resistant cells.",
+ "explanation": "Doxorubicin inhibits TOP2A, a gene associated with nasopharyngeal neoplasm. TOP2A is associated with nasopharyngeal neoplasm. Doxorubicin inhibits TOP2A, leading to enhanced induction of DNA damage and apoptosis in osimertinib-resistant cells.",
  "claims": [
   {
    "id": "C1",
@@ -117,6 +117,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C5"
  ],
  "literature": [
@@ -157,7 +158,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

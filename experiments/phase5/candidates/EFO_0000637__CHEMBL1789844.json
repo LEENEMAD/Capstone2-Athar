@@ -4,7 +4,7 @@
  "disease_name": "osteosarcoma",
  "drug_id": "CHEMBL1789844",
  "drug_name": "ipilimumab",
- "explanation": "Ipilimumab showed some clinical activity in osteosarcoma, with two patients experiencing sustained partial responses and four patients having stable disease. Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma. Ipilimumab may be effective in treating osteosarcoma due to its ability to induce immune responses and stabilize tumor manifestations.",
+ "explanation": "Ipilimumab showed some clinical activity in osteosarcoma, with two patients experiencing sustained partial responses and four patients having stable disease. Ipilimumab and nivolumab combination therapy resulted in a profound remission of all tumor manifestations in a 37-year-old patient with metastatic advanced osteosarcoma.",
  "claims": [
   {
    "id": "C1",
@@ -101,7 +101,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -163,7 +165,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

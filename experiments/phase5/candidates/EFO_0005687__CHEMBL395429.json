@@ -4,7 +4,7 @@
  "disease_name": "fibromyalgia",
  "drug_id": "CHEMBL395429",
  "drug_name": "oxytocin",
- "explanation": "Intrathecal injection of 0.5 \u03bcg Oxytocin attenuated hindpaw hyperalgesia in a rat model of orofacial inflammation combined with stress, suggesting its potential role in pain modulation. Given the analgesic and mood-regulating effects of oxytocin, it is hypothesized that oxytocin may be beneficial in managing pain and associated symptoms in fibromyalgia patients.",
+ "explanation": "Intrathecal injection of 0.5 \u03bcg Oxytocin attenuated hindpaw hyperalgesia in a rat model of orofacial inflammation combined with stress, suggesting its potential role in pain modulation.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C3"
  ],
  "literature": [
   {
@@ -183,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

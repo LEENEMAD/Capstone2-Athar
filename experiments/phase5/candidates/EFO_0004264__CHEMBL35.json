@@ -4,7 +4,7 @@
  "disease_name": "vascular disease",
  "drug_id": "CHEMBL35",
  "drug_name": "furosemide",
- "explanation": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport. SLC12A1 is associated with vascular disease with an evidence score of 0.62. Furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease. Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease. Furosemide's inhibition of SLC12A1 may influence vascular fluid dynamics, warranting further investigation for its potential role in vascular disease management.",
+ "explanation": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport. SLC12A1 is associated with vascular disease with an evidence score of 0.62. Furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease. Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease.",
  "claims": [
   {
    "id": "C1",
@@ -152,7 +152,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -290,7 +292,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

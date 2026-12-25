@@ -4,7 +4,7 @@
  "disease_name": "injury",
  "drug_id": "CHEMBL1536",
  "drug_name": "ergocalciferol",
- "explanation": "Ergocalciferol targets CACNA2D1, which is associated with injury. Ergocalciferol is an agonist of VDR, which is associated with injury. CACNA2D1 is associated with injury. Ergocalciferol significantly increased axogenesis and axon diameter, improved sensory neuron responses, and induced a fast-to-slow fiber type transition in a rat model of peripheral nerve injury. Ergocalciferol may be effective in promoting axon regeneration and functional recovery in injury.",
+ "explanation": "Ergocalciferol targets CACNA2D1, which is associated with injury. Ergocalciferol is an agonist of VDR, which is associated with injury. CACNA2D1 is associated with injury. Ergocalciferol significantly increased axogenesis and axon diameter, improved sensory neuron responses, and induced a fast-to-slow fiber type transition in a rat model of peripheral nerve injury.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -284,7 +286,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

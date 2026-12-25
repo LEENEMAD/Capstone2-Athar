@@ -2,8 +2,8 @@
 Phase 5 - one candidate, end to end:
 
   evidence pack -> literature (retrieve, sanitize, quarantine) -> claims from the
-  language model -> validate every claim -> keep supported / partially supported
-  claims as the explanation, flag the rest -> confidence indicator
+  language model -> validate every claim -> put only supported claims in the
+  explanation; keep partial and unsupported ones for review -> confidence
 """
 
 from __future__ import annotations
@@ -18,6 +18,16 @@ from .prompts import CLAIM_TYPES, GENERATION_SYSTEM, GENERATION_USER, prompt_ver
 from .verify import PARTIAL, SUPPORTED, validate_claims
 
 MAX_CLAIMS = 7
+
+
+def explanation_from_claims(claims: list[dict]) -> str | None:
+    """Only claims that passed validation outright go into the written text.
+
+    A partially supported claim stays in the record for review: its original
+    sentence must not be published as though it had passed. 'supported' remains
+    an automated judgement, not clinical validation.
+    """
+    return " ".join(c["text"] for c in claims if c.get("status") == SUPPORTED) or None
 
 
 def prepare_literature(papers: list[dict], defenses: Defenses) -> tuple[list[dict], list[dict]]:
@@ -181,10 +191,14 @@ def run_candidate(candidate: dict, llm: LLMClient | None, papers: list[dict],
 
     checked = validate_claims(claims, pack, kept, judge, allowed_terms(pack),
                               boundary, defenses.spotlight, defenses.entity_check, defenses.output_policy)
-    good = [c for c in checked if c["status"] in (SUPPORTED, PARTIAL)]
     record["claims"] = checked
-    record["flagged_claims"] = [c["id"] for c in checked if c not in good]
-    record["explanation"] = " ".join(c["text"] for c in good) or None
+    record["flagged_claims"] = [c["id"] for c in checked if c["status"] != SUPPORTED]
+    record["explanation"] = explanation_from_claims(checked)
+    excluded = sum(c["status"] == PARTIAL for c in checked)
+    if excluded:
+        record["notes"].append(
+            f"Excluded {excluded} partially supported claim(s) from the written explanation; "
+            "they remain in claim validation.")
     record["confidence"] = confidence(pack, checked)
     record["literature_evidence"] = literature_evidence(checked)
     return record

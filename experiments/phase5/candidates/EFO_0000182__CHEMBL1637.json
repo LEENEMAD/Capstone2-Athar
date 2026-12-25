@@ -4,7 +4,7 @@
  "disease_name": "hepatocellular carcinoma",
  "drug_id": "CHEMBL1637",
  "drug_name": "gemcitabine",
- "explanation": "Gemcitabine inhibits POLD1, the catalytic subunit of DNA polymerase delta. Gemcitabine inhibits POLE, the catalytic subunit of DNA polymerase epsilon. POLD1 is associated with hepatocellular carcinoma. POLE is associated with hepatocellular carcinoma. Gemcitabine may be effective in treating hepatocellular carcinoma by targeting DNA polymerase enzymes involved in DNA replication and repair.",
+ "explanation": "Gemcitabine inhibits POLD1, the catalytic subunit of DNA polymerase delta. Gemcitabine inhibits POLE, the catalytic subunit of DNA polymerase epsilon. POLD1 is associated with hepatocellular carcinoma. POLE is associated with hepatocellular carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -178,7 +178,8 @@
   }
  ],
  "flagged_claims": [
-  "C5"
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -328,7 +329,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

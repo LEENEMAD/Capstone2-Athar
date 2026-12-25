@@ -4,7 +4,7 @@
  "disease_name": "Parkinson disease",
  "drug_id": "CHEMBL894",
  "drug_name": "bupropion",
- "explanation": "Bupropion inhibits SLC6A2, the norepinephrine transporter. Bupropion inhibits SLC6A3, the dopamine transporter. SLC6A2 is associated with Parkinson disease. SLC6A3 is associated with Parkinson disease. Bupropion is mildly efficacious in Parkinson's disease, alleviating Parkinsonism in half of the patients. Bupropion may be effective in treating Parkinson's disease by modulating the activity of SLC6A2 and SLC6A3, the norepinephrine and dopamine transporters, respectively.",
+ "explanation": "Bupropion inhibits SLC6A2, the norepinephrine transporter. Bupropion inhibits SLC6A3, the dopamine transporter. SLC6A2 is associated with Parkinson disease. SLC6A3 is associated with Parkinson disease. Bupropion is mildly efficacious in Parkinson's disease, alleviating Parkinsonism in half of the patients.",
  "claims": [
   {
    "id": "C1",
@@ -176,7 +176,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -325,7 +327,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",
