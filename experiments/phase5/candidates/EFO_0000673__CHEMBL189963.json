@@ -4,7 +4,7 @@
  "disease_name": "prostate adenocarcinoma",
  "drug_id": "CHEMBL189963",
  "drug_name": "palbociclib",
- "explanation": "Palbociclib inhibits CDK6. Palbociclib inhibits CDK4. CDK6 is associated with prostate adenocarcinoma. Palbociclib was efficacious in both luminal A and luminal B tumors.",
+ "explanation": "Palbociclib inhibits CDK6. Palbociclib inhibits CDK4. CDK6 is associated with prostate adenocarcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -104,8 +104,8 @@
    "evidence": [
     "P10"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 30807234",
+   "status": "partially_supported",
+   "reason": "supported by PMID 30807234; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -115,6 +115,9 @@
     "pmid": "30807234",
     "quote": "Palbociclib was efficacious in both luminal A and luminal B tumors.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -141,6 +144,7 @@
  ],
  "flagged_claims": [
   "C4",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -270,7 +274,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.667,
+  "support_ratio": 0.583,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -281,7 +285,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 6 of 7 claims (duplicates and per-type limits removed)"
+  "kept 6 of 7 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

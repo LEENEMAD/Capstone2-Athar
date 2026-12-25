@@ -4,7 +4,7 @@
  "disease_name": "male breast carcinoma",
  "drug_id": "CHEMBL553",
  "drug_name": "erlotinib",
- "explanation": "Erlotinib inhibits EGFR. EGFR is associated with male breast carcinoma. 86% of male breast carcinomas were EGFR-positive. Erlotinib is used in the treatment of non-small cell lung cancer and pancreatic cancer, where EGFR plays a role.",
+ "explanation": "Erlotinib inhibits EGFR. EGFR is associated with male breast carcinoma. Erlotinib is used in the treatment of non-small cell lung cancer and pancreatic cancer, where EGFR plays a role.",
  "claims": [
   {
    "id": "C1",
@@ -60,8 +60,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 1538271",
+   "status": "partially_supported",
+   "reason": "supported by PMID 1538271; downgraded on recheck: the figure '86%' does not appear in the cited abstract",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -71,6 +71,9 @@
     "pmid": "1538271",
     "quote": "86 per cent of male breast cancers were ER-positive and 76 per cent were EGFR-positive.",
     "detail": "The abstract directly states the percentage of EGFR-positive male breast carcinomas."
+   },
+   "recheck": {
+    "numbers_in_source": "the figure '86%' does not appear in the cited abstract"
    }
   },
   {
@@ -118,6 +121,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C5"
  ],
  "literature": [
@@ -157,19 +161,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.8,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": -1,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

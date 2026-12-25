@@ -4,7 +4,7 @@
  "disease_name": "fallopian tube cancer",
  "drug_id": "CHEMBL1201577",
  "drug_name": "cetuximab",
- "explanation": "Cetuximab inhibits EGFR. EGFR is associated with fallopian tube cancer. Cetuximab inhibits EGFR by partially occluding the ligand binding region on domain III and sterically preventing the receptor from adopting the extended conformation required for dimerization. Cetuximab was evaluated in a phase II study for the initial treatment of advanced-stage fallopian tube cancer, showing an initial intravenous dose of 400 mg/m(2) followed by weekly IV infusions of 250 mg/m(2).",
+ "explanation": "Cetuximab inhibits EGFR. EGFR is associated with fallopian tube cancer. Cetuximab inhibits EGFR by partially occluding the ligand binding region on domain III and sterically preventing the receptor from adopting the extended conformation required for dimerization.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 18554700",
+   "status": "partially_supported",
+   "reason": "supported by PMID 18554700; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "18554700",
     "quote": "An initial intravenous [IV] dose of cetuximab (400 mg/m(2)) was administered over 120 min followed by weekly IV infusions of cetuximab (250 mg/m(2)) administered over 60 min.",
     "detail": "The abstract directly states the dosing regimen for cetuximab."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -125,6 +128,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -176,18 +180,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "points": 2,
+  "support_ratio": 0.7,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -1,0 +1,150 @@
+{
+ "candidate_id": "MONDO_0019004__CHEMBL428647",
+ "disease_id": "MONDO_0019004",
+ "disease_name": "kidney Wilms tumor",
+ "drug_id": "CHEMBL428647",
+ "drug_name": "paclitaxel",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "...",
+   "object": "TUBB1",
+   "text": "...",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not name the candidate drug"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "The abstracts do not provide evidence supporting or contradicting the claim about paclitaxel resistance or neuropathy. They discuss genetic variants associated with paclitaxel response but do not directly support or contradict the claim about paclitaxel resistance or neuropathy."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "paclitaxel",
+   "object": "kidney Wilms tumor",
+   "text": "Paclitaxel may be worth investigating as a treatment for kidney Wilms tumor.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "31044156",
+   "title": "Resistance to paclitaxel is associated with a variant of the gene BCL2 in multiple tumor types.",
+   "journal": "NPJ precision oncology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31044156/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "22718863",
+   "title": "Regulatory polymorphisms in \u03b2-tubulin IIa are associated with paclitaxel-induced peripheral neuropathy.",
+   "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22718863/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "32892537",
+   "title": "Identification of novel TUBB1 variants in patients with macrothrombocytopenia.",
+   "journal": "Turkish journal of medical sciences",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32892537/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "28620450",
+   "title": "Predicting Outcomes of Hormone and Chemotherapy in the Molecular Taxonomy of Breast Cancer International Consortium (METABRIC) Study by Biochemically-inspired Machine Learning.",
+   "journal": "F1000Research",
+   "year": 2016,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28620450/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "25689802",
+   "title": "Modeling chemotherapeutic neurotoxicity with human induced pluripotent stem cell-derived neuronal cells.",
+   "journal": "PloS one",
+   "year": 2015,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25689802/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 1 of 8 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T19:35:01+00:00"
+ }
+}

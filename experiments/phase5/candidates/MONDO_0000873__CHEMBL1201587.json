@@ -4,7 +4,7 @@
  "disease_name": "lymphoblastic lymphoma",
  "drug_id": "CHEMBL1201587",
  "drug_name": "alemtuzumab",
- "explanation": "Alemtuzumab was used in the treatment of T-cell acute lymphoblastic lymphoma.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 22942563",
+   "status": "partially_supported",
+   "reason": "supported by PMID 22942563; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "22942563",
     "quote": "We report our experience in using six cycles of hyperCVAD in combination with alemtuzumab for the treatment of aggressive T-cell and NK/T-cell neoplasms.",
     "detail": "The abstract directly states the use of alemtuzumab in the treatment of T-cell acute lymphoblastic lymphoma."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -91,6 +94,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C2",
   "C3"
  ],
@@ -122,7 +126,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.333,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
    "claim_support": 0,
@@ -133,7 +137,8 @@
  },
  "literature_evidence": "contradicted",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

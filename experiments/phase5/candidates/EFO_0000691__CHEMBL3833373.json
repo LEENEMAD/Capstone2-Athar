@@ -4,7 +4,7 @@
  "disease_name": "sarcoma",
  "drug_id": "CHEMBL3833373",
  "drug_name": "avelumab",
- "explanation": "CD274 is associated with sarcoma. Avelumab has been used in clinical trials for treating sarcoma, including a phase II trial combining it with regorafenib.",
+ "explanation": "CD274 is associated with sarcoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 40579407",
+   "status": "partially_supported",
+   "reason": "supported by PMID 40579407; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "40579407",
     "quote": "The REGOMUNE study, a phase II clinical trial, assessed the therapeutic combination of regorafenib, a multityrosine kinase inhibitor that targets VEGFR2 and the PD-L1 blocker avelumab, in individuals with advanced \"cold\" STS characterized by a lack of mature tertiary lymphoid structures (mTLS).",
     "detail": "The abstract directly mentions a phase II trial of avelumab in sarcoma."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -118,6 +121,7 @@
  "flagged_claims": [
   "C1",
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -214,7 +218,7 @@
  "confidence": {
   "level": "Low",
   "points": 2,
-  "support_ratio": 0.4,
+  "support_ratio": 0.3,
   "components": {
    "tier": 2,
    "claim_support": 0,
@@ -224,7 +228,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

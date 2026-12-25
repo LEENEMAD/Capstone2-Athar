@@ -4,7 +4,7 @@
  "disease_name": "leukemia",
  "drug_id": "CHEMBL18442",
  "drug_name": "plerixafor",
- "explanation": "Plerixafor is a partial agonist of CXCR4. CXCR4 is associated with leukemia. Plerixafor has been suggested as a therapeutic target for acute myeloid leukemia.",
+ "explanation": "Plerixafor is a partial agonist of CXCR4. CXCR4 is associated with leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 39261603",
+   "status": "partially_supported",
+   "reason": "supported by PMID 39261603; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "39261603",
     "quote": "Finally, this paper extensively discusses drugs that specifically target the CXCL12-CXCR4 axis, including plerixafor/AMD3100, ulocuplumab, peptide E5, and motixafortide, shedding light on their potential therapeutic value in the treatment of AML.",
     "detail": "The abstract explicitly mentions plerixafor as a drug targeting the CXCL12-CXCR4 axis with potential therapeutic value in AML."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -117,6 +120,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -213,7 +217,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -223,7 +227,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

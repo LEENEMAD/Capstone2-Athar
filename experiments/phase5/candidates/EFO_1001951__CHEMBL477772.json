@@ -4,7 +4,7 @@
  "disease_name": "colorectal carcinoma",
  "drug_id": "CHEMBL477772",
  "drug_name": "pazopanib",
- "explanation": "Pazopanib inhibits FGFR3. Pazopanib inhibits KDR. FGFR3 is associated with colorectal carcinoma. Pazopanib plus gemcitabine combination therapy was explored in patients with advanced solid tumors, including colorectal carcinoma.",
+ "explanation": "Pazopanib inhibits FGFR3. Pazopanib inhibits KDR. FGFR3 is associated with colorectal carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 23064954",
+   "status": "partially_supported",
+   "reason": "supported by PMID 23064954; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "23064954",
     "quote": "Pazopanib plus gemcitabine combination therapy was explored in patients with advanced solid tumors.",
     "detail": "Directly states the exploration of the combination therapy in advanced solid tumors, including colorectal carcinoma."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -125,6 +128,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -241,19 +245,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.8,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

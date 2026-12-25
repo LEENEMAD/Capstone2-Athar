@@ -4,7 +4,7 @@
  "disease_name": "urothelial carcinoma",
  "drug_id": "CHEMBL20883",
  "drug_name": "tegafur",
- "explanation": "Tegafur inhibits TYMS. TYMS is associated with urothelial carcinoma. Tegafur-uracil may be a candidate for the secondary treatment of advanced urothelial cancer patients after the treatment failure of platinum-based chemotherapy.",
+ "explanation": "Tegafur inhibits TYMS. TYMS is associated with urothelial carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -85,8 +85,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 25750316",
+   "status": "partially_supported",
+   "reason": "supported by PMID 25750316; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -96,6 +96,9 @@
     "pmid": "25750316",
     "quote": "Tegafur-uracil may be a candidate for the secondary treatment of advanced urothelial cancer patients after the treatment failure of platinum-based chemotherapy.",
     "detail": "abstract directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -158,6 +161,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -254,7 +258,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.7,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -265,7 +269,7 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

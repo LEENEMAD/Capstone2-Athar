@@ -4,7 +4,7 @@
  "disease_name": "hepatocellular carcinoma",
  "drug_id": "CHEMBL98",
  "drug_name": "vorinostat",
- "explanation": "Vorinostat inhibits HDAC2. Vorinostat inhibits HDAC6. HDAC2 is associated with hepatocellular carcinoma. Vorinostat combined with oxaliplatin exhibits synergistic effects in hepatocellular carcinoma cells.",
+ "explanation": "Vorinostat inhibits HDAC2. Vorinostat inhibits HDAC6. HDAC2 is associated with hepatocellular carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -82,8 +82,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29239146",
+   "status": "partially_supported",
+   "reason": "supported by PMID 29239146; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "pmid": "29239146",
     "quote": "We found that vorinostat and oxaliplatin inhibited the proliferation of SMMC7721, BEL7402, and HepG2 cells.",
     "detail": "The abstract directly states the synergistic effect of vorinostat and oxaliplatin on hepatocellular carcinoma cells."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -154,6 +157,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -294,7 +298,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 0.9,
+  "support_ratio": 0.8,
   "components": {
    "tier": 2,
    "claim_support": 2,
@@ -306,7 +310,7 @@
  "literature_evidence": "limited",
  "notes": [
   "kept 5 of 7 claims (duplicates and per-type limits removed)",
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

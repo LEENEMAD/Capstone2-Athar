@@ -4,7 +4,7 @@
  "disease_name": "diffuse large B-cell lymphoma",
  "drug_id": "CHEMBL428647",
  "drug_name": "paclitaxel",
- "explanation": "Paclitaxel inhibits TUBB, a gene associated with diffuse large B-cell lymphoma. TUBB is associated with diffuse large B-cell lymphoma. Paclitaxel exhibited a significant inhibitory effect on Adriamycin-resistant diffuse large B-cell lymphoma (DLBCL) cells.",
+ "explanation": "Paclitaxel inhibits TUBB, a gene associated with diffuse large B-cell lymphoma. TUBB is associated with diffuse large B-cell lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -71,8 +71,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 35263200",
+   "status": "partially_supported",
+   "reason": "supported by PMID 35263200; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -82,6 +82,9 @@
     "pmid": "35263200",
     "quote": "Paclitaxel exhibited a significant inhibitory effect on Adriamycin-resistant DLBCL, which may have played a role in the five hub genes (UBC, TSR1, WDR46, HSP90AA1 and NOP56) and ribosome biosynthesis in eukaryotes pathway, but the specific regulation needs further experimental verification.",
     "detail": "The abstract directly states the significant inhibitory effect of Paclitaxel on Adriamycin-resistant DLBCL cells."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -154,6 +157,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -284,7 +288,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -294,7 +298,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

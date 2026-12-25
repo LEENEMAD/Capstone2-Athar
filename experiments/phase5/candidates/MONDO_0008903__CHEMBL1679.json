@@ -4,7 +4,7 @@
  "disease_name": "lung cancer",
  "drug_id": "CHEMBL1679",
  "drug_name": "leucovorin",
- "explanation": "Leucovorin is used in combination with paclitaxel and 5-fluorouracil in the treatment of non-small cell lung cancer. Leucovorin is used in combination with edatrexate in the treatment of non-small cell lung cancer.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 9007131",
+   "status": "partially_supported",
+   "reason": "supported by PMID 9007131; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "9007131",
     "quote": "Notable activity has been seen in patients with several neoplasms, including stages III/IV non-small cell lung cancer, small cell lung cancer, advanced breast cancer, carcinoma of unknown primary site, urothelial carcinomas, and other advanced squamous cell carcinomas.",
     "detail": "Directly states activity in non-small cell lung cancer."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -37,8 +40,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 8422595",
+   "status": "partially_supported",
+   "reason": "supported by PMID 8422595; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +51,9 @@
     "pmid": "8422595",
     "quote": "In phase I and II trials, activity has been seen against non-small-cell lung cancer, breast cancer, non-Hodgkin's lymphoma, and cancer of the head and neck.",
     "detail": "The abstract directly states the activity of edatrexate against non-small cell lung cancer."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -109,6 +115,8 @@
   }
  ],
  "flagged_claims": [
+  "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -170,12 +178,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -184,7 +192,7 @@
  "literature_evidence": "limited",
  "notes": [
   "kept 3 of 4 claims (duplicates and per-type limits removed)",
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

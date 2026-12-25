@@ -1,0 +1,301 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL384467",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL384467",
+ "drug_name": "dexamethasone",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "dexamethasone",
+   "object": "glaucoma",
+   "text": "Dexamethasone is associated with glaucoma due to its corticosteroid effects, as evidenced by studies showing elevated intraocular pressure in patients treated with dexamethasone.",
+   "evidence": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10",
+    "P11",
+    "P12"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35439795",
+    "quote": "",
+    "detail": "The abstracts do not support the claim that dexamethasone is associated with glaucoma due to its corticosteroid effects. They discuss the effects of dexamethasone and indomethacin on intraocular pressure and wound healing in glaucoma surgery, but do not provide evidence of glaucoma development or el"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "dexamethasone",
+   "object": "glaucoma",
+   "text": "Dexamethasone can cause glaucoma by increasing intraocular pressure, as shown in studies of patients with steroid-induced glaucoma.",
+   "evidence": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10",
+    "P11",
+    "P12"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "35439795",
+    "quote": "",
+    "detail": "The abstracts do not support the claim that dexamethasone can cause glaucoma by increasing intraocular pressure. The studies focus on dexamethasone's effects on intraocular pressure and other outcomes after glaucoma surgeries, but do not provide evidence that dexamethasone causes glaucoma by increas"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "dexamethasone",
+   "object": "glaucoma",
+   "text": "Dexamethasone may be worth investigating as a treatment for glaucoma.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "35439795",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "30910611",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P3",
+      "pmid": "20852441",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "12150989",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "4 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "35439795",
+   "title": "Intracanalicular Dexamethasone Insert or Topical Prednisolone Following iStent and Hydrus Surgery for Glaucoma.",
+   "journal": "Journal of glaucoma",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35439795/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "30910611",
+   "title": "Differential effects of dexamethasone and indomethacin on Tenon's capsule fibroblasts: Implications for glaucoma surgery.",
+   "journal": "Experimental eye research",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30910611/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "20852441",
+   "title": "Corticosteroids versus NSAIDs on intraocular pressure and the hypertensive phase after Ahmed glaucoma valve surgery.",
+   "journal": "Journal of glaucoma",
+   "year": 2011,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20852441/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "12150989",
+   "title": "Myocilin and glaucoma: facts and ideas.",
+   "journal": "Progress in retinal and eye research",
+   "year": 2002,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12150989/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31040132",
+   "title": "Safety of 6000 intravitreal dexamethasone implants.",
+   "journal": "The British journal of ophthalmology",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31040132/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "42343619",
+   "title": "Bortezomib-Cyclophosphamide-Dexamethasone versus Rituximab in PGNMID.",
+   "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42343619/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "28628558",
+   "title": "Genetics of pleiotropic effects of dexamethasone.",
+   "journal": "Pharmacogenetics and genomics",
+   "year": 2017,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28628558/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "39433673",
+   "title": "Mouse Model of Glucocorticoid-Induced Glaucoma.",
+   "journal": "Methods in molecular biology (Clifton, N.J.)",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39433673/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "40638660",
+   "title": "TRPV4 controls circadian and pathological ocular hypertension.",
+   "journal": "The Journal of physiology",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40638660/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "38497513",
+   "title": "ANGPTL7 and Its Role in IOP and Glaucoma.",
+   "journal": "Investigative ophthalmology & visual science",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38497513/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "32734694",
+   "title": "A Biomimetic, Stem Cell-Derived In Vitro Ocular Outflow Model.",
+   "journal": "Advanced biosystems",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32734694/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "31967055",
+   "title": "CUSHING DISEASE MASQUERADING AS GLAUCOMA.",
+   "journal": "AACE clinical case reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31967055/",
+   "matched": [
+    "contextual"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 2 of 3 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T19:14:06+00:00"
+ }
+}

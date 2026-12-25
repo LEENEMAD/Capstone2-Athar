@@ -4,7 +4,7 @@
  "disease_name": "graft versus host disease",
  "drug_id": "CHEMBL1201836",
  "drug_name": "ofatumumab",
- "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with graft versus host disease. Given the association of MS4A1 with graft versus host disease and the observed efficacy of ofatumumab in chronic graft-versus-host disease, further investigation of ofatumumab for treating graft versus host disease is warranted.",
+ "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with graft versus host disease.",
  "claims": [
   {
    "id": "C1",
@@ -104,8 +104,8 @@
    "object": "chronic graft-versus-host disease",
    "text": "Given the association of MS4A1 with graft versus host disease and the observed efficacy of ofatumumab in chronic graft-versus-host disease, further investigation of ofatumumab for treating graft versus host disease is warranted.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 25805300",
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 25805300; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -138,12 +138,16 @@
      }
     ],
     "detail": "3 direct studies judged separately: benefit in PMID 25805300; limited in PMID 34649279"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   }
  ],
  "flagged_claims": [
   "C3",
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -206,7 +210,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.7,
+  "support_ratio": 0.6,
   "components": {
    "tier": 0,
    "claim_support": 1,
@@ -217,7 +221,7 @@
  },
  "literature_evidence": "supported",
  "notes": [
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

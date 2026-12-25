@@ -4,7 +4,7 @@
  "disease_name": "rhabdomyosarcoma",
  "drug_id": "CHEMBL1201182",
  "drug_name": "temsirolimus",
- "explanation": "Temsirolimus inhibits FKBP1A (FKBP prolyl isomerase 1A). FKBP1A is associated with rhabdomyosarcoma. Temsirolimus targets MTOR (mechanistic target of rapamycin kinase). Temsirolimus has shown promising activity in patients with relapsed or refractory rhabdomyosarcoma.",
+ "explanation": "Temsirolimus inhibits FKBP1A (FKBP prolyl isomerase 1A). FKBP1A is associated with rhabdomyosarcoma. Temsirolimus targets MTOR (mechanistic target of rapamycin kinase).",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 38936378",
+   "status": "partially_supported",
+   "reason": "supported by PMID 38936378; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "38936378",
     "quote": "Temsirolimus in combination with chemotherapy has shown promising activity in patients with relapsed or refractory rhabdomyosarcoma.",
     "detail": "The abstract directly states the claim."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -168,6 +171,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5",
   "C6"
  ],
@@ -254,7 +258,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.75,
+  "support_ratio": 0.667,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -265,7 +269,7 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

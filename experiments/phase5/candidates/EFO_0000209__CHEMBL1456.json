@@ -1,0 +1,184 @@
+{
+ "candidate_id": "EFO_0000209__CHEMBL1456",
+ "disease_id": "EFO_0000209",
+ "disease_name": "T-cell acute lymphoblastic leukemia",
+ "drug_id": "CHEMBL1456",
+ "drug_name": "mycophenolate mofetil",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "...",
+   "object": "IMPDH1",
+   "text": "...",
+   "evidence": [
+    "G1",
+    "G2",
+    "G3"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not name the candidate drug"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "The abstracts do not provide any information about the effects of mycophenolate mofetil (MMF) on graft-versus-host disease (GvHD) or any other specific claims related to the drug's efficacy or adverse effects."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "mycophenolate mofetil",
+   "object": "T-cell acute lymphoblastic leukemia",
+   "text": "Mycophenolate mofetil may be worth investigating as a treatment for T-cell acute lymphoblastic leukemia.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "24977404",
+   "title": "Calcineurin inhibitor-free graft-versus-host disease prophylaxis with sirolimus and mycophenolate mofetil in a second allogeneic stem cell transplantation for engraftment failure and rituximab-refractory Epstein-Barr virus-induced posttransplant lymphoproliferative disease.",
+   "journal": "Journal of pediatric hematology/oncology",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24977404/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "20649757",
+   "title": "Inosine 5'-monophosphate dehydrogenase 1 haplotypes and association with mycophenolate mofetil gastrointestinal intolerance in pediatric heart transplant patients.",
+   "journal": "Pediatric transplantation",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20649757/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "12665848",
+   "title": "Successful treatment of refractory T-cell acute lymphoblastic leukemia by unmanipulated stem cell transplantation from an HLA 3-loci mismatched (haploidentical) sibling.",
+   "journal": "Bone marrow transplantation",
+   "year": 2003,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12665848/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "41445454",
+   "title": "Glucose Induces DNMT1/IMPDH2-Dependent Metabolic Memory in Endothelial Cells Upon Reprograming Nucleotide Metabolism.",
+   "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+   "year": 2026,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41445454/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "41292630",
+   "title": "Adaptive nuclear GTP synthesis promotes glioblastoma treatment resistance and is a targetable vulnerability in patients.",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41292630/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "34035425",
+   "title": "IMPDH2 and HPRT expression and a prognostic significance in preoperative and postoperative patients with osteosarcoma.",
+   "journal": "Scientific reports",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34035425/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "22624503",
+   "title": "Population pharmacokinetics and pharmacogenetics of everolimus in renal transplant patients.",
+   "journal": "Clinical pharmacokinetics",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22624503/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "15570183",
+   "title": "Characterization of a phase 1 metabolite of mycophenolic acid produced by CYP3A4/5.",
+   "journal": "Therapeutic drug monitoring",
+   "year": 2004,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15570183/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T17:47:36+00:00"
+ }
+}

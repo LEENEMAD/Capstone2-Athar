@@ -4,7 +4,7 @@
  "disease_name": "mesothelioma",
  "drug_id": "CHEMBL1201585",
  "drug_name": "trastuzumab",
- "explanation": "Trastuzumab inhibits ERBB2. Trastuzumab has shown synergistic effects with cisplatin in mesothelioma cell lines. Trastuzumab has been used in orthotopic models of mesothelioma for imaging purposes.",
+ "explanation": "Trastuzumab inhibits ERBB2. Trastuzumab has been used in orthotopic models of mesothelioma for imaging purposes.",
  "claims": [
   {
    "id": "C1",
@@ -62,8 +62,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 12209878",
+   "status": "partially_supported",
+   "reason": "supported by PMID 12209878; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -73,6 +73,9 @@
     "pmid": "12209878",
     "quote": "Trastuzumab was able to inhibit cell proliferation in a time-dependent manner, with growth inhibition also obtained at low concentrations (0.1-1 microg/ml). Combined treatment with Trastuzumab (10 microg/ml) and CDDP (1 microg/ml) showed synergism.",
     "detail": "The abstract directly states the synergistic effect of trastuzumab and cisplatin in mesothelioma cell lines."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -120,6 +123,7 @@
  ],
  "flagged_claims": [
   "C2",
+  "C3",
   "C5"
  ],
  "literature": [
@@ -216,7 +220,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.7,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -226,7 +230,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

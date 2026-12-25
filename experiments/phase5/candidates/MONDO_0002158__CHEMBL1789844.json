@@ -4,7 +4,7 @@
  "disease_name": "fallopian tube cancer",
  "drug_id": "CHEMBL1789844",
  "drug_name": "ipilimumab",
- "explanation": "Ipilimumab inhibits CTLA4. The mechanism of ipilimumab is to inhibit CTLA4.",
+ "explanation": "Ipilimumab inhibits CTLA4.",
  "claims": [
   {
    "id": "C1",
@@ -62,8 +62,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 26558876",
+   "status": "partially_supported",
+   "reason": "supported by PMID 26558876; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "no_match",
     "detail": "does not match the recorded mechanism"
@@ -73,6 +73,9 @@
     "pmid": "26558876",
     "quote": "Ipilimumab, an inhibitor of CTLA-4, is approved for the treatment of advanced or unresectable melanoma.",
     "detail": "Directly states the mechanism of ipilimumab."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -121,6 +124,7 @@
  ],
  "flagged_claims": [
   "C2",
+  "C3",
   "C4",
   "C5"
  ],
@@ -150,19 +154,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

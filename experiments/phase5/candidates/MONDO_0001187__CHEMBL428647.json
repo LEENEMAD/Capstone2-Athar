@@ -4,7 +4,7 @@
  "disease_name": "urinary bladder cancer",
  "drug_id": "CHEMBL428647",
  "drug_name": "paclitaxel",
- "explanation": "Paclitaxel inhibits TUBB3, a tubulin beta 3 class III. Paclitaxel inhibits TUBB6, a tubulin beta 6 class V. TUBB3 is associated with urinary bladder cancer. Paclitaxel has been used as an alternative to cisplatin in selected patients with urinary bladder cancer, showing feasibility and mild toxicity. Paclitaxel is a promising agent for simultaneous radiochemotherapy protocols in urinary bladder cancer.",
+ "explanation": "Paclitaxel inhibits TUBB3, a tubulin beta 3 class III. Paclitaxel inhibits TUBB6, a tubulin beta 6 class V. TUBB3 is associated with urinary bladder cancer.",
  "claims": [
   {
    "id": "C1",
@@ -82,8 +82,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 10554638",
+   "status": "partially_supported",
+   "reason": "supported by PMID 10554638; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "pmid": "10554638",
     "quote": "Paclitaxel was given twice weekly in a daily dosage of 25 through 35 mg/m2 as 1-hour-infusion.",
     "detail": "The abstract reports feasibility and mild toxicity of paclitaxel as an alternative to cisplatin in urinary bladder cancer."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -104,8 +107,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 10554638",
+   "status": "partially_supported",
+   "reason": "supported by PMID 10554638; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -115,6 +118,9 @@
     "pmid": "10554638",
     "quote": "This report suggests that paclitaxel is a promising agent for simultaneous radiochemotherapy protocols.",
     "detail": "The abstract directly states the claim."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -169,6 +175,8 @@
   }
  ],
  "flagged_claims": [
+  "C4",
+  "C5",
   "C6"
  ],
  "literature": [
@@ -296,19 +304,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

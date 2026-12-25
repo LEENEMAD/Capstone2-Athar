@@ -1,0 +1,139 @@
+{
+ "candidate_id": "MONDO_0019004__CHEMBL1738",
+ "disease_id": "MONDO_0019004",
+ "disease_name": "kidney Wilms tumor",
+ "drug_id": "CHEMBL1738",
+ "drug_name": "dexrazoxane",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "drug_gene",
+   "subject": "...",
+   "object": "TOP2A",
+   "text": "...",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "no_match",
+    "detail": "does not name the candidate drug"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "The abstracts do not support, contradict, or provide evidence for the claim. They discuss dexrazoxane and doxorubicin effects on topoisomerases, but do not address the specific claim about the effects of dexrazoxane on doxorubicin-induced DNA damage."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "hypothesis",
+   "subject": "dexrazoxane",
+   "object": "kidney Wilms tumor",
+   "text": "Dexrazoxane may be worth investigating as a treatment for kidney Wilms tumor.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "partially_supported",
+   "reason": "rests on graph paths G1; the drug-disease link itself is the model's prediction",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [],
+    "detail": "no study of this drug in this disease was retrieved"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "25406834",
+   "title": "Dexrazoxane may prevent doxorubicin-induced DNA damage via depleting both topoisomerase II isoforms.",
+   "journal": "BMC cancer",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25406834/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "19417146",
+   "title": "Topoisomerase II{alpha}-dependent and -independent apoptotic effects of dexrazoxane and doxorubicin.",
+   "journal": "Molecular cancer therapeutics",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19417146/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "40425539",
+   "title": "Topobexin targets the Topoisomerase II ATPase domain for beta isoform-selective inhibition and anthracycline cardioprotection.",
+   "journal": "Nature communications",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40425539/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "40158615",
+   "title": "SiRNA-mediated knockdown of TOP2B protects hiPSC-derived cardiomyocytes from doxorubicin-induced toxicity.",
+   "journal": "Life sciences",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40158615/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.25,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 1 of 2 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T19:40:35+00:00"
+ }
+}

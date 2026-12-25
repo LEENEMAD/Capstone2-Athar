@@ -4,7 +4,7 @@
  "disease_name": "infection",
  "drug_id": "CHEMBL1583",
  "drug_name": "bacampicillin",
- "explanation": "Bacampicillin was effective in treating bacterial infections of the lower respiratory tract, including pneumonia and exacerbation of chronic bronchitis. Bacampicillin was effective in treating urinary tract infections, sinusitis, and otitis media. Given its efficacy and lower adverse effects, bacampicillin may be a suitable alternative for treating various bacterial infections, including respiratory tract infections.",
+ "explanation": "Bacampicillin was effective in treating bacterial infections of the lower respiratory tract, including pneumonia and exacerbation of chronic bronchitis.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 3545941",
+   "status": "partially_supported",
+   "reason": "supported by PMID 3545941; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "3545941",
     "quote": "In acute sinusitis 92% and 96% of the patients were either cured or improved when treated with 400 and 800 mg bacampicillin twice daily respectively.",
     "detail": "Abstract reports efficacy in treating sinusitis, one of the claimed diseases."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -57,8 +60,8 @@
    "object": "infection",
    "text": "Given its efficacy and lower adverse effects, bacampicillin may be a suitable alternative for treating various bacterial infections, including respiratory tract infections.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 3545941",
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 3545941; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -105,10 +108,16 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 3545941; limited in PMID 7012996"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -168,12 +177,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 1.0,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
@@ -181,7 +190,8 @@
  },
  "literature_evidence": "supported",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

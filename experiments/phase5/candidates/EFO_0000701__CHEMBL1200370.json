@@ -4,7 +4,7 @@
  "disease_name": "skin disease",
  "drug_id": "CHEMBL1200370",
  "drug_name": "benzoyl peroxide",
- "explanation": "Benzoyl peroxide is an effective treatment for acne vulgaris, often used in combination with retinoids and antibiotics.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -19,8 +19,8 @@
     "P4",
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 34691199",
+   "status": "partially_supported",
+   "reason": "supported by PMID 34691199; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -30,6 +30,9 @@
     "pmid": "34691199",
     "quote": "Depending on the severity of the acne, topical retinoids may be used alone or in combination with benzoyl peroxide and topical or oral antibiotics.",
     "detail": "The abstract directly states the use of benzoyl peroxide in combination with retinoids for acne treatment."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -114,6 +117,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C2",
   "C3"
  ],
@@ -178,7 +182,7 @@
  "confidence": {
   "level": "Low",
   "points": 2,
-  "support_ratio": 0.333,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
    "claim_support": 0,
@@ -188,7 +192,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

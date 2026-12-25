@@ -4,7 +4,7 @@
  "disease_name": "graft versus host disease",
  "drug_id": "CHEMBL160",
  "drug_name": "cyclosporine",
- "explanation": "Cyclosporine modulates PPIA, a peptidylprolyl isomerase. PPIA is associated with graft versus host disease with an evidence score of 0.40 and 25 records. Cyclosporine is used in combination with prednisone as standard initial therapy for severe chronic graft versus host disease. Cyclosporine ophthalmic drop is a well-tolerated and effective treatment for ocular graft versus host disease. Cyclosporine may be effective in managing chronic graft versus host disease due to its modulation of PPIA and its use in standard treatment protocols.",
+ "explanation": "Cyclosporine modulates PPIA, a peptidylprolyl isomerase. PPIA is associated with graft versus host disease with an evidence score of 0.40 and 25 records. Cyclosporine ophthalmic drop is a well-tolerated and effective treatment for ocular graft versus host disease. Cyclosporine may be effective in managing chronic graft versus host disease due to its modulation of PPIA and its use in standard treatment protocols.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 16426941",
+   "status": "partially_supported",
+   "reason": "supported by PMID 16426941; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "16426941",
     "quote": "Standard treatment for severe chronic GVHD is a combination of cyclosporine and prednisone.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -152,7 +155,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -247,7 +252,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 1.0,
+  "support_ratio": 0.9,
   "components": {
    "tier": 0,
    "claim_support": 2,
@@ -257,7 +262,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "renal cell carcinoma",
  "drug_id": "CHEMBL1024",
  "drug_name": "ifosfamide",
- "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with renal cell carcinoma. Ifosfamide has shown efficacy in the treatment of renal cell carcinoma, with an objective response rate of 24.1% and an overall response rate of 58.6%.",
+ "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with renal cell carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -89,8 +89,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 1795011",
+   "status": "partially_supported",
+   "reason": "supported by PMID 1795011; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -100,6 +100,9 @@
     "pmid": "1795011",
     "quote": "Among 29 evaluable patients with progressive metastatic renal cell cancer treated by interferon alpha 2b in combination with vindesine and ifosfamide, we have observed an objective (complete and partial) response rate of 24.1% and an overall (complete and partial response and stable disease) response rate of 58.6%",
     "detail": "The abstract directly states the objective and overall response rates for ifosfamide in renal cell carcinoma."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -162,6 +165,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -289,12 +293,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -302,7 +306,7 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

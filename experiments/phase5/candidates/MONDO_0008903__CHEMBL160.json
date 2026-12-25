@@ -4,7 +4,7 @@
  "disease_name": "lung cancer",
  "drug_id": "CHEMBL160",
  "drug_name": "cyclosporine",
- "explanation": "Cyclosporine is a transporter of ABCB1. Cyclosporine is a transporter of ABCG2. ABCB1 is associated with lung cancer. Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis.",
+ "explanation": "Cyclosporine is a transporter of ABCB1. Cyclosporine is a transporter of ABCG2. ABCB1 is associated with lung cancer.",
  "claims": [
   {
    "id": "C1",
@@ -82,8 +82,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 39574050",
+   "status": "partially_supported",
+   "reason": "supported by PMID 39574050; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "pmid": "39574050",
     "quote": "Cyclosporine successfully treats steroid-resistant checkpoint inhibitor-related pneumonitis: a case report.",
     "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -154,6 +157,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -294,7 +298,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 0.9,
+  "support_ratio": 0.8,
   "components": {
    "tier": 2,
    "claim_support": 2,
@@ -305,7 +309,7 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

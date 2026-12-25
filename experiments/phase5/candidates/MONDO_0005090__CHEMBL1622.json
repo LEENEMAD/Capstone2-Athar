@@ -4,7 +4,7 @@
  "disease_name": "schizophrenia",
  "drug_id": "CHEMBL1622",
  "drug_name": "folic acid",
- "explanation": "Folic acid acts as an enzyme on MTHFR. Folic acid supplementation may improve negative symptoms in schizophrenia patients, according to a meta-analysis. Folic acid supplementation may be beneficial for schizophrenia patients, particularly those with MTHFR gene polymorphisms, by improving negative symptoms and addressing folate deficiency.",
+ "explanation": "Folic acid acts as an enzyme on MTHFR.",
  "claims": [
   {
    "id": "C1",
@@ -65,8 +65,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29785555",
+   "status": "partially_supported",
+   "reason": "supported by PMID 29785555; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -76,6 +76,9 @@
     "pmid": "29785555",
     "quote": "Our findings suggest that pooled FA + AP treatment improves negative symptoms in schizophrenia patients.",
     "detail": "Directly states improvement in negative symptoms in schizophrenia patients."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -108,8 +111,8 @@
    "object": "schizophrenia",
    "text": "Folic acid supplementation may be beneficial for schizophrenia patients, particularly those with MTHFR gene polymorphisms, by improving negative symptoms and addressing folate deficiency.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 29785555",
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 29785555; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -149,12 +152,17 @@
      }
     ],
     "detail": "4 direct studies judged separately: benefit in PMID 29785555"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   }
  ],
  "flagged_claims": [
   "C2",
-  "C4"
+  "C3",
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -294,7 +302,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.7,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -304,7 +312,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "diffuse large B-cell lymphoma",
  "drug_id": "CHEMBL2141296",
  "drug_name": "ixazomib",
- "explanation": "Ixazomib inhibits PSMB5, a proteasome subunit. Ixazomib is a 26S proteasome inhibitor. Ixazomib exhibits anti-tumor activities in diffuse large B-cell lymphoma cell lines and primary samples, and in a double hit lymphoma xenotransplant mouse model.",
+ "explanation": "Ixazomib inhibits PSMB5, a proteasome subunit. Ixazomib is a 26S proteasome inhibitor.",
  "claims": [
   {
    "id": "C1",
@@ -86,8 +86,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29416618",
+   "status": "partially_supported",
+   "reason": "supported by PMID 29416618; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -97,6 +97,9 @@
     "pmid": "29416618",
     "quote": "We demonstrated that ixazomib exhibited anti-tumor activities in 28 representative DLBCL cell lines, 10 primary DLBCL samples, and a DHL xenotransplant mouse model, at clinically achievable drug concentrations.",
     "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -159,6 +162,7 @@
  ],
  "flagged_claims": [
   "C2",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -253,12 +257,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -266,7 +270,7 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

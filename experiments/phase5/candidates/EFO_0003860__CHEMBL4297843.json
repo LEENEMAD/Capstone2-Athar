@@ -4,7 +4,7 @@
  "disease_name": "pancreatic neoplasm",
  "drug_id": "CHEMBL4297843",
  "drug_name": "toripalimab",
- "explanation": "Toripalimab antagonizes PDCD1. PDCD1 is associated with pancreatic neoplasm. Toripalimab plus chemotherapy significantly increased the proportion of pathological complete response in locally advanced gastric or gastro-esophageal junction cancer, suggesting its potential in treating solid tumors including pancreatic neoplasm.",
+ "explanation": "Toripalimab antagonizes PDCD1. PDCD1 is associated with pancreatic neoplasm.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 38167937",
+   "status": "partially_supported",
+   "reason": "supported by PMID 38167937; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "38167937",
     "quote": "The results showed that patients in the toripalimab plus chemotherapy group achieved a higher proportion of TRG 0/1 than those in the chemotherapy group (44.4% (24 of 54, 95% confidence interval (CI): 30.9%-58.6%) versus 20.4% (11 of 54, 95% CI: 10.6%-33.5%)), and the risk difference of TRG 0/1 between toripalimab plus chemotherapy group and chemotherapy group was 22.7% (95% CI: 5.8%-39.6%; P = 0.009), meeting a prespecified endpoint.",
     "detail": "The abstract directly states the higher proportion of pathological complete response in the toripalimab plus chemotherapy group."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -117,6 +120,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -158,7 +162,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 0,
    "claim_support": 1,
@@ -168,7 +172,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",
