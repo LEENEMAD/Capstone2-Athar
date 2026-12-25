@@ -1,0 +1,629 @@
+########## ROW 1  EFO_0003914__CHEMBL192 C4  type=literature
+DRUG=sildenafil  DISEASE=atherosclerosis
+CLAIM: Sildenafil improves microcirculatory function and exercise work tolerance in diet-induced obesity.
+CITED: ['P5', 'P6']  REASON: supported by PMID 39345415
+PMID 39345415: Increased cGMP improves microvascular exercise training adaptations independent of endothelial nitric oxide synthase.
+QUOTE: In contrast, it amplifies the microcirculatory effects of exercise training. Sildenafil synergizes with exercise training to improve performance during an incremental exercise test.
+JUDGE: Improves exercise work tolerance and performance in diet-induced obesity
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/39345415/]
+  [G1] sildenafil --inhibitor--> PDE5A (phosphodiesterase 5A); PDE5A --associated with--> atherosclerosis (evidence score 0.40, 15 records); mechanism: Phosphodiesterase 5A inhibitor
+  [G2] sildenafil --transporter--> SLCO1B1 (solute carrier organic anion transporter family member 1B1); SLCO1B1 --associated with--> atherosclerosis (evidence score 0.22, 2 records); mechanism: not recorded
+  [G3] sildenafil --enzyme--> CYP2C19 (cytochrome P450 family 2 subfamily C member 19); CYP2C19 --associated with--> atherosclerosis (evidence score 0.08, 21 records); mechanism: not recorded
+
+########## ROW 2  EFO_0000588__CHEMBL1201585 C4  type=literature
+DRUG=trastuzumab  DISEASE=mesothelioma
+CLAIM: Trastuzumab has been used in orthotopic models of mesothelioma for imaging purposes.
+CITED: ['P4']  REASON: supported by PMID 23329660
+PMID 23329660: Orthotopic pleural mesothelioma in mice: SPECT/CT and MR imaging with HER1- and HER2-targeted radiolabeled antibodies.
+QUOTE: To evaluate the potential of anti-human epidermal growth factor receptor (HER)1- and anti-HER2-targeted radiolabeled antibodies and magnetic resonance (MR) imaging for imaging of orthotopic malignant pleural mesothelioma (MPM) in mouse models.
+JUDGE: Abstract directly states the purpose of the study, which includes using trastuzumab for imaging orthotopic mesothelioma models.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/23329660/]
+  [G1] trastuzumab --inhibitor--> ERBB2 (erb-b2 receptor tyrosine kinase 2); ERBB2 --associated with--> mesothelioma (evidence score 0.09, 37 records); mechanism: Receptor protein-tyrosine kina [text incomplete in source]
+
+########## ROW 3  EFO_0008528__CHEMBL481 C3  type=literature
+DRUG=irinotecan  DISEASE=urothelial carcinoma
+CLAIM: Irinotecan is a component of sacituzumab govitecan, an antibody-drug conjugate used in the treatment of urothelial carcinoma.
+CITED: ['P1', 'P2']  REASON: supported by PMID 38244927
+PMID 38244927: TROPHY-U-01, a phase II open-label study of sacituzumab govitecan in patients with metastatic urothelial carcinoma progressing after platinum-based chemotherapy and checkpoint inhibitors: updated safety and efficacy outcomes.
+QUOTE: SG is a Trop-2-directed antibody-drug conjugate containing cytotoxic SN-38, the active metabolite of irinotecan.
+JUDGE: The abstract directly states that sacituzumab govitecan contains the active metabolite of irinotecan, supporting the claim.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/38244927/]
+  [G1] irinotecan --inhibitor--> TOP1 (DNA topoisomerase I); TOP1 --associated with--> urothelial carcinoma (evidence score 0.42, 15 records); mechanism: DNA topoisomerase I inhibitor
+
+########## ROW 4  EFO_0000309__CHEMBL803 C3  type=gene_disease
+DRUG=cytarabine  DISEASE=Burkitts lymphoma
+CLAIM: POLE is associated with Burkitts lymphoma.
+CITED: ['G1']  REASON: graph: POLE associated with disease [G1]
+  [G1] cytarabine --inhibitor--> POLE (DNA polymerase epsilon, catalytic subunit); POLE --associated with--> Burkitts lymphoma (evidence score 0.21, 12 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G2] cytarabine --inhibitor--> POLE3 (DNA polymerase epsilon 3, accessory subunit); POLE3 --associated with--> Burkitts lymphoma (evidence score 0.12, 12 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G3] cytarabine --inhibitor--> POLA2 (DNA polymerase alpha 2, accessory subunit); POLA2 --associated with--> Burkitts lymphoma (evidence score 0.11, 11 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G4] cytarabine --inhibitor--> POLD1 (DNA polymerase delta 1, catalytic subunit); POLD1 --associated with--> Burkitts lymphoma (evidence score 0.11, 11 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G5] cytarabine --inhibitor--> POLD3 (DNA polymerase delta 3, accessory subunit); POLD3 --associated with--> Burkitts lymphoma (evidence score 0.11, 11 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G6] cytarabine --inhibitor--> POLE2 (DNA polymerase epsilon 2, accessory subunit); POLE2 --associated with--> Burkitts lymphoma (evidence score 0.11, 11 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G7] cytarabine --inhibitor--> POLA1 (DNA polymerase alpha 1, catalytic subunit); POLA1 --associated with--> Burkitts lymphoma (evidence score 0.11, 11 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+  [G8] cytarabine --inhibitor--> POLD2 (DNA polymerase delta 2, accessory subunit); POLD2 --associated with--> Burkitts lymphoma (evidence score 0.11, 11 records); mechanism: DNA polymerase (alpha/delta/ep [text incomplete in source]
+
+########## ROW 5  EFO_0000403__CHEMBL44657 C2  type=drug_gene
+DRUG=etoposide  DISEASE=diffuse large B-cell lymphoma
+CLAIM: Etoposide inhibits TOP2B (DNA topoisomerase II beta).
+CITED: ['G2']  REASON: graph: drug inhibitor TOP2B [G2]
+  [G1] etoposide --inhibitor--> TOP2A (DNA topoisomerase II alpha); TOP2A --associated with--> diffuse large B-cell lymphoma (evidence score 0.43, 251 records); mechanism: DNA topoisomerase II inhibitor
+  [G2] etoposide --inhibitor--> TOP2B (DNA topoisomerase II beta); TOP2B --associated with--> diffuse large B-cell lymphoma (evidence score 0.40, 60 records); mechanism: DNA topoisomerase II inhibitor
+  [G3] etoposide --enzyme--> PTGS2 (prostaglandin-endoperoxide synthase 2); PTGS2 --associated with--> diffuse large B-cell lymphoma (evidence score 0.10, 17 records); mechanism: not recorded
+  [G4] etoposide --enzyme--> PTGS1 (prostaglandin-endoperoxide synthase 1); PTGS1 --associated with--> diffuse large B-cell lymphoma (evidence score 0.10, 3 records); mechanism: not recorded
+  [G5] etoposide --transporter--> ABCG2 (ATP binding cassette subfamily G member 2 (JR blood group)); ABCG2 --associated with--> diffuse large B-cell lymphoma (evidence score 0.09, 27 records); mechanism: not recorded
+  [G6] etoposide --transporter--> ABCC1 (ATP binding cassette subfamily C member 1 (ABCC1 blood group)); ABCC1 --associated with--> diffuse large B-cell lymphoma (evidence score 0.08, 10 records); mechanism: not recorded
+
+########## ROW 6  MONDO_0007254__CHEMBL343448 C3  type=gene_disease
+DRUG=romidepsin  DISEASE=breast cancer
+CLAIM: HDAC1 is associated with breast cancer.
+CITED: ['G2', 'P1']  REASON: graph: HDAC1 associated with disease [G2]
+  [G1] romidepsin --target--> ABCC1 (ATP binding cassette subfamily C member 1 (ABCC1 blood group)); ABCC1 --associated with--> breast cancer (evidence score 0.54, 385 records); mechanism: not recorded
+  [G2] romidepsin --inhibitor--> HDAC1 (histone deacetylase 1); HDAC1 --associated with--> breast cancer (evidence score 0.44, 375 records); mechanism: Histone deacetylase inhibitor
+  [G3] romidepsin --inhibitor--> HDAC2 (histone deacetylase 2); HDAC2 --associated with--> breast cancer (evidence score 0.43, 225 records); mechanism: Histone deacetylase inhibitor
+  [G4] romidepsin --inhibitor--> HDAC3 (histone deacetylase 3); HDAC3 --associated with--> breast cancer (evidence score 0.43, 208 records); mechanism: Histone deacetylase inhibitor
+  [G5] romidepsin --inhibitor--> HDAC8 (histone deacetylase 8); HDAC8 --associated with--> breast cancer (evidence score 0.42, 114 records); mechanism: Histone deacetylase inhibitor
+  [G6] romidepsin --inhibitor--> HDAC6 (histone deacetylase 6); HDAC6 --associated with--> breast cancer (evidence score 0.42, 291 records); mechanism: Histone deacetylase inhibitor
+  [G7] romidepsin --inhibitor--> HDAC9 (histone deacetylase 9); HDAC9 --associated with--> breast cancer (evidence score 0.42, 937 records); mechanism: Histone deacetylase inhibitor
+  [G8] romidepsin --inhibitor--> HDAC5 (histone deacetylase 5); HDAC5 --associated with--> breast cancer (evidence score 0.42, 90 records); mechanism: Histone deacetylase inhibitor
+
+########## ROW 7  EFO_0000514__CHEMBL3137343 C3  type=literature
+DRUG=pembrolizumab  DISEASE=germ cell tumor
+CLAIM: Pembrolizumab was overall well tolerated in 12 heavily pretreated patients with advanced metastatic germ cell tumors, and three patients had radiographic stable disease.
+CITED: ['P1']  REASON: supported by PMID 33491277
+PMID 33491277: Pembrolizumab in Patients with Advanced Metastatic Germ Cell Tumors.
+QUOTE: Pembrolizumab was overall well tolerated in 12 heavily pretreated patients. Three patients had radiographic stable disease that lasted for 10.9 months, 5.5 months, and 4.5 months, respectively.
+JUDGE: Reports stable disease in the disease of interest.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/33491277/]
+  [G1] pembrolizumab --inhibitor--> PDCD1 (programmed cell death 1); PDCD1 --associated with--> germ cell tumor (evidence score 0.08, 70 records); mechanism: Programmed cell death protein [text incomplete in source]
+
+########## ROW 8  EFO_0005687__CHEMBL490 C2  type=gene_disease
+DRUG=paroxetine  DISEASE=fibromyalgia
+CLAIM: SLC6A4 is associated with fibromyalgia.
+CITED: ['G1']  REASON: graph: SLC6A4 associated with disease [G1]
+  [G1] paroxetine --inhibitor--> SLC6A4 (solute carrier family 6 member 4); SLC6A4 --associated with--> fibromyalgia (evidence score 0.61, 98 records); mechanism: Serotonin transporter inhibito [text incomplete in source]
+  [G2] paroxetine --target--> SLC6A2 (solute carrier family 6 member 2); SLC6A2 --associated with--> fibromyalgia (evidence score 0.60, 88 records); mechanism: not recorded
+  [G3] paroxetine --target--> HTR2A (5-hydroxytryptamine receptor 2A); HTR2A --associated with--> fibromyalgia (evidence score 0.39, 18 records); mechanism: not recorded
+  [G4] paroxetine --target--> HTR2C (5-hydroxytryptamine receptor 2C); HTR2C --associated with--> fibromyalgia (evidence score 0.38, 7 records); mechanism: not recorded
+  [G5] paroxetine --target--> HTR3A (5-hydroxytryptamine receptor 3A); HTR3A --associated with--> fibromyalgia (evidence score 0.26, 11 records); mechanism: not recorded
+  [G6] paroxetine --target--> HRH1 (histamine receptor H1); HRH1 --associated with--> fibromyalgia (evidence score 0.26, 1 records); mechanism: not recorded
+  [G7] paroxetine --target--> DRD2 (dopamine receptor D2); DRD2 --associated with--> fibromyalgia (evidence score 0.11, 8 records); mechanism: not recorded
+  [G8] paroxetine --target--> ADRB2 (adrenoceptor beta 2); ADRB2 --associated with--> fibromyalgia (evidence score 0.10, 6 records); mechanism: not recorded
+
+########## ROW 9  MONDO_0018906__CHEMBL483254 C3  type=gene_disease
+DRUG=panobinostat  DISEASE=follicular lymphoma
+CLAIM: HDAC6 is associated with follicular lymphoma.
+CITED: ['G1']  REASON: graph: HDAC6 associated with disease [G1]
+  [G1] panobinostat --inhibitor--> HDAC6 (histone deacetylase 6); HDAC6 --associated with--> follicular lymphoma (evidence score 0.11, 7 records); mechanism: Histone deacetylase inhibitor
+  [G2] panobinostat --inhibitor--> HDAC1 (histone deacetylase 1); HDAC1 --associated with--> follicular lymphoma (evidence score 0.11, 6 records); mechanism: Histone deacetylase inhibitor
+  [G3] panobinostat --inhibitor--> HDAC3 (histone deacetylase 3); HDAC3 --associated with--> follicular lymphoma (evidence score 0.11, 6 records); mechanism: Histone deacetylase inhibitor
+  [G4] panobinostat --inhibitor--> HDAC2 (histone deacetylase 2); HDAC2 --associated with--> follicular lymphoma (evidence score 0.11, 6 records); mechanism: Histone deacetylase inhibitor
+  [G5] panobinostat --inhibitor--> HDAC9 (histone deacetylase 9); HDAC9 --associated with--> follicular lymphoma (evidence score 0.11, 11 records); mechanism: Histone deacetylase inhibitor
+  [G6] panobinostat --inhibitor--> HDAC8 (histone deacetylase 8); HDAC8 --associated with--> follicular lymphoma (evidence score 0.10, 5 records); mechanism: Histone deacetylase inhibitor
+  [G7] panobinostat --inhibitor--> HDAC11 (histone deacetylase 11); HDAC11 --associated with--> follicular lymphoma (evidence score 0.10, 5 records); mechanism: Histone deacetylase inhibitor
+  [G8] panobinostat --inhibitor--> HDAC7 (histone deacetylase 7); HDAC7 --associated with--> follicular lymphoma (evidence score 0.10, 4 records); mechanism: Histone deacetylase inhibitor
+
+########## ROW 10  EFO_0000373__CHEMBL1064 C6  type=hypothesis
+DRUG=simvastatin  DISEASE=congestive heart failure
+CLAIM: Simvastatin may improve survival and cardiac function in patients with congestive heart failure through eNOS-dependent mechanisms.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 16844920
+PMID 16844920: Low-dose simvastatin improves survival and ventricular function via eNOS in congestive heart failure.
+QUOTE: Low-dose simvastatin improves survival and ventricular function via eNOS in congestive heart failure.
+JUDGE: 5 direct studies judged separately: benefit in PMID 16844920; limited in PMID 15202610
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/16844920/]
+  [G1] simvastatin --inhibitor--> HMGCR (3-hydroxy-3-methylglutaryl-CoA reductase); HMGCR --associated with--> congestive heart failure (evidence score 0.60, 66 records); mechanism: HMG-CoA reductase inhibitor
+
+########## ROW 11  MONDO_0005090__CHEMBL573 C1  type=drug_gene
+DRUG=niacin  DISEASE=schizophrenia
+CLAIM: Niacin is an enzyme of CYP2D6.
+CITED: ['G1']  REASON: graph: drug enzyme CYP2D6 [G1]
+  [G1] niacin --enzyme--> CYP2D6 (cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)); CYP2D6 --associated with--> schizophrenia (evidence score 0.22, 129 records); mechanism: not recorded
+  [G2] niacin --enzyme--> CYP2E1 (cytochrome P450 family 2 subfamily E member 1); CYP2E1 --associated with--> schizophrenia (evidence score 0.05, 7 records); mechanism: not recorded
+
+########## ROW 12  EFO_0000764__CHEMBL413 C4  type=gene_disease
+DRUG=sirolimus  DISEASE=HIV infection
+CLAIM: CYP3A5 is associated with HIV infection.
+CITED: ['G2']  REASON: graph: CYP3A5 associated with disease [G2]
+  [G1] sirolimus --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> HIV infection (evidence score 0.61, 469 records); mechanism: not recorded
+  [G2] sirolimus --enzyme--> CYP3A5 (cytochrome P450 family 3 subfamily A member 5); CYP3A5 --associated with--> HIV infection (evidence score 0.61, 441 records); mechanism: not recorded
+  [G3] sirolimus --enzyme--> CYP3A7 (cytochrome P450 family 3 subfamily A member 7); CYP3A7 --associated with--> HIV infection (evidence score 0.61, 437 records); mechanism: not recorded
+  [G4] sirolimus --target--> FGF2 (fibroblast growth factor 2); FGF2 --associated with--> HIV infection (evidence score 0.08, 36 records); mechanism: not recorded
+
+########## ROW 13  EFO_0000224__CHEMBL2108989 C1  type=literature
+DRUG=asparaginase  DISEASE=acute promyelocytic leukemia
+CLAIM: asparaginase treatment induced a hypofibrinolytic state in acute leukemia, and prior to chemotherapy there seemed to be little to no change in fibrinolysis.
+CITED: ['P1']  REASON: supported by PMID 34058766
+PMID 34058766: Altered Fibrinolysis in Hematological Malignances.
+QUOTE: L-asparaginase treatment induced a hypofibrinolytic state, and prior to chemotherapy there seemed to be little to no change in fibrinolysis.
+JUDGE: directly states the claim
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/34058766/]
+
+########## ROW 14  EFO_0000503__CHEMBL2105717 C1  type=drug_gene
+DRUG=cabozantinib  DISEASE=gastric adenocarcinoma
+CLAIM: Cabozantinib inhibits KDR.
+CITED: ['G1']  REASON: graph: drug inhibitor KDR [G1]
+  [G1] cabozantinib --inhibitor--> KDR (kinase insert domain receptor); KDR --associated with--> gastric adenocarcinoma (evidence score 0.49, 49 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G2] cabozantinib --inhibitor--> MET (MET proto-oncogene, receptor tyrosine kinase); MET --associated with--> gastric adenocarcinoma (evidence score 0.41, 67 records); mechanism: Hepatocyte growth factor recep [text incomplete in source]
+  [G3] cabozantinib --target--> RET (ret proto-oncogene); RET --associated with--> gastric adenocarcinoma (evidence score 0.35, 6 records); mechanism: not recorded
+  [G4] cabozantinib --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> gastric adenocarcinoma (evidence score 0.21, 2 records); mechanism: not recorded
+
+########## ROW 15  EFO_1001901__CHEMBL11359 C2  type=literature
+DRUG=cisplatin  DISEASE=neuroendocrine neoplasm
+CLAIM: Substituting carboplatin for cisplatin or irinotecan for etoposide is considered an alternative first-line regimen.
+CITED: ['P1']  REASON: supported by PMID 28161703
+PMID 28161703: Neuroendocrine Cancer, Therapeutic Strategies in G3 Cancers.
+QUOTE: Substituting carboplatin for cisplatin or irinotecan for etoposide is considered alternative first-line regimen.
+JUDGE: directly states the claim
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/28161703/]
+
+########## ROW 16  EFO_1000637__CHEMBL778 C4  type=literature
+DRUG=dexmedetomidine  DISEASE=acute respiratory distress syndrome
+CLAIM: Dexmedetomidine may have a role in weaning for agitated patients in acute respiratory distress syndrome, though further investigation is needed.
+CITED: ['P1']  REASON: supported by PMID 39526693
+PMID 39526693: Management of sedation during weaning from mechanical ventilation.
+QUOTE: Dexmedetomidine may have a role in weaning for agitated patients.
+JUDGE: abstract states potential role for dexmedetomidine in weaning agitated patients in ARDS
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/39526693/]
+  [G1] dexmedetomidine --agonist--> ADRA2B (adrenoceptor alpha 2B); ADRA2B --associated with--> acute respiratory distress syndrome (evidence score 0.30, 12 records); mechanism: Adrenergic receptor alpha-2 ag [text incomplete in source]
+  [G2] dexmedetomidine --agonist--> ADRA2A (adrenoceptor alpha 2A); ADRA2A --associated with--> acute respiratory distress syndrome (evidence score 0.29, 3 records); mechanism: Adrenergic receptor alpha-2 ag [text incomplete in source]
+  [G3] dexmedetomidine --agonist--> ADRA2C (adrenoceptor alpha 2C); ADRA2C --associated with--> acute respiratory distress syndrome (evidence score 0.29, 3 records); mechanism: Adrenergic receptor alpha-2 ag [text incomplete in source]
+
+########## ROW 17  EFO_0000403__CHEMBL2141296 C4  type=literature
+DRUG=ixazomib  DISEASE=diffuse large B-cell lymphoma
+CLAIM: Ixazomib exhibits anti-tumor activities in diffuse large B-cell lymphoma cell lines and primary samples, and in a double hit lymphoma xenotransplant mouse model.
+CITED: ['P1']  REASON: supported by PMID 29416618
+PMID 29416618: Preclinical efficacy and biological effects of the oral proteasome inhibitor ixazomib in diffuse large B-cell lymphoma.
+QUOTE: We demonstrated that ixazomib exhibited anti-tumor activities in 28 representative DLBCL cell lines, 10 primary DLBCL samples, and a DHL xenotransplant mouse model, at clinically achievable drug concentrations.
+JUDGE: Directly states the claim's content.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/29416618/]
+  [G1] ixazomib --inhibitor--> PSMB5 (proteasome 20S subunit beta 5); PSMB5 --associated with--> diffuse large B-cell lymphoma (evidence score 0.30, 24 records); mechanism: 26S proteasome inhibitor
+  [G2] ixazomib --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> diffuse large B-cell lymphoma (evidence score 0.18, 1 records); mechanism: not recorded
+
+########## ROW 18  EFO_0001358__CHEMBL580 C3  type=gene_disease
+DRUG=lorazepam  DISEASE=post-traumatic stress disorder
+CLAIM: GABRA6 is associated with post-traumatic stress disorder.
+CITED: ['G1']  REASON: graph: GABRA6 associated with disease [G1]
+  [G1] lorazepam --positive allosteric modulator--> GABRA6 (gamma-aminobutyric acid type A receptor subunit alpha6); GABRA6 --associated with--> post-traumatic stress disorder (evidence score 0.12, 4 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G2] lorazepam --positive allosteric modulator--> GABRA2 (gamma-aminobutyric acid type A receptor subunit alpha2); GABRA2 --associated with--> post-traumatic stress disorder (evidence score 0.12, 15 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G3] lorazepam --positive allosteric modulator--> GABRA5 (gamma-aminobutyric acid type A receptor subunit alpha5); GABRA5 --associated with--> post-traumatic stress disorder (evidence score 0.12, 11 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G4] lorazepam --positive allosteric modulator--> GABRA3 (gamma-aminobutyric acid type A receptor subunit alpha3); GABRA3 --associated with--> post-traumatic stress disorder (evidence score 0.11, 10 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G5] lorazepam --positive allosteric modulator--> GABRA1 (gamma-aminobutyric acid type A receptor subunit alpha1); GABRA1 --associated with--> post-traumatic stress disorder (evidence score 0.11, 10 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G6] lorazepam --positive allosteric modulator--> GABRG2 (gamma-aminobutyric acid type A receptor subunit gamma2); GABRG2 --associated with--> post-traumatic stress disorder (evidence score 0.11, 10 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G7] lorazepam --positive allosteric modulator--> GABRG1 (gamma-aminobutyric acid type A receptor subunit gamma1); GABRG1 --associated with--> post-traumatic stress disorder (evidence score 0.11, 10 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G8] lorazepam --positive allosteric modulator--> GABRG3 (gamma-aminobutyric acid type A receptor subunit gamma3); GABRG3 --associated with--> post-traumatic stress disorder (evidence score 0.11, 10 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+
+########## ROW 19  EFO_0000503__CHEMBL225072 C5  type=literature
+DRUG=pemetrexed  DISEASE=gastric adenocarcinoma
+CLAIM: Pemetrexed and carboplatin were effective in treating synchronous lung and gastric cancers.
+CITED: ['P2']  REASON: supported by PMID 22938085
+PMID 22938085: Synchronous lung and gastric cancers successfully treated with carboplatin and pemetrexed: a case report.
+QUOTE: She had been treated with carboplatin and pemetrexed as a first-line chemotherapy for lung cancer, and had achieved partial responses for both lung and gastric cancers.
+JUDGE: The abstract reports partial responses for both lung and gastric cancers.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/22938085/]
+  [G1] pemetrexed --inhibitor--> TYMS (thymidylate synthetase); TYMS --associated with--> gastric adenocarcinoma (evidence score 0.52, 51 records); mechanism: Thymidylate synthase inhibitor
+  [G2] pemetrexed --target--> ATIC (5-aminoimidazole-4-carboxamide ribonucleotide formyltransferase/IMP cyclohydrolase); ATIC --associated with--> gastric adenocarcinoma (evidence score 0.22, 3 records); mechanism: not recorded
+
+########## ROW 20  MONDO_0008315__CHEMBL34259 C4  type=gene_disease
+DRUG=methotrexate  DISEASE=prostate cancer
+CLAIM: ABCC4 is associated with prostate cancer.
+CITED: ['G2']  REASON: graph: ABCC4 associated with disease [G2]
+  [G1] methotrexate --enzyme--> ATIC (5-aminoimidazole-4-carboxamide ribonucleotide formyltransferase/IMP cyclohydrolase); ATIC --associated with--> prostate cancer (evidence score 0.23, 2 records); mechanism: not recorded
+  [G2] methotrexate --transporter--> ABCC4 (ATP binding cassette subfamily C member 4 (PEL blood group)); ABCC4 --associated with--> prostate cancer (evidence score 0.19, 39 records); mechanism: not recorded
+  [G3] methotrexate --enzyme--> MTHFR (methylenetetrahydrofolate reductase); MTHFR --associated with--> prostate cancer (evidence score 0.16, 50 records); mechanism: not recorded
+  [G4] methotrexate --enzyme--> TYMS (thymidylate synthetase); TYMS --associated with--> prostate cancer (evidence score 0.13, 47 records); mechanism: not recorded
+  [G5] methotrexate --inhibitor--> DHFR (dihydrofolate reductase); DHFR --associated with--> prostate cancer (evidence score 0.10, 6 records); mechanism: Dihydrofolate reductase inhibi [text incomplete in source]
+  [G6] methotrexate --transporter--> ABCC1 (ATP binding cassette subfamily C member 1 (ABCC1 blood group)); ABCC1 --associated with--> prostate cancer (evidence score 0.08, 46 records); mechanism: not recorded
+  [G7] methotrexate --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> prostate cancer (evidence score 0.06, 85 records); mechanism: not recorded
+  [G8] methotrexate --enzyme--> GGH (gamma-glutamyl hydrolase); GGH --associated with--> prostate cancer (evidence score 0.05, 60 records); mechanism: not recorded
+
+########## ROW 21  EFO_1001465__CHEMBL1201577 C3  type=mechanism
+DRUG=cetuximab  DISEASE=gliosarcoma
+CLAIM: Cetuximab inhibits EGFR by partially occluding the ligand binding region on domain III and sterically preventing the receptor from adopting the extended conformation required for dimerization.
+CITED: ['P3']  REASON: supported by PMID 15837620
+PMID 15837620: Structural basis for inhibition of the epidermal growth factor receptor by cetuximab.
+QUOTE: Cetuximab interacts exclusively with domain III of sEGFR, partially occluding the ligand binding region on this domain and sterically preventing the receptor from adopting the extended conformation required for dimerization.
+JUDGE: The abstract directly states the mechanism by which cetuximab inhibits EGFR, supporting the claim.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/15837620/]
+  [G1] cetuximab --inhibitor--> EGFR (epidermal growth factor receptor); EGFR --associated with--> gliosarcoma (evidence score 0.42, 53 records); mechanism: Epidermal growth factor recept [text incomplete in source]
+
+########## ROW 22  EFO_0000373__CHEMBL1144 C3  type=literature
+DRUG=pravastatin  DISEASE=congestive heart failure
+CLAIM: Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction and is useful for secondary prevention of myocardial infarction in Japanese patients.
+CITED: ['P5']  REASON: supported by PMID 14711183
+PMID 14711183: Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction.
+QUOTE: Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction.
+JUDGE: directly states the claim
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/14711183/]
+  [G1] pravastatin --inhibitor--> HMGCR (3-hydroxy-3-methylglutaryl-CoA reductase); HMGCR --associated with--> congestive heart failure (evidence score 0.60, 66 records); mechanism: HMG-CoA reductase inhibitor
+  [G2] pravastatin --transporter--> SLC22A8 (solute carrier family 22 member 8); SLC22A8 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: not recorded
+  [G3] pravastatin --transporter--> SLC22A11 (solute carrier family 22 member 11); SLC22A11 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: not recorded
+  [G4] pravastatin --transporter--> SLC22A6 (solute carrier family 22 member 6); SLC22A6 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: not recorded
+
+########## ROW 23  MONDO_0010679__CHEMBL600 C1  type=literature
+DRUG=acetylcysteine  DISEASE=Duchenne muscular dystrophy
+CLAIM: Acetylcysteine ameliorates skeletal muscle pathophysiology in Duchenne muscular dystrophy mouse models.
+CITED: ['P4', 'P5']  REASON: supported by PMID 18258657
+PMID 18258657: N-Acetylcysteine ameliorates skeletal muscle pathophysiology in mdx mice.
+QUOTE: Duchenne muscular dystrophy (DMD) is a severe degenerative muscle disease caused by a mutation in the gene encoding dystrophin, a protein linking the cytoskeleton to the extracellular matrix.
+JUDGE: The abstract directly states the amelioration of skeletal muscle pathophysiology in Duchenne muscular dystrophy mouse models through N-acetylcysteine treatment.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/18258657/]
+
+########## ROW 24  EFO_0000544__CHEMBL9 C3  type=drug_gene
+DRUG=norfloxacin  DISEASE=infection
+CLAIM: Norfloxacin is a transporter that interacts with SLC22A6.
+CITED: ['G2']  REASON: graph: drug transporter SLC22A6 [G2]
+  [G1] norfloxacin --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> infection (evidence score 0.55, 72 records); mechanism: not recorded
+  [G2] norfloxacin --transporter--> SLC22A6 (solute carrier family 22 member 6); SLC22A6 --associated with--> infection (evidence score 0.27, 3 records); mechanism: not recorded
+
+########## ROW 25  EFO_0001073__CHEMBL600 C3  type=gene_disease
+DRUG=acetylcysteine  DISEASE=obesity
+CLAIM: GRIN2A is associated with obesity.
+CITED: ['G1', 'G3', 'G5', 'P6', 'P7', 'P10']  REASON: graph: GRIN2A associated with disease [G1]
+  [G1] acetylcysteine --target--> GRIN2A (glutamate ionotropic receptor NMDA type subunit 2A); GRIN2A --associated with--> obesity (evidence score 0.33, 4 records); mechanism: not recorded
+  [G2] acetylcysteine --target--> GRIN2D (glutamate ionotropic receptor NMDA type subunit 2D); GRIN2D --associated with--> obesity (evidence score 0.33, 3 records); mechanism: not recorded
+  [G3] acetylcysteine --target--> GRIN1 (glutamate ionotropic receptor NMDA type subunit 1); GRIN1 --associated with--> obesity (evidence score 0.33, 3 records); mechanism: not recorded
+  [G4] acetylcysteine --target--> GRIN3A (glutamate ionotropic receptor NMDA type subunit 3A); GRIN3A --associated with--> obesity (evidence score 0.33, 3 records); mechanism: not recorded
+  [G5] acetylcysteine --target--> GRIN2B (glutamate ionotropic receptor NMDA type subunit 2B); GRIN2B --associated with--> obesity (evidence score 0.33, 3 records); mechanism: not recorded
+  [G6] acetylcysteine --transporter--> SLC22A6 (solute carrier family 22 member 6); SLC22A6 --associated with--> obesity (evidence score 0.27, 2 records); mechanism: not recorded
+
+########## ROW 26  EFO_0000373__CHEMBL25 C1  type=drug_gene
+DRUG=aspirin  DISEASE=congestive heart failure
+CLAIM: Aspirin targets PRKAG2.
+CITED: ['G1']  REASON: graph: drug target PRKAG2 [G1]
+  [G1] aspirin --target--> PRKAG2 (protein kinase AMP-activated non-catalytic subunit gamma 2); PRKAG2 --associated with--> congestive heart failure (evidence score 0.12, 1 records); mechanism: not recorded
+  [G2] aspirin --target--> EDNRA (endothelin receptor type A); EDNRA --associated with--> congestive heart failure (evidence score 0.10, 6 records); mechanism: not recorded
+  [G3] aspirin --transporter--> SLC22A8 (solute carrier family 22 member 8); SLC22A8 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: not recorded
+  [G4] aspirin --transporter--> SLC22A6 (solute carrier family 22 member 6); SLC22A6 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: not recorded
+
+########## ROW 27  MONDO_0018076__CHEMBL1434 C5  type=literature
+DRUG=minocycline  DISEASE=tuberculosis
+CLAIM: Minocycline has been used in the treatment of tuberculosis, including in a patient with atypical mycobacterium infection.
+CITED: ['P3']  REASON: supported by PMID 39624561
+PMID 39624561: Atypical Mycobacterium Skin Infection in a Heart Transplant Patient.
+QUOTE: Azithromycin, minocycline, rifabutin, and high-dose ethambutol were effective in clearing the skin and lung lesions.
+JUDGE: The abstract directly states the effectiveness of minocycline in treating atypical mycobacterium infection.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/39624561/]
+  [G1] minocycline --target--> MAPK3 (mitogen-activated protein kinase 3); MAPK3 --associated with--> tuberculosis (evidence score 0.38, 7 records); mechanism: not recorded
+  [G2] minocycline --target--> MAPK1 (mitogen-activated protein kinase 1); MAPK1 --associated with--> tuberculosis (evidence score 0.38, 25 records); mechanism: not recorded
+  [G3] minocycline --target--> MMP9 (matrix metallopeptidase 9); MMP9 --associated with--> tuberculosis (evidence score 0.11, 126 records); mechanism: not recorded
+  [G4] minocycline --target--> VEGFA (vascular endothelial growth factor A); VEGFA --associated with--> tuberculosis (evidence score 0.11, 150 records); mechanism: not recorded
+  [G5] minocycline --target--> IL1B (interleukin 1 beta); IL1B --associated with--> tuberculosis (evidence score 0.06, 371 records); mechanism: not recorded
+
+########## ROW 28  MONDO_0019004__CHEMBL3989514 C3  type=mechanism
+DRUG=irinotecan  DISEASE=kidney Wilms tumor
+CLAIM: Irinotecan acts as a DNA topoisomerase I inhibitor.
+CITED: ['G1']  REASON: matches recorded mechanism (100% overlap)
+  [G1] irinotecan --inhibitor--> TOP1 (DNA topoisomerase I); TOP1 --associated with--> kidney Wilms tumor (evidence score 0.07, 1 records); mechanism: DNA topoisomerase I inhibitor
+
+########## ROW 29  EFO_0008528__CHEMBL521686 C6  type=hypothesis
+DRUG=olaparib  DISEASE=urothelial carcinoma
+CLAIM: Olaparib may be effective in treating urothelial carcinoma, especially in tumors with homologous recombination repair deficiencies.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 37507072
+PMID 37507072: Dynamic viral integration patterns actively participate in the progression of BK polyomavirus-associated diseases after renal transplantation.
+QUOTE: Olaparib showed an antitumor activity dose-response effect in the tumor organoids without BRCA1/2 genes mutation.
+JUDGE: 5 direct studies judged separately: benefit in PMID 37507072; limited in PMID 40488739
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/37507072/]
+  [G1] olaparib --inhibitor--> PARP1 (poly(ADP-ribose) polymerase 1); PARP1 --associated with--> urothelial carcinoma (evidence score 0.10, 27 records); mechanism: PARP 1, 2 and 3 inhibitor
+  [G2] olaparib --inhibitor--> PARP2 (poly(ADP-ribose) polymerase 2); PARP2 --associated with--> urothelial carcinoma (evidence score 0.10, 4 records); mechanism: PARP 1, 2 and 3 inhibitor
+
+########## ROW 30  EFO_0000319__CHEMBL1200402 C3  type=gene_disease
+DRUG=amlodipine  DISEASE=cardiovascular disease
+CLAIM: CACNA1C is associated with cardiovascular disease with an evidence score of 0.90.
+CITED: ['G1']  REASON: graph: CACNA1C associated with disease [G1]
+  [G1] amlodipine --blocker--> CACNA1C (calcium voltage-gated channel subunit alpha1 C); CACNA1C --associated with--> cardiovascular disease (evidence score 0.90, 2745 records); mechanism: Voltage-gated L-type calcium c [text incomplete in source]
+  [G2] amlodipine --blocker--> CACNA1D (calcium voltage-gated channel subunit alpha1 D); CACNA1D --associated with--> cardiovascular disease (evidence score 0.88, 1217 records); mechanism: Voltage-gated L-type calcium c [text incomplete in source]
+  [G3] amlodipine --blocker--> CACNA1F (calcium voltage-gated channel subunit alpha1 F); CACNA1F --associated with--> cardiovascular disease (evidence score 0.63, 952 records); mechanism: Voltage-gated L-type calcium c [text incomplete in source]
+  [G4] amlodipine --blocker--> CACNA1S (calcium voltage-gated channel subunit alpha1 S); CACNA1S --associated with--> cardiovascular disease (evidence score 0.62, 951 records); mechanism: Voltage-gated L-type calcium c [text incomplete in source]
+
+########## ROW 31  EFO_0001073__CHEMBL46 C1  type=drug_gene
+DRUG=ondansetron  DISEASE=obesity
+CLAIM: Ondansetron targets HTR1A.
+CITED: ['G1']  REASON: graph: drug target HTR1A [G1]
+  [G1] ondansetron --target--> HTR1A (5-hydroxytryptamine receptor 1A); HTR1A --associated with--> obesity (evidence score 0.45, 2 records); mechanism: not recorded
+  [G2] ondansetron --target--> OPRM1 (opioid receptor mu 1); OPRM1 --associated with--> obesity (evidence score 0.41, 28 records); mechanism: not recorded
+  [G3] ondansetron --target--> HTR1B (5-hydroxytryptamine receptor 1B); HTR1B --associated with--> obesity (evidence score 0.38, 3 records); mechanism: not recorded
+  [G4] ondansetron --target--> HTR4 (5-hydroxytryptamine receptor 4); HTR4 --associated with--> obesity (evidence score 0.37, 1 records); mechanism: not recorded
+  [G5] ondansetron --antagonist--> HTR3A (5-hydroxytryptamine receptor 3A); HTR3A --associated with--> obesity (evidence score 0.37, 1 records); mechanism: Serotonin 3a (5-HT3a) receptor [text incomplete in source]
+
+########## ROW 32  EFO_0000309__CHEMBL487253 C2  type=literature
+DRUG=bendamustine  DISEASE=Burkitts lymphoma
+CLAIM: In-vivo pharmacokinetics showed the oral bioavailability of bendamustine in mice to be 51.4%. The novel oral bendamustine agent tested exhibits good oral bioavailability and systemic exposure for in-vivo antitumor efficacy comparable to IV bendamustine.
+CITED: ['P2', 'P3']  REASON: supported by PMID 38878208
+PMID 38878208: Comparable efficacy of oral bendamustine versus intravenous administration in treating hematologic malignancies.
+QUOTE: In-vivo pharmacokinetics showed the oral bioavailability of bendamustine in mice to be 51.4%. The novel oral bendamustine agent tested exhibits good oral bioavailability and systemic exposure for in-vivo antitumor efficacy comparable to IV bendamustine.
+JUDGE: The abstract directly states the claim's content.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/38878208/]
+
+########## ROW 33  MONDO_0008903__CHEMBL1679 C2  type=literature
+DRUG=leucovorin  DISEASE=lung cancer
+CLAIM: Leucovorin is used in combination with edatrexate in the treatment of non-small cell lung cancer.
+CITED: ['P4']  REASON: supported by PMID 8422595
+PMID 8422595: Edatrexate, an antifolate with antitumor activity: a review.
+QUOTE: In phase I and II trials, activity has been seen against non-small-cell lung cancer, breast cancer, non-Hodgkin's lymphoma, and cancer of the head and neck.
+JUDGE: The abstract directly states the activity of edatrexate against non-small cell lung cancer.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/8422595/]
+
+########## ROW 34  EFO_0000565__CHEMBL1200485 C3  type=gene_disease
+DRUG=sorafenib  DISEASE=leukemia
+CLAIM: FLT3 is associated with leukemia.
+CITED: ['G1', 'P1']  REASON: graph: FLT3 associated with disease [G1]
+  [G1] sorafenib --inhibitor--> FLT3 (fms related receptor tyrosine kinase 3); FLT3 --associated with--> leukemia (evidence score 0.85, 8900 records); mechanism: Tyrosine-protein kinase recept [text incomplete in source]
+  [G2] sorafenib --inhibitor--> KIT (KIT proto-oncogene, receptor tyrosine kinase); KIT --associated with--> leukemia (evidence score 0.83, 3319 records); mechanism: Stem cell growth factor recept [text incomplete in source]
+  [G3] sorafenib --inhibitor--> PDGFRB (platelet derived growth factor receptor beta); PDGFRB --associated with--> leukemia (evidence score 0.78, 1105 records); mechanism: Platelet-derived growth factor [text incomplete in source]
+  [G4] sorafenib --inhibitor--> BRAF (B-Raf proto-oncogene, serine/threonine kinase); BRAF --associated with--> leukemia (evidence score 0.70, 628 records); mechanism: Serine/threonine-protein kinas [text incomplete in source]
+  [G5] sorafenib --inhibitor--> KDR (kinase insert domain receptor); KDR --associated with--> leukemia (evidence score 0.69, 429 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G6] sorafenib --inhibitor--> FLT4 (fms related receptor tyrosine kinase 4); FLT4 --associated with--> leukemia (evidence score 0.53, 153 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G7] sorafenib --inhibitor--> RET (ret proto-oncogene); RET --associated with--> leukemia (evidence score 0.52, 221 records); mechanism: Tyrosine-protein kinase recept [text incomplete in source]
+  [G8] sorafenib --inhibitor--> RAF1 (Raf-1 proto-oncogene, serine/threonine kinase); RAF1 --associated with--> leukemia (evidence score 0.49, 391 records); mechanism: Serine/threonine-protein kinas [text incomplete in source]
+
+########## ROW 35  EFO_0003756__CHEMBL655 C1  type=drug_gene
+DRUG=midazolam  DISEASE=autism spectrum disorder
+CLAIM: Midazolam is a positive allosteric modulator of GABRB3.
+CITED: ['G1']  REASON: graph: drug positive allosteric modulator GABRB3 [G1]
+  [G1] midazolam --positive allosteric modulator--> GABRB3 (gamma-aminobutyric acid type A receptor subunit beta3); GABRB3 --associated with--> autism spectrum disorder (evidence score 0.12, 36 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G2] midazolam --positive allosteric modulator--> GABRB2 (gamma-aminobutyric acid type A receptor subunit beta2); GABRB2 --associated with--> autism spectrum disorder (evidence score 0.11, 4 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G3] midazolam --positive allosteric modulator--> GABRG2 (gamma-aminobutyric acid type A receptor subunit gamma2); GABRG2 --associated with--> autism spectrum disorder (evidence score 0.11, 7 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G4] midazolam --positive allosteric modulator--> GABRA3 (gamma-aminobutyric acid type A receptor subunit alpha3); GABRA3 --associated with--> autism spectrum disorder (evidence score 0.11, 4 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G5] midazolam --positive allosteric modulator--> GABRD (gamma-aminobutyric acid type A receptor subunit delta); GABRD --associated with--> autism spectrum disorder (evidence score 0.10, 8 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G6] midazolam --positive allosteric modulator--> GABRA2 (gamma-aminobutyric acid type A receptor subunit alpha2); GABRA2 --associated with--> autism spectrum disorder (evidence score 0.10, 4 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G7] midazolam --positive allosteric modulator--> GABRB1 (gamma-aminobutyric acid type A receptor subunit beta1); GABRB1 --associated with--> autism spectrum disorder (evidence score 0.10, 3 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G8] midazolam --positive allosteric modulator--> GABRG3 (gamma-aminobutyric acid type A receptor subunit gamma3); GABRG3 --associated with--> autism spectrum disorder (evidence score 0.09, 9 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+
+########## ROW 36  EFO_1000984__CHEMBL225072 C2  type=gene_disease
+DRUG=pemetrexed  DISEASE=inflammatory breast carcinoma
+CLAIM: TYMS is associated with inflammatory breast carcinoma with an evidence score of 0.28.
+CITED: ['G1']  REASON: graph: TYMS associated with disease [G1]
+  [G1] pemetrexed --inhibitor--> TYMS (thymidylate synthetase); TYMS --associated with--> inflammatory breast carcinoma (evidence score 0.28, 3 records); mechanism: Thymidylate synthase inhibitor
+
+########## ROW 37  EFO_0000574__CHEMBL160 C2  type=gene_disease
+DRUG=cyclosporine  DISEASE=lymphoma
+CLAIM: PPIA is associated with lymphoma.
+CITED: ['G1']  REASON: graph: PPIA associated with disease [G1]
+  [G1] cyclosporine --modulator--> PPIA (peptidylprolyl isomerase A); PPIA --associated with--> lymphoma (evidence score 0.43, 103 records); mechanism: Cyclophilin A modulator
+  [G2] cyclosporine --transporter--> ABCB1 (ATP binding cassette subfamily B member 1); ABCB1 --associated with--> lymphoma (evidence score 0.36, 840 records); mechanism: not recorded
+  [G3] cyclosporine --transporter--> ABCG2 (ATP binding cassette subfamily G member 2 (JR blood group)); ABCG2 --associated with--> lymphoma (evidence score 0.10, 209 records); mechanism: not recorded
+  [G4] cyclosporine --transporter--> ABCC2 (ATP binding cassette subfamily C member 2); ABCC2 --associated with--> lymphoma (evidence score 0.08, 41 records); mechanism: not recorded
+  [G5] cyclosporine --target--> CAMLG (calcium modulating ligand); CAMLG --associated with--> lymphoma (evidence score 0.07, 7 records); mechanism: not recorded
+  [G6] cyclosporine --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> lymphoma (evidence score 0.05, 64 records); mechanism: not recorded
+
+########## ROW 38  MONDO_0007254__CHEMBL526 C5  type=literature
+DRUG=propofol  DISEASE=breast cancer
+CLAIM: Propofol may be repurposed for breast cancer therapy through promoting apoptosis and arresting cell cycle.
+CITED: ['P5']  REASON: supported by PMID 39364744
+PMID 39364744: Repurposing propofol for breast cancer therapy through promoting apoptosis and arresting cell cycle.
+QUOTE: Breast cancer is the most prevalent cancer among women worldwide, characterized by a high mortality rate and propensity for metastasis.
+JUDGE: The abstract directly supports the claim by stating that propofol promotes apoptosis and arrests the cell cycle in breast cancer cells, which aligns with the claim.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/39364744/]
+  [G1] propofol --target--> SCN4A (sodium voltage-gated channel alpha subunit 4); SCN4A --associated with--> breast cancer (evidence score 0.47, 29 records); mechanism: not recorded
+  [G2] propofol --target--> SCN2A (sodium voltage-gated channel alpha subunit 2); SCN2A --associated with--> breast cancer (evidence score 0.46, 16 records); mechanism: not recorded
+  [G3] propofol --transporter--> ABCB1 (ATP binding cassette subfamily B member 1); ABCB1 --associated with--> breast cancer (evidence score 0.34, 1299 records); mechanism: not recorded
+  [G4] propofol --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> breast cancer (evidence score 0.28, 48 records); mechanism: not recorded
+  [G5] propofol --carrier--> ALB (albumin); ALB --associated with--> breast cancer (evidence score 0.27, 1204 records); mechanism: not recorded
+  [G6] propofol --positive allosteric modulator--> GABRA3 (gamma-aminobutyric acid type A receptor subunit alpha3); GABRA3 --associated with--> breast cancer (evidence score 0.14, 26 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G7] propofol --positive allosteric modulator--> GABRG2 (gamma-aminobutyric acid type A receptor subunit gamma2); GABRG2 --associated with--> breast cancer (evidence score 0.13, 7 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G8] propofol --positive allosteric modulator--> GABRA1 (gamma-aminobutyric acid type A receptor subunit alpha1); GABRA1 --associated with--> breast cancer (evidence score 0.13, 7 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+
+########## ROW 39  EFO_0000544__CHEMBL196 C3  type=literature
+DRUG=ascorbic acid  DISEASE=infection
+CLAIM: Vitamin C, a form of ascorbic acid, contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system.
+CITED: ['P1']  REASON: supported by PMID 29099763
+PMID 29099763: Vitamin C and Immune Function.
+QUOTE: Vitamin C contributes to immune defense by supporting various cellular functions of both the innate and adaptive immune system.
+JUDGE: directly states the claim
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/29099763/]
+  [G1] ascorbic acid --carrier--> ALB (albumin); ALB --associated with--> infection (evidence score 0.09, 2374 records); mechanism: not recorded
+  [G2] ascorbic acid --transporter--> SLC2A1 (solute carrier family 2 member 1); SLC2A1 --associated with--> infection (evidence score 0.05, 133 records); mechanism: not recorded
+
+########## ROW 40  MONDO_0013730__CHEMBL160 C1  type=drug_gene
+DRUG=cyclosporine  DISEASE=graft versus host disease
+CLAIM: Cyclosporine modulates PPIA, a peptidylprolyl isomerase.
+CITED: ['G1']  REASON: graph: drug modulator PPIA [G1]
+  [G1] cyclosporine --modulator--> PPIA (peptidylprolyl isomerase A); PPIA --associated with--> graft versus host disease (evidence score 0.40, 25 records); mechanism: Cyclophilin A modulator
+
+########## ROW 41  EFO_0003833__CHEMBL554 C4  type=gene_disease
+DRUG=lapatinib  DISEASE=brain neoplasm
+CLAIM: ERBB2 is associated with brain neoplasm.
+CITED: ['G2']  REASON: graph: ERBB2 associated with disease [G2]
+  [G1] lapatinib --inhibitor--> EGFR (epidermal growth factor receptor); EGFR --associated with--> brain neoplasm (evidence score 0.52, 856 records); mechanism: Epidermal growth factor recept [text incomplete in source]
+  [G2] lapatinib --inhibitor--> ERBB2 (erb-b2 receptor tyrosine kinase 2); ERBB2 --associated with--> brain neoplasm (evidence score 0.36, 233 records); mechanism: Receptor protein-tyrosine kina [text incomplete in source]
+  [G3] lapatinib --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> brain neoplasm (evidence score 0.23, 3 records); mechanism: not recorded
+
+########## ROW 42  MONDO_0008903__CHEMBL25 C4  type=literature
+DRUG=aspirin  DISEASE=lung cancer
+CLAIM: Aspirin use is suggested for most patients with essential thrombocythemia to lower thrombosis risk, which is associated with lung cancer.
+CITED: ['P1']  REASON: supported by PMID 39869325
+PMID 39869325: Essential Thrombocythemia: A Review.
+QUOTE: Use of aspirin (81-100 mg/d) is suggested for most patients with essential thrombocythemia to lower thrombosis risk.
+JUDGE: Directly states the use of aspirin for essential thrombocythemia to lower thrombosis risk.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/39869325/]
+  [G1] aspirin --target--> TP53 (tumor protein p53); TP53 --associated with--> lung cancer (evidence score 0.83, 10356 records); mechanism: not recorded
+  [G2] aspirin --target--> MAPK1 (mitogen-activated protein kinase 1); MAPK1 --associated with--> lung cancer (evidence score 0.52, 2643 records); mechanism: not recorded
+  [G3] aspirin --target--> CCND1 (cyclin D1); CCND1 --associated with--> lung cancer (evidence score 0.51, 1185 records); mechanism: not recorded
+  [G4] aspirin --target--> MYC (MYC proto-oncogene, bHLH transcription factor); MYC --associated with--> lung cancer (evidence score 0.47, 2480 records); mechanism: not recorded
+  [G5] aspirin --target--> IKBKB (inhibitor of nuclear factor kappa B kinase subunit beta); IKBKB --associated with--> lung cancer (evidence score 0.45, 89 records); mechanism: not recorded
+  [G6] aspirin --target--> MAPK3 (mitogen-activated protein kinase 3); MAPK3 --associated with--> lung cancer (evidence score 0.43, 851 records); mechanism: not recorded
+  [G7] aspirin --inhibitor--> PTGS2 (prostaglandin-endoperoxide synthase 2); PTGS2 --associated with--> lung cancer (evidence score 0.40, 1367 records); mechanism: Cyclooxygenase inhibitor
+  [G8] aspirin --transporter--> ABCB1 (ATP binding cassette subfamily B member 1); ABCB1 --associated with--> lung cancer (evidence score 0.38, 666 records); mechanism: not recorded
+
+########## ROW 43  EFO_0000673__CHEMBL189963 C5  type=literature
+DRUG=palbociclib  DISEASE=prostate adenocarcinoma
+CLAIM: Palbociclib was efficacious in both luminal A and luminal B tumors.
+CITED: ['P10']  REASON: supported by PMID 30807234
+PMID 30807234: Cyclin E1 Expression and Palbociclib Efficacy in Previously Treated Hormone Receptor-Positive Metastatic Breast Cancer.
+QUOTE: Palbociclib was efficacious in both luminal A and luminal B tumors.
+JUDGE: directly states the claim
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/30807234/]
+  [G1] palbociclib --inhibitor--> CDK6 (cyclin dependent kinase 6); CDK6 --associated with--> prostate adenocarcinoma (evidence score 0.38, 5 records); mechanism: CDK6/cyclin D1 inhibitor
+  [G2] palbociclib --inhibitor--> CDK4 (cyclin dependent kinase 4); CDK4 --associated with--> prostate adenocarcinoma (evidence score 0.29, 7 records); mechanism: Cyclin-dependent kinase 4/cycl [text incomplete in source]
+  [G3] palbociclib --inhibitor--> CCND1 (cyclin D1); CCND1 --associated with--> prostate adenocarcinoma (evidence score 0.28, 18 records); mechanism: CDK6/cyclin D1 inhibitor; Cyclin-dependent kinase 4/cycl [text incomplete in source]
+
+########## ROW 44  EFO_0000519__CHEMBL1614701 C3  type=gene_disease
+DRUG=selumetinib  DISEASE=glioblastoma multiforme
+CLAIM: MAP2K1 is associated with glioblastoma multiforme.
+CITED: ['G1']  REASON: graph: MAP2K1 associated with disease [G1]
+  [G1] selumetinib --inhibitor--> MAP2K1 (mitogen-activated protein kinase kinase 1); MAP2K1 --associated with--> glioblastoma multiforme (evidence score 0.37, 56 records); mechanism: Dual specificity mitogen-activ; Dual specificity mitogen-activ [text incomplete in source]
+  [G2] selumetinib --inhibitor--> MAP2K2 (mitogen-activated protein kinase kinase 2); MAP2K2 --associated with--> glioblastoma multiforme (evidence score 0.28, 2 records); mechanism: Dual specificity mitogen-activ; Dual specificity mitogen-activ [text incomplete in source]
+  [G3] selumetinib --enzyme--> CYP2C8 (cytochrome P450 family 2 subfamily C member 8); CYP2C8 --associated with--> glioblastoma multiforme (evidence score 0.23, 7 records); mechanism: not recorded
+  [G4] selumetinib --enzyme--> CYP3A5 (cytochrome P450 family 3 subfamily A member 5); CYP3A5 --associated with--> glioblastoma multiforme (evidence score 0.20, 6 records); mechanism: not recorded
+  [G5] selumetinib --enzyme--> CYP2E1 (cytochrome P450 family 2 subfamily E member 1); CYP2E1 --associated with--> glioblastoma multiforme (evidence score 0.19, 7 records); mechanism: not recorded
+  [G6] selumetinib --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> glioblastoma multiforme (evidence score 0.19, 12 records); mechanism: not recorded
+  [G7] selumetinib --enzyme--> CYP1A2 (cytochrome P450 family 1 subfamily A member 2); CYP1A2 --associated with--> glioblastoma multiforme (evidence score 0.18, 5 records); mechanism: not recorded
+  [G8] selumetinib --enzyme--> CYP2C19 (cytochrome P450 family 2 subfamily C member 19); CYP2C19 --associated with--> glioblastoma multiforme (evidence score 0.18, 5 records); mechanism: not recorded
+
+########## ROW 45  MONDO_0018906__CHEMBL483254 C1  type=drug_gene
+DRUG=panobinostat  DISEASE=follicular lymphoma
+CLAIM: Panobinostat inhibits HDAC6.
+CITED: ['G1']  REASON: graph: drug inhibitor HDAC6 [G1]
+  [G1] panobinostat --inhibitor--> HDAC6 (histone deacetylase 6); HDAC6 --associated with--> follicular lymphoma (evidence score 0.11, 7 records); mechanism: Histone deacetylase inhibitor
+  [G2] panobinostat --inhibitor--> HDAC1 (histone deacetylase 1); HDAC1 --associated with--> follicular lymphoma (evidence score 0.11, 6 records); mechanism: Histone deacetylase inhibitor
+  [G3] panobinostat --inhibitor--> HDAC3 (histone deacetylase 3); HDAC3 --associated with--> follicular lymphoma (evidence score 0.11, 6 records); mechanism: Histone deacetylase inhibitor
+  [G4] panobinostat --inhibitor--> HDAC2 (histone deacetylase 2); HDAC2 --associated with--> follicular lymphoma (evidence score 0.11, 6 records); mechanism: Histone deacetylase inhibitor
+  [G5] panobinostat --inhibitor--> HDAC9 (histone deacetylase 9); HDAC9 --associated with--> follicular lymphoma (evidence score 0.11, 11 records); mechanism: Histone deacetylase inhibitor
+  [G6] panobinostat --inhibitor--> HDAC8 (histone deacetylase 8); HDAC8 --associated with--> follicular lymphoma (evidence score 0.10, 5 records); mechanism: Histone deacetylase inhibitor
+  [G7] panobinostat --inhibitor--> HDAC11 (histone deacetylase 11); HDAC11 --associated with--> follicular lymphoma (evidence score 0.10, 5 records); mechanism: Histone deacetylase inhibitor
+  [G8] panobinostat --inhibitor--> HDAC7 (histone deacetylase 7); HDAC7 --associated with--> follicular lymphoma (evidence score 0.10, 4 records); mechanism: Histone deacetylase inhibitor
+
+########## ROW 46  EFO_0000681__CHEMBL3188267 C1  type=drug_gene
+DRUG=capmatinib  DISEASE=renal cell carcinoma
+CLAIM: Capmatinib inhibits MET (proto-oncogene, receptor tyrosine kinase).
+CITED: ['G1']  REASON: graph: drug inhibitor MET [G1]
+  [G1] capmatinib --inhibitor--> MET (MET proto-oncogene, receptor tyrosine kinase); MET --associated with--> renal cell carcinoma (evidence score 0.88, 4527 records); mechanism: Hepatocyte growth factor recep [text incomplete in source]
+  [G2] capmatinib --transporter--> ABCB1 (ATP binding cassette subfamily B member 1); ABCB1 --associated with--> renal cell carcinoma (evidence score 0.10, 119 records); mechanism: not recorded
+  [G3] capmatinib --enzyme--> AOX1 (aldehyde oxidase 1); AOX1 --associated with--> renal cell carcinoma (evidence score 0.08, 11 records); mechanism: not recorded
+  [G4] capmatinib --transporter--> ABCG2 (ATP binding cassette subfamily G member 2 (JR blood group)); ABCG2 --associated with--> renal cell carcinoma (evidence score 0.07, 50 records); mechanism: not recorded
+
+########## ROW 47  EFO_0005854__CHEMBL1200961 C3  type=literature
+DRUG=brompheniramine  DISEASE=allergic rhinitis
+CLAIM: Brompheniramine was significantly better than loratadine and placebo in treating allergic rhinitis symptoms.
+CITED: ['P1']  REASON: supported by PMID 9590467
+PMID 9590467: Brompheniramine, loratadine, and placebo in allergic rhinitis: a placebo-controlled comparative clinical trial.
+QUOTE: Brompheniramine was significantly better than loratadine and placebo for both sets of summed symptom scores and all three global assessments.
+JUDGE: The abstract directly states that brompheniramine was significantly better than loratadine and placebo in treating allergic rhinitis symptoms.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/9590467/]
+  [G1] brompheniramine --antagonist--> HRH1 (histamine receptor H1); HRH1 --associated with--> allergic rhinitis (evidence score 0.62, 594 records); mechanism: Histamine H1 receptor antagoni [text incomplete in source]
+
+########## ROW 48  EFO_0000514__CHEMBL359744 C2  type=gene_disease
+DRUG=doxorubicin  DISEASE=germ cell tumor
+CLAIM: TOP2A is associated with germ cell tumor.
+CITED: ['G1']  REASON: graph: TOP2A associated with disease [G1]
+  [G1] doxorubicin --inhibitor--> TOP2A (DNA topoisomerase II alpha); TOP2A --associated with--> germ cell tumor (evidence score 0.42, 34 records); mechanism: DNA topoisomerase II alpha inh [text incomplete in source]
+
+########## ROW 49  MONDO_0008315__CHEMBL1201129 C1  type=drug_gene
+DRUG=decitabine  DISEASE=prostate cancer
+CLAIM: Decitabine inhibits DNMT3B.
+CITED: ['G2']  REASON: graph: drug inhibitor DNMT3A [G2]
+  [G1] decitabine --target--> DNMT3B (DNA methyltransferase 3 beta); DNMT3B --associated with--> prostate cancer (evidence score 0.38, 59 records); mechanism: not recorded
+  [G2] decitabine --inhibitor--> DNMT3A (DNA methyltransferase 3 alpha); DNMT3A --associated with--> prostate cancer (evidence score 0.38, 58 records); mechanism: DNA (cytosine-5)-methyltransfe [text incomplete in source]
+  [G3] decitabine --inhibitor--> DNMT1 (DNA methyltransferase 1); DNMT1 --associated with--> prostate cancer (evidence score 0.12, 169 records); mechanism: DNA (cytosine-5)-methyltransfe [text incomplete in source]
+
+########## ROW 50  EFO_0000384__CHEMBL160 C1  type=drug_gene
+DRUG=cyclosporine  DISEASE=Crohn's disease
+CLAIM: Cyclosporine targets PPIF.
+CITED: ['G1']  REASON: graph: drug target PPIF [G1]
+  [G1] cyclosporine --target--> PPIF (peptidylprolyl isomerase F); PPIF --associated with--> Crohn's disease (evidence score 0.24, 11 records); mechanism: not recorded
+  [G2] cyclosporine --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> Crohn's disease (evidence score 0.07, 17 records); mechanism: not recorded
+  [G3] cyclosporine --transporter--> SLC10A2 (solute carrier family 10 member 2); SLC10A2 --associated with--> Crohn's disease (evidence score 0.07, 16 records); mechanism: not recorded
+
+########## ROW 51  MONDO_0010679__CHEMBL1487 C4  type=literature
+DRUG=atorvastatin  DISEASE=Duchenne muscular dystrophy
+CLAIM: Atorvastatin is associated with a reduced risk of developing bullous pemphigoid, a condition not directly linked to Duchenne muscular dystrophy.
+CITED: ['P2']  REASON: supported by PMID 40613611
+PMID 40613611: Exploration of Drugs Associated With the Development of Bullous Pemphigoid: A Nationwide Study.
+QUOTE: conversely, several anti-inflammatory medications, including meloxicam and celecoxib and lipid-lowering agents, such as rosuvastatin and atorvastatin, have been found to lower the risk of DABP.
+JUDGE: The abstract directly states that atorvastatin lowers the risk of DABP.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/40613611/]
+  [G1] atorvastatin --target--> DPP4 (dipeptidyl peptidase 4); DPP4 --associated with--> Duchenne muscular dystrophy (evidence score 0.06, 1 records); mechanism: not recorded
+
+########## ROW 52  EFO_0000373__CHEMBL1431 C1  type=drug_gene
+DRUG=metformin  DISEASE=congestive heart failure
+CLAIM: Metformin inhibits NDUFA5, a subunit of mitochondrial complex I.
+CITED: ['G1']  REASON: graph: drug inhibitor NDUFA5 [G1]
+  [G1] metformin --inhibitor--> NDUFA5 (NADH:ubiquinone oxidoreductase subunit A5); NDUFA5 --associated with--> congestive heart failure (evidence score 0.08, 2 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G2] metformin --inhibitor--> NDUFAB1 (NADH:ubiquinone oxidoreductase subunit AB1); NDUFAB1 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G3] metformin --inhibitor--> NDUFS1 (NADH:ubiquinone oxidoreductase core subunit S1); NDUFS1 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G4] metformin --inhibitor--> NDUFB4 (NADH:ubiquinone oxidoreductase subunit B4); NDUFB4 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G5] metformin --inhibitor--> NDUFB2 (NADH:ubiquinone oxidoreductase subunit B2); NDUFB2 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G6] metformin --inhibitor--> NDUFB7 (NADH:ubiquinone oxidoreductase subunit B7); NDUFB7 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G7] metformin --inhibitor--> NDUFC1 (NADH:ubiquinone oxidoreductase subunit C1); NDUFC1 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G8] metformin --inhibitor--> NDUFS8 (NADH:ubiquinone oxidoreductase core subunit S8); NDUFS8 --associated with--> congestive heart failure (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+
+########## ROW 53  EFO_0000708__CHEMBL1431 C2  type=drug_gene
+DRUG=metformin  DISEASE=squamous cell lung carcinoma
+CLAIM: Metformin is a transporter of SLC22A1.
+CITED: ['G2']  REASON: graph: drug transporter SLC22A1 [G2]
+  [G1] metformin --transporter--> SLC22A2 (solute carrier family 22 member 2); SLC22A2 --associated with--> squamous cell lung carcinoma (evidence score 0.13, 2 records); mechanism: not recorded
+  [G2] metformin --transporter--> SLC22A1 (solute carrier family 22 member 1); SLC22A1 --associated with--> squamous cell lung carcinoma (evidence score 0.13, 2 records); mechanism: not recorded
+  [G3] metformin --inhibitor--> NDUFA8 (NADH:ubiquinone oxidoreductase subunit A8); NDUFA8 --associated with--> squamous cell lung carcinoma (evidence score 0.08, 3 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G4] metformin --inhibitor--> NDUFAB1 (NADH:ubiquinone oxidoreductase subunit AB1); NDUFAB1 --associated with--> squamous cell lung carcinoma (evidence score 0.07, 2 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G5] metformin --inhibitor--> NDUFA3 (NADH:ubiquinone oxidoreductase subunit A3); NDUFA3 --associated with--> squamous cell lung carcinoma (evidence score 0.07, 2 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G6] metformin --inhibitor--> NDUFB1 (NADH:ubiquinone oxidoreductase subunit B1); NDUFB1 --associated with--> squamous cell lung carcinoma (evidence score 0.07, 2 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G7] metformin --inhibitor--> NDUFS1 (NADH:ubiquinone oxidoreductase core subunit S1); NDUFS1 --associated with--> squamous cell lung carcinoma (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+  [G8] metformin --inhibitor--> NDUFB4 (NADH:ubiquinone oxidoreductase subunit B4); NDUFB4 --associated with--> squamous cell lung carcinoma (evidence score 0.07, 1 records); mechanism: Mitochondrial complex I (NADH [text incomplete in source]
+
+########## ROW 54  MONDO_0005041__CHEMBL428647 C1  type=drug_gene
+DRUG=paclitaxel  DISEASE=glaucoma
+CLAIM: Paclitaxel inhibits the enzyme CYP1B1.
+CITED: ['G1']  REASON: graph: drug enzyme CYP1B1 [G1]
+  [G1] paclitaxel --enzyme--> CYP1B1 (cytochrome P450 family 1 subfamily B member 1); CYP1B1 --associated with--> glaucoma (evidence score 0.82, 1141 records); mechanism: not recorded
+  [G2] paclitaxel --target--> MAPT (microtubule associated protein tau); MAPT --associated with--> glaucoma (evidence score 0.22, 95 records); mechanism: not recorded
+
+########## ROW 55  MONDO_0007254__CHEMBL1289926 C1  type=drug_gene
+DRUG=axitinib  DISEASE=breast cancer
+CLAIM: Axitinib inhibits KDR.
+CITED: ['G1']  REASON: graph: drug inhibitor KDR [G1]
+  [G1] axitinib --inhibitor--> KDR (kinase insert domain receptor); KDR --associated with--> breast cancer (evidence score 0.57, 1067 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G2] axitinib --inhibitor--> FLT4 (fms related receptor tyrosine kinase 4); FLT4 --associated with--> breast cancer (evidence score 0.54, 273 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G3] axitinib --inhibitor--> FLT1 (fms related receptor tyrosine kinase 1); FLT1 --associated with--> breast cancer (evidence score 0.43, 380 records); mechanism: Vascular endothelial growth fa [text incomplete in source]
+  [G4] axitinib --transporter--> ABCB1 (ATP binding cassette subfamily B member 1); ABCB1 --associated with--> breast cancer (evidence score 0.34, 1299 records); mechanism: not recorded
+  [G5] axitinib --enzyme--> CYP2C19 (cytochrome P450 family 2 subfamily C member 19); CYP2C19 --associated with--> breast cancer (evidence score 0.10, 87 records); mechanism: not recorded
+  [G6] axitinib --enzyme--> UGT1A1 (UDP glucuronosyltransferase family 1 member A1); UGT1A1 --associated with--> breast cancer (evidence score 0.10, 51 records); mechanism: not recorded
+  [G7] axitinib --enzyme--> CYP1A2 (cytochrome P450 family 1 subfamily A member 2); CYP1A2 --associated with--> breast cancer (evidence score 0.10, 82 records); mechanism: not recorded
+  [G8] axitinib --enzyme--> CYP3A4 (cytochrome P450 family 3 subfamily A member 4); CYP3A4 --associated with--> breast cancer (evidence score 0.07, 164 records); mechanism: not recorded
+
+########## ROW 56  EFO_1001465__CHEMBL53463 C5  type=hypothesis
+DRUG=doxorubicin  DISEASE=gliosarcoma
+CLAIM: Doxorubicin may be effective in treating gliosarcoma due to its inhibition of TOP2A, a gene associated with gliosarcoma.
+CITED: []  REASON: published evidence of benefit in this disease: PMID 16312042
+PMID 16312042: Local delivery of doxorubicin for the treatment of malignant brain tumors in rats.
+QUOTE: Doxorubicin, when delivered locally, is an effective monotherapeutic agent against experimental intracranial glioma.
+JUDGE: 5 direct studies judged separately: benefit in PMID 16312042; limited in PMID 12464259, 9279878
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/16312042/]
+  [G1] doxorubicin --inhibitor--> TOP2A (DNA topoisomerase II alpha); TOP2A --associated with--> gliosarcoma (evidence score 0.09, 3 records); mechanism: DNA topoisomerase II alpha inh [text incomplete in source]
+
+########## ROW 57  EFO_0003860__CHEMBL4297843 C4  type=literature
+DRUG=toripalimab  DISEASE=pancreatic neoplasm
+CLAIM: Toripalimab plus chemotherapy significantly increased the proportion of pathological complete response in locally advanced gastric or gastro-esophageal junction cancer, suggesting its potential in treating solid tumors including pancreatic neoplasm.
+CITED: ['P2']  REASON: supported by PMID 38167937
+PMID 38167937: Perioperative toripalimab and chemotherapy in locally advanced gastric or gastro-esophageal junction cancer: a randomized phase 2 trial.
+QUOTE: The results showed that patients in the toripalimab plus chemotherapy group achieved a higher proportion of TRG 0/1 than those in the chemotherapy group (44.4% (24 of 54, 95% confidence interval (CI): 30.9%-58.6%) versus 20.4% (11 of 54, 95% CI: 10.6%-33.5%)), and the risk difference of TRG 0/1 between toripalimab plus chemotherapy group and chemotherapy group was 22.7% (95% CI: 5.8%-39.6%; P = 0.009), meeting a prespecified endpoint.
+JUDGE: The abstract directly states the higher proportion of pathological complete response in the toripalimab plus chemotherapy group.
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/38167937/]
+  [G1] toripalimab --antagonist--> PDCD1 (programmed cell death 1); PDCD1 --associated with--> pancreatic neoplasm (evidence score 0.38, 510 records); mechanism: Programmed cell death protein [text incomplete in source]
+
+########## ROW 58  MONDO_0002009__CHEMBL1201293 C2  type=gene_disease
+DRUG=acamprosate  DISEASE=major depressive disorder
+CLAIM: GABRA1 is associated with major depressive disorder.
+CITED: ['G1']  REASON: graph: GABRA1 associated with disease [G1]
+  [G1] acamprosate --positive modulator--> GABRA1 (gamma-aminobutyric acid type A receptor subunit alpha1); GABRA1 --associated with--> major depressive disorder (evidence score 0.69, 142 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G2] acamprosate --antagonist--> GRIN2A (glutamate ionotropic receptor NMDA type subunit 2A); GRIN2A --associated with--> major depressive disorder (evidence score 0.66, 121 records); mechanism: Glutamate [NMDA] receptor anta [text incomplete in source]
+  [G3] acamprosate --positive modulator--> GABRG2 (gamma-aminobutyric acid type A receptor subunit gamma2); GABRG2 --associated with--> major depressive disorder (evidence score 0.62, 139 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G4] acamprosate --positive modulator--> GABRA2 (gamma-aminobutyric acid type A receptor subunit alpha2); GABRA2 --associated with--> major depressive disorder (evidence score 0.61, 139 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G5] acamprosate --positive modulator--> GABRG3 (gamma-aminobutyric acid type A receptor subunit gamma3); GABRG3 --associated with--> major depressive disorder (evidence score 0.61, 136 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G6] acamprosate --positive modulator--> GABRA5 (gamma-aminobutyric acid type A receptor subunit alpha5); GABRA5 --associated with--> major depressive disorder (evidence score 0.61, 140 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G7] acamprosate --positive modulator--> GABRA3 (gamma-aminobutyric acid type A receptor subunit alpha3); GABRA3 --associated with--> major depressive disorder (evidence score 0.61, 139 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+  [G8] acamprosate --positive modulator--> GABRG1 (gamma-aminobutyric acid type A receptor subunit gamma1); GABRG1 --associated with--> major depressive disorder (evidence score 0.60, 135 records); mechanism: GABA-A receptor; anion channel [text incomplete in source]
+
+########## ROW 59  MONDO_0001056__CHEMBL3833373 C2  type=gene_disease
+DRUG=avelumab  DISEASE=gastric cancer
+CLAIM: CD274 is associated with gastric cancer.
+CITED: ['G1', 'P1', 'P2', 'P3', 'P6', 'P7']  REASON: graph: CD274 associated with disease [G1]
+  [G1] avelumab --other--> CD274 (CD274 molecule); CD274 --associated with--> gastric cancer (evidence score 0.49, 2020 records); mechanism: Programmed cell death 1 ligand [text incomplete in source]
+
+########## ROW 60  EFO_0005681__CHEMBL161 C1  type=literature
+DRUG=ceftriaxone  DISEASE=Staphylococcus aureus infection
+CLAIM: Ceftriaxone was initiated after both knees were aspirated by the orthopedic surgeon.
+CITED: ['P5']  REASON: supported by PMID 41040756
+PMID 41040756: Rapid Diagnosis of Group A Streptococcal Septic Arthritis of the Knees in the Emergency Department Using Point-of-Care Gram Staining of the Synovial Fluid.
+QUOTE: Ceftriaxone was subsequently initiated after both knees were aspirated by the orthopedic surgeon, since beta-lactams are generally more effective than vancomycin against Streptococcus.
+JUDGE: directly states the initiation of ceftriaxone after knee aspiration
+ABSTRACT: [not in the local PubMed cache; read it at https://pubmed.ncbi.nlm.nih.gov/41040756/]

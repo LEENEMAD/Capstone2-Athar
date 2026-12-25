@@ -666,3 +666,28 @@ def test_recheck_downgrades_an_invented_figure_when_the_abstract_is_there():
                                   counts) is True
     assert record["claims"][0]["status"] == "partially_supported"
     assert counts["downgraded: figure absent from the abstract"] == 1
+
+
+def test_audit_pack_block_shows_the_abstract_or_says_it_is_missing(tmp_path):
+    """The reviewer must never be left guessing whether an abstract exists."""
+    from src.phase5 import audit_pack, evidence as ev
+    pack = ev.build_evidence_pack(pick())
+    record = {"drug_name": "capmatinib", "disease_name": "lung cancer",
+              "claims": [{"id": "C1", "evidence": ["P1"],
+                          "literature_check": {"detail": "states it directly"}}],
+              "literature": [_paper("1", "Capmatinib in lung cancer", "")]}
+    row = {"candidate_id": "D__X", "claim_id": "C1", "type": "literature",
+           "claim": "A claim.", "reason": "supported by PMID 1", "pmid": "1",
+           "quote": "Capmatinib was given."}
+
+    uncached = audit_pack.block(1, row, record, pack, tmp_path)
+    assert "https://pubmed.ncbi.nlm.nih.gov/1/" in uncached
+    assert "JUDGE: states it directly" in uncached
+    assert any(line.startswith("  [G") for line in uncached.splitlines())
+
+    (tmp_path / "papers").mkdir()
+    (tmp_path / "papers" / "1.json").write_text(
+        json.dumps({"pmid": "1", "abstract": "Capmatinib was given to 69 patients."}),
+        encoding="utf-8")
+    cached = audit_pack.block(1, row, record, pack, tmp_path)
+    assert "ABSTRACT: Capmatinib was given to 69 patients." in cached
