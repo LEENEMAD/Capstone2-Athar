@@ -499,6 +499,35 @@ def test_plus_joined_to_the_drug_is_still_a_combination():
     assert verify.combination_evidence("", before, "ixabepilone")
 
 
+def test_hyphen_in_a_drug_name_is_not_a_combination_product():
+    """A hyphen often carries a modifier or a chemical prefix, not a second drug.
+
+    Every title below is cited by a paper in the saved Phase 5 records."""
+    for drug, title in [
+        ("docetaxel", "PTOV1 promotes docetaxel-resistance and survival of prostate tumours."),
+        ("imiquimod", "Imiquimod-induced psoriasis-like skin inflammation in mice."),
+        ("bevacizumab", "Bevacizumab-containing regimens for children with refractory tumors."),
+        ("doxycycline", "Doxycycline-loaded coaxial nanofiber coating of titanium implants."),
+        ("gentamicin", "3D-Printed Gentamicin-Releasing Composite Prevents Fracture Infection."),
+        ("acetylcysteine", "Protective influences of N-acetylcysteine against depression."),
+        ("azacitidine", "Treatment with 5-azacitidine delays growth of glioblastoma xenografts."),
+        ("paclitaxel", "Phase II Trial of Gemcitabine and Nab-Paclitaxel for Osteosarcoma."),
+        ("digoxin", "Hypertension and a digoxin-like substance in the plasma of patients."),
+    ]:
+        assert verify.combination_evidence("", _paper("1", title, ""), drug) is None, drug
+
+
+def test_two_drug_names_joined_are_still_a_combination_product():
+    """A second real agent on the other side of the hyphen or slash still counts."""
+    for drug, title in [
+        ("sulfamethoxazole", "Drug therapy reviews: trimethoprim-sulfamethoxazole."),
+        ("simvastatin", "Simvastatin-fluconazole causing rhabdomyolysis."),
+        ("tegafur", "Significance of uracil/tegafur for preventing recurrence."),
+    ]:
+        assert "combination product" in (
+            verify.combination_evidence("", _paper("1", title, ""), drug) or ""), drug
+
+
 def test_off_target_quote_is_discarded():
     """A true sentence that names neither subject nor object is not evidence."""
     # With no subject or object recorded there is nothing to check, so the

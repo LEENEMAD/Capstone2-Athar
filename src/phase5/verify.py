@@ -200,6 +200,31 @@ COMBINATION_MARKER = re.compile(
 # markers (CD20+, Gabra6+) and plain words (Global+Local). The sign counts only
 # where it joins this drug to another agent, which combination_evidence checks.
 DRUG_PLUS = r"\b{name}\s*\+|\+\s*{name}\b"
+# A hyphen next to a drug name usually carries a modifier ("docetaxel-resistance",
+# "imiquimod-induced", "bevacizumab-containing") or a chemical prefix
+# ("N-acetylcysteine", "5-azacitidine", "nab-paclitaxel"), not a second agent.
+# A slash is kept as a combination marker: "uracil/tegafur".
+HYPHEN_MODIFIERS = frozenset("""
+induced induce inducing resistance resistant refractory sensitive sensitivity
+containing based loaded treated treatment related like mediated releasing
+eluting coated conjugated targeted targeting binding derived dependent deprived
+free naive associated response responsive exposed pretreated primed only alone
+group arm era type class rich poor positive negative low high receptor
+adrenergic dose doses day days week weeks month months year years
+""".split())
+HYPHEN_PREFIXES = frozenset("""
+nab non anti pre post co dd meta para ortho alpha beta gamma delta cis trans
+levo dextro peg micro nano high low multi
+""".split())
+
+
+def _hyphen_names_second_agent(left: str, right: str) -> bool:
+    """True when a hyphenated neighbour looks like another drug, not a modifier."""
+    if right and (right in HYPHEN_MODIFIERS or len(right) < 4 or right.isdigit()):
+        return False
+    if left and (left in HYPHEN_PREFIXES or len(left) < 4 or left.isdigit()):
+        return False
+    return bool(left or right)
 # "atenolol/propranolol compared with ..." lists alternatives, it is not a
 # combination product, so comparison sentences are skipped.
 COMPARISON_MARKER = re.compile(r"\b(compared with|compared to|versus|vs\.?|rather than|instead of)\b",
@@ -227,7 +252,10 @@ def combination_evidence(quote: str, paper: dict, drug: str) -> str | None:
         if COMPARISON_MARKER.search(sentence):
             continue
         # A multi-drug product: the drug name joined to others by / or -
-        if re.search(rf"\w+[/-]\s*{name}\b|\b{name}\s*[/-]\w+", sentence.lower()):
+        if re.search(rf"\w+/\s*{name}\b|\b{name}\s*/\w+", sentence.lower()):
+            return "the source describes a combination product containing this drug"
+        hyphen = re.search(rf"(\w+)-{name}\b|\b{name}-(\w+)", sentence.lower())
+        if hyphen and _hyphen_names_second_agent(hyphen.group(1) or "", hyphen.group(2) or ""):
             return "the source describes a combination product containing this drug"
         # "ixabepilone + bevacizumab": the plus must touch the drug itself.
         if re.search(DRUG_PLUS.format(name=name), sentence.lower()):
