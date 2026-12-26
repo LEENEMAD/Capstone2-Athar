@@ -4,7 +4,7 @@
  "disease_name": "bacterial disease",
  "drug_id": "CHEMBL1200735",
  "drug_name": "moxifloxacin",
- "explanation": "Moxifloxacin is recommended in patients with epididymo-orchitis probably due to non-gonococcal organisms. Moxifloxacin can be efficiently used topically in the management of burn wound infections.",
+ "explanation": "Moxifloxacin can be efficiently used topically in the management of burn wound infections.",
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 34009058",
+   "status": "unsupported",
+   "reason": "supported by PMID 34009058; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "34009058",
     "quote": "Ofloxacin or doxycycline is recommended in patients with epididymo-orchitis probably due to non-gonococcal organisms (e.g. negative microscopy for gram-negative intracellular diplococci or no risk factors for gonorrhoea identified).",
     "detail": "The abstract directly states the recommendation for moxifloxacin in patients with epididymo-orchitis due to non-gonococcal organisms."
+   },
+   "recheck": {
+    "off_target_quote": "Ofloxacin or doxycycline is recommended in patients with epididymo-orchitis probably due to non-gonococcal organisms (e.g. negative microscopy for gram-negative intracellular diplococci or no risk factors for gonorrhoea identified)."
    }
   },
   {
@@ -109,6 +112,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C3"
  ],
  "literature": [
@@ -170,12 +174,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.667,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1

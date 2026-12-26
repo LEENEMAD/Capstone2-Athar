@@ -4,7 +4,7 @@
  "disease_name": "mesothelioma",
  "drug_id": "CHEMBL1201567",
  "drug_name": "filgrastim",
- "explanation": "Filgrastim acts as an agonist on CSF3R. CSF3R is associated with mesothelioma. Filgrastim was used in combination with paclitaxel in a phase II study for treating mesothelioma. Paclitaxel showed some activity in treating mesothelioma in the phase II study. Filgrastim, in combination with paclitaxel, may be worth investigating for treating mesothelioma due to its known activity and the association of CSF3R with the disease.",
+ "explanation": "Filgrastim acts as an agonist on CSF3R. CSF3R is associated with mesothelioma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 10416012",
+   "status": "partially_supported",
+   "reason": "supported by PMID 10416012; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "10416012",
     "quote": "Thirty-five patients accrued to this multi-institutional phase II study of paclitaxel given as a 24-hour infusion at 250 mg/m2 every three weeks plus filgrastim (G-CSF) 300 mcg subcutaneously days 3-18.",
     "detail": "The abstract directly states the phase II study involving filgrastim and paclitaxel for mesothelioma."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 10416012",
+   "status": "unsupported",
+   "reason": "supported by PMID 10416012; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "10416012",
     "quote": "There were three (9%) regressions of evaluable disease.",
     "detail": "The abstract reports objective responses in mesothelioma."
+   },
+   "recheck": {
+    "off_target_quote": "There were three (9%) regressions of evaluable disease."
    }
   },
   {
@@ -138,7 +144,11 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -198,19 +208,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.9,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

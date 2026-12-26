@@ -4,7 +4,7 @@
  "disease_name": "systemic lupus erythematosus",
  "drug_id": "CHEMBL1201836",
  "drug_name": "ofatumumab",
- "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with systemic lupus erythematosus. Given the association of MS4A1 with systemic lupus erythematosus and the mechanism of action of ofatumumab, ofatumumab may be effective in treating systemic lupus erythematosus by targeting B cells involved in the disease.",
+ "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with systemic lupus erythematosus.",
  "claims": [
   {
    "id": "C1",
@@ -157,7 +157,8 @@
  ],
  "flagged_claims": [
   "C3",
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -274,7 +275,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -15,7 +15,7 @@ def save(root, path, value):
     target.write_text(json.dumps(value), encoding='utf-8')
 
 
-def setup(root):
+def build_tree(root):
     p4 = [{'disease_id': 'EFO_0000094', 'drug_id': 'CHEMBL1',
            'prediction_rank': 1, 'model_score': 0.2}]
     src = {'candidate_id': 'EFO_0000094__CHEMBL1', 'status': 'ok',
@@ -37,14 +37,14 @@ def setup(root):
 
 
 def test_research_explanation_may_be_legacy_but_published_must_be_supported_only(tmp_path):
-    setup(tmp_path)
+    build_tree(tmp_path)
     report = audit_module.audit(tmp_path)
     assert report['passed_structural_checks']
     assert report['metrics']['phase5_completed'] == 1
 
 
 def test_published_partially_supported_sentence_is_error(tmp_path):
-    src = setup(tmp_path)
+    src = build_tree(tmp_path)
     save(tmp_path, 'ATHAR-web/backend/data/athar_phase5.json', [src])
     report = audit_module.audit(tmp_path)
     assert not report['passed_structural_checks']
@@ -52,7 +52,7 @@ def test_published_partially_supported_sentence_is_error(tmp_path):
 
 
 def test_require_full_phase5_reports_missing_candidates(tmp_path):
-    setup(tmp_path)
+    build_tree(tmp_path)
     phase4_path = tmp_path/'experiments/explanations/athar_explanations.json'
     p4 = json.loads(phase4_path.read_text())
     p4.append({'disease_id': 'EFO_0000094', 'drug_id': 'CHEMBL2',

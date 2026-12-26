@@ -4,7 +4,7 @@
  "disease_name": "Hodgkins lymphoma",
  "drug_id": "CHEMBL3707348",
  "drug_name": "acalabrutinib",
- "explanation": "Acalabrutinib inhibits BTK (Bruton tyrosine kinase). BTK is associated with Hodgkins lymphoma. Acalabrutinib has been used in the treatment of relapsed or refractory mantle cell lymphoma, a subtype of non-Hodgkin's lymphoma.",
+ "explanation": "Acalabrutinib inhibits BTK (Bruton tyrosine kinase). BTK is associated with Hodgkins lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 35732356",
+   "status": "unsupported",
+   "reason": "supported by PMID 35732356; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "35732356",
     "quote": "The patient is tolerating this regimen well, remaining in CR 3 years later.",
     "detail": "The abstract reports a patient in CR for 3 years on acalabrutinib, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "The patient is tolerating this regimen well, remaining in CR 3 years later."
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -259,12 +263,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

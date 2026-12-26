@@ -4,7 +4,7 @@
  "disease_name": "Burkitts lymphoma",
  "drug_id": "CHEMBL803",
  "drug_name": "cytarabine",
- "explanation": "Cytarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. Cytarabine inhibits POLE3, a DNA polymerase epsilon 3, accessory subunit. POLE is associated with Burkitts lymphoma. Liposomal cytarabine is effective and tolerable in the treatment of central nervous system relapse of Burkitt's lymphoma.",
+ "explanation": "Cytarabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. Cytarabine inhibits POLE3, a DNA polymerase epsilon 3, accessory subunit. POLE is associated with Burkitts lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -153,6 +153,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -270,7 +271,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

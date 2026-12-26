@@ -4,7 +4,7 @@
  "disease_name": "pneumonia",
  "drug_id": "CHEMBL474579",
  "drug_name": "cefotetan",
- "explanation": "Cefotetan alone is as effective as triple antibiotics for prophylaxis in primary colorectal cancer patients undergoing elective surgery. Cefotetan may be effective in treating pneumonia, given its efficacy in surgical prophylaxis and its activity against gram-negative rods.",
+ "explanation": "Cefotetan alone is as effective as triple antibiotics for prophylaxis in primary colorectal cancer patients undergoing elective surgery.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,8 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -182,7 +183,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "nasopharyngeal neoplasm",
  "drug_id": "CHEMBL3301587",
  "drug_name": "durvalumab",
- "explanation": "Durvalumab inhibits CD274. CD274 is associated with nasopharyngeal neoplasm. The mechanism of action of durvalumab involves inhibiting the Programmed cell death 1 ligand. Durvalumab shows modest accuracy in predicting immune checkpoint inhibitor response in triple-negative breast cancer.",
+ "explanation": "Durvalumab inhibits CD274. CD274 is associated with nasopharyngeal neoplasm. Durvalumab shows modest accuracy in predicting immune checkpoint inhibitor response in triple-negative breast cancer.",
  "claims": [
   {
    "id": "C1",
@@ -117,6 +117,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C5"
  ],
  "literature": [
@@ -146,7 +147,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

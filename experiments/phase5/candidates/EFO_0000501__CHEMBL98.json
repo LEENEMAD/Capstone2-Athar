@@ -4,7 +4,7 @@
  "disease_name": "follicular thyroid carcinoma",
  "drug_id": "CHEMBL98",
  "drug_name": "vorinostat",
- "explanation": "Vorinostat inhibits HDAC6. Vorinostat inhibits HDAC1. HDAC6 is associated with follicular thyroid carcinoma. Vorinostat is a potent inhibitor of HDAC6.",
+ "explanation": "Vorinostat inhibits HDAC6. Vorinostat inhibits HDAC1. HDAC6 is associated with follicular thyroid carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29945795",
+   "status": "unsupported",
+   "reason": "supported by PMID 29945795; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "29945795",
     "quote": "Inhibition of more than one pathway in a cancer cell with a single molecule could result in better therapies with less complex dosing regimens.",
     "detail": "Abstract directly states that vorinostat is a potent inhibitor of HDAC6."
+   },
+   "recheck": {
+    "off_target_quote": "Inhibition of more than one pathway in a cancer cell with a single molecule could result in better therapies with less complex dosing regimens."
    }
   },
   {
@@ -117,6 +120,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -189,12 +193,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

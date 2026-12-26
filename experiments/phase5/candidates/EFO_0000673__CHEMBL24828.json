@@ -4,7 +4,7 @@
  "disease_name": "prostate adenocarcinoma",
  "drug_id": "CHEMBL24828",
  "drug_name": "vandetanib",
- "explanation": "Vandetanib inhibits ERBB4, which is associated with prostate adenocarcinoma. Vandetanib inhibits SRC, which is associated with prostate adenocarcinoma. Vandetanib exerts activity against oncogenic RET kinase, which is common in medullary and papillary thyroid carcinomas but also associated with prostate adenocarcinoma.",
+ "explanation": "Vandetanib inhibits ERBB4, which is associated with prostate adenocarcinoma. Vandetanib inhibits SRC, which is associated with prostate adenocarcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P9"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 17136225",
+   "status": "partially_supported",
+   "reason": "supported by PMID 17136225; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "17136225",
     "quote": "Furthermore, vandetanib exerts activity against oncogenic RET kinase, the overexpression of which is common in medullary and papillary thyroid carcinomas.",
     "detail": "Directly states vandetanib's activity against oncogenic RET kinase, which is common in medullary and papillary thyroid carcinomas."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -118,6 +121,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -225,7 +229,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -236,7 +240,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 5 of 6 claims (duplicates and per-type limits removed)"
+  "kept 5 of 6 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

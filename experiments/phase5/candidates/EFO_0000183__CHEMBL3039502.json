@@ -4,7 +4,7 @@
  "disease_name": "Hodgkins lymphoma",
  "drug_id": "CHEMBL3039502",
  "drug_name": "duvelisib",
- "explanation": "Duvelisib inhibits PIK3CD. Duvelisib inhibits PIK3CG. PIK3CD is associated with Hodgkins lymphoma. PIK3CG is associated with Hodgkins lymphoma. Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax, which may have implications for Hodgkins lymphoma.",
+ "explanation": "Duvelisib inhibits PIK3CD. Duvelisib inhibits PIK3CG. PIK3CD is associated with Hodgkins lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: PIK3CG associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: PIK3CG associated with disease [G2]; downgraded on recheck: evidence score 0.07 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PIK3CG associated with disease [G2]"
@@ -92,6 +92,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
    }
   },
   {
@@ -125,8 +128,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 28017967",
+   "status": "partially_supported",
+   "reason": "supported by PMID 28017967; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -136,6 +139,9 @@
     "pmid": "28017967",
     "quote": "Duvelisib treatment is associated with altered expression of apoptotic regulators that helps in sensitization of chronic lymphocytic leukemia cells to venetoclax (ABT-199).",
     "detail": "abstract directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -183,7 +189,9 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5",
+  "C6",
   "C7"
  ],
  "literature": [
@@ -291,7 +299,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.714,
+  "support_ratio": 0.571,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -301,7 +309,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

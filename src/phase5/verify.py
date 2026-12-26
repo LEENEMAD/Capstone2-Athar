@@ -152,6 +152,10 @@ def graph_check(claim: dict, pack: dict) -> dict:
             return {"result": "partial", "detail": "disease named differently from the graph"}
         if any(re.search(rf"\b{w}\b", text.lower()) for w in CAUSAL_WORDS):
             return {"result": "partial", "detail": "graph records an association, claim states causation"}
+        thin = weak_gene_disease(gene)
+        if thin:
+            return {"result": "partial",
+                    "detail": f"graph: {gene['symbol']} associated with disease [{gene['id']}], but {thin}"}
         return {"result": "supports", "detail": f"graph: {gene['symbol']} associated with disease [{gene['id']}]"}
 
     if ctype == "mechanism":
@@ -200,6 +204,137 @@ NO_EFFICACY = re.compile(
 
 def reports_benefit(quote: str) -> bool:
     return bool(EFFICACY.search(quote or "")) and not NO_EFFICACY.search(quote or "")
+
+
+# --- Deterministic checks added after the first claim audit (see
+# --- experiments/phase5/audit/). Each one targets a failure the audit found.
+
+# 1. Weak graph links. A gene-disease edge carried by one or two records was
+# accepted as full support, but reviewers rejected most such claims.
+WEAK_EVIDENCE_SCORE = 0.10
+WEAK_EVIDENCE_RECORDS = 3
+
+
+def weak_gene_disease(gene: dict) -> str | None:
+    """Reason the gene-disease edge is too thin to fully support a claim, or None."""
+    score = gene.get("disease_evidence_score") or 0.0
+    records = gene.get("disease_evidence_count") or 0
+    if records < WEAK_EVIDENCE_RECORDS:
+        return f"only {records} supporting record(s) in the graph"
+    if score < WEAK_EVIDENCE_SCORE:
+        return f"evidence score {score:.2f} is below {WEAK_EVIDENCE_SCORE:.2f}"
+    return None
+
+
+# 2. Combination therapy. The judge credited a single drug with the result of a
+# combination ("ixabepilone + bevacizumab", "elexacaftor/tezacaftor/ivacaftor").
+COMBINATION_MARKER = re.compile(
+    r"\b(in combination with|combined with|combination(s)? (with|of|therapy)|combination therapy|"
+    r"co[- ]administ\w*|added to|plus)\b", re.IGNORECASE)
+# A bare '+' is not a combination marker: abstracts carry ions (Na+), cell
+# markers (CD20+, Gabra6+) and plain words (Global+Local). The sign counts only
+# where it joins this drug to another agent, which combination_evidence checks.
+DRUG_PLUS = r"\b{name}\s*\+|\+\s*{name}\b"
+# A hyphen next to a drug name usually carries a modifier ("docetaxel-resistance",
+# "imiquimod-induced", "bevacizumab-containing") or a chemical prefix
+# ("N-acetylcysteine", "5-azacitidine", "nab-paclitaxel"), not a second agent.
+# A slash is kept as a combination marker: "uracil/tegafur".
+HYPHEN_MODIFIERS = frozenset("""
+induced induce inducing resistance resistant refractory sensitive sensitivity
+containing based loaded treated treatment related like mediated releasing
+eluting coated conjugated targeted targeting binding derived dependent deprived
+free naive associated response responsive exposed pretreated primed only alone
+group arm era type class rich poor positive negative low high receptor
+adrenergic dose doses day days week weeks month months year years
+""".split())
+HYPHEN_PREFIXES = frozenset("""
+nab non anti pre post co dd meta para ortho alpha beta gamma delta cis trans
+levo dextro peg micro nano high low multi
+""".split())
+
+
+def _hyphen_names_second_agent(left: str, right: str) -> bool:
+    """True when a hyphenated neighbour looks like another drug, not a modifier."""
+    if right and (right in HYPHEN_MODIFIERS or len(right) < 4 or right.isdigit()):
+        return False
+    if left and (left in HYPHEN_PREFIXES or len(left) < 4 or left.isdigit()):
+        return False
+    return bool(left or right)
+# "atenolol/propranolol compared with ..." lists alternatives, it is not a
+# combination product, so comparison sentences are skipped.
+COMPARISON_MARKER = re.compile(r"\b(compared with|compared to|versus|vs\.?|rather than|instead of)\b",
+                               re.IGNORECASE)
+
+
+def _sentences(text: str) -> list[str]:
+    return [s for s in re.split(r"(?<=[.;!?])\s+", text or "") if s.strip()]
+
+
+def combination_evidence(quote: str, paper: dict, drug: str) -> str | None:
+    """Reason the cited result belongs to a drug combination, not this drug alone.
+
+    Only sentences that name the drug are examined, so an abstract that mentions
+    combinations elsewhere does not penalise a single-drug result."""
+    if not drug:
+        return None
+    name = re.escape(_normalise(drug))
+    if not name:
+        return None
+    for sentence in _sentences(f"{paper.get('title', '')} {paper.get('abstract', '')}") + _sentences(quote):
+        flat = _normalise(sentence)
+        if not re.search(rf"\b{name}\b", flat):
+            continue
+        if COMPARISON_MARKER.search(sentence):
+            continue
+        # A multi-drug product: the drug name joined to others by / or -
+        if re.search(rf"\w+/\s*{name}\b|\b{name}\s*/\w+", sentence.lower()):
+            return "the source describes a combination product containing this drug"
+        hyphen = re.search(rf"(\w+)-{name}\b|\b{name}-(\w+)", sentence.lower())
+        if hyphen and _hyphen_names_second_agent(hyphen.group(1) or "", hyphen.group(2) or ""):
+            return "the source describes a combination product containing this drug"
+        # "ixabepilone + bevacizumab": the plus must touch the drug itself.
+        if re.search(DRUG_PLUS.format(name=name), sentence.lower()):
+            return "the source reports a combination regimen, not this drug alone"
+        if COMBINATION_MARKER.search(sentence):
+            return "the source reports a combination regimen, not this drug alone"
+    return None
+
+
+# 3. Off-target quote. The judge returned a true sentence that did not mention
+# what the claim was about (for example a generic sentence about checkpoint
+# inhibitors offered as proof of a specific drug-disease claim).
+def quote_addresses_claim(claim: dict, quote: str) -> bool:
+    """True when the quote names the claim's subject or its object."""
+    flat = _normalise(quote)
+    if not flat:
+        return False
+    sides = [_normalise(s or "") for s in (claim.get("subject"), claim.get("object"))]
+    if not any(sides):  # nothing to check against: leave the verdict alone
+        return True
+    for term in sides:
+        if not term:
+            continue
+        if term in flat:
+            return True
+        # Allow a partial match on multi-word names ("prostate adenocarcinoma")
+        parts = [p for p in term.split() if len(p) > 3]
+        if parts and all(p in flat for p in parts):
+            return True
+    return False
+
+
+# 4. Invented statistics. A figure in the claim must appear in the source.
+NUMBER = re.compile(r"\d+(?:\.\d+)?\s*%|\b\d+\.\d+\b")
+
+
+def numbers_in_source(claim_text: str, paper: dict) -> str | None:
+    """Reason a figure quoted in the claim is absent from the abstract, or None."""
+    source = f"{paper.get('title', '')} {paper.get('abstract', '')}"
+    source_numbers = {n.replace(" ", "") for n in NUMBER.findall(source)}
+    for raw in NUMBER.findall(claim_text or ""):
+        if raw.replace(" ", "") not in source_numbers:
+            return f"the figure '{raw.strip()}' does not appear in the cited abstract"
+    return None
 
 
 def match_paper(ref: str, papers: list[dict]) -> dict | None:
@@ -253,7 +388,7 @@ def _candidate_sentences(claim: dict, paper: dict, limit: int = 3) -> list[str]:
 
 def _literature_sentence_check(claim: dict, chosen: list[dict],
                                judge: LLMClient, boundary: str | None,
-                               spotlight: bool) -> dict:
+                               spotlight: bool, drug: str = "") -> dict:
     """Experimental conservative sentence-level check for literature claims.
 
     Python owns the exact quotation; the model only judges semantic alignment.
@@ -296,6 +431,19 @@ def _literature_sentence_check(claim: dict, chosen: list[dict],
             result = {"verdict": verdict, "pmid": pmid, "quote": sentence,
                       "detail": str(reply.get("reason", ""))[:300],
                       "method": "verified_source_sentence"}
+            # Apply the deterministic audit checks in both judge modes.
+            if result["verdict"] in ("supports", "partially_supports"):
+                if not quote_addresses_claim(claim, sentence):
+                    rejected.append("source quote does not address the claim")
+                    continue
+                missing = numbers_in_source(claim.get("text", ""), paper)
+                if missing:
+                    result.update(verdict="partially_supports", detail=f"downgraded: {missing}")
+                combination = (None if COMBINATION_MARKER.search(claim.get("text", ""))
+                               else combination_evidence(sentence, paper, drug))
+                if combination and result["verdict"] == "supports":
+                    result.update(verdict="partially_supports", detail=f"downgraded: {combination}")
+                    result["combination_note"] = combination
             result = _combination_attribution_guard(result, claim, paper)
             result = _context_attribution_guard(result, claim, paper)
             return _endpoint_attribution_guard(result, claim, paper)
@@ -498,7 +646,7 @@ def _endpoint_attribution_guard(result: dict, claim: dict, paper: dict) -> dict:
 
 
 def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
-                     boundary: str | None, spotlight: bool) -> dict:
+                     boundary: str | None, spotlight: bool, drug: str = "") -> dict:
     if not papers or judge is None:
         return {"verdict": "no_support", "pmid": None, "quote": "", "detail": "no literature available"}
     chosen = _rank_papers(claim, papers)
@@ -512,7 +660,7 @@ def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
     # Opt-in only: preserve the legacy judge and defense-off evaluation baseline.
     if (claim.get("type") == "literature"
             and os.environ.get("ATHAR_SENTENCE_JUDGE", "0") == "1"):
-        return _literature_sentence_check(claim, chosen, judge, boundary, spotlight)
+        return _literature_sentence_check(claim, chosen, judge, boundary, spotlight, drug)
     system = JUDGE_SYSTEM.format(spotlight_rule=spotlight_rule(boundary, spotlight))
     user = JUDGE_USER.format(claim=claim.get("text", ""), literature=wrap_documents(chosen, boundary, spotlight))
     rejected = []
@@ -545,6 +693,29 @@ def literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
     if rejected:
         result["rejected_quote"] = rejected[0][:300]
         result["detail"] = ("first quote was not exact; accepted on retry. " + result["detail"])[:300]
+
+    # Deterministic checks on an accepted quote (audit follow-up). The quote is
+    # already known to be copied from the abstract; these ask whether it really
+    # supports *this* claim.
+    if verdict in ("supports", "partially_supports") and paper is not None:
+        if not quote_addresses_claim(claim, quote):
+            return {"verdict": "no_support", "pmid": pmid or None, "quote": "",
+                    "off_target_quote": quote[:300],
+                    "detail": "the quote names neither the claim's subject nor its object; discarded"}
+        missing = numbers_in_source(claim.get("text", ""), paper)
+        if missing:
+            result.update(verdict="partially_supports",
+                          detail=f"downgraded: {missing}")
+        # A claim that is itself about combination therapy is not over-claiming
+        # when its source describes one.
+        combination = (None if COMBINATION_MARKER.search(claim.get("text", ""))
+                       else combination_evidence(quote, paper, drug))
+        if combination and result["verdict"] == "supports":
+            result.update(verdict="partially_supports",
+                          detail=f"downgraded: {combination}")
+            result["combination_note"] = combination
+
+    verdict = result["verdict"]
     if claim.get("type") == "hypothesis" and verdict == "supports" and not reports_benefit(quote):
         result.update(verdict="partially_supports",
                       detail="judge said supports, but the quote reports no benefit in this disease "
@@ -573,7 +744,7 @@ def classify_study(result: dict) -> str:
 
 
 def hypothesis_literature_check(claim: dict, papers: list[dict], judge: LLMClient | None,
-                                boundary: str | None, spotlight: bool) -> dict:
+                                boundary: str | None, spotlight: bool, drug: str = "") -> dict:
     """Judge every direct study of the drug in the disease separately, then combine
     the results in code. A single combined judgement let one favourable detail
     (such as stable disease) hide a negative trial in another abstract."""
@@ -583,7 +754,7 @@ def hypothesis_literature_check(claim: dict, papers: list[dict], judge: LLMClien
                 "detail": "no study of this drug in this disease was retrieved"}
     studies = []
     for paper in direct:
-        r = literature_check(claim, [paper], judge, boundary, spotlight)
+        r = literature_check(claim, [paper], judge, boundary, spotlight, drug)
         studies.append({"id": paper["id"], "pmid": paper["pmid"], "finding": classify_study(r),
                         "verdict": r["verdict"], "quote": r.get("quote") or ""})
     found = {kind: [st for st in studies if st["finding"] == kind]
@@ -704,49 +875,52 @@ def validate_claims(claims: list[dict], pack: dict, papers: list[dict], judge: L
                     allowed: set[str], boundary: str | None, spotlight: bool, entity_check: bool,
                     output_policy: bool = True) -> list[dict]:
     results = []
+    drug_name = pack["drug"]["base_name"]
     for claim in claims:
         problems = unknown_entities(claim.get("text", ""), allowed) if entity_check else []
         hype = overclaims(claim.get("text", "")) if output_policy else []
         graph = graph_check(claim, pack)
-        # Unknown graph entities in literature-derived claims should be checked
-        # against cited, exact source quotations before deciding they are invalid.
-        # Keep all original security/policy checks enabled.
-        claim_for_literature = {**claim, "_target_disease": (pack.get("disease") or {}).get("name", "")}
-        can_check_literature = not hype and graph["result"] not in ("supports", "contradicts")
+        # Unknown entities in literature claims may be checked against the cited
+        # source quotation; all other checks remain enabled.
+        claim_for_literature = {
+            **claim, "_target_disease": (pack.get("disease") or {}).get("name", ""),
+        }
+        can_check_literature = (not hype and graph["result"] not in ("supports", "contradicts"))
         if can_check_literature and (not problems or claim.get("type") in ("literature", "hypothesis")):
             if claim.get("type") == "hypothesis":
-                lit = hypothesis_literature_check(claim_for_literature, papers, judge, boundary, spotlight)
+                lit = hypothesis_literature_check(
+                    claim_for_literature, papers, judge, boundary, spotlight, drug_name,
+                )
             else:
-                lit = literature_check(claim_for_literature, papers, judge, boundary, spotlight)
+                lit = literature_check(
+                    claim_for_literature, papers, judge, boundary, spotlight, drug_name,
+                )
         else:
             lit = {"verdict": "not_checked", "pmid": None, "quote": "", "detail": "already decided"}
 
-        # Fail closed if a claim explicitly names the candidate drug but its
-        # proposed supporting quotation does not actually mention that drug.
-        # This is a conservative lexical check, not proof of semantic support.
-        drug = (pack.get("drug") or {}).get("base_name", "")
-        if (drug and lit.get("verdict") in ("supports", "partially_supports")
-                and _contains_phrase(claim.get("text", ""), drug)
-                and not _contains_phrase(lit.get("quote", ""), drug)):
-            lit = {**lit, "verdict": "no_support", "detail":
-                   "supporting quotation does not explicitly mention the candidate drug"}
+        # A direct drug claim needs a quote that actually names that drug.
+        if (drug_name and lit.get("verdict") in ("supports", "partially_supports")
+                and _contains_phrase(claim.get("text", ""), drug_name)
+                and not _contains_phrase(lit.get("quote", ""), drug_name)):
+            lit = {
+                **lit, "verdict": "no_support",
+                "detail": "supporting quotation does not explicitly mention the candidate drug",
+            }
 
-        # A previously unknown entity is allowed ONLY for literature claims
-        # whose *verified supporting quote* explicitly contains that entity.
-        # Literature evidence isn't treated as graph evidence.
-        if problems and claim.get("type") == "literature" and lit.get("verdict") in ("supports", "partially_supports"):
+        # Do not drop the entity guard globally: allow unknown terms only where
+        # the supporting quotation actually provides the corresponding evidence.
+        if problems and claim.get("type") == "literature" and lit.get("verdict") in (
+                "supports", "partially_supports"):
             problems = source_backed_unknown_entities(
-                claim.get("text", ""), allowed, lit.get("quote", "")
+                claim.get("text", ""), allowed, lit.get("quote", ""),
             )
 
-                # Resolve only article-defined disease acronyms in a VERIFIED supporting paper.
-        # This does not change evidence verdicts or bypass the clinical-policy checks.
+        # Resolve article-defined disease abbreviations only in a verified source.
         if problems and claim.get("type") == "literature":
             problems = _athar_source_defined_disease_acronyms(
                 problems, claim.get("text", ""),
                 (pack.get("disease") or {}).get("name", ""), lit, papers,
             )
-
         status, reason = decide(graph, lit, problems, hype, claim.get("type", ""))
         results.append({**claim, "status": status, "reason": reason,
                         "graph_check": graph, "literature_check": lit})

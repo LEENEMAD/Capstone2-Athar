@@ -4,7 +4,7 @@
  "disease_name": "Hodgkins lymphoma",
  "drug_id": "CHEMBL3137309",
  "drug_name": "venetoclax",
- "explanation": "Venetoclax inhibits BCL2, an apoptosis regulator. BCL2 is associated with Hodgkins lymphoma.",
+ "explanation": "Venetoclax inhibits BCL2, an apoptosis regulator.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
     "G1",
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: BCL2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: BCL2 associated with disease [G1]; downgraded on recheck: evidence score 0.05 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: BCL2 associated with disease [G1]"
@@ -49,6 +49,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.05 is below 0.10"
    }
   },
   {
@@ -141,6 +144,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C4",
   "C5"
@@ -261,7 +265,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.4,
+  "support_ratio": 0.3,
   "components": {
    "tier": 1,
    "claim_support": 0,
@@ -271,7 +275,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

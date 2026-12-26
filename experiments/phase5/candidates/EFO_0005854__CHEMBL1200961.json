@@ -4,7 +4,7 @@
  "disease_name": "allergic rhinitis",
  "drug_id": "CHEMBL1200961",
  "drug_name": "brompheniramine",
- "explanation": "Brompheniramine antagonizes HRH1. HRH1 is associated with allergic rhinitis. Brompheniramine was significantly better than loratadine and placebo in treating allergic rhinitis symptoms. Brompheniramine was significantly better than terfenadine and placebo in treating allergic rhinitis symptoms. Brompheniramine may be effective in treating allergic rhinitis due to its antagonistic action on HRH1.",
+ "explanation": "Brompheniramine antagonizes HRH1. HRH1 is associated with allergic rhinitis. Brompheniramine was significantly better than loratadine and placebo in treating allergic rhinitis symptoms. Brompheniramine was significantly better than terfenadine and placebo in treating allergic rhinitis symptoms.",
  "claims": [
   {
    "id": "C1",
@@ -145,7 +145,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -217,7 +219,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

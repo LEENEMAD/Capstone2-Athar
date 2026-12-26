@@ -4,7 +4,7 @@
  "disease_name": "chronic lymphocytic leukemia",
  "drug_id": "CHEMBL888",
  "drug_name": "gemcitabine",
- "explanation": "Gemcitabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit. Gemcitabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit. Gemcitabine and other nucleoside analogs reduce the p21 protein level in chronic lymphocytic leukemia cell lines.",
+ "explanation": "Gemcitabine inhibits POLD1, a DNA polymerase delta 1, catalytic subunit. Gemcitabine inhibits POLE, a DNA polymerase epsilon, catalytic subunit.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 21168391",
+   "status": "unsupported",
+   "reason": "supported by PMID 21168391; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "21168391",
     "quote": "Nucleoside analogs (NAs) represent an important class of anticancer agents that induce cell death after conversion to triphosphate derivatives.",
     "detail": "The abstract directly states that nucleoside analogs, including gemcitabine, reduce p21 protein level in chronic lymphocytic leukemia cell lines."
+   },
+   "recheck": {
+    "off_target_quote": "Nucleoside analogs (NAs) represent an important class of anticancer agents that induce cell death after conversion to triphosphate derivatives."
    }
   },
   {
@@ -131,6 +134,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4"
  ],
  "literature": [
@@ -271,7 +275,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.75,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,

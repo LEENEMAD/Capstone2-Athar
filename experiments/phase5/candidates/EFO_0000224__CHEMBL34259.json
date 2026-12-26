@@ -4,7 +4,7 @@
  "disease_name": "acute promyelocytic leukemia",
  "drug_id": "CHEMBL34259",
  "drug_name": "methotrexate",
- "explanation": "Methotrexate inhibits DHFR. DHFR is associated with acute promyelocytic leukemia. Methotrexate was used in maintenance therapy with 6-mercaptopurine for acute promyelocytic leukemia.",
+ "explanation": "Methotrexate inhibits DHFR. DHFR is associated with acute promyelocytic leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -83,8 +83,8 @@
     "P3",
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 3422032",
+   "status": "unsupported",
+   "reason": "supported by PMID 3422032; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -94,6 +94,9 @@
     "pmid": "3422032",
     "quote": "CR was achieved in 23 patients (68%). Only one patient had leukemic resistance. Other failures were a consequence of post-chemotherapy complications.",
     "detail": "The abstract reports the use of methotrexate and 6-mercaptopurine in maintenance therapy for acute promyelocytic leukemia, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "CR was achieved in 23 patients (68%). Only one patient had leukemic resistance. Other failures were a consequence of post-chemotherapy complications."
    }
   },
   {
@@ -156,6 +159,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -239,12 +243,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

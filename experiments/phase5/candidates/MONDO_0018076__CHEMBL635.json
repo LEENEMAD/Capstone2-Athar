@@ -4,7 +4,7 @@
  "disease_name": "tuberculosis",
  "drug_id": "CHEMBL635",
  "drug_name": "prednisone",
- "explanation": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with tuberculosis. Prednisone can lead to secondary immunodeficiency, increasing the risk of infections, including tuberculosis.",
+ "explanation": "Prednisone acts as an agonist on the nuclear receptor subfamily 3 group C member 1 (NR3C1). NR3C1 is associated with tuberculosis.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 35903826",
+   "status": "unsupported",
+   "reason": "supported by PMID 35903826; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "35903826",
     "quote": "High doses of glucocorticosteroids for prolonged periods increase the risk for pneumonia with Pneumocystis jirovecii, especially if combined with other DMARDs.",
     "detail": "mentions increased risk of infections, including pneumonia, with glucocorticoids"
+   },
+   "recheck": {
+    "off_target_quote": "High doses of glucocorticosteroids for prolonged periods increase the risk for pneumonia with Pneumocystis jirovecii, especially if combined with other DMARDs."
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -248,12 +252,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

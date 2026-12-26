@@ -4,7 +4,7 @@
  "disease_name": "major depressive disorder",
  "drug_id": "CHEMBL1042",
  "drug_name": "cholecalciferol",
- "explanation": "Cholecalciferol binds to the vitamin D binding protein GC. Cholecalciferol may be effective in treating major depressive disorder by modulating the glucocorticoid receptor signaling pathway and reducing oxidative stress.",
+ "explanation": "Cholecalciferol binds to the vitamin D binding protein GC.",
  "claims": [
   {
    "id": "C1",
@@ -132,7 +132,8 @@
  ],
  "flagged_claims": [
   "C2",
-  "C3"
+  "C3",
+  "C4"
  ],
  "literature": [
   {
@@ -250,7 +251,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 4 of 5 claims (duplicates and per-type limits removed)"
+  "kept 4 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

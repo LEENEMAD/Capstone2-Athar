@@ -4,7 +4,7 @@
  "disease_name": "fibromyalgia",
  "drug_id": "CHEMBL134",
  "drug_name": "clonidine",
- "explanation": "Clonidine acts as an agonist on ADRA2A. Clonidine acts as an agonist on ADRA2C. ADRA2A is associated with fibromyalgia.",
+ "explanation": "Clonidine acts as an agonist on ADRA2A. Clonidine acts as an agonist on ADRA2C.",
  "claims": [
   {
    "id": "C1",
@@ -61,8 +61,8 @@
     "G2",
     "G3"
    ],
-   "status": "supported",
-   "reason": "graph: ADRA2A associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: ADRA2A associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: ADRA2A associated with disease [G1]"
@@ -72,6 +72,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -140,6 +143,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5",
   "C6"
@@ -236,12 +240,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.417,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -249,7 +253,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 6 of 11 claims (duplicates and per-type limits removed)"
+  "kept 6 of 11 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

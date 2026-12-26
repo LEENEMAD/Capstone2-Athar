@@ -4,7 +4,7 @@
  "disease_name": "COVID-19",
  "drug_id": "CHEMBL1282",
  "drug_name": "imiquimod",
- "explanation": "Imiquimod acts as an agonist on TLR7. TLR7 is associated with COVID-19. Imiquimod is an enzyme of CYP3A4. Imiquimod is associated with skin ulcers as an adverse drug reaction.",
+ "explanation": "Imiquimod acts as an agonist on TLR7. TLR7 is associated with COVID-19. Imiquimod is an enzyme of CYP3A4.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 37832472",
+   "status": "partially_supported",
+   "reason": "supported by PMID 37832472; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "37832472",
     "quote": "The most frequently reported suspected drugs were SGLT-2, vaccines against COVID-19, methotrexate, hydroxycarbamide, trimethoprim-sulfamethoxazole, foscarnet trisodium hexahydrate, ribavirin, docetaxel, acenocumarol and imiquimod, and the combination of lidocaine Hcl-pentosan polysulfate sodium-triamcinolone acetonide.",
     "detail": "Imiquimod is listed among the drugs associated with skin ulcers as adverse drug reactions."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -161,6 +164,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5",
   "C6"
  ],
@@ -302,7 +306,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.667,
+  "support_ratio": 0.583,
   "components": {
    "tier": 0,
    "claim_support": 1,
@@ -312,7 +316,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

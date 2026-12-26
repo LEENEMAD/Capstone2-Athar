@@ -4,7 +4,7 @@
  "disease_name": "emphysema",
  "drug_id": "CHEMBL2010601",
  "drug_name": "ivacaftor",
- "explanation": "Ivacaftor treatment is associated with significant improvements in emphysema extent in people with cystic fibrosis.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 40470159",
+   "status": "partially_supported",
+   "reason": "supported by PMID 40470159; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "40470159",
     "quote": "Improvements in emphysema extent (p<0.0027).",
     "detail": "The abstract directly states the improvement in emphysema extent."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -96,6 +99,7 @@
  ],
  "flagged_claims": [
   "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -137,7 +141,7 @@
  "confidence": {
   "level": "Low",
   "points": 0,
-  "support_ratio": 0.333,
+  "support_ratio": 0.167,
   "components": {
    "tier": 1,
    "claim_support": 0,
@@ -148,7 +152,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

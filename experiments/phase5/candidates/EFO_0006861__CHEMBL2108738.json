@@ -4,7 +4,7 @@
  "disease_name": "male breast carcinoma",
  "drug_id": "CHEMBL2108738",
  "drug_name": "nivolumab",
- "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with male breast carcinoma.",
+ "explanation": "Nivolumab inhibits PDCD1.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: PDCD1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: PDCD1 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PDCD1 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -117,6 +120,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C4",
   "C5"
@@ -149,7 +153,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.4,
+  "support_ratio": 0.3,
   "components": {
    "tier": 1,
    "claim_support": 0,
@@ -159,7 +163,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

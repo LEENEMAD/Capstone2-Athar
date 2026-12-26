@@ -1,0 +1,260 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL196",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL196",
+ "drug_name": "ascorbic acid",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "ascorbic acid",
+   "object": "glaucoma",
+   "text": "Ascorbic acid is associated with glaucoma, with an evidence score of 0.08 based on 6 records.",
+   "evidence": [
+    "G1"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "ascorbic acid",
+   "object": "glaucoma",
+   "text": "Ascorbic acid is associated with glaucoma, with an evidence score of 0.06 based on 44 records.",
+   "evidence": [
+    "G2"
+   ],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "",
+   "object": "",
+   "text": "Ascorbic acid may be a potential candidate for treating glaucoma due to its involvement in intraocular pressure control and antioxidant properties, which could mitigate oxidative stress and improve eye health.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "limited published evidence in this disease: PMID 34482086",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "partially_supports",
+    "pmid": "34482086",
+    "quote": "The resulting HOS-JRLO can be reduced and oxidized by the ascorbic acid (AA) and catalysis of endothelial nitric oxide synthase (eNOS) in the TM/SC microenvironment to release NO for inducing appreciable IOP reduction in various glaucoma mouse models.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "34482086",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The resulting HOS-JRLO can be reduced and oxidized by the ascorbic acid (AA) and catalysis of endothelial nitric oxide synthase (eNOS) in the TM/SC microenvironment to release NO for inducing appreciable IOP reduction in various glaucoma mouse models."
+     },
+     {
+      "id": "P2",
+      "pmid": "11525790",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: limited in PMID 34482086"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "34482086",
+   "title": "Endogenous dual stimuli-activated NO generation in the conventional outflow pathway for precision glaucoma therapy.",
+   "journal": "Biomaterials",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34482086/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "11525790",
+   "title": "Complementary and alternative medicine for glaucoma.",
+   "journal": "Survey of ophthalmology",
+   "year": 2001,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11525790/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "30391827",
+   "title": "Ascorbic acid metabolites are involved in intraocular pressure control in the general population.",
+   "journal": "Redox biology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30391827/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "24552277",
+   "title": "Ascorbic acid modulation of iron homeostasis and lysosomal function in trabecular meshwork cells.",
+   "journal": "Journal of ocular pharmacology and therapeutics : the official journal of the Association for Ocular Pharmacology and Therapeutics",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24552277/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "893992",
+   "title": "Effect of ascorbic acid on intraocular pressure of normal and buphthalmic rabbits.",
+   "journal": "The Journal of heredity",
+   "year": 1977,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/893992/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "29895113",
+   "title": "[How to improve the prevention and treatment of ocular chemical burns in China: important elements].",
+   "journal": "[Zhonghua yan ke za zhi] Chinese journal of ophthalmology",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29895113/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "24187660",
+   "title": "Antioxidant delivery pathways in the anterior eye.",
+   "journal": "BioMed research international",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24187660/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "23401652",
+   "title": "Effects of polymorphisms in vitamin E-, vitamin C-, and glutathione peroxidase-related genes on serum biomarkers and associations with glaucoma.",
+   "journal": "Molecular vision",
+   "year": 2013,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23401652/",
+   "matched": [
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "20155654",
+   "title": "[Oxidative stress and pseudoexfoliation glaucoma].",
+   "journal": "Klinische Monatsblatter fur Augenheilkunde",
+   "year": 2010,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20155654/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "20191885",
+   "title": "[Glaucoma--neurodegenerative disease].",
+   "journal": "Revista medico-chirurgicala a Societatii de Medici si Naturalisti din Iasi",
+   "year": 2009,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20191885/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "40456835",
+   "title": "Novel susceptibility gene SLC23A2 functions via PI3K-AKT-mTOR pathway in etiology of non-syndromic cleft palate.",
+   "journal": "Journal of human genetics",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40456835/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P12",
+   "pmid": "24930130",
+   "title": "Chemically defined generation of human cardiomyocytes.",
+   "journal": "Nature methods",
+   "year": 2014,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24930130/",
+   "matched": [
+    "drug_gene"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "limited",
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T19:28:23+00:00"
+ }
+}

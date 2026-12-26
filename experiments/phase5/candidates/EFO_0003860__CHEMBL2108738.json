@@ -4,7 +4,7 @@
  "disease_name": "pancreatic neoplasm",
  "drug_id": "CHEMBL2108738",
  "drug_name": "nivolumab",
- "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with pancreatic neoplasm. The mechanism of nivolumab is to inhibit PDCD1, a programmed cell death protein.",
+ "explanation": "Nivolumab inhibits PDCD1. PDCD1 is associated with pancreatic neoplasm.",
  "claims": [
   {
    "id": "C1",
@@ -116,6 +116,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -168,7 +169,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

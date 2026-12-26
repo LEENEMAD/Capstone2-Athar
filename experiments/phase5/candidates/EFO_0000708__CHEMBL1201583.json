@@ -4,7 +4,7 @@
  "disease_name": "squamous cell lung carcinoma",
  "drug_id": "CHEMBL1201583",
  "drug_name": "bevacizumab",
- "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with squamous cell lung carcinoma. Bevacizumab combined with radiotherapy significantly inhibited NSCLC cell proliferation, migration and invasion. Bevacizumab was effective in treating brain radiation necrosis in a patient with squamous cell lung carcinoma. Bevacizumab may be effective in treating squamous cell lung carcinoma by inhibiting VEGFA, which is associated with the disease.",
+ "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with squamous cell lung carcinoma. Bevacizumab may be effective in treating squamous cell lung carcinoma by inhibiting VEGFA, which is associated with the disease.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 35836870",
+   "status": "partially_supported",
+   "reason": "supported by PMID 35836870; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "35836870",
     "quote": "bevacizumab combined with radiotherapy significantly inhibited NSCLC cell proliferation, migration and invasion.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 39703530",
+   "status": "unsupported",
+   "reason": "supported by PMID 39703530; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "39703530",
     "quote": "Through the evaluation of clinical symptoms and imaging data, the patient was diagnosed with cerebral radiation necrosis a few months after receiving local radiotherapy for intracranial metastatic lesions.",
     "detail": "Abstract reports the diagnosis and treatment of brain radiation necrosis with bevacizumab in a patient with squamous cell lung carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "Through the evaluation of clinical symptoms and imaging data, the patient was diagnosed with cerebral radiation necrosis a few months after receiving local radiotherapy for intracranial metastatic lesions."
    }
   },
   {
@@ -152,7 +158,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -246,18 +255,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 1.0,
+  "points": 4,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

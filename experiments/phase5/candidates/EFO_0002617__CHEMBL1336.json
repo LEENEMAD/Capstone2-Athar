@@ -4,7 +4,7 @@
  "disease_name": "metastatic melanoma",
  "drug_id": "CHEMBL1336",
  "drug_name": "sorafenib",
- "explanation": "Sorafenib inhibits BRAF, a gene associated with metastatic melanoma. Sorafenib inhibits KIT, a gene associated with metastatic melanoma. BRAF is associated with metastatic melanoma. Sorafenib has been investigated in various Phase I, II and III clinical trials for metastatic melanoma, with some showing promising results, although large randomized Phase III clinical trials are still needed to confirm these findings. Sorafenib may be effective in treating metastatic melanoma, particularly in patients with BRAF mutations, although further clinical trials are needed to confirm its efficacy.",
+ "explanation": "Sorafenib inhibits BRAF, a gene associated with metastatic melanoma. Sorafenib inhibits KIT, a gene associated with metastatic melanoma. BRAF is associated with metastatic melanoma.",
  "claims": [
   {
    "id": "C1",
@@ -83,8 +83,8 @@
     "P2",
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 22394203",
+   "status": "partially_supported",
+   "reason": "supported by PMID 22394203; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -94,6 +94,9 @@
     "pmid": "22394203",
     "quote": "Combining it with dacarbazine doubled the response rate and the progression-free survival in metastatic melanoma patients.",
     "detail": "Reports benefit in metastatic melanoma"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -103,8 +106,8 @@
    "object": "metastatic melanoma",
    "text": "Sorafenib may be effective in treating metastatic melanoma, particularly in patients with BRAF mutations, although further clinical trials are needed to confirm its efficacy.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 22394203",
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 22394203; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -151,10 +154,16 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 22394203; limited in PMID 18596389"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -294,7 +303,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 1.0,
+  "support_ratio": 0.8,
   "components": {
    "tier": 1,
    "claim_support": 2,
@@ -304,7 +313,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

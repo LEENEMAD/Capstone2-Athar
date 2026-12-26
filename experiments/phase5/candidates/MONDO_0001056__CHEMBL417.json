@@ -4,7 +4,7 @@
  "disease_name": "gastric cancer",
  "drug_id": "CHEMBL417",
  "drug_name": "epirubicin",
- "explanation": "Epirubicin targets TOP2A (DNA topoisomerase II alpha). TOP2A is associated with gastric cancer. Epirubicin was used in a perioperative chemotherapy trial for resectable gastric cancer, demonstrating a higher likelihood of overall survival in the perioperative-chemotherapy group compared to surgery alone.",
+ "explanation": "Epirubicin targets TOP2A (DNA topoisomerase II alpha).",
  "claims": [
   {
    "id": "C1",
@@ -39,8 +39,8 @@
     "G2",
     "P6"
    ],
-   "status": "supported",
-   "reason": "graph: TOP2A associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: TOP2A associated with disease [G1]; downgraded on recheck: evidence score 0.07 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: TOP2A associated with disease [G1]"
@@ -50,6 +50,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
    }
   },
   {
@@ -83,8 +86,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 16822992",
+   "status": "unsupported",
+   "reason": "supported by PMID 16822992; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -94,6 +97,9 @@
     "pmid": "16822992",
     "quote": "The resected tumors were significantly smaller and less advanced in the perioperative-chemotherapy group.",
     "detail": "The abstract reports a higher likelihood of overall survival and progression-free survival in the perioperative-chemotherapy group."
+   },
+   "recheck": {
+    "off_target_quote": "The resected tumors were significantly smaller and less advanced in the perioperative-chemotherapy group."
    }
   },
   {
@@ -155,7 +161,9 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -294,19 +302,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.3,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

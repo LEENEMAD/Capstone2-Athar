@@ -4,7 +4,7 @@
  "disease_name": "neuroendocrine neoplasm",
  "drug_id": "CHEMBL3989514",
  "drug_name": "irinotecan",
- "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with neuroendocrine neoplasm. Irinotecan is used in first-line chemotherapy for advanced gastrointestinal neuroendocrine carcinoma. Irinotecan is considered an alternative first-line regimen for advanced gastrointestinal neuroendocrine carcinoma. Irinotecan may be effective in treating neuroendocrine neoplasm due to its inhibition of TOP1, a gene associated with the disease.",
+ "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with neuroendocrine neoplasm. Irinotecan is used in first-line chemotherapy for advanced gastrointestinal neuroendocrine carcinoma. Irinotecan is considered an alternative first-line regimen for advanced gastrointestinal neuroendocrine carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -152,7 +152,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -235,7 +237,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "allergic conjunctivitis",
  "drug_id": "CHEMBL1200795",
  "drug_name": "clemastine",
- "explanation": "Clemastine acts as an antagonist to HRH1. HRH1 is associated with allergic conjunctivitis. Emedastine, a potent and selective histamine H1 antagonist, has been shown to be effective in treating allergic conjunctivitis. Astemizole, a histamine H1 antagonist, is superior to clemastine in treating allergic conjunctivitis.",
+ "explanation": "HRH1 is associated with allergic conjunctivitis. Emedastine, a potent and selective histamine H1 antagonist, has been shown to be effective in treating allergic conjunctivitis. Astemizole, a histamine H1 antagonist, is superior to clemastine in treating allergic conjunctivitis.",
  "claims": [
   {
    "id": "C1",
@@ -132,6 +132,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C5"
  ],
  "literature": [
@@ -194,7 +195,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

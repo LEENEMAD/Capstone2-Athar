@@ -4,7 +4,7 @@
  "disease_name": "Duchenne muscular dystrophy",
  "drug_id": "CHEMBL1487",
  "drug_name": "atorvastatin",
- "explanation": "Atorvastatin targets DPP4. DPP4 is associated with Duchenne muscular dystrophy. Atorvastatin is associated with a higher risk of prescribing DPP4 inhibitors, which are linked to Duchenne muscular dystrophy. Atorvastatin is associated with a reduced risk of developing bullous pemphigoid, a condition not directly linked to Duchenne muscular dystrophy.",
+ "explanation": "Atorvastatin targets DPP4. Atorvastatin is associated with a reduced risk of developing bullous pemphigoid, a condition not directly linked to Duchenne muscular dystrophy.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: DPP4 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: DPP4 associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: DPP4 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -59,8 +62,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 37771303",
+   "status": "unsupported",
+   "reason": "supported by PMID 37771303; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +73,9 @@
     "pmid": "37771303",
     "quote": "those initiating moderate- or high-intensity statins had significantly greater odds to develop 29 (69%) prescribing cascades, including antidiabetic drugs such as dipeptidyl peptidase 4 (DPP-4) inhibitors (aOR 1.22; 95% CI, 1.11-1.35)",
     "detail": "Directly states the association between atorvastatin (moderate- or high-intensity statins) and prescribing DPP4 inhibitors."
+   },
+   "recheck": {
+    "off_target_quote": "those initiating moderate- or high-intensity statins had significantly greater odds to develop 29 (69%) prescribing cascades, including antidiabetic drugs such as dipeptidyl peptidase 4 (DPP-4) inhibitors (aOR 1.22; 95% CI, 1.11-1.35)"
    }
   },
   {
@@ -117,6 +123,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C3",
   "C5"
  ],
  "literature": [
@@ -146,18 +154,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "points": 2,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

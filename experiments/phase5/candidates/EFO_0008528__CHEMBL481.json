@@ -4,7 +4,7 @@
  "disease_name": "urothelial carcinoma",
  "drug_id": "CHEMBL481",
  "drug_name": "irinotecan",
- "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with urothelial carcinoma. Irinotecan is a component of sacituzumab govitecan, an antibody-drug conjugate used in the treatment of urothelial carcinoma. Sacituzumab govitecan has an objective response rate of 28% in patients with urothelial carcinoma.",
+ "explanation": "Irinotecan inhibits TOP1 (DNA topoisomerase I). TOP1 is associated with urothelial carcinoma. Irinotecan is a component of sacituzumab govitecan, an antibody-drug conjugate used in the treatment of urothelial carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -82,8 +82,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 38244927",
+   "status": "unsupported",
+   "reason": "supported by PMID 38244927; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "pmid": "38244927",
     "quote": "At a median follow-up of 10.5 months, ORR was 28% (95% CI 20.2% to 37.6%).",
     "detail": "The abstract directly states the objective response rate of 28% in patients with urothelial carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "At a median follow-up of 10.5 months, ORR was 28% (95% CI 20.2% to 37.6%)."
    }
   },
   {
@@ -154,6 +157,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -226,12 +230,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

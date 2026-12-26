@@ -4,7 +4,7 @@
  "disease_name": "metastatic melanoma",
  "drug_id": "CHEMBL888",
  "drug_name": "gemcitabine",
- "explanation": "Gemcitabine inhibits POLA2, a DNA polymerase alpha subunit. Gemcitabine inhibits POLD1, a DNA polymerase delta 1 subunit. POLA2 is associated with metastatic melanoma. Gemcitabine may be effective in treating metastatic melanoma, especially in combination with other drugs.",
+ "explanation": "Gemcitabine inhibits POLA2, a DNA polymerase alpha subunit. Gemcitabine inhibits POLD1, a DNA polymerase delta 1 subunit. POLA2 is associated with metastatic melanoma.",
  "claims": [
   {
    "id": "C1",
@@ -101,8 +101,8 @@
    "object": "metastatic melanoma",
    "text": "Gemcitabine may be effective in treating metastatic melanoma, especially in combination with other drugs.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 23873089",
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 23873089; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -149,11 +149,15 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 23873089; limited in PMID 12528801"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -258,19 +262,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

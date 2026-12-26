@@ -4,7 +4,7 @@
  "disease_name": "sinusitis",
  "drug_id": "CHEMBL927",
  "drug_name": "cefdinir",
- "explanation": "Cefdinir targets MPO, which is associated with sinusitis. MPO is associated with sinusitis. Cefdinir has been demonstrated to be effective in the treatment of maxillary sinusitis.",
+ "explanation": "Cefdinir targets MPO, which is associated with sinusitis. Cefdinir has been demonstrated to be effective in the treatment of maxillary sinusitis.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: MPO associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: MPO associated with disease [G2]; downgraded on recheck: evidence score 0.05 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: MPO associated with disease [G2]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.05 is below 0.10"
    }
   },
   {
@@ -147,6 +150,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C4",
   "C5"
  ],
@@ -233,7 +237,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -243,7 +247,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "bone fracture",
  "drug_id": "CHEMBL923",
  "drug_name": "risedronic acid",
- "explanation": "Risedronic acid inhibits PTGS2. PTGS2 is associated with bone fracture. Risedronic acid has been shown to reduce the risk of fracture at the femoral level in patients with established osteoporosis. Risedronic acid may be effective in preventing bone fractures by inhibiting PTGS2 and FDPS.",
+ "explanation": "Risedronic acid inhibits PTGS2. Risedronic acid has been shown to reduce the risk of fracture at the femoral level in patients with established osteoporosis.",
  "claims": [
   {
    "id": "C1",
@@ -40,8 +40,8 @@
     "P1",
     "P3"
    ],
-   "status": "supported",
-   "reason": "graph: PTGS2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: PTGS2 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PTGS2 associated with disease [G1]"
@@ -51,6 +51,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -128,7 +131,9 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C2",
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -191,7 +196,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.7,
+  "support_ratio": 0.6,
   "components": {
    "tier": 0,
    "claim_support": 1,
@@ -201,7 +206,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "leukemia",
  "drug_id": "CHEMBL1789844",
  "drug_name": "ipilimumab",
- "explanation": "Ipilimumab inhibits CTLA4. CTLA4 is associated with leukemia. The mechanism of action of ipilimumab is through inhibition of CTLA4. Ipilimumab may be effective in treating leukemia by modulating T-cell activity and potentially overcoming immune escape mechanisms observed in leukemia cutis.",
+ "explanation": "Ipilimumab inhibits CTLA4. CTLA4 is associated with leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29429506",
+   "status": "partially_supported",
+   "reason": "supported by PMID 29429506; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "no_match",
     "detail": "does not match the recorded mechanism"
@@ -70,6 +70,9 @@
     "pmid": "29429506",
     "quote": "xi/ ipilimumab treatment (anti-CTLA4 antibody, immune checkpoint [...]",
     "detail": "The abstract directly states the mechanism of action of ipilimumab through inhibition of CTLA4."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -156,7 +159,9 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C3",
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -263,7 +268,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.7,
+  "support_ratio": 0.6,
   "components": {
    "tier": 1,
    "claim_support": 1,
@@ -273,7 +278,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

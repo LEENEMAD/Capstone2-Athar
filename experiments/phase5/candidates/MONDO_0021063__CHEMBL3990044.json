@@ -4,7 +4,7 @@
  "disease_name": "malignant colon neoplasm",
  "drug_id": "CHEMBL3990044",
  "drug_name": "relatlimab",
- "explanation": "Relatlimab inhibits LAG3. LAG3 is associated with malignant colon neoplasm. The combination of relatlimab and nivolumab increased progression-free survival compared to nivolumab alone in patients with previously untreated metastatic or unresectable melanoma.",
+ "explanation": "Relatlimab inhibits LAG3.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: LAG3 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: LAG3 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: LAG3 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 34986285",
+   "status": "partially_supported",
+   "reason": "supported by PMID 34986285; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "34986285",
     "quote": "The median progression-free survival was 10.1 months (95% confidence interval [CI], 6.4 to 15.7) with relatlimab-nivolumab as compared with 4.6 months (95% CI, 3.4 to 5.6) with nivolumab (hazard ratio for progression or death, 0.75 [95% CI, 0.62 to 0.92]; P = 0.006 by the log-rank test).",
     "detail": "The abstract directly states the progression-free survival benefit of the combination over nivolumab alone."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -117,7 +123,9 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -146,19 +154,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

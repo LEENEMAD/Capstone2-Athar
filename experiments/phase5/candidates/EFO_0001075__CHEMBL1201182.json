@@ -4,7 +4,7 @@
  "disease_name": "ovarian carcinoma",
  "drug_id": "CHEMBL1201182",
  "drug_name": "temsirolimus",
- "explanation": "Temsirolimus targets MTOR. MTOR is associated with ovarian carcinoma. Temsirolimus is an inhibitor of FKBP1A. Temsirolimus can induce pyroptosis in combination with 5-fluorouracil in ovarian carcinoma cells. Temsirolimus may be effective in treating ovarian carcinoma by inducing pyroptosis and preventing acquired resistance.",
+ "explanation": "Temsirolimus targets MTOR. MTOR is associated with ovarian carcinoma. Temsirolimus is an inhibitor of FKBP1A.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 41868939",
+   "status": "partially_supported",
+   "reason": "supported by PMID 41868939; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "41868939",
     "quote": "GSDME-mediated pyroptosis is essential for the chemotherapeutic effects achieved by combined treatment of temsirolimus and 5-fluorouracil in ovarian carcinoma cells.",
     "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -175,7 +178,9 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -315,7 +320,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.75,
+  "support_ratio": 0.667,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -325,7 +330,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

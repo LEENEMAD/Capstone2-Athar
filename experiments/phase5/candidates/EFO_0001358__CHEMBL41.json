@@ -4,7 +4,7 @@
  "disease_name": "post-traumatic stress disorder",
  "drug_id": "CHEMBL41",
  "drug_name": "fluoxetine",
- "explanation": "Fluoxetine inhibits SLC6A4, a gene associated with post-traumatic stress disorder. Fluoxetine targets HTR2C, a gene associated with post-traumatic stress disorder. Fluoxetine is used for the treatment of post-traumatic stress disorder, as reported in a review of PTSD treatments. Fluoxetine has small but statistically significant evidence for reducing PTSD symptoms, according to a systematic review. Fluoxetine may be effective in treating post-traumatic stress disorder due to its action on serotonin transporter and 5-hydroxytryptamine receptors.",
+ "explanation": "Fluoxetine inhibits SLC6A4, a gene associated with post-traumatic stress disorder. Fluoxetine targets HTR2C, a gene associated with post-traumatic stress disorder. Fluoxetine is used for the treatment of post-traumatic stress disorder, as reported in a review of PTSD treatments. Fluoxetine has small but statistically significant evidence for reducing PTSD symptoms, according to a systematic review.",
  "claims": [
   {
    "id": "C1",
@@ -153,7 +153,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -291,7 +293,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

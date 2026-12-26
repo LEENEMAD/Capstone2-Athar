@@ -4,7 +4,7 @@
  "disease_name": "osteoarthritis",
  "drug_id": "CHEMBL70",
  "drug_name": "morphine",
- "explanation": "Morphine acts as an agonist on the opioid receptor mu 1 (OPRM1). OPRM1 is associated with osteoarthritis. Morphine has been used to manage chronic pain, including pain associated with osteoarthritis. Morphine was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee. Given the association of OPRM1 with osteoarthritis and the analgesic properties of morphine, morphine may be worth investigating for its potential in managing osteoarthritis pain.",
+ "explanation": "Morphine acts as an agonist on the opioid receptor mu 1 (OPRM1). OPRM1 is associated with osteoarthritis.",
  "claims": [
   {
    "id": "C1",
@@ -60,8 +60,8 @@
     "P3",
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 20443648",
+   "status": "partially_supported",
+   "reason": "supported by PMID 20443648; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -71,6 +71,9 @@
     "pmid": "20443648",
     "quote": "Morphine/naltrexone was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee participating in a randomized, double-blind, placebo-controlled, phase III study (n = 344).",
     "detail": "Abstract reports benefit in managing chronic pain associated with osteoarthritis."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -82,8 +85,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 20443648",
+   "status": "partially_supported",
+   "reason": "supported by PMID 20443648; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +96,9 @@
     "pmid": "20443648",
     "quote": "Morphine/naltrexone was effective in the treatment and management of moderate to severe chronic pain in patients with pain due to osteoarthritis of the hip or knee participating in a randomized, double-blind, placebo-controlled, phase III study (n = 344).",
     "detail": "abstract directly states the claim's content"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -102,8 +108,8 @@
    "object": "osteoarthritis",
    "text": "Given the association of OPRM1 with osteoarthritis and the analgesic properties of morphine, morphine may be worth investigating for its potential in managing osteoarthritis pain.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 20443648",
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 20443648; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -150,10 +156,17 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 20443648"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -290,19 +303,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 1.0,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 3 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -1,0 +1,302 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL4594251",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL4594251",
+ "drug_name": "netarsudil",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "mechanism",
+   "subject": "",
+   "object": "",
+   "text": "netarsudil inhibits ROCK2, a kinase involved in modulating the cytoskeleton and protein synthesis and degradation pathways, which is associated with glaucoma.",
+   "evidence": [],
+   "status": "partially_supported",
+   "reason": "matches a mechanism whose source text is incomplete",
+   "graph_check": {
+    "result": "partial",
+    "detail": "matches a mechanism whose source text is incomplete"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "31330446",
+    "quote": "",
+    "detail": "The abstract from PMID 31330446 (P10) discusses the inhibition of ROCKs by novel ROCK inhibitors, including HSD1590 and netarsudil. However, it does not provide any information about netarsudil inhibiting ROCK2 or its effects on the cytoskeleton and protein synthesis and degradation pathways. The ab"
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "",
+   "object": "",
+   "text": "In a 6-month study, netarsudil demonstrated non-inferiority to bimatoprost/timolol in reducing intraocular pressure in patients with open-angle glaucoma and ocular hypertension.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "literature",
+   "subject": "",
+   "object": "",
+   "text": "Fixed combination netarsudil-latanoprost was shown to be more effective than either drug alone in reducing intraocular pressure in glaucoma patients, with favorable pharmacokinetic and ocular tolerability profiles.",
+   "evidence": [],
+   "status": "unsupported",
+   "reason": "no supporting evidence found in the graph or retrieved literature",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "detail": "No valid cited literature available for this claim"
+   }
+  },
+  {
+   "id": "C4",
+   "type": "hypothesis",
+   "subject": "netarsudil",
+   "object": "glaucoma",
+   "text": "Netarsudil may be worth investigating as a treatment for glaucoma.",
+   "evidence": [
+    "G1"
+   ],
+   "source": "system",
+   "status": "unsupported",
+   "reason": "contradicted: a study of this drug in this disease reported no benefit (PMID 36223296)",
+   "graph_check": {
+    "result": "partial",
+    "detail": "rests on graph paths G1; the drug-disease link itself is the model's prediction"
+   },
+   "literature_check": {
+    "verdict": "contradicts",
+    "pmid": "36223296",
+    "quote": "The use of topical netarsudil for glaucoma may lead to punctal stenosis and complete punctal closure.",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "37615697",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "36223296",
+      "finding": "negative",
+      "verdict": "contradicts",
+      "quote": "The use of topical netarsudil for glaucoma may lead to punctal stenosis and complete punctal closure."
+     },
+     {
+      "id": "P3",
+      "pmid": "35231471",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P4",
+      "pmid": "32637736",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P5",
+      "pmid": "31663782",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "The combination of latanoprost and netarsudil is a potent medication and modulates all known targets for IOP reduction in a single drop and has been shown to be more effective than either drug alone."
+     },
+     {
+      "id": "P6",
+      "pmid": "28609185",
+      "finding": "limited",
+      "verdict": "partially_supports",
+      "quote": "Netarsudil produced large reductions in IOP in rabbits and monkeys that were sustained for at least 24 h after once daily dosing, with transient, mild hyperemia observed as the only adverse effect."
+     }
+    ],
+    "detail": "6 direct studies judged separately: negative in PMID 36223296; limited in PMID 31663782, 28609185"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "37615697",
+   "title": "MERCURY-3: a randomized comparison of netarsudil/latanoprost and bimatoprost/timolol in open-angle glaucoma and ocular hypertension.",
+   "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37615697/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "36223296",
+   "title": "Partial Stenosis and Complete Punctal Closure Following Topical Netarsudil Use for Glaucoma.",
+   "journal": "Journal of glaucoma",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36223296/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "35231471",
+   "title": "Punctal Stenosis Associated with Topical Netarsudil Use.",
+   "journal": "Ophthalmology",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35231471/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "32637736",
+   "title": "Netarsudil-associated epithelial keratopathy.",
+   "journal": "American journal of ophthalmology case reports",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32637736/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31663782",
+   "title": "Fixed combination netarsudil-latanoprost for the treatment of glaucoma and ocular hypertension.",
+   "journal": "Expert opinion on pharmacotherapy",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31663782/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "28609185",
+   "title": "Discovery and Preclinical Development of Netarsudil, a Novel Ocular Hypotensive Agent for the Treatment of Glaucoma.",
+   "journal": "Journal of ocular pharmacology and therapeutics : the official journal of the Association for Ocular Pharmacology and Therapeutics",
+   "year": 2018,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28609185/",
+   "matched": [
+    "drug_disease",
+    "drug_gene",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "33513356",
+   "title": "Properties of FDA-approved small molecule protein kinase inhibitors: A 2021 update.",
+   "journal": "Pharmacological research",
+   "year": 2021,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33513356/",
+   "matched": [
+    "drug_disease",
+    "drug_gene",
+    "gene_disease"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "31695162",
+   "title": "New glaucoma medications: latanoprostene bunod, netarsudil, and fixed combination netarsudil-latanoprost.",
+   "journal": "Eye (London, England)",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31695162/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "33250082",
+   "title": "Effects of Netarsudil on the Corneal Endothelium: Three-Month Findings from a Phase 3 Trial.",
+   "journal": "Ophthalmology. Glaucoma",
+   "year": 2020,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33250082/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P10",
+   "pmid": "31330446",
+   "title": "Potently inhibiting cancer cell migration with novel 3H-pyrazolo[4,3-f]quinoline boronic acid ROCK inhibitors.",
+   "journal": "European journal of medicinal chemistry",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31330446/",
+   "matched": [
+    "drug_gene"
+   ]
+  },
+  {
+   "id": "P11",
+   "pmid": "39080269",
+   "title": "CRISPR-CasRx-mediated disruption of Aqp1/Adrb2/Rock1/Rock2 genes reduces intraocular pressure and retinal ganglion cell damage in mice.",
+   "journal": "Nature communications",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39080269/",
+   "matched": [
+    "gene_disease"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 0,
+  "support_ratio": 0.125,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": -1,
+   "contradiction": -1
+  }
+ },
+ "literature_evidence": "contradicted",
+ "notes": [
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T18:45:32+00:00"
+ }
+}

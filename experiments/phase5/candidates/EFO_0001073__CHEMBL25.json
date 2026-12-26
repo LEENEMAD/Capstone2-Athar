@@ -4,7 +4,7 @@
  "disease_name": "obesity",
  "drug_id": "CHEMBL25",
  "drug_name": "aspirin",
- "explanation": "Aspirin inhibits PTGS2, a gene associated with obesity. Aspirin inhibits PTGS1, a gene associated with obesity. MAPK3 is associated with obesity. Aspirin is recommended as an adjunct to therapeutic lifestyle changes for metabolic syndrome, which includes obesity.",
+ "explanation": "Aspirin inhibits PTGS2, a gene associated with obesity. Aspirin inhibits PTGS1, a gene associated with obesity. MAPK3 is associated with obesity.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 28587579",
+   "status": "unsupported",
+   "reason": "supported by PMID 28587579; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "28587579",
     "quote": "Clinicians have traditionally evaluated each of the major risk factors contributing to metabolic syndrome on an individual basis.",
     "detail": "The abstract supports the claim by recommending aspirin as an adjunct to therapeutic lifestyle changes for metabolic syndrome."
+   },
+   "recheck": {
+    "off_target_quote": "Clinicians have traditionally evaluated each of the major risk factors contributing to metabolic syndrome on an individual basis."
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -291,12 +295,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.8,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.6,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

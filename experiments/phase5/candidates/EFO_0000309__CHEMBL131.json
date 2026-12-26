@@ -4,7 +4,7 @@
  "disease_name": "Burkitts lymphoma",
  "drug_id": "CHEMBL131",
  "drug_name": "prednisolone",
- "explanation": "Prednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Burkitts lymphoma. Prednisolone was used in combination chemotherapy for a patient with primary hepatic Burkitt lymphoma, leading to complete remission. In vitro, prednisolone was found to be ineffective in one Burkitt's lymphoma cell line, suggesting potential resistance.",
+ "explanation": "Prednisolone acts as an agonist on the NR3C1 gene. The NR3C1 gene is associated with Burkitts lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 26155044",
+   "status": "unsupported",
+   "reason": "supported by PMID 26155044; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "26155044",
     "quote": "She is under regular follow up at our institute.",
     "detail": "Reports complete remission after combination chemotherapy including prednisolone"
+   },
+   "recheck": {
+    "off_target_quote": "She is under regular follow up at our institute."
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 175816",
+   "status": "unsupported",
+   "reason": "supported by PMID 175816; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "175816",
     "quote": "One cell line derived from Burkitt's lymphoma was refractory to lethal effects even with pharmacological doses of steroid.",
     "detail": "Directly states the in vitro ineffectiveness of prednisolone in one Burkitt's lymphoma cell line."
+   },
+   "recheck": {
+    "off_target_quote": "One cell line derived from Burkitt's lymphoma was refractory to lethal effects even with pharmacological doses of steroid."
    }
   },
   {
@@ -153,6 +159,8 @@
   }
  ],
  "flagged_claims": [
+  "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -236,12 +244,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1

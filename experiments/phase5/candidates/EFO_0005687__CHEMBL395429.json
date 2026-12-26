@@ -4,7 +4,7 @@
  "disease_name": "fibromyalgia",
  "drug_id": "CHEMBL395429",
  "drug_name": "oxytocin",
- "explanation": "Intrathecal injection of 0.5 \u03bcg Oxytocin attenuated hindpaw hyperalgesia in a rat model of orofacial inflammation combined with stress, suggesting its potential role in pain modulation. Given the analgesic and mood-regulating effects of oxytocin, it is hypothesized that oxytocin may be beneficial in managing pain and associated symptoms in fibromyalgia patients.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 35266833",
+   "status": "unsupported",
+   "reason": "supported by PMID 35266833; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "35266833",
     "quote": "Intrathecal injection of 0.125 \u03bcg and 0.5 \u03bcg OT attenuated the hindpaw hyperalgesia.",
     "detail": "Directly states the attenuation of hindpaw hyperalgesia by intrathecal injection of oxytocin."
+   },
+   "recheck": {
+    "off_target_quote": "Intrathecal injection of 0.125 \u03bcg and 0.5 \u03bcg OT attenuated the hindpaw hyperalgesia."
    }
   },
   {
@@ -109,7 +112,9 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -170,12 +175,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1
@@ -183,7 +188,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

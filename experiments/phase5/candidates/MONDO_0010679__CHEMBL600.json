@@ -4,7 +4,7 @@
  "disease_name": "Duchenne muscular dystrophy",
  "drug_id": "CHEMBL600",
  "drug_name": "acetylcysteine",
- "explanation": "Acetylcysteine ameliorates skeletal muscle pathophysiology in Duchenne muscular dystrophy mouse models. Acetylcysteine reduces reactive oxygen species and nuclear factor kappaB activation in Duchenne muscular dystrophy mouse models. Acetylcysteine may be effective in reducing oxidative stress and muscle degeneration in Duchenne muscular dystrophy patients.",
+ "explanation": "Acetylcysteine ameliorates skeletal muscle pathophysiology in Duchenne muscular dystrophy mouse models. Acetylcysteine may be effective in reducing oxidative stress and muscle degeneration in Duchenne muscular dystrophy patients.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 18258657",
+   "status": "unsupported",
+   "reason": "supported by PMID 18258657; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -49,6 +49,9 @@
     "pmid": "18258657",
     "quote": "Dihydroethidium staining showed that NAC treatment reduced the concentration of reactive oxygen species (ROS) in mdx muscles.",
     "detail": "The abstract directly states that NAC treatment reduced ROS concentration in Duchenne muscular dystrophy mouse models."
+   },
+   "recheck": {
+    "off_target_quote": "Dihydroethidium staining showed that NAC treatment reduced the concentration of reactive oxygen species (ROS) in mdx muscles."
    }
   },
   {
@@ -109,7 +112,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -169,12 +174,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 1.0,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.667,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

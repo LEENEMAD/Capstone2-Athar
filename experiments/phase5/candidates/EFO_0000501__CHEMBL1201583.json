@@ -4,7 +4,7 @@
  "disease_name": "follicular thyroid carcinoma",
  "drug_id": "CHEMBL1201583",
  "drug_name": "bevacizumab",
- "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with follicular thyroid carcinoma. Bevacizumab, an anti-VEGFA agent, has been used in the treatment of various cancers, including colorectal cancer.",
+ "explanation": "Bevacizumab inhibits VEGFA. Bevacizumab, an anti-VEGFA agent, has been used in the treatment of various cancers, including colorectal cancer.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: VEGFA associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: VEGFA associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: VEGFA associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -125,6 +128,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C4",
   "C5"
  ],
@@ -178,7 +182,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -188,7 +192,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "injury",
  "drug_id": "CHEMBL1201621",
  "drug_name": "somatropin",
- "explanation": "Somatropin acts as an agonist on the growth hormone receptor (GHR). The growth hormone receptor (GHR) is associated with injury. Somatropin administration did not improve immunoglobulin function in burned patients. Chronic somatropin administration may contribute to clinically significant osteophyte formation in the context of cervical injury.",
+ "explanation": "Somatropin acts as an agonist on the growth hormone receptor (GHR). The growth hormone receptor (GHR) is associated with injury. Somatropin administration did not improve immunoglobulin function in burned patients.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -252,7 +253,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

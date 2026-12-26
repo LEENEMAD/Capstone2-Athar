@@ -4,7 +4,7 @@
  "disease_name": "metastatic melanoma",
  "drug_id": "CHEMBL3301587",
  "drug_name": "durvalumab",
- "explanation": "Durvalumab inhibits CD274. CD274 is associated with metastatic melanoma. Durvalumab has been used in combination with tremelimumab for immunotherapy.",
+ "explanation": "Durvalumab inhibits CD274. CD274 is associated with metastatic melanoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 30681807",
+   "status": "unsupported",
+   "reason": "supported by PMID 30681807; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "30681807",
     "quote": "Novel immunotherapies including antibodies to programmed death ligand 1 (PD-1) and cytotoxic T-lymphocyte-associated antigen 4 (CTLA-4) have become common therapies for neoplasms including metastatic melanoma and non-small cell lung cancer (NSCLC).",
     "detail": "mentions use of durvalumab and tremelimumab for immunotherapy"
+   },
+   "recheck": {
+    "off_target_quote": "Novel immunotherapies including antibodies to programmed death ligand 1 (PD-1) and cytotoxic T-lymphocyte-associated antigen 4 (CTLA-4) have become common therapies for neoplasms including metastatic melanoma and non-small cell lung cancer (NSCLC)."
    }
   },
   {
@@ -117,6 +120,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -211,12 +215,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.4,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

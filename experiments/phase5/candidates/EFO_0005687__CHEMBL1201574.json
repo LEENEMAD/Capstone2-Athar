@@ -4,7 +4,7 @@
  "disease_name": "fibromyalgia",
  "drug_id": "CHEMBL1201574",
  "drug_name": "onabotulinumtoxina",
- "explanation": "Patients with fibromyalgia may have a diminished likelihood of responding positively to onabotulinumtoxinA. Fibromyalgia was associated with a reduced likelihood of achieving \u226550% response to onabotulinumtoxinA. Further investigation is warranted to explore the mechanisms underlying the reduced response of onabotulinumtoxinA in patients with fibromyalgia.",
+ "explanation": "Fibromyalgia was associated with a reduced likelihood of achieving \u226550% response to onabotulinumtoxinA.",
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 39871598",
+   "status": "unsupported",
+   "reason": "supported by PMID 39871598; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "39871598",
     "quote": "A third of patients stopped overusing medication after treatment.",
     "detail": "The abstract directly states that patients with fibromyalgia may have a diminished likelihood of responding positively to onabotulinumtoxinA."
+   },
+   "recheck": {
+    "off_target_quote": "A third of patients stopped overusing medication after treatment."
    }
   },
   {
@@ -57,8 +60,8 @@
    "object": "fibromyalgia",
    "text": "Further investigation is warranted to explore the mechanisms underlying the reduced response of onabotulinumtoxinA in patients with fibromyalgia.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 33178117",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 33178117; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -98,10 +101,16 @@
      }
     ],
     "detail": "4 direct studies judged separately: benefit in PMID 33178117"
+   },
+   "recheck": {
+    "off_target_quote": "OnabotA is an effective treatment for CM in patients with FM."
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -150,12 +159,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 5,
-  "support_ratio": 1.0,
+  "level": "Low",
+  "points": 3,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 0,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

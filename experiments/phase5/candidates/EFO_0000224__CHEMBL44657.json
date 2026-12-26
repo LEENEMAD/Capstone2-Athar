@@ -4,7 +4,7 @@
  "disease_name": "acute promyelocytic leukemia",
  "drug_id": "CHEMBL44657",
  "drug_name": "etoposide",
- "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with acute promyelocytic leukemia. Etoposide is associated with the development of therapy-related acute promyelocytic leukemia (tAPL) after treatment of other malignancies. Etoposide may be worth investigating for the treatment of acute promyelocytic leukemia due to its association with the development of therapy-related acute promyelocytic leukemia and its role as a DNA topoisomerase II inhibitor.",
+ "explanation": "Etoposide inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with acute promyelocytic leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -102,8 +102,8 @@
    "object": "acute promyelocytic leukemia",
    "text": "Etoposide may be worth investigating for the treatment of acute promyelocytic leukemia due to its association with the development of therapy-related acute promyelocytic leukemia and its role as a DNA topoisomerase II inhibitor.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 9697869",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 9697869; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -143,11 +143,16 @@
      }
     ],
     "detail": "4 direct studies judged separately: benefit in PMID 9697869"
+   },
+   "recheck": {
+    "off_target_quote": "The development of therapy-related acute myeloid leukemia (t-AML) has become a growing concern over the past decade, because of the increase in the percentage of long-term survivors of primary malignancy."
    }
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C3",
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -232,7 +237,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 0.7,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -242,7 +247,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

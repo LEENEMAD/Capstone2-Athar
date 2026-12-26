@@ -4,7 +4,7 @@
  "disease_name": "injury",
  "drug_id": "CHEMBL1536",
  "drug_name": "ergocalciferol",
- "explanation": "Ergocalciferol targets CACNA2D1, which is associated with injury. Ergocalciferol is an agonist of VDR, which is associated with injury. CACNA2D1 is associated with injury. Ergocalciferol significantly increased axogenesis and axon diameter, improved sensory neuron responses, and induced a fast-to-slow fiber type transition in a rat model of peripheral nerve injury. Ergocalciferol may be effective in promoting axon regeneration and functional recovery in injury.",
+ "explanation": "Ergocalciferol targets CACNA2D1, which is associated with injury. Ergocalciferol is an agonist of VDR, which is associated with injury. CACNA2D1 is associated with injury.",
  "claims": [
   {
    "id": "C1",
@@ -82,8 +82,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 18986226",
+   "status": "unsupported",
+   "reason": "supported by PMID 18986226; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "pmid": "18986226",
     "quote": "We observed that vitamin D2 significantly (i) increased axogenesis and axon diameter; (ii) improved the responses of sensory neurons to metabolites such as KCl and lactic acid; and (iii) induced a fast-to-slow fiber type transition of the Tibialis anterior muscle.",
     "detail": "The abstract directly states the effects on axogenesis, axon diameter, sensory neuron responses, and fiber type transition."
+   },
+   "recheck": {
+    "off_target_quote": "We observed that vitamin D2 significantly (i) increased axogenesis and axon diameter; (ii) improved the responses of sensory neurons to metabolites such as KCl and lactic acid; and (iii) induced a fast-to-slow fiber type transition of the Tibialis anterior muscle."
    }
   },
   {
@@ -146,7 +149,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -272,19 +278,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.9,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.7,
   "components": {
    "tier": 0,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

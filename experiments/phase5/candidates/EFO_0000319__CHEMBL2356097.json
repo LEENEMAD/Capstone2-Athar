@@ -4,7 +4,7 @@
  "disease_name": "cardiovascular disease",
  "drug_id": "CHEMBL2356097",
  "drug_name": "metoprolol",
- "explanation": "Metoprolol acts as an antagonist to ADRB1. ADRB1 is associated with cardiovascular disease. The mechanism of metoprolol is Beta-1 adrenergic receptor antagonism. Low-dose metoprolol and aspirin reduce physiological and psychological surrogate measures of cardiovascular risk in early bereavement. Metoprolol may be worth investigating for its potential to reduce cardiovascular risk in early bereavement scenarios.",
+ "explanation": "ADRB1 is associated with cardiovascular disease. The mechanism of metoprolol is Beta-1 adrenergic receptor antagonism. Low-dose metoprolol and aspirin reduce physiological and psychological surrogate measures of cardiovascular risk in early bereavement. Metoprolol may be worth investigating for its potential to reduce cardiovascular risk in early bereavement scenarios.",
  "claims": [
   {
    "id": "C1",
@@ -152,7 +152,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C1"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -257,7 +259,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

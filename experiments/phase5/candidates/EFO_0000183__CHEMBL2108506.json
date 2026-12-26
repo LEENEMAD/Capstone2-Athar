@@ -4,7 +4,7 @@
  "disease_name": "Hodgkins lymphoma",
  "drug_id": "CHEMBL2108506",
  "drug_name": "interferon alfa",
- "explanation": "Interferon alfa-2b in combination with chlorambucil showed efficacy in treating non-Hodgkin's lymphoma, including follicular and diffuse lymphoma. Combination therapy with interferon alfa-2b and cyclophosphamide was evaluated for its efficacy and safety in treating follicular non-Hodgkin's lymphoma. Interferon alfa may be worth investigating further for treating Hodgkins lymphoma due to its demonstrated efficacy in combination therapies for non-Hodgkin's lymphoma.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 3298132",
+   "status": "unsupported",
+   "reason": "supported by PMID 3298132; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "3298132",
     "quote": "We obtained two complete remissions (CR), 12 good partial remissions (GPR), seven no remissions (NR) and one stable disease.",
     "detail": "Reports efficacy in treating non-Hodgkin's lymphoma, including follicular and diffuse lymphoma."
+   },
+   "recheck": {
+    "off_target_quote": "We obtained two complete remissions (CR), 12 good partial remissions (GPR), seven no remissions (NR) and one stable disease."
    }
   },
   {
@@ -94,7 +97,11 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -132,19 +139,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.667,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.333,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

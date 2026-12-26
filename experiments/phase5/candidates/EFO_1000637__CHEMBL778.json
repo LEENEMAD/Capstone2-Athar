@@ -4,7 +4,7 @@
  "disease_name": "acute respiratory distress syndrome",
  "drug_id": "CHEMBL778",
  "drug_name": "dexmedetomidine",
- "explanation": "Dexmedetomidine acts as an agonist on ADRA2B. ADRA2B is associated with acute respiratory distress syndrome. Dexmedetomidine acts as an agonist on ADRA2A. Dexmedetomidine may have a role in weaning for agitated patients in acute respiratory distress syndrome, though further investigation is needed. Dexmedetomidine may be investigated for its potential to facilitate weaning in acute respiratory distress syndrome patients.",
+ "explanation": "Dexmedetomidine acts as an agonist on ADRA2B. ADRA2B is associated with acute respiratory distress syndrome. Dexmedetomidine acts as an agonist on ADRA2A. Dexmedetomidine may have a role in weaning for agitated patients in acute respiratory distress syndrome, though further investigation is needed.",
  "claims": [
   {
    "id": "C1",
@@ -131,7 +131,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -247,7 +249,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

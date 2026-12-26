@@ -4,7 +4,7 @@
  "disease_name": "congestive heart failure",
  "drug_id": "CHEMBL24",
  "drug_name": "atenolol",
- "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with congestive heart failure. Atenolol's mechanism involves antagonizing the beta-1 adrenergic receptor.",
+ "explanation": "Atenolol antagonizes ADRB1. ADRB1 is associated with congestive heart failure.",
  "claims": [
   {
    "id": "C1",
@@ -148,6 +148,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -288,7 +289,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

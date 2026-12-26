@@ -4,7 +4,7 @@
  "disease_name": "endometrial carcinoma",
  "drug_id": "CHEMBL3545252",
  "drug_name": "docetaxel",
- "explanation": "Docetaxel inhibits TUBB6, which is associated with endometrial carcinoma. Docetaxel inhibits TUBB, which is associated with endometrial carcinoma. The mechanism of action of docetaxel is as a tubulin inhibitor. Docetaxel was used in a study comparing treatments for endometrial carcinoma, showing a response rate of 50% in endometrial carcinoma patients. Docetaxel, targeting TUBB and TUBB6, may be effective in treating endometrial carcinoma due to its tubulin inhibitory mechanism.",
+ "explanation": "Docetaxel inhibits TUBB6, which is associated with endometrial carcinoma. Docetaxel inhibits TUBB, which is associated with endometrial carcinoma. The mechanism of action of docetaxel is as a tubulin inhibitor. Docetaxel, targeting TUBB and TUBB6, may be effective in treating endometrial carcinoma due to its tubulin inhibitory mechanism.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 29894072",
+   "status": "partially_supported",
+   "reason": "supported by PMID 29894072; downgraded on recheck: the figure '50%' does not appear in the cited abstract",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "29894072",
     "quote": "Response rate was 55.0% in the ovarian carcinoma group, and average PFS was 8.7 months. In the endometrial carcinoma group, response rate was 50.0% and average PFS was 32.0 months.",
     "detail": "The abstract directly states the response rate of 50% in endometrial carcinoma patients."
+   },
+   "recheck": {
+    "numbers_in_source": "the figure '50%' does not appear in the cited abstract"
    }
   },
   {
@@ -152,7 +155,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -236,7 +241,7 @@
  "confidence": {
   "level": "High",
   "points": 5,
-  "support_ratio": 1.0,
+  "support_ratio": 0.9,
   "components": {
    "tier": 2,
    "claim_support": 2,
@@ -246,7 +251,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

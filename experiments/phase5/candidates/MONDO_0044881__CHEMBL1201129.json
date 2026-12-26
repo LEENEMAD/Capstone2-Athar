@@ -4,7 +4,7 @@
  "disease_name": "hematopoietic and lymphoid cell neoplasm",
  "drug_id": "CHEMBL1201129",
  "drug_name": "decitabine",
- "explanation": "Decitabine inhibits DNMT3A. Decitabine inhibits DNMT1. DNMT3A is associated with hematopoietic and lymphoid cell neoplasm. DNMT1 is associated with hematopoietic and lymphoid cell neoplasm. A once-weekly dosing regimen of venetoclax and low-dose decitabine has demonstrated activity in myeloid malignancies.",
+ "explanation": "Decitabine inhibits DNMT3A. Decitabine inhibits DNMT1. DNMT3A is associated with hematopoietic and lymphoid cell neoplasm. DNMT1 is associated with hematopoietic and lymphoid cell neoplasm.",
  "claims": [
   {
    "id": "C1",
@@ -125,8 +125,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 37341641",
+   "status": "unsupported",
+   "reason": "supported by PMID 37341641; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -136,6 +136,9 @@
     "pmid": "37341641",
     "quote": "In a retrospective cohort of 39 patients, the overall response rate for patients receiving LDDec/VEN for first-line AML and MDS was 88% and 64%, respectively.",
     "detail": "The abstract reports an overall response rate in myeloid malignancies, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "In a retrospective cohort of 39 patients, the overall response rate for patients receiving LDDec/VEN for first-line AML and MDS was 88% and 64%, respectively."
    }
   },
   {
@@ -162,6 +165,7 @@
  ],
  "flagged_claims": [
   "C5",
+  "C6",
   "C7"
  ],
  "literature": [
@@ -214,7 +218,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.714,
+  "support_ratio": 0.571,
   "components": {
    "tier": 1,
    "claim_support": 1,

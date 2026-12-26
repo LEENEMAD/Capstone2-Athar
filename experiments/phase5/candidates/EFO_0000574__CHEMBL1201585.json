@@ -4,7 +4,7 @@
  "disease_name": "lymphoma",
  "drug_id": "CHEMBL1201585",
  "drug_name": "trastuzumab",
- "explanation": "Trastuzumab inhibits ERBB2. ERBB2 is associated with lymphoma. Trastuzumab is used in the treatment of leptomeningeal metastasis, a complication of lymphoma. Trastuzumab may be effective in treating lymphoma, especially leptomeningeal metastasis, due to its targeting of ERBB2.",
+ "explanation": "Trastuzumab inhibits ERBB2. ERBB2 is associated with lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 20577930",
+   "status": "unsupported",
+   "reason": "supported by PMID 20577930; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "20577930",
     "quote": "Although treatment of leptomeningeal metastasis is palliative with median patient survival of 2 to 3 months, treatment may afford stabilization and protection from further neurologic deterioration in patients with leptomeningeal metastasis.",
     "detail": "abstract states trastuzumab is used for breast cancer-related leptomeningeal metastasis"
+   },
+   "recheck": {
+    "off_target_quote": "Although treatment of leptomeningeal metastasis is palliative with median patient survival of 2 to 3 months, treatment may afford stabilization and protection from further neurologic deterioration in patients with leptomeningeal metastasis."
    }
   },
   {
@@ -123,7 +126,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -217,18 +223,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.875,
+  "points": 2,
+  "support_ratio": 0.625,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

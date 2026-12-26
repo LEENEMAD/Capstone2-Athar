@@ -4,7 +4,7 @@
  "disease_name": "bacterial disease",
  "drug_id": "CHEMBL4208954",
  "drug_name": "amikacin",
- "explanation": "Amikacin was used in the treatment of nocardiosis, a bacterial disease, in HIV-positive patients. Amikacin may be worth investigating for treating bacterial diseases in immunocompromised patients, given its use in treating nocardiosis and Staphylococcus aureus bacteraemia in HIV-infected individuals.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 16159542",
+   "status": "partially_supported",
+   "reason": "supported by PMID 16159542; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "16159542",
     "quote": "The main antimicrobial drugs prescribed were cotrimoxazole (78%), amikacin (59%) and ciprofloxacin (33%).",
     "detail": "The abstract mentions amikacin as one of the main antimicrobial drugs prescribed for nocardiosis in HIV-positive patients."
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -95,7 +98,9 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C1",
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -134,19 +139,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

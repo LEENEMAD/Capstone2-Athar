@@ -4,7 +4,7 @@
  "disease_name": "osteoarthritis",
  "drug_id": "CHEMBL1536",
  "drug_name": "ergocalciferol",
- "explanation": "Ergocalciferol targets VDR, which is associated with osteoarthritis. Ergocalciferol targets CACNA1S, which is associated with osteoarthritis. CACNA1S is associated with osteoarthritis. Ergocalciferol may be worth investigating for osteoarthritis due to its effect on autophagy and potential impact on inflammation and physical performance.",
+ "explanation": "Ergocalciferol targets CACNA1S, which is associated with osteoarthritis.",
  "claims": [
   {
    "id": "C1",
@@ -61,8 +61,8 @@
     "G1",
     "P6"
    ],
-   "status": "supported",
-   "reason": "graph: CACNA1S associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: CACNA1S associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CACNA1S associated with disease [G1]"
@@ -72,6 +72,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -103,8 +106,8 @@
    "object": "osteoarthritis",
    "text": "Ergocalciferol may be worth investigating for osteoarthritis due to its effect on autophagy and potential impact on inflammation and physical performance.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 37749758",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 37749758; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -151,11 +154,17 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 37749758, 28933742"
+   },
+   "recheck": {
+    "off_target_quote": "Vitamin D2 supplementation was shown to not only decrease serum levels of LC3A, inflammatory markers, as well as oxidative stress, but also improve muscle strength and physical performance in patients with KOA."
    }
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C1",
+  "C3",
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -238,19 +247,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.7,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 1,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

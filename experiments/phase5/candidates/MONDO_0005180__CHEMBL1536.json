@@ -4,7 +4,7 @@
  "disease_name": "Parkinson disease",
  "drug_id": "CHEMBL1536",
  "drug_name": "ergocalciferol",
- "explanation": "Ergocalciferol targets CACNA1A, a calcium voltage-gated channel subunit alpha1 A. Ergocalciferol targets CACNA1C, a calcium voltage-gated channel subunit alpha1 C. CACNA1A is associated with Parkinson disease. Ergocalciferol may be beneficial in reducing the risk of hip fractures and potentially slowing the progression of Parkinson disease through its effects on calcium voltage-gated channels and vitamin D receptor activation.",
+ "explanation": "Ergocalciferol targets CACNA1A, a calcium voltage-gated channel subunit alpha1 A. Ergocalciferol targets CACNA1C, a calcium voltage-gated channel subunit alpha1 C. CACNA1A is associated with Parkinson disease.",
  "claims": [
   {
    "id": "C1",
@@ -101,8 +101,8 @@
    "object": "Parkinson disease",
    "text": "Ergocalciferol may be beneficial in reducing the risk of hip fractures and potentially slowing the progression of Parkinson disease through its effects on calcium voltage-gated channels and vitamin D receptor activation.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 23637537",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 23637537; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -142,11 +142,15 @@
      }
     ],
     "detail": "4 direct studies judged separately: benefit in PMID 23637537; limited in PMID 41219598, 17372126"
+   },
+   "recheck": {
+    "off_target_quote": "Vitamin D supplementation is suggested to reduce the risk of falls in older institutionalized or ambulatory individuals by 20%."
    }
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -263,11 +267,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 0.8,
+  "points": 4,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

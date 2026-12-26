@@ -4,7 +4,7 @@
  "disease_name": "sarcoma",
  "drug_id": "CHEMBL414804",
  "drug_name": "oxaliplatin",
- "explanation": "Oxaliplatin is used in the treatment of colorectal cancer and other solid tumors. Oxaliplatin suppresses autophagy in colorectal cancer cells. Oxaliplatin may be effective in treating sarcoma by targeting autophagy pathways.",
+ "explanation": "Oxaliplatin is used in the treatment of colorectal cancer and other solid tumors. Oxaliplatin suppresses autophagy in colorectal cancer cells.",
  "claims": [
   {
    "id": "C1",
@@ -109,7 +109,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -182,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

@@ -4,7 +4,7 @@
  "disease_name": "Otitis media",
  "drug_id": "CHEMBL174",
  "drug_name": "ampicillin",
- "explanation": "Ampicillin is still considered appropriate empiric therapy for otitis media. However, occasional treatment failures with ampicillin may necessitate use of alternative therapeutic strategies. Given the increasing resistance of Haemophilus influenzae to ampicillin, ampicillin may not be the most effective treatment for otitis media caused by this pathogen.",
+ "explanation": "Ampicillin is still considered appropriate empiric therapy for otitis media.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 9156379",
+   "status": "unsupported",
+   "reason": "supported by PMID 9156379; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "9156379",
     "quote": "However, occasional treatment failures with these agents may necessitate use of alternative therapeutic strategies.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "off_target_quote": "However, occasional treatment failures with these agents may necessitate use of alternative therapeutic strategies."
    }
   },
   {
@@ -108,7 +111,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C2",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -168,12 +174,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -181,7 +187,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

@@ -4,7 +4,7 @@
  "disease_name": "T-cell acute lymphoblastic leukemia",
  "drug_id": "CHEMBL269732",
  "drug_name": "tacrolimus",
- "explanation": "Tacrolimus inhibits FKBP1A. FKBP1A is associated with T-cell acute lymphoblastic leukemia. T-cell acute lymphoblastic leukemia developed in a patient after liver transplant, where tacrolimus was part of the immunosuppressive regimen.",
+ "explanation": "Tacrolimus inhibits FKBP1A. T-cell acute lymphoblastic leukemia developed in a patient after liver transplant, where tacrolimus was part of the immunosuppressive regimen.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: FKBP1A associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: FKBP1A associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: FKBP1A associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -146,6 +149,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C5"
  ],
@@ -221,7 +225,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -231,7 +235,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

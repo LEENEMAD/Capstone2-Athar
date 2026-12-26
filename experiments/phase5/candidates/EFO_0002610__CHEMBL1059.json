@@ -4,7 +4,7 @@
  "disease_name": "cocaine dependence",
  "drug_id": "CHEMBL1059",
  "drug_name": "pregabalin",
- "explanation": "pregabalin modulates CACNA1B, a calcium voltage-gated channel subunit. CACNA1B is associated with cocaine dependence. pregabalin modulates CACNA1D, a calcium voltage-gated channel subunit. CACNA1D is associated with cocaine dependence. CACNA1D has been found to be associated with cocaine dependence. CACNA1C is associated with cocaine dependence.",
+ "explanation": "pregabalin modulates CACNA1B, a calcium voltage-gated channel subunit. pregabalin modulates CACNA1D, a calcium voltage-gated channel subunit. CACNA1D has been found to be associated with cocaine dependence. CACNA1C is associated with cocaine dependence.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: CACNA1B associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: CACNA1B associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CACNA1B associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: CACNA1D associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: CACNA1D associated with disease [G2]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CACNA1D associated with disease [G2]"
@@ -92,6 +95,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -161,6 +167,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C4",
   "C7"
  ],
  "literature": [
@@ -201,18 +209,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.857,
+  "points": 2,
+  "support_ratio": 0.714,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

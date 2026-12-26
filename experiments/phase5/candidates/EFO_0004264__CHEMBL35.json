@@ -4,7 +4,7 @@
  "disease_name": "vascular disease",
  "drug_id": "CHEMBL35",
  "drug_name": "furosemide",
- "explanation": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport. SLC12A1 is associated with vascular disease with an evidence score of 0.62. Furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease. Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease. Furosemide's inhibition of SLC12A1 may influence vascular fluid dynamics, warranting further investigation for its potential role in vascular disease management.",
+ "explanation": "Furosemide inhibits SLC12A1, a solute carrier protein involved in sodium-(potassium)-chloride co-transport. SLC12A1 is associated with vascular disease with an evidence score of 0.62. Furosemide induced a dose-dependent dilation in renal lymphatic vessels, potentially affecting fluid dynamics in vascular disease.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 3079623",
+   "status": "unsupported",
+   "reason": "supported by PMID 3079623; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "3079623",
     "quote": "Administration of contrast material did not significantly reduce renal function in any patient group.",
     "detail": "The abstract directly states that furosemide administration did not significantly reduce renal function in patients with severe peripheral vascular disease."
+   },
+   "recheck": {
+    "off_target_quote": "Administration of contrast material did not significantly reduce renal function in any patient group."
    }
   },
   {
@@ -152,7 +155,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -279,18 +285,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.9,
+  "points": 2,
+  "support_ratio": 0.7,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

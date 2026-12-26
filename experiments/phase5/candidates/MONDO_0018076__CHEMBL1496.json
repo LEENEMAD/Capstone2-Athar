@@ -4,7 +4,7 @@
  "disease_name": "tuberculosis",
  "drug_id": "CHEMBL1496",
  "drug_name": "rosuvastatin",
- "explanation": "Rosuvastatin inhibits HMGCR. HMGCR is associated with tuberculosis. The trial tested the hypothesis that adjunctive rosuvastatin accelerates sputum culture conversion within the first 8 weeks of treatment of rifampicin-susceptible tuberculosis.",
+ "explanation": "Rosuvastatin inhibits HMGCR. HMGCR is associated with tuberculosis.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 36966799",
+   "status": "partially_supported",
+   "reason": "supported by PMID 36966799; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "36966799",
     "quote": "We investigated the safety and efficacy of adjunctive rosuvastatin in people with tuberculosis. We tested the hypothesis that adjunctive rosuvastatin accelerates sputum culture conversion within the first 8 weeks of treatment of rifampicin-susceptible tuberculosis.",
     "detail": "Directly states the hypothesis being tested."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -142,6 +145,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -217,7 +221,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -227,7 +231,9 @@
   }
  },
  "literature_evidence": "contradicted",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

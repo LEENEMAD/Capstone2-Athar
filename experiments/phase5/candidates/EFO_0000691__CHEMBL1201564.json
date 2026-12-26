@@ -4,7 +4,7 @@
  "disease_name": "sarcoma",
  "drug_id": "CHEMBL1201564",
  "drug_name": "interferon gamma-1b",
- "explanation": "Interferon gamma-1b acts as an agonist on IFNGR1. IFNGR1 is associated with sarcoma. The mechanism of action of interferon gamma-1b involves agonism of IFNGR1. Interferon gamma-1b targeting IFNGR1 might be a potential strategy for the treatment of keloids, and this discovery opened up a new direction for the treatment of keloids.",
+ "explanation": "Interferon gamma-1b acts as an agonist on IFNGR1. The mechanism of action of interferon gamma-1b involves agonism of IFNGR1. Interferon gamma-1b targeting IFNGR1 might be a potential strategy for the treatment of keloids, and this discovery opened up a new direction for the treatment of keloids.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
     "G1",
     "G2"
    ],
-   "status": "supported",
-   "reason": "graph: IFNGR1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: IFNGR1 associated with disease [G1]; downgraded on recheck: evidence score 0.05 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: IFNGR1 associated with disease [G1]"
@@ -49,6 +49,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.05 is below 0.10"
    }
   },
   {
@@ -118,6 +121,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C5"
  ],
  "literature": [
@@ -157,19 +161,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.7,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

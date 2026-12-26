@@ -4,7 +4,7 @@
  "disease_name": "kidney Wilms tumor",
  "drug_id": "CHEMBL1201182",
  "drug_name": "temsirolimus",
- "explanation": "Temsirolimus targets MTOR. MTOR is associated with kidney Wilms tumor. Temsirolimus is an inhibitor of mTOR.",
+ "explanation": "Temsirolimus targets MTOR. Temsirolimus is an inhibitor of mTOR.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: MTOR associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: MTOR associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: MTOR associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -95,6 +98,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C4"
  ],
  "literature": [
@@ -114,7 +118,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.75,
+  "support_ratio": 0.625,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -124,7 +128,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "gastric cancer",
  "drug_id": "CHEMBL1567",
  "drug_name": "sunitinib",
- "explanation": "sunitinib inhibits KDR sunitinib inhibits FLT4 KDR is associated with gastric cancer FLT4 is associated with gastric cancer Sunitinib has been evaluated in phase II studies in esophagogastric cancer but appears to have only modest activity. Combining sunitinib with other drugs, such as pterostilbene, may enhance its antitumor activity in gastric cancer.",
+ "explanation": "sunitinib inhibits KDR sunitinib inhibits FLT4 KDR is associated with gastric cancer FLT4 is associated with gastric cancer Sunitinib has been evaluated in phase II studies in esophagogastric cancer but appears to have only modest activity.",
  "claims": [
   {
    "id": "C1",
@@ -174,7 +174,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -324,7 +326,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

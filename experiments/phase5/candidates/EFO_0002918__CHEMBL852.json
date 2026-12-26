@@ -4,7 +4,7 @@
  "disease_name": "rhabdomyosarcoma",
  "drug_id": "CHEMBL852",
  "drug_name": "melphalan",
- "explanation": "High-dose melphalan has yielded both high response rates and improved survival in poor-prognosis patients with rhabdomyosarcoma. Striking activity has been observed in previously untreated patients with rhabdomyosarcoma, a disease not generally considered responsive to alkylating agents. Given melphalan's high response rates and improved survival in rhabdomyosarcoma, further investigation of its use as a treatment for this disease is warranted.",
+ "explanation": "Striking activity has been observed in previously untreated patients with rhabdomyosarcoma, a disease not generally considered responsive to alkylating agents.",
  "claims": [
   {
    "id": "C1",
@@ -108,7 +108,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C1",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -181,7 +184,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

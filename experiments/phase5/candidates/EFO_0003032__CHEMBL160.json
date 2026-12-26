@@ -4,7 +4,7 @@
  "disease_name": "anaplastic large cell lymphoma",
  "drug_id": "CHEMBL160",
  "drug_name": "cyclosporine",
- "explanation": "Cyclosporine may be associated with the development of anaplastic large cell lymphoma. Cyclosporine therapy may be effective and safe for patients with anaplastic large cell lymphoma at early stages. Cyclosporine may contribute to the development or progression of anaplastic large cell lymphoma through chronic immunosuppression.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -16,8 +16,8 @@
     "P2",
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 15096373",
+   "status": "unsupported",
+   "reason": "supported by PMID 15096373; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -27,6 +27,9 @@
     "pmid": "15096373",
     "quote": "Although we have not been able to establish a causative link, we believe that the association of these 2 conditions has not occurred by chance.",
     "detail": "The abstract suggests an association between cyclosporine and anaplastic large cell lymphoma, even though a causative link could not be established."
+   },
+   "recheck": {
+    "off_target_quote": "Although we have not been able to establish a causative link, we believe that the association of these 2 conditions has not occurred by chance."
    }
   },
   {
@@ -38,8 +41,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 30544379",
+   "status": "unsupported",
+   "reason": "supported by PMID 30544379; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -49,6 +52,9 @@
     "pmid": "30544379",
     "quote": "Immunosuppressive treatment may be effective and safe for patients with pcALCL at early stages.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "off_target_quote": "Immunosuppressive treatment may be effective and safe for patients with pcALCL at early stages."
    }
   },
   {
@@ -109,7 +115,11 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -169,12 +179,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -182,7 +192,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

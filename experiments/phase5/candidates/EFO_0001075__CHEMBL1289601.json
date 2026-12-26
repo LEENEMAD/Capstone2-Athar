@@ -4,7 +4,7 @@
  "disease_name": "ovarian carcinoma",
  "drug_id": "CHEMBL1289601",
  "drug_name": "lenvatinib",
- "explanation": "Lenvatinib targets FGFR2. Lenvatinib inhibits KDR. FGFR2 is associated with ovarian carcinoma. KDR is associated with ovarian carcinoma. Lenvatinib in combination with pembrolizumab demonstrated favorable clinical benefit in recurrent, platinum-resistant, microsatellite stable/pMMR ovarian cancer.",
+ "explanation": "Lenvatinib targets FGFR2. Lenvatinib inhibits KDR. FGFR2 is associated with ovarian carcinoma. KDR is associated with ovarian carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -105,8 +105,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 40740417",
+   "status": "partially_supported",
+   "reason": "supported by PMID 40740417; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -116,6 +116,9 @@
     "pmid": "40740417",
     "quote": "Pembrolizumab-lenvatinib therapy demonstrated favorable clinical benefit in recurrent, platinum resistant MSS/pMMR ovarian cancer, a group of patients in need of more therapeutic options.",
     "detail": "directly states favorable clinical benefit"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -156,6 +159,7 @@
   }
  ],
  "flagged_claims": [
+  "C5",
   "C6"
  ],
  "literature": [
@@ -283,19 +287,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

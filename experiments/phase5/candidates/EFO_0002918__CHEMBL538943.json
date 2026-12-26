@@ -4,7 +4,7 @@
  "disease_name": "rhabdomyosarcoma",
  "drug_id": "CHEMBL538943",
  "drug_name": "vinorelbine",
- "explanation": "Vinorelbine inhibits TUBB3. TUBB3 is associated with rhabdomyosarcoma. Maintenance chemotherapy with vinorelbine and low-dose cyclophosphamide has shown better survival in high-risk localized rhabdomyosarcoma. Vinorelbine may be effective in treating rhabdomyosarcoma due to its tubulin-inhibiting mechanism and demonstrated clinical activity.",
+ "explanation": "Vinorelbine inhibits TUBB3. TUBB3 is associated with rhabdomyosarcoma.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 37568826",
+   "status": "unsupported",
+   "reason": "supported by PMID 37568826; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "37568826",
     "quote": "Maintenance chemotherapy (MC) defines the administration of prolonged relatively low-intensity chemotherapy with the aim of 'maintaining' tumor complete remission.",
     "detail": "The abstract directly states the benefit of maintenance chemotherapy with vinorelbine and low-dose cyclophosphamide for high-risk localized rhabdomyosarcoma."
+   },
+   "recheck": {
+    "off_target_quote": "Maintenance chemotherapy (MC) defines the administration of prolonged relatively low-intensity chemotherapy with the aim of 'maintaining' tumor complete remission."
    }
   },
   {
@@ -101,8 +104,8 @@
    "object": "rhabdomyosarcoma",
    "text": "Vinorelbine may be effective in treating rhabdomyosarcoma due to its tubulin-inhibiting mechanism and demonstrated clinical activity.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 31813450",
+   "status": "partially_supported",
+   "reason": "published evidence of benefit in this disease: PMID 31813450; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -149,11 +152,16 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 31813450, 37205905; limited in PMID 37568826"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -248,18 +256,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 0.8,
+  "points": 4,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

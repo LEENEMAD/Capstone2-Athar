@@ -4,7 +4,7 @@
  "disease_name": "anaplastic oligodendroglioma",
  "drug_id": "CHEMBL514",
  "drug_name": "lomustine",
- "explanation": "Lomustine, when combined with radiotherapy, improves overall survival in anaplastic oligodendroglioma, especially in 1p/19q codeleted tumors. Adjuvant lomustine chemotherapy is now standard of care for anaplastic oligodendroglioma, including 1p/19q codeleted and non-codeleted tumors.",
+ "explanation": "Adjuvant lomustine chemotherapy is now standard of care for anaplastic oligodendroglioma, including 1p/19q codeleted and non-codeleted tumors.",
  "claims": [
   {
    "id": "C1",
@@ -16,8 +16,8 @@
     "P1",
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 23071237",
+   "status": "unsupported",
+   "reason": "supported by PMID 23071237; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -27,6 +27,9 @@
     "pmid": "23071237",
     "quote": "An exploratory analysis of the correlation between 1p/19q status and survival was part of the study.",
     "detail": "The abstract supports the claim by showing that lomustine combined with radiotherapy improves overall survival, especially in 1p/19q codeleted tumors."
+   },
+   "recheck": {
+    "off_target_quote": "An exploratory analysis of the correlation between 1p/19q status and survival was part of the study."
    }
   },
   {
@@ -73,6 +76,7 @@
   }
  ],
  "flagged_claims": [
+  "C1",
   "C3"
  ],
  "literature": [
@@ -134,12 +138,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.667,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

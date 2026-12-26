@@ -4,7 +4,7 @@
  "disease_name": "juvenile idiopathic arthritis",
  "drug_id": "CHEMBL1743068",
  "drug_name": "secukinumab",
- "explanation": "Secukinumab inhibits IL17A. Secukinumab demonstrated significantly longer time to disease flare than placebo in children with enthesitis-related arthritis and juvenile psoriatic arthritis. IL17A is associated with juvenile idiopathic arthritis. Secukinumab may be effective in treating juvenile idiopathic arthritis due to its mechanism of inhibiting IL17A, which is associated with the disease.",
+ "explanation": "Secukinumab inhibits IL17A. Secukinumab demonstrated significantly longer time to disease flare than placebo in children with enthesitis-related arthritis and juvenile psoriatic arthritis. IL17A is associated with juvenile idiopathic arthritis.",
  "claims": [
   {
    "id": "C1",
@@ -154,7 +154,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -260,7 +261,9 @@
   }
  },
  "literature_evidence": "mixed",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

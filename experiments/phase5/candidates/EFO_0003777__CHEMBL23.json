@@ -4,7 +4,7 @@
  "disease_name": "heart disease",
  "drug_id": "CHEMBL23",
  "drug_name": "diltiazem",
- "explanation": "Diltiazem acts as a blocker of the calcium voltage-gated channel subunit alpha1 C (CACNA1C). CACNA1C is associated with heart disease with an evidence score of 0.90. Diltiazem is used in the management of hypertension, ischaemic heart disease, and, in certain instances, arrhythmias, including hypertrophic cardiomyopathy. Given diltiazem's role as a blocker of CACNA1C and its association with heart disease, diltiazem may be worth investigating for its potential in treating hypertrophic cardiomyopathy and other forms of heart disease related to calcium channel dysfunction.",
+ "explanation": "Diltiazem acts as a blocker of the calcium voltage-gated channel subunit alpha1 C (CACNA1C). CACNA1C is associated with heart disease with an evidence score of 0.90. Diltiazem is used in the management of hypertension, ischaemic heart disease, and, in certain instances, arrhythmias, including hypertrophic cardiomyopathy.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -296,7 +297,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

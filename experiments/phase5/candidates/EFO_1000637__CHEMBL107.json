@@ -4,7 +4,7 @@
  "disease_name": "acute respiratory distress syndrome",
  "drug_id": "CHEMBL107",
  "drug_name": "colchicine",
- "explanation": "Colchicine was associated with a lower risk of death and a better survival rate in patients with acute respiratory distress syndrome. Colchicine reduced the area of histological lung injury by 61% and improved oxygenation in a rat model of acute respiratory distress syndrome. Colchicine may be effective in treating acute respiratory distress syndrome due to its anti-inflammatory and potential antiviral properties.",
+ "explanation": "Colchicine was associated with a lower risk of death and a better survival rate in patients with acute respiratory distress syndrome. Colchicine reduced the area of histological lung injury by 61% and improved oxygenation in a rat model of acute respiratory distress syndrome.",
  "claims": [
   {
    "id": "C1",
@@ -94,7 +94,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -144,7 +146,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

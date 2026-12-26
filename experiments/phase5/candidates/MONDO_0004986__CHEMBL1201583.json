@@ -4,7 +4,7 @@
  "disease_name": "urinary bladder carcinoma",
  "drug_id": "CHEMBL1201583",
  "drug_name": "bevacizumab",
- "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with urinary bladder carcinoma. Bevacizumab's mechanism is anti-angiogenic.",
+ "explanation": "Bevacizumab inhibits VEGFA. VEGFA is associated with urinary bladder carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -61,8 +61,8 @@
     "G1",
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 26775688",
+   "status": "unsupported",
+   "reason": "supported by PMID 26775688; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "no_match",
     "detail": "does not match the recorded mechanism"
@@ -72,6 +72,9 @@
     "pmid": "26775688",
     "quote": "The targeting of vascular endothelial growth factor A (VEGFA), a crucial regulator of both normal and pathological angiogenesis, has revealed innovative therapeutic approaches in oncology and ophthalmology.",
     "detail": "The abstract directly states that bevacizumab, an anti-VEGF therapy, is used in oncology."
+   },
+   "recheck": {
+    "off_target_quote": "The targeting of vascular endothelial growth factor A (VEGFA), a crucial regulator of both normal and pathological angiogenesis, has revealed innovative therapeutic approaches in oncology and ophthalmology."
    }
   },
   {
@@ -127,6 +130,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -167,12 +171,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.6,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.4,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

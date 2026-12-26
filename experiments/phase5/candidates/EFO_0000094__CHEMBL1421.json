@@ -4,7 +4,7 @@
  "disease_name": "B-cell acute lymphoblastic leukemia",
  "drug_id": "CHEMBL1421",
  "drug_name": "dasatinib",
- "explanation": "Dasatinib inhibits ABL1, a gene associated with B-cell acute lymphoblastic leukemia. Dasatinib inhibits BCR, a gene associated with B-cell acute lymphoblastic leukemia. Dasatinib may be effective in treating B-cell acute lymphoblastic leukemia, especially in overcoming glucocorticoid resistance.",
+ "explanation": "Dasatinib inhibits ABL1, a gene associated with B-cell acute lymphoblastic leukemia. Dasatinib inhibits BCR, a gene associated with B-cell acute lymphoblastic leukemia.",
  "claims": [
   {
    "id": "C1",
@@ -131,7 +131,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C4"
  ],
  "literature": [
   {
@@ -282,7 +283,8 @@
  },
  "literature_evidence": "mixed",
  "notes": [
-  "kept 4 of 5 claims (duplicates and per-type limits removed)"
+  "kept 4 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

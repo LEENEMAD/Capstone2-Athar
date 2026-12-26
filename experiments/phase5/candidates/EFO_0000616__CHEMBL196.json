@@ -4,7 +4,7 @@
  "disease_name": "neoplasm",
  "drug_id": "CHEMBL196",
  "drug_name": "ascorbic acid",
- "explanation": "ascorbic acid targets PLOD2 ascorbic acid acts as an enzyme on TXNRD1 PLOD2 is associated with neoplasm Ascorbic acid may be investigated for its potential to modulate neoplasm progression through its effects on PLOD2 and TXNRD1.",
+ "explanation": "ascorbic acid targets PLOD2 ascorbic acid acts as an enzyme on TXNRD1 PLOD2 is associated with neoplasm",
  "claims": [
   {
    "id": "C1",
@@ -147,7 +147,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -275,7 +276,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

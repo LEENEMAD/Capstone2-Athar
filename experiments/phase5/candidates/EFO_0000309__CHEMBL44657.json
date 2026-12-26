@@ -4,7 +4,7 @@
  "disease_name": "Burkitts lymphoma",
  "drug_id": "CHEMBL44657",
  "drug_name": "etoposide",
- "explanation": "Etoposide inhibits TOP2A, a DNA topoisomerase II alpha. Etoposide inhibits TOP2B, a DNA topoisomerase II beta. TOP2A is associated with Burkitts lymphoma. Etoposide was part of a chemotherapy regimen that was effective in treating advanced Burkitts lymphoma in a heart transplant recipient. Etoposide may be effective in treating Burkitts lymphoma due to its role as a DNA topoisomerase II inhibitor targeting genes associated with the disease.",
+ "explanation": "Etoposide inhibits TOP2A, a DNA topoisomerase II alpha. Etoposide inhibits TOP2B, a DNA topoisomerase II beta. TOP2A is associated with Burkitts lymphoma.",
  "claims": [
   {
    "id": "C1",
@@ -103,8 +103,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 32077552",
+   "status": "unsupported",
+   "reason": "supported by PMID 32077552; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -114,6 +114,9 @@
     "pmid": "32077552",
     "quote": "She remains without evidence of disease at 19 months post-treatment.",
     "detail": "The abstract reports a positive outcome for the patient."
+   },
+   "recheck": {
+    "off_target_quote": "She remains without evidence of disease at 19 months post-treatment."
    }
   },
   {
@@ -123,8 +126,8 @@
    "object": "Burkitts lymphoma",
    "text": "Etoposide may be effective in treating Burkitts lymphoma due to its role as a DNA topoisomerase II inhibitor targeting genes associated with the disease.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 24224624",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 24224624; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -171,11 +174,16 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 24224624; limited in PMID 32077552"
+   },
+   "recheck": {
+    "off_target_quote": "The rates of freedom from progression of disease and overall survival were, respectively, 95% and 100% with DA-EPOCH-R and 100% and 90% with SC-EPOCH-RR."
    }
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -281,11 +289,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 0.833,
+  "points": 4,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

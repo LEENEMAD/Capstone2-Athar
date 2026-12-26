@@ -4,7 +4,7 @@
  "disease_name": "anaplastic large cell lymphoma",
  "drug_id": "CHEMBL98",
  "drug_name": "vorinostat",
- "explanation": "Vorinostat inhibits HDAC1. Vorinostat inhibits HDAC6. HDAC1 is associated with anaplastic large cell lymphoma.",
+ "explanation": "Vorinostat inhibits HDAC1. Vorinostat inhibits HDAC6.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: HDAC1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: HDAC1 associated with disease [G1]; downgraded on recheck: evidence score 0.10 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: HDAC1 associated with disease [G1]"
@@ -70,6 +70,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.10 is below 0.10"
    }
   },
   {
@@ -141,6 +144,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C4",
   "C5"
  ],
@@ -261,7 +265,7 @@
  "confidence": {
   "level": "Medium",
   "points": 2,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -271,7 +275,9 @@
   }
  },
  "literature_evidence": "contradicted",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

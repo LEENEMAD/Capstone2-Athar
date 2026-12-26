@@ -4,7 +4,7 @@
  "disease_name": "atopic eczema",
  "drug_id": "CHEMBL3990029",
  "drug_name": "risankizumab",
- "explanation": "Risankizumab inhibits IL12B. IL12B is associated with atopic eczema. The mechanism of action of risankizumab is as an Interleukin-23 inhibitor, which targets IL12B. Risankizumab is a biologic therapy that may be used for the treatment of atopic dermatitis in children.",
+ "explanation": "Risankizumab inhibits IL12B. The mechanism of action of risankizumab is as an Interleukin-23 inhibitor, which targets IL12B.",
  "claims": [
   {
    "id": "C1",
@@ -38,8 +38,8 @@
     "G1",
     "P2"
    ],
-   "status": "supported",
-   "reason": "graph: IL12B associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: IL12B associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: IL12B associated with disease [G1]"
@@ -49,6 +49,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -82,8 +85,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 33078990",
+   "status": "unsupported",
+   "reason": "supported by PMID 33078990; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +96,9 @@
     "pmid": "33078990",
     "quote": "With a deeper understanding of AD pathogenesis and the advent of target-specific medications, several biologics are undergoing clinical trials for future use in pediatric AD.",
     "detail": "The abstract supports the use of biologics, including risankizumab, for the treatment of atopic dermatitis in children."
+   },
+   "recheck": {
+    "off_target_quote": "With a deeper understanding of AD pathogenesis and the advent of target-specific medications, several biologics are undergoing clinical trials for future use in pediatric AD."
    }
   },
   {
@@ -126,6 +132,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -154,19 +162,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

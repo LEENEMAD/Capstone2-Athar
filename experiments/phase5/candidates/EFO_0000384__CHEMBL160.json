@@ -4,7 +4,7 @@
  "disease_name": "Crohn's disease",
  "drug_id": "CHEMBL160",
  "drug_name": "cyclosporine",
- "explanation": "Cyclosporine targets PPIF. PPIF is associated with Crohn's disease. Cyclosporine is an enzyme of CYP3A4. CYP3A4 is associated with Crohn's disease. Cyclosporine therapy has emerged as a novel agent for the management of severe refractory ulcerative colitis, a form of inflammatory bowel disease that includes Crohn's disease.",
+ "explanation": "Cyclosporine targets PPIF. PPIF is associated with Crohn's disease. Cyclosporine is an enzyme of CYP3A4. Cyclosporine therapy has emerged as a novel agent for the management of severe refractory ulcerative colitis, a form of inflammatory bowel disease that includes Crohn's disease.",
  "claims": [
   {
    "id": "C1",
@@ -83,8 +83,8 @@
     "P7",
     "P8"
    ],
-   "status": "supported",
-   "reason": "graph: CYP3A4 associated with disease [G2]",
+   "status": "partially_supported",
+   "reason": "graph: CYP3A4 associated with disease [G2]; downgraded on recheck: evidence score 0.07 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CYP3A4 associated with disease [G2]"
@@ -94,6 +94,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.07 is below 0.10"
    }
   },
   {
@@ -170,6 +173,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C6"
  ],
  "literature": [
@@ -308,12 +312,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.833,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.75,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -321,7 +325,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 6 of 8 claims (duplicates and per-type limits removed)"
+  "kept 6 of 8 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

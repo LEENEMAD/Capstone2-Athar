@@ -4,7 +4,7 @@
  "disease_name": "congestive heart failure",
  "drug_id": "CHEMBL1144",
  "drug_name": "pravastatin",
- "explanation": "Pravastatin inhibits HMGCR, which is associated with congestive heart failure. HMGCR is associated with congestive heart failure. Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction and is useful for secondary prevention of myocardial infarction in Japanese patients. In a large chronic heart failure cohort, there was no evidence of a treatment interaction between statin use and short-term change in aerobic capacity and quality of life with exercise training.",
+ "explanation": "Pravastatin inhibits HMGCR, which is associated with congestive heart failure. HMGCR is associated with congestive heart failure. Pravastatin reduces the incidence of cardiac events among patients with myocardial infarction and is useful for secondary prevention of myocardial infarction in Japanese patients.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 27395348",
+   "status": "unsupported",
+   "reason": "supported by PMID 27395348; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +92,9 @@
     "pmid": "27395348",
     "quote": "In a large chronic HF cohort, there was no evidence of a treatment interaction between statin use and short-term change in aerobic capacity and quality of life with ET.",
     "detail": "The abstract directly states the claim."
+   },
+   "recheck": {
+    "off_target_quote": "In a large chronic HF cohort, there was no evidence of a treatment interaction between statin use and short-term change in aerobic capacity and quality of life with ET."
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C4",
   "C5"
  ],
  "literature": [
@@ -292,11 +296,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "points": 2,
+  "support_ratio": 0.6,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

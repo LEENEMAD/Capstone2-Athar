@@ -4,7 +4,7 @@
  "disease_name": "Central Nervous System Neoplasm",
  "drug_id": "CHEMBL4297840",
  "drug_name": "tislelizumab",
- "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.44. Tislelizumab in combination with chemotherapy is associated with improved progression-free survival in patients with advanced squamous non-small-cell lung cancer.",
+ "explanation": "Tislelizumab inhibits PDCD1. PDCD1 is associated with Central Nervous System Neoplasm with an evidence score of 0.44.",
  "claims": [
   {
    "id": "C1",
@@ -81,8 +81,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 33792623",
+   "status": "partially_supported",
+   "reason": "supported by PMID 33792623; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "quote": "This study demonstrates that tislelizumab in combination with chemotherapy is associated with improved progression-free survival (PFS) in patients with advanced squamous non-small-cell lung cancer (sq-NSCLC).",
     "detail": "first quote was not exact; accepted on retry. directly states the claim",
     "rejected_quote": "This study demonstrates that tislezumab in combination with chemotherapy is associated with improved progression-free survival (PFS) in patients with advanced squamous non-small-cell lung cancer (sq-NSCLC)."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -119,6 +122,7 @@
  ],
  "flagged_claims": [
   "C3",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -149,7 +153,7 @@
  "confidence": {
   "level": "Medium",
   "points": 3,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -159,7 +163,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

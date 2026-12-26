@@ -4,7 +4,7 @@
  "disease_name": "hypertension",
  "drug_id": "CHEMBL3989727",
  "drug_name": "vitamin e",
- "explanation": "There was a significant negative association between vitamin E intake and both systolic and diastolic blood pressure in US adults. Given the inverse association between vitamin E intake and the risk of hypertension and blood pressure, vitamin E may be worth investigating for its potential to prevent or manage hypertension.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P5"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 38693746",
+   "status": "unsupported",
+   "reason": "supported by PMID 38693746; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "38693746",
     "quote": "In US adults, VitE intake has not been significantly found to be associated with hypertension, but it has been found to exhibit a negative association with both systolic and diastolic BP in US adults.",
     "detail": "The abstract directly states a significant negative association between vitamin E intake and both systolic and diastolic blood pressure."
+   },
+   "recheck": {
+    "off_target_quote": "In US adults, VitE intake has not been significantly found to be associated with hypertension, but it has been found to exhibit a negative association with both systolic and diastolic BP in US adults."
    }
   },
   {
@@ -109,7 +112,9 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -171,11 +176,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Low",
-  "points": 0,
-  "support_ratio": 0.5,
+  "points": -1,
+  "support_ratio": 0.167,
   "components": {
    "tier": 0,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": -1
@@ -183,7 +188,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

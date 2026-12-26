@@ -4,7 +4,7 @@
  "disease_name": "T-cell acute lymphoblastic leukemia",
  "drug_id": "CHEMBL1201836",
  "drug_name": "ofatumumab",
- "explanation": "Ofatumumab binds to MS4A1. MS4A1 is associated with T-cell acute lymphoblastic leukemia.",
+ "explanation": "Ofatumumab binds to MS4A1.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: MS4A1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: MS4A1 associated with disease [G1]; downgraded on recheck: evidence score 0.09 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: MS4A1 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.09 is below 0.10"
    }
   },
   {
@@ -117,6 +120,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C4",
   "C5"
@@ -149,7 +153,7 @@
  "confidence": {
   "level": "Low",
   "points": 2,
-  "support_ratio": 0.4,
+  "support_ratio": 0.3,
   "components": {
    "tier": 2,
    "claim_support": 0,
@@ -159,7 +163,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

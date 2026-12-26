@@ -4,7 +4,7 @@
  "disease_name": "juvenile idiopathic arthritis",
  "drug_id": "CHEMBL1535",
  "drug_name": "hydroxychloroquine",
- "explanation": "Hydroxychloroquine may help prevent the high morbidity of systemic lupus erythematosus in children with anti-nuclear antibody-associated immune thrombocytopenic purpura, a pre-lupus condition.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -112,6 +112,7 @@
  ],
  "flagged_claims": [
   "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -186,7 +187,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

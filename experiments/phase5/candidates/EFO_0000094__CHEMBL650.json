@@ -4,7 +4,7 @@
  "disease_name": "B-cell acute lymphoblastic leukemia",
  "drug_id": "CHEMBL650",
  "drug_name": "methylprednisolone",
- "explanation": "methylprednisolone acts as an agonist on NR3C1. NR3C1 is associated with B-cell acute lymphoblastic leukemia. The mechanism of action of methylprednisolone involves NR3C1.",
+ "explanation": "methylprednisolone acts as an agonist on NR3C1. The mechanism of action of methylprednisolone involves NR3C1.",
  "claims": [
   {
    "id": "C1",
@@ -40,8 +40,8 @@
     "P3",
     "P7"
    ],
-   "status": "supported",
-   "reason": "graph: NR3C1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: NR3C1 associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: NR3C1 associated with disease [G1]"
@@ -51,6 +51,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -142,6 +145,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C4",
   "C5"
  ],
@@ -228,7 +232,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 0,
    "claim_support": 1,
@@ -238,7 +242,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

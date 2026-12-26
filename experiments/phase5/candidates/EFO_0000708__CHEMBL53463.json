@@ -4,7 +4,7 @@
  "disease_name": "squamous cell lung carcinoma",
  "drug_id": "CHEMBL53463",
  "drug_name": "doxorubicin",
- "explanation": "Doxorubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with squamous cell lung carcinoma. Doxorubicin, in combination with other drugs, has shown significant response rates and improved survival in patients with squamous cell lung carcinoma. Doxorubicin, when used in a targeted delivery system, can effectively reduce tumor burden and eradicate tumors in squamous cell lung carcinoma.",
+ "explanation": "Doxorubicin inhibits TOP2A (DNA topoisomerase II alpha). TOP2A is associated with squamous cell lung carcinoma. Doxorubicin, when used in a targeted delivery system, can effectively reduce tumor burden and eradicate tumors in squamous cell lung carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 6189445",
+   "status": "unsupported",
+   "reason": "supported by PMID 6189445; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "6189445",
     "quote": "Objective responses were seen in 46 per cent of the patients.",
     "detail": "The abstract reports objective responses and improved survival in patients with squamous cell lung carcinoma."
+   },
+   "recheck": {
+    "off_target_quote": "Objective responses were seen in 46 per cent of the patients."
    }
   },
   {
@@ -139,6 +142,7 @@
   }
  ],
  "flagged_claims": [
+  "C3",
   "C5"
  ],
  "literature": [
@@ -277,12 +281,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.8,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0

@@ -4,7 +4,7 @@
  "disease_name": "graft versus host disease",
  "drug_id": "CHEMBL5483015",
  "drug_name": "arsenic trioxide",
- "explanation": "Arsenic trioxide inhibits TXNRD1. TXNRD1 is associated with graft versus host disease. Arsenic trioxide treatment clearly improved the survival of GVHD mice and reduced the severity of GVHD. Arsenic trioxide may be effective in treating graft versus host disease by modulating macrophage polarization and inhibiting TXNRD1.",
+ "explanation": "Arsenic trioxide inhibits TXNRD1.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: TXNRD1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: TXNRD1 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: TXNRD1 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 32382983",
+   "status": "unsupported",
+   "reason": "supported by PMID 32382983; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "32382983",
     "quote": "ATO treatment clearly improved the survival of the mice and reduced the severity of GVHD.",
     "detail": "directly states the claim's content"
+   },
+   "recheck": {
+    "off_target_quote": "ATO treatment clearly improved the survival of the mice and reduced the severity of GVHD."
    }
   },
   {
@@ -123,8 +129,8 @@
    "object": "graft versus host disease",
    "text": "Arsenic trioxide may be effective in treating graft versus host disease by modulating macrophage polarization and inhibiting TXNRD1.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 35830931",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 35830931; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -164,12 +170,18 @@
      }
     ],
     "detail": "4 direct studies judged separately: benefit in PMID 35830931; limited in PMID 32382983, 22491256"
+   },
+   "recheck": {
+    "off_target_quote": "The primary endpoint was preliminary efficacy based on the overall response rate (ORR; complete response [CR] or partial response [PR]) at 6 months."
    }
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
-  "C5"
+  "C4",
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -241,19 +253,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 2,
-  "support_ratio": 0.667,
+  "level": "Low",
+  "points": 1,
+  "support_ratio": 0.25,
   "components": {
    "tier": 0,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -1,0 +1,229 @@
+{
+ "candidate_id": "MONDO_0005041__CHEMBL689",
+ "disease_id": "MONDO_0005041",
+ "disease_name": "glaucoma",
+ "drug_id": "CHEMBL689",
+ "drug_name": "mannitol",
+ "explanation": null,
+ "claims": [
+  {
+   "id": "C1",
+   "type": "literature",
+   "subject": "mannitol",
+   "object": "glaucoma",
+   "text": "Mannitol can reduce intraocular pressure (IOP) in glaucoma patients.",
+   "evidence": [
+    "P8"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: IOP",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "17898280",
+    "quote": "",
+    "detail": "The abstract does not support the claim that mannitol can reduce intraocular pressure (IOP) in glaucoma patients. Instead, it suggests that mannitol can reduce IOP in older DBA/2J mice, but does not provide evidence for its efficacy in human glaucoma patients."
+   }
+  },
+  {
+   "id": "C2",
+   "type": "literature",
+   "subject": "mannitol",
+   "object": "glaucoma",
+   "text": "Mannitol can improve retinal ganglion cell (RGC) function in glaucoma mice.",
+   "evidence": [
+    "P8"
+   ],
+   "status": "unsupported",
+   "reason": "mentions entities not in the evidence: RGC",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": "17898280",
+    "quote": "",
+    "detail": "The abstract does not support the claim that mannitol can improve retinal ganglion cell (RGC) function in glaucoma mice. Instead, it suggests that IOP lowering (through mannitol administration) can improve RGC function in older mice, but does not directly state that mannitol itself improves RGC func"
+   }
+  },
+  {
+   "id": "C3",
+   "type": "hypothesis",
+   "subject": "mannitol",
+   "object": "glaucoma",
+   "text": "Mannitol may be worth investigating as a treatment for glaucoma.",
+   "evidence": [],
+   "source": "system",
+   "status": "unsupported",
+   "reason": "no graph path cited and no published evidence in this disease",
+   "graph_check": {
+    "result": "not_applicable",
+    "detail": "no graph path cited; checked against literature only"
+   },
+   "literature_check": {
+    "verdict": "no_support",
+    "pmid": null,
+    "quote": "",
+    "studies": [
+     {
+      "id": "P1",
+      "pmid": "39565127",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     },
+     {
+      "id": "P2",
+      "pmid": "39823616",
+      "finding": "none",
+      "verdict": "no_support",
+      "quote": ""
+     }
+    ],
+    "detail": "2 direct studies judged separately: no study reported an outcome for this claim"
+   }
+  }
+ ],
+ "flagged_claims": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "literature": [
+  {
+   "id": "P1",
+   "pmid": "39565127",
+   "title": "Antibiotic tolerance due to restriction of cAMP-Crp regulation by mannitol, a non-glucose-family PTS carbon source.",
+   "journal": "mSphere",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39565127/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P2",
+   "pmid": "39823616",
+   "title": "Sudden Vision Loss: A Diagnostic Approach.",
+   "journal": "American family physician",
+   "year": 2025,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39823616/",
+   "matched": [
+    "drug_disease"
+   ]
+  },
+  {
+   "id": "P3",
+   "pmid": "37843563",
+   "title": "Intraocular pressure spikes after gonioscopy-assisted transluminal trabeculotomy (GATT).",
+   "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+   "year": 2024,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37843563/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P4",
+   "pmid": "36303042",
+   "title": "[Angle-closure glaucoma].",
+   "journal": "Die Ophthalmologie",
+   "year": 2022,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36303042/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P5",
+   "pmid": "31712237",
+   "title": "Hypotony maculopathy: a surgeon's nightmare.",
+   "journal": "BMJ case reports",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31712237/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P6",
+   "pmid": "31687630",
+   "title": "Pseudophakic malignant glaucoma - a case report.",
+   "journal": "Romanian journal of ophthalmology",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31687630/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P7",
+   "pmid": "32397723",
+   "title": "SIMULTANEOUS BILATERAL ACUTE ANGLE-CLOSURE GLAUCOMA IN MILLER FISHER SYNDROME.",
+   "journal": "Ceska a slovenska oftalmologie : casopis Ceske oftalmologicke spolecnosti a Slovenske oftalmologicke spolecnosti",
+   "year": 2019,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32397723/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P8",
+   "pmid": "17898280",
+   "title": "IOP-dependent retinal ganglion cell dysfunction in glaucomatous DBA/2J mice.",
+   "journal": "Investigative ophthalmology & visual science",
+   "year": 2007,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17898280/",
+   "matched": [
+    "contextual"
+   ]
+  },
+  {
+   "id": "P9",
+   "pmid": "10998822",
+   "title": "Ophthalmic emergencies.",
+   "journal": "Clinical techniques in small animal practice",
+   "year": 2000,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10998822/",
+   "matched": [
+    "contextual"
+   ]
+  }
+ ],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "kept 2 of 3 claims (duplicates and per-type limits removed)",
+  "model wrote no hypothesis claim; a standard one was added by the code"
+ ],
+ "status": "ok",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T19:06:15+00:00"
+ }
+}

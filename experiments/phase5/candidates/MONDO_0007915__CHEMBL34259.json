@@ -4,7 +4,7 @@
  "disease_name": "systemic lupus erythematosus",
  "drug_id": "CHEMBL34259",
  "drug_name": "methotrexate",
- "explanation": "Methotrexate inhibits DHFR. DHFR is associated with systemic lupus erythematosus. Methotrexate is recommended as an immunosuppressive drug for systemic lupus erythematosus. Methotrexate may be effective in managing systemic lupus erythematosus by targeting DHFR, a gene associated with the disease.",
+ "explanation": "Methotrexate inhibits DHFR. DHFR is associated with systemic lupus erythematosus. Methotrexate is recommended as an immunosuppressive drug for systemic lupus erythematosus.",
  "claims": [
   {
    "id": "C1",
@@ -146,7 +146,8 @@
   }
  ],
  "flagged_claims": [
-  "C3"
+  "C3",
+  "C5"
  ],
  "literature": [
   {
@@ -252,7 +253,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "hepatitis C virus infection",
  "drug_id": "CHEMBL64391",
  "drug_name": "itraconazole",
- "explanation": "Itraconazole may warrant further investigation for managing skin fungal infections in patients with hepatitis C virus infection due to its use in such cases.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -67,7 +67,8 @@
   }
  ],
  "flagged_claims": [
-  "C1"
+  "C1",
+  "C2"
  ],
  "literature": [
   {
@@ -107,7 +108,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

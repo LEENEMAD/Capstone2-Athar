@@ -227,13 +227,12 @@ def test_end_to_end_with_honest_model():
     status = {c["id"]: c["status"] for c in record["claims"]}
     assert record["status"] == "ok"
     assert status == {"C1": "supported", "C2": "supported", "C3": "supported", "C4": "partially_supported"}
+    # The written explanation must omit all partial / unsupported claims.
     assert record["explanation"]
-    assert record["flagged_claims"] == ["C4"] 
-    assert all(
-        c["text"] not in record["explanation"]
-        for c in record["claims"]
-        if c["status"] == "partially_supported"
-)
+    assert record["flagged_claims"] == ["C4"]
+    assert all(c["text"] not in record["explanation"] for c in record["claims"]
+               if c["status"] != "supported")
+    assert any("partially supported" in n for n in record["notes"])
     assert record["confidence"]["level"] in ("High", "Medium", "Low")
     assert [p["id"] for p in record["literature"]] == ["P1", "P2"]
 
@@ -426,9 +425,269 @@ def test_hypothesis_mixed_and_benefit_and_limited():
     assert literature_evidence([{"type": "hypothesis", "literature_check": mixed}]) == "mixed"
 
 
+# --- Deterministic checks added after the first claim audit ---------------
+
+def _paper(pmid, title, abstract, pid="P1", matched=("drug_disease",)):
+    return {"id": pid, "pmid": pmid, "title": title, "abstract": abstract, "year": 2020,
+            "journal": "Test Journal", "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+            "matched": list(matched)}
+
+
+def test_weak_gene_disease_link_is_only_partial_support():
+    """A gene-disease edge carried by one or two records must not give full support."""
+    strong = {"disease_evidence_score": 0.51, "disease_evidence_count": 99}
+    assert verify.weak_gene_disease(strong) is None
+    assert "record" in verify.weak_gene_disease(
+        {"disease_evidence_score": 0.38, "disease_evidence_count": 2})
+    assert "score" in verify.weak_gene_disease(
+        {"disease_evidence_score": 0.07, "disease_evidence_count": 35})
+
+    cand = pick()
+    pack = evidence.build_evidence_pack(cand)
+    gene = pack["genes"][0]
+    claim = {"type": "gene_disease", "subject": gene["symbol"], "object": pack["disease"]["name"],
+             "text": f"{gene['symbol']} is associated with {pack['disease']['name']}.",
+             "evidence": [gene["id"]]}
+    gene["disease_evidence_score"], gene["disease_evidence_count"] = 0.50, 99
+    assert verify.graph_check(claim, pack)["result"] == "supports"
+    gene["disease_evidence_count"] = 1
+    thin = verify.graph_check(claim, pack)
+    assert thin["result"] == "partial" and "record" in thin["detail"]
+
+
+def test_combination_result_is_not_credited_to_one_drug():
+    """'ixabepilone + bevacizumab' must not fully support a claim about ixabepilone."""
+    combo = _paper("1", "Ixabepilone plus bevacizumab in ovarian cancer",
+                   "Participants received ixabepilone + bevacizumab every 28 days. "
+                   "Bevacizumab significantly improved PFS.")
+    assert verify.combination_evidence("Bevacizumab significantly improved PFS.", combo, "ixabepilone")
+    product = _paper("2", "Real-world outcomes",
+                     "Trials with elexacaftor/tezacaftor/ivacaftor showed improvements in emphysema extent.")
+    assert "combination product" in verify.combination_evidence("", product, "ivacaftor")
+    # A comparison is not a combination: "atenolol/propranolol compared with ..."
+    comparison = _paper("3", "Beta-blockers",
+                        "A higher risk was seen with atenolol/propranolol compared with other drug classes.")
+    assert verify.combination_evidence("", comparison, "atenolol") is None
+    # Single-drug result stays clean
+    single = _paper("4", "Capmatinib in NSCLC",
+                    "Capmatinib, a selective inhibitor of the MET receptor, has shown activity.")
+    assert verify.combination_evidence("Capmatinib has shown activity.", single, "capmatinib") is None
+
+
+def test_plus_sign_in_ion_or_marker_names_is_not_a_combination():
+    """A '+' that belongs to an ion, a cell marker or a word is not a regimen.
+
+    All four sentences are taken from papers cited in the first 500 Phase 5
+    records; each names the drug, so a bare '+' match would downgrade them."""
+    ion = _paper("1", "Furosemide and the loop of Henle",
+                 "Furosemide, a loop diuretic that inhibits Na+-K+-2Cl- cotransporters, "
+                 "induced a dose-dependent diuresis.")
+    assert verify.combination_evidence("", ion, "furosemide") is None
+    marker = _paper("2", "Rituximab in CD20+ lymphoma",
+                    "Rituximab was given to children with recurrent CD20+ non-Hodgkin lymphoma.")
+    assert verify.combination_evidence("", marker, "rituximab") is None
+    neurons = _paper("3", "Gabra6+ neurons in prefrontal cortex",
+                     "Diazepam acts on Gabra6+ neurons that promote recovery.")
+    assert verify.combination_evidence("", neurons, "diazepam") is None
+    word = _paper("4", "Pharmacogenomics of rosuvastatin",
+                  "Rosuvastatin response: a Glocal (Global+Local) African perspective.")
+    assert verify.combination_evidence("", word, "rosuvastatin") is None
+
+
+def test_plus_joined_to_the_drug_is_still_a_combination():
+    """The '+' must still be caught when it attaches to the drug itself."""
+    after = _paper("5", "Regimen study",
+                   "Participants received ixabepilone + bevacizumab every 28 days.")
+    assert verify.combination_evidence("", after, "ixabepilone")
+    before = _paper("6", "Regimen study",
+                    "Participants received bevacizumab+ixabepilone every 28 days.")
+    assert verify.combination_evidence("", before, "ixabepilone")
+
+
+def test_hyphen_in_a_drug_name_is_not_a_combination_product():
+    """A hyphen often carries a modifier or a chemical prefix, not a second drug.
+
+    Every title below is cited by a paper in the saved Phase 5 records."""
+    for drug, title in [
+        ("docetaxel", "PTOV1 promotes docetaxel-resistance and survival of prostate tumours."),
+        ("imiquimod", "Imiquimod-induced psoriasis-like skin inflammation in mice."),
+        ("bevacizumab", "Bevacizumab-containing regimens for children with refractory tumors."),
+        ("doxycycline", "Doxycycline-loaded coaxial nanofiber coating of titanium implants."),
+        ("gentamicin", "3D-Printed Gentamicin-Releasing Composite Prevents Fracture Infection."),
+        ("acetylcysteine", "Protective influences of N-acetylcysteine against depression."),
+        ("azacitidine", "Treatment with 5-azacitidine delays growth of glioblastoma xenografts."),
+        ("paclitaxel", "Phase II Trial of Gemcitabine and Nab-Paclitaxel for Osteosarcoma."),
+        ("digoxin", "Hypertension and a digoxin-like substance in the plasma of patients."),
+    ]:
+        assert verify.combination_evidence("", _paper("1", title, ""), drug) is None, drug
+
+
+def test_two_drug_names_joined_are_still_a_combination_product():
+    """A second real agent on the other side of the hyphen or slash still counts."""
+    for drug, title in [
+        ("sulfamethoxazole", "Drug therapy reviews: trimethoprim-sulfamethoxazole."),
+        ("simvastatin", "Simvastatin-fluconazole causing rhabdomyolysis."),
+        ("tegafur", "Significance of uracil/tegafur for preventing recurrence."),
+    ]:
+        assert "combination product" in (
+            verify.combination_evidence("", _paper("1", title, ""), drug) or ""), drug
+
+
+def test_off_target_quote_is_discarded():
+    """A true sentence that names neither subject nor object is not evidence."""
+    # With no subject or object recorded there is nothing to check, so the
+    # verdict is left alone rather than discarded.
+    assert verify.quote_addresses_claim({"text": "Drug X was tolerated."}, "Drug X was tolerated.")
+    claim = {"type": "literature", "subject": "vorinostat", "object": "HDAC6",
+             "text": "Vorinostat is a potent inhibitor of HDAC6."}
+    assert not verify.quote_addresses_claim(
+        claim, "Inhibition of more than one pathway in a cancer cell could result in better therapies.")
+    assert verify.quote_addresses_claim(claim, "Pan-HDAC inhibitor vorinostat was linked to ruxolitinib.")
+    multi = {"type": "literature", "subject": "avelumab", "object": "prostate adenocarcinoma",
+             "text": "Avelumab shows promise in prostate adenocarcinoma."}
+    assert verify.quote_addresses_claim(multi, "Outcomes in prostate adenocarcinoma have improved.")
+
+
+def test_claim_figures_must_appear_in_the_abstract():
+    paper = _paper("5", "Response rates", "The objective response rate was 24.1% in this cohort.")
+    assert verify.numbers_in_source("Response rate of 24.1%.", paper) is None
+    assert "58.6%" in verify.numbers_in_source("Response rates of 24.1% and 58.6%.", paper)
+
+
+def test_audit_checks_run_inside_the_literature_judge():
+    """End to end: the judge says supports, the combination check downgrades it."""
+    paper = _paper("6", "Ifosfamide combination therapy",
+                   "Among 29 patients treated by interferon alpha 2b in combination with vindesine "
+                   "and ifosfamide, we observed an objective response rate of 24.1%.")
+    claim = {"id": "C1", "type": "literature", "subject": "ifosfamide", "object": "renal cell carcinoma",
+             "text": "Ifosfamide has shown efficacy, with an objective response rate of 24.1%.",
+             "evidence": ["P1"]}
+    quote = "Among 29 patients treated by interferon alpha 2b in combination with vindesine and ifosfamide, we observed an objective response rate of 24.1%."
+    judge = llm.FunctionClient(lambda system, user: json.dumps(
+        {"verdict": "supports", "pmid": "6", "quote": quote, "reason": "states the rate"}))
+    out = verify.literature_check(claim, [paper], judge, None, False, "ifosfamide")
+    assert out["verdict"] == "partially_supports", out
+    assert "combination" in out["detail"]
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:
         t()
         print(f"ok  {t.__name__}")
     print(f"\n{len(tests)} passed")
+
+
+def test_reexplain_rebuilds_an_explanation_from_supported_claims_only():
+    """The migration drops downgraded sentences and records why."""
+    from src.phase5.reexplain import restate
+    record = {
+        "explanation": "A passed. B was downgraded.",
+        "flagged_claims": [],
+        "notes": [],
+        "claims": [{"id": "C1", "status": "supported", "text": "A passed."},
+                   {"id": "C2", "status": "partially_supported", "text": "B was downgraded."}],
+    }
+    changed = restate(record)
+    assert changed["explanation"] == "A passed."
+    assert changed["flagged_claims"] == ["C2"]
+    assert "Excluded 1 partially supported claim(s)" in changed["notes"][0]
+    # Running it twice must not change anything again or repeat the note.
+    record.update(changed)
+    assert restate(record) == {}
+
+
+def test_reexplain_leaves_an_explanation_empty_when_nothing_passed():
+    from src.phase5.reexplain import restate
+    record = {"explanation": "Only a partial claim.", "flagged_claims": [], "notes": [],
+              "claims": [{"id": "C1", "status": "partially_supported", "text": "Only a partial claim."}]}
+    assert restate(record)["explanation"] is None
+
+
+def _record_for_recheck(**claim):
+    base = {"id": "C1", "type": "literature", "status": "supported", "text": "A claim.",
+            "subject": "capmatinib", "object": "lung cancer", "evidence": ["P1"],
+            "reason": "judge: supports", "graph_check": {"result": "supports", "detail": ""},
+            "literature_check": {"verdict": "supports", "pmid": "1", "quote": "", "detail": ""}}
+    base.update(claim)
+    return {"candidate_id": "D__X", "drug_name": "capmatinib", "notes": [], "claims": [base],
+            "literature": [_paper("1", "Capmatinib in lung cancer", "")],
+            "explanation": base["text"], "flagged_claims": []}
+
+
+def test_recheck_downgrades_a_thin_graph_link_in_a_saved_record():
+    from src.phase5 import recheck
+    from collections import Counter
+    pack = {"genes": [{"id": "G1", "symbol": "MET", "disease_evidence_score": 0.4,
+                       "disease_evidence_count": 1}], "confidence_tier": "A", "warnings": []}
+    record = _record_for_recheck(id="C1", type="gene_disease", evidence=["G1"],
+                                 text="MET is associated with lung cancer.")
+    counts = Counter()
+    assert recheck.recheck_record(record, pack, counts) is True
+    assert record["claims"][0]["status"] == "partially_supported"
+    assert record["flagged_claims"] == ["C1"] and record["explanation"] is None
+    assert counts["downgraded: thin graph link"] == 1
+
+
+def test_recheck_discards_an_off_target_quote_in_a_saved_record():
+    from src.phase5 import recheck
+    from collections import Counter
+    record = _record_for_recheck()
+    record["claims"][0]["literature_check"]["quote"] = "The CR rate for the entire group was 12/20."
+    counts = Counter()
+    assert recheck.recheck_record(record, {"genes": [], "confidence_tier": "A", "warnings": []},
+                                  counts) is True
+    assert record["claims"][0]["status"] == "unsupported"
+    assert counts["discarded: off-target quote"] == 1
+
+
+def test_recheck_never_guesses_when_the_abstract_is_missing(tmp_path):
+    """Without the cached abstract the figure check is counted, not assumed."""
+    from src.phase5 import recheck
+    from collections import Counter
+    record = _record_for_recheck(text="Capmatinib produced a 68.0% response in lung cancer.")
+    record["claims"][0]["literature_check"]["quote"] = "Capmatinib was given to lung cancer patients."
+    record["literature"][0].pop("abstract")
+    counts = Counter()
+    assert recheck.recheck_record(record, {"genes": [], "confidence_tier": "A", "warnings": []},
+                                  counts, cache_dir=tmp_path) is False
+    assert record["claims"][0]["status"] == "supported"
+    assert counts["unchecked: abstract not cached (checks 3 and 4)"] == 1
+
+
+def test_recheck_downgrades_an_invented_figure_when_the_abstract_is_there():
+    from src.phase5 import recheck
+    from collections import Counter
+    record = _record_for_recheck(text="Capmatinib produced a 68.0% response in lung cancer.")
+    record["claims"][0]["literature_check"]["quote"] = "Capmatinib was given to lung cancer patients."
+    record["literature"][0]["abstract"] = "Capmatinib was given to lung cancer patients. 41.0% responded."
+    counts = Counter()
+    assert recheck.recheck_record(record, {"genes": [], "confidence_tier": "A", "warnings": []},
+                                  counts) is True
+    assert record["claims"][0]["status"] == "partially_supported"
+    assert counts["downgraded: figure absent from the abstract"] == 1
+
+
+def test_audit_pack_block_shows_the_abstract_or_says_it_is_missing(tmp_path):
+    """The reviewer must never be left guessing whether an abstract exists."""
+    from src.phase5 import audit_pack, evidence as ev
+    pack = ev.build_evidence_pack(pick())
+    record = {"drug_name": "capmatinib", "disease_name": "lung cancer",
+              "claims": [{"id": "C1", "evidence": ["P1"],
+                          "literature_check": {"detail": "states it directly"}}],
+              "literature": [_paper("1", "Capmatinib in lung cancer", "")]}
+    row = {"candidate_id": "D__X", "claim_id": "C1", "type": "literature",
+           "claim": "A claim.", "reason": "supported by PMID 1", "pmid": "1",
+           "quote": "Capmatinib was given."}
+
+    uncached = audit_pack.block(1, row, record, pack, tmp_path)
+    assert "https://pubmed.ncbi.nlm.nih.gov/1/" in uncached
+    assert "JUDGE: states it directly" in uncached
+    assert any(line.startswith("  [G") for line in uncached.splitlines())
+
+    (tmp_path / "papers").mkdir()
+    (tmp_path / "papers" / "1.json").write_text(
+        json.dumps({"pmid": "1", "abstract": "Capmatinib was given to 69 patients."}),
+        encoding="utf-8")
+    cached = audit_pack.block(1, row, record, pack, tmp_path)
+    assert "ABSTRACT: Capmatinib was given to 69 patients." in cached

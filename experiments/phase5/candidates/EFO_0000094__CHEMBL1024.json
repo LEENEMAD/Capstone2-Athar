@@ -4,7 +4,7 @@
  "disease_name": "B-cell acute lymphoblastic leukemia",
  "drug_id": "CHEMBL1024",
  "drug_name": "ifosfamide",
- "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug. CYP2C8 is associated with B-cell acute lymphoblastic leukemia. Ifosfamide, in combination with rituximab, carboplatin, and etoposide, showed an encouraging objective response rate and an acceptable toxicity profile in patients with B-cell acute lymphoblastic leukemia.",
+ "explanation": "Ifosfamide activates CYP2C8, an enzyme involved in the oxidative metabolism of the drug.",
  "claims": [
   {
    "id": "C1",
@@ -39,8 +39,8 @@
     "G1",
     "P3"
    ],
-   "status": "supported",
-   "reason": "graph: CYP2C8 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: CYP2C8 associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: CYP2C8 associated with disease [G1]"
@@ -50,6 +50,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -61,8 +64,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 18816698",
+   "status": "unsupported",
+   "reason": "supported by PMID 18816698; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -72,6 +75,9 @@
     "pmid": "18816698",
     "quote": "Thus, the CR/PR rate for the entire group was 12/20 (60%).",
     "detail": "The abstract reports an encouraging objective response rate of 60% in patients with B-cell acute lymphoblastic leukemia."
+   },
+   "recheck": {
+    "off_target_quote": "Thus, the CR/PR rate for the entire group was 12/20 (60%)."
    }
   },
   {
@@ -135,6 +141,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C3",
   "C4",
   "C5"
  ],
@@ -187,18 +195,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Low",
-  "points": 1,
-  "support_ratio": 0.6,
+  "points": 0,
+  "support_ratio": 0.3,
   "components": {
    "tier": 0,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

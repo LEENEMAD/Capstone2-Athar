@@ -4,7 +4,7 @@
  "disease_name": "atherosclerosis",
  "drug_id": "CHEMBL1200402",
  "drug_name": "amlodipine",
- "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit. CACNA1C is associated with atherosclerosis. Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings. Combining amlodipine with statins may have an additive or synergic effect on inhibiting the progression of established coronary atherosclerosis. Amlodipine may be worth investigating for its potential to inhibit the progression of atherosclerosis by targeting CACNA1C and other calcium voltage-gated channels.",
+ "explanation": "Amlodipine blocks CACNA1C, a calcium voltage-gated channel subunit. Amlodipine blocks CACNA1S, a calcium voltage-gated channel subunit. CACNA1C is associated with atherosclerosis. Amlodipine may have beneficial effects on atherosclerosis and left ventricular hypertrophy, as suggested by preclinical and preliminary clinical findings.",
  "claims": [
   {
    "id": "C1",
@@ -104,8 +104,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 14996641",
+   "status": "partially_supported",
+   "reason": "supported by PMID 14996641; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -115,6 +115,9 @@
     "pmid": "14996641",
     "quote": "However, because the mechanisms of action of lipid-lowering drugs and CCBs, and their role in preventing the progression of atherosclerosis differ, it is conceivable to conclude that these two classes may have an additive or synergic effect, not only on new lesion formation but also on inhibiting the progression of established coronary atherosclerosis.",
     "detail": "abstract directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -168,7 +171,10 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5",
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -274,7 +280,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 0.917,
+  "support_ratio": 0.833,
   "components": {
    "tier": 2,
    "claim_support": 2,
@@ -284,7 +290,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

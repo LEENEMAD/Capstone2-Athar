@@ -4,7 +4,7 @@
  "disease_name": "lymphoma",
  "drug_id": "CHEMBL1456",
  "drug_name": "mycophenolate mofetil",
- "explanation": "Mycophenolate mofetil inhibits IMPDH2. Mycophenolate mofetil inhibits IMPDH1. IMPDH2 is associated with lymphoma. Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer. Mycophenolate mofetil may be effective in treating lymphoma due to its inhibition of IMPDH2 and IMPDH1, which are associated with lymphoma development.",
+ "explanation": "Mycophenolate mofetil inhibits IMPDH2. Mycophenolate mofetil inhibits IMPDH1. IMPDH2 is associated with lymphoma. Mycophenolate mofetil has been shown to have an antiproliferative activity against leukemia and lymphoma and an anti-tumor effect against colon and prostate cancer.",
  "claims": [
   {
    "id": "C1",
@@ -152,7 +152,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -301,7 +303,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

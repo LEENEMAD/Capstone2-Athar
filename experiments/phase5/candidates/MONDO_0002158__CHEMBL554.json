@@ -4,7 +4,7 @@
  "disease_name": "fallopian tube cancer",
  "drug_id": "CHEMBL554",
  "drug_name": "lapatinib",
- "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with fallopian tube cancer. ERBB2 is associated with fallopian tube cancer. Lapatinib may be worth investigating as a treatment for fallopian tube cancer.",
+ "explanation": "Lapatinib inhibits EGFR. Lapatinib inhibits ERBB2. EGFR is associated with fallopian tube cancer. ERBB2 is associated with fallopian tube cancer.",
  "claims": [
   {
    "id": "C1",
@@ -140,7 +140,8 @@
   }
  ],
  "flagged_claims": [
-  "C5"
+  "C5",
+  "C6"
  ],
  "literature": [
   {
@@ -247,7 +248,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "model wrote no hypothesis claim; a standard one was added by the code"
+  "model wrote no hypothesis claim; a standard one was added by the code",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

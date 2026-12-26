@@ -4,7 +4,7 @@
  "disease_name": "lymphoblastic lymphoma",
  "drug_id": "CHEMBL1201129",
  "drug_name": "decitabine",
- "explanation": "Decitabine has shown favorable responses in treating T-cell lymphoblastic lymphoma, as evidenced by a case of a 19-year-old adolescent with relapsed T-cell lymphoblastic lymphoma who achieved a dramatic response to venetoclax and decitabine. Given the favorable responses in multiple clinical and preclinical settings, decitabine warrants further investigation as a potential therapeutic agent for T-cell lymphoblastic lymphoma.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 33480649",
+   "status": "partially_supported",
+   "reason": "supported by PMID 33480649; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "33480649",
     "quote": "The patient was treated with venetoclax and decitabine and achieved a dramatic response.",
     "detail": "Directly states the patient achieved a dramatic response to the treatment."
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -109,7 +112,9 @@
   }
  ],
  "flagged_claims": [
-  "C2"
+  "C1",
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -170,12 +175,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -183,7 +188,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

@@ -4,7 +4,7 @@
  "disease_name": "urogenital neoplasm",
  "drug_id": "CHEMBL1289601",
  "drug_name": "lenvatinib",
- "explanation": "Lenvatinib inhibits KDR. KDR is associated with urogenital neoplasm. Lenvatinib targets vascular endothelial growth factor receptors.",
+ "explanation": "Lenvatinib inhibits KDR. Lenvatinib targets vascular endothelial growth factor receptors.",
  "claims": [
   {
    "id": "C1",
@@ -46,8 +46,8 @@
     "G7",
     "G8"
    ],
-   "status": "supported",
-   "reason": "graph: KDR associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: KDR associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: KDR associated with disease [G1]"
@@ -57,6 +57,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -128,6 +131,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C4",
   "C5"
  ],
@@ -181,7 +185,7 @@
  "confidence": {
   "level": "Low",
   "points": 1,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 0,
    "claim_support": 1,
@@ -191,7 +195,9 @@
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

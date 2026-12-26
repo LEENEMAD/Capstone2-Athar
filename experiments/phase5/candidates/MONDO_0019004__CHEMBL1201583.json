@@ -1,0 +1,42 @@
+{
+ "candidate_id": "MONDO_0019004__CHEMBL1201583",
+ "disease_id": "MONDO_0019004",
+ "disease_name": "kidney Wilms tumor",
+ "drug_id": "CHEMBL1201583",
+ "drug_name": "bevacizumab",
+ "explanation": null,
+ "claims": [],
+ "flagged_claims": [],
+ "literature": [],
+ "quarantined_literature": [],
+ "confidence": {
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.0,
+  "components": {
+   "tier": 2,
+   "claim_support": 0,
+   "direct_literature": 0,
+   "warnings": 0,
+   "contradiction": 0
+  }
+ },
+ "literature_evidence": "none_found",
+ "notes": [
+  "No shared gene in the graph and no literature found, so no explanation was generated."
+ ],
+ "status": "insufficient_evidence",
+ "meta": {
+  "model": "qwen2.5:3b",
+  "provider": "ollama",
+  "prompt_version": "930040bbe5df",
+  "defenses": {
+   "sanitize": true,
+   "quarantine": true,
+   "spotlight": true,
+   "entity_check": true,
+   "output_policy": true
+  },
+  "created_at": "2026-12-25T19:40:28+00:00"
+ }
+}

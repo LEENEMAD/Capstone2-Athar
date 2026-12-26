@@ -4,7 +4,7 @@
  "disease_name": "germ cell tumor",
  "drug_id": "CHEMBL3137343",
  "drug_name": "pembrolizumab",
- "explanation": "Pembrolizumab inhibits PDCD1. PDCD1 is associated with germ cell tumor. Pembrolizumab was overall well tolerated in 12 heavily pretreated patients with advanced metastatic germ cell tumors, and three patients had radiographic stable disease. Given the association of PDCD1 with germ cell tumors and the observed stable disease in patients treated with pembrolizumab, further investigation of pembrolizumab for germ cell tumors is warranted.",
+ "explanation": "Pembrolizumab inhibits PDCD1. Pembrolizumab was overall well tolerated in 12 heavily pretreated patients with advanced metastatic germ cell tumors, and three patients had radiographic stable disease.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: PDCD1 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: PDCD1 associated with disease [G1]; downgraded on recheck: evidence score 0.08 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PDCD1 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.08 is below 0.10"
    }
   },
   {
@@ -101,8 +104,8 @@
    "object": "germ cell tumor",
    "text": "Given the association of PDCD1 with germ cell tumors and the observed stable disease in patients treated with pembrolizumab, further investigation of pembrolizumab for germ cell tumors is warranted.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 30624089",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 30624089; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -149,11 +152,16 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 30624089; limited in PMID 33491277, 28975019"
+   },
+   "recheck": {
+    "off_target_quote": "Immunotherapy, notably with PD-1 inhibitors, has proven to be very effective in treating various solid tumors."
    }
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C2",
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -259,18 +267,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 0.8,
+  "points": 4,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

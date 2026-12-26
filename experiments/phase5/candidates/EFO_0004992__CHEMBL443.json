@@ -4,7 +4,7 @@
  "disease_name": "Otitis media",
  "drug_id": "CHEMBL443",
  "drug_name": "sulfamethoxazole",
- "explanation": "Sulfamethoxazole is used as an alternative to ampicillin and amoxicillin and is preferred when the infection is caused by beta-lactamase-producing Haemophilus influenzae in children with otitis media. Sulfamethoxazole is the drug of choice for treatment of otitis media in children.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -15,8 +15,8 @@
    "evidence": [
     "P3"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 382841",
+   "status": "partially_supported",
+   "reason": "supported by PMID 382841; downgraded on recheck: the source describes a combination product containing this drug",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -26,6 +26,9 @@
     "pmid": "382841",
     "quote": "In children with otitis media, it is used as an alternative to ampicillin and amoxicillin and is preferred when these patients are penicillin-sensitive or when the infection is caused by beta-lactamase-producing Haemophilus influenzae.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source describes a combination product containing this drug"
    }
   },
   {
@@ -95,6 +98,8 @@
   }
  ],
  "flagged_claims": [
+  "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -134,12 +139,12 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.5,
+  "level": "Low",
+  "points": 2,
+  "support_ratio": 0.333,
   "components": {
    "tier": 2,
-   "claim_support": 1,
+   "claim_support": 0,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
@@ -147,7 +152,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

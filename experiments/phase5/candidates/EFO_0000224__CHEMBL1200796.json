@@ -4,7 +4,7 @@
  "disease_name": "acute promyelocytic leukemia",
  "drug_id": "CHEMBL1200796",
  "drug_name": "cyclophosphamide",
- "explanation": "Cyclophosphamide may be effective in treating acute promyelocytic leukemia, including therapy-related cases.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -103,7 +103,8 @@
  ],
  "flagged_claims": [
   "C1",
-  "C2"
+  "C2",
+  "C3"
  ],
  "literature": [
   {
@@ -166,7 +167,8 @@
  },
  "literature_evidence": "limited",
  "notes": [
-  "kept 3 of 4 claims (duplicates and per-type limits removed)"
+  "kept 3 of 4 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {

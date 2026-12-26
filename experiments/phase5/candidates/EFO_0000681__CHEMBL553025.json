@@ -4,7 +4,7 @@
  "disease_name": "renal cell carcinoma",
  "drug_id": "CHEMBL553025",
  "drug_name": "vinorelbine",
- "explanation": "Vinorelbine inhibits TUBB3, a gene associated with renal cell carcinoma. Vinorelbine inhibits TUBB6, a gene associated with renal cell carcinoma. TUBB3 is associated with renal cell carcinoma. Vinorelbine showed a response rate of 8% and stable disease in 46% of patients with metastatic renal cell carcinoma in a second-line therapy setting. Vinorelbine may be effective in treating renal cell carcinoma due to its inhibition of TUBB3 and TUBB6, which are associated with the disease.",
+ "explanation": "Vinorelbine inhibits TUBB3, a gene associated with renal cell carcinoma. Vinorelbine inhibits TUBB6, a gene associated with renal cell carcinoma. TUBB3 is associated with renal cell carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -82,8 +82,8 @@
    "evidence": [
     "P4"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 10831276",
+   "status": "unsupported",
+   "reason": "supported by PMID 10831276; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -93,6 +93,9 @@
     "pmid": "10831276",
     "quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients.",
     "detail": "exact match"
+   },
+   "recheck": {
+    "off_target_quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients."
    }
   },
   {
@@ -102,8 +105,8 @@
    "object": "renal cell carcinoma",
    "text": "Vinorelbine may be effective in treating renal cell carcinoma due to its inhibition of TUBB3 and TUBB6, which are associated with the disease.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 10831276",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 10831276; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -150,10 +153,16 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 10831276"
+   },
+   "recheck": {
+    "off_target_quote": "Partial remission (PR) occurred in 8% of patients, stable disease (SD) (median duration 8, range 3-35+ months) was observed in 46% of patients."
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -291,11 +300,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 1.0,
+  "points": 4,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

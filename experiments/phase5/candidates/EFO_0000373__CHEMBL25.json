@@ -4,7 +4,7 @@
  "disease_name": "congestive heart failure",
  "drug_id": "CHEMBL25",
  "drug_name": "aspirin",
- "explanation": "Aspirin targets PRKAG2. Aspirin targets EDNRA. PRKAG2 is associated with congestive heart failure. Aspirin may have beneficial effects on mortality in patients with congestive heart failure of all etiologies. Aspirin may be beneficial in reducing mortality in patients with congestive heart failure, possibly through its effects on PRKAG2 and EDNRA.",
+ "explanation": "Aspirin targets PRKAG2. Aspirin targets EDNRA.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: PRKAG2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: PRKAG2 associated with disease [G1]; downgraded on recheck: only 1 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: PRKAG2 associated with disease [G1]"
@@ -70,6 +70,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 1 supporting record(s) in the graph"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 33613799",
+   "status": "unsupported",
+   "reason": "supported by PMID 33613799; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "33613799",
     "quote": "ASA may have beneficial effects on mortality in patients with heart failure of all etiologies.",
     "detail": "states the same benefit for mortality in CHF of all etiologies"
+   },
+   "recheck": {
+    "off_target_quote": "ASA may have beneficial effects on mortality in patients with heart failure of all etiologies."
    }
   },
   {
@@ -145,7 +151,11 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -239,18 +249,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.9,
+  "points": 2,
+  "support_ratio": 0.6,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

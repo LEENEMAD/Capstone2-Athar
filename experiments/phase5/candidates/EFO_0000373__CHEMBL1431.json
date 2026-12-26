@@ -4,7 +4,7 @@
  "disease_name": "congestive heart failure",
  "drug_id": "CHEMBL1431",
  "drug_name": "metformin",
- "explanation": "Metformin inhibits NDUFA5, a subunit of mitochondrial complex I. NDUFA5 is associated with congestive heart failure. Metformin inhibits NDUFS1, a core subunit of mitochondrial complex I. Metformin upregulated Ndufa11, enhanced its interaction with Ndufs1, and increased the abundance of the Ndufs1-Ndufa11 complex, which may protect against neurological deficits.",
+ "explanation": "Metformin inhibits NDUFA5, a subunit of mitochondrial complex I. Metformin inhibits NDUFS1, a core subunit of mitochondrial complex I.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: NDUFA5 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: NDUFA5 associated with disease [G1]; downgraded on recheck: only 2 supporting record(s) in the graph",
    "graph_check": {
     "result": "supports",
     "detail": "graph: NDUFA5 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "only 2 supporting record(s) in the graph"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P6"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 41236076",
+   "status": "unsupported",
+   "reason": "supported by PMID 41236076; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "41236076",
     "quote": "MET upregulated the mitochondrial complex I subunit Ndufa11, enhanced its interaction with Ndufs1, and increased the abundance of the Ndufs1-Ndufa11 complex.",
     "detail": "Directly states the claim's content."
+   },
+   "recheck": {
+    "off_target_quote": "MET upregulated the mitochondrial complex I subunit Ndufa11, enhanced its interaction with Ndufs1, and increased the abundance of the Ndufs1-Ndufa11 complex."
    }
   },
   {
@@ -146,6 +152,8 @@
   }
  ],
  "flagged_claims": [
+  "C2",
+  "C4",
   "C5"
  ],
  "literature": [
@@ -219,18 +227,20 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "Medium",
-  "points": 3,
-  "support_ratio": 0.8,
+  "points": 2,
+  "support_ratio": 0.5,
   "components": {
    "tier": 1,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "none_found",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

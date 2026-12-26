@@ -4,7 +4,7 @@
  "disease_name": "glaucoma",
  "drug_id": "CHEMBL1691",
  "drug_name": "betaxolol",
- "explanation": "Betaxolol antagonizes ADRB1. ADRB1 is associated with glaucoma. Betaxolol was used in the Early Manifest Glaucoma Trial to reduce intraocular pressure and slow glaucoma progression. Brimonidine, a drug similar to betaxolol, is effective in lowering intraocular pressure and has neuroprotective properties in glaucoma. Given the association of ADRB1 with glaucoma and the effectiveness of betaxolol in reducing intraocular pressure, betaxolol may be worth investigating for its potential to slow glaucoma progression through modulation of ADRB1 activity.",
+ "explanation": "Betaxolol antagonizes ADRB1. ADRB1 is associated with glaucoma.",
  "claims": [
   {
    "id": "C1",
@@ -59,8 +59,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 12365904",
+   "status": "partially_supported",
+   "reason": "supported by PMID 12365904; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -70,6 +70,9 @@
     "pmid": "12365904",
     "quote": "To provide the results of the Early Manifest Glaucoma Trial, which compared the effect of immediately lowering the intraocular pressure (IOP), vs no treatment or later treatment, on the progression of newly detected open-angle glaucoma.",
     "detail": "abstract states the trial's objective and results supporting the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -81,8 +84,8 @@
    "evidence": [
     "P2"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 15989664",
+   "status": "unsupported",
+   "reason": "supported by PMID 15989664; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -92,6 +95,9 @@
     "pmid": "15989664",
     "quote": "Brimonidine has demonstrated neuroprotective properties in laboratory animal studies.",
     "detail": "Abstract mentions neuroprotective properties in animal studies, supporting the claim."
+   },
+   "recheck": {
+    "off_target_quote": "Brimonidine has demonstrated neuroprotective properties in laboratory animal studies."
    }
   },
   {
@@ -145,7 +151,11 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C3",
+  "C4",
+  "C5"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -238,19 +248,21 @@
  ],
  "quarantined_literature": [],
  "confidence": {
-  "level": "High",
-  "points": 4,
-  "support_ratio": 0.9,
+  "level": "Medium",
+  "points": 3,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 0,
    "warnings": 0,
    "contradiction": 0
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 2 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

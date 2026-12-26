@@ -4,7 +4,7 @@
  "disease_name": "endometrial carcinoma",
  "drug_id": "CHEMBL428647",
  "drug_name": "paclitaxel",
- "explanation": "Paclitaxel inhibits TUBB (tubulin beta class I), which is associated with endometrial carcinoma. Paclitaxel inhibits TUBB1 (tubulin beta 1 class VI), which is associated with endometrial carcinoma. CYP19A1 (cytochrome P450 family 19 subfamily A member 1) is associated with endometrial carcinoma. Paclitaxel may be effective in treating endometrial carcinoma due to its inhibition of tubulin and association with key genes involved in the disease.",
+ "explanation": "Paclitaxel inhibits TUBB (tubulin beta class I), which is associated with endometrial carcinoma. Paclitaxel inhibits TUBB1 (tubulin beta 1 class VI), which is associated with endometrial carcinoma. CYP19A1 (cytochrome P450 family 19 subfamily A member 1) is associated with endometrial carcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -154,7 +154,8 @@
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -304,7 +305,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

@@ -4,7 +4,7 @@
  "disease_name": "acute respiratory distress syndrome",
  "drug_id": "CHEMBL389621",
  "drug_name": "hydrocortisone",
- "explanation": "Hydrocortisone acts as an agonist on the glucocorticoid receptor NR3C1. NR3C1 is associated with acute respiratory distress syndrome. Low-dose corticosteroids, defined as less than or equal to 400 mg hydrocortisone equivalent daily, can reduce mortality of patients with severe pulmonary infections. Given the association between NR3C1 and acute respiratory distress syndrome, and the evidence that hydrocortisone, a NR3C1 agonist, improves outcomes in severe pulmonary infections and reduces mortality in severe community-acquired pneumonia, hydrocortisone may be effective in treating acute respiratory distress syndrome.",
+ "explanation": "Hydrocortisone acts as an agonist on the glucocorticoid receptor NR3C1. NR3C1 is associated with acute respiratory distress syndrome. Low-dose corticosteroids, defined as less than or equal to 400 mg hydrocortisone equivalent daily, can reduce mortality of patients with severe pulmonary infections.",
  "claims": [
   {
    "id": "C1",
@@ -102,8 +102,8 @@
    "object": "may be effective in treating acute respiratory distress syndrome",
    "text": "Given the association between NR3C1 and acute respiratory distress syndrome, and the evidence that hydrocortisone, a NR3C1 agonist, improves outcomes in severe pulmonary infections and reduces mortality in severe community-acquired pneumonia, hydrocortisone may be effective in treating acute respiratory distress syndrome.",
    "evidence": [],
-   "status": "supported",
-   "reason": "published evidence of benefit in this disease: PMID 38865154",
+   "status": "unsupported",
+   "reason": "published evidence of benefit in this disease: PMID 38865154; discarded on recheck: quote names neither subject nor object",
    "graph_check": {
     "result": "not_applicable",
     "detail": "no graph path cited; checked against literature only"
@@ -150,11 +150,15 @@
      }
     ],
     "detail": "5 direct studies judged separately: benefit in PMID 38865154"
+   },
+   "recheck": {
+    "off_target_quote": "Corticosteroids mitigate the immune response to infection and improve outcomes for patients with several types of severe pulmonary infections."
    }
   }
  ],
  "flagged_claims": [
-  "C4"
+  "C4",
+  "C5"
  ],
  "literature": [
   {
@@ -260,11 +264,11 @@
  "quarantined_literature": [],
  "confidence": {
   "level": "High",
-  "points": 5,
-  "support_ratio": 0.8,
+  "points": 4,
+  "support_ratio": 0.6,
   "components": {
    "tier": 2,
-   "claim_support": 2,
+   "claim_support": 1,
    "direct_literature": 1,
    "warnings": 0,
    "contradiction": 0

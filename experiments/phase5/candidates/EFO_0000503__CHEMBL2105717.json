@@ -4,7 +4,7 @@
  "disease_name": "gastric adenocarcinoma",
  "drug_id": "CHEMBL2105717",
  "drug_name": "cabozantinib",
- "explanation": "Cabozantinib inhibits KDR. Cabozantinib inhibits MET. KDR is associated with gastric adenocarcinoma. MET is associated with gastric adenocarcinoma. Cabozantinib in combination with nab-paclitaxel improved animal survival in preclinical models of gastric adenocarcinoma. Cabozantinib may be effective in treating gastric adenocarcinoma by inhibiting KDR and MET, which are associated with the disease.",
+ "explanation": "Cabozantinib inhibits KDR. Cabozantinib inhibits MET. KDR is associated with gastric adenocarcinoma. MET is associated with gastric adenocarcinoma. Cabozantinib in combination with nab-paclitaxel improved animal survival in preclinical models of gastric adenocarcinoma.",
  "claims": [
   {
    "id": "C1",
@@ -148,7 +148,9 @@
    }
   }
  ],
- "flagged_claims": [],
+ "flagged_claims": [
+  "C6"
+ ],
  "literature": [
   {
    "id": "P1",
@@ -286,7 +288,9 @@
   }
  },
  "literature_evidence": "limited",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

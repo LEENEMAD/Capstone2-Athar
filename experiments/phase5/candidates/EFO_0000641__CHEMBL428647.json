@@ -4,7 +4,7 @@
  "disease_name": "papillary thyroid carcinoma",
  "drug_id": "CHEMBL428647",
  "drug_name": "paclitaxel",
- "explanation": "Paclitaxel targets BCL2, a gene associated with papillary thyroid carcinoma. BCL2 is associated with papillary thyroid carcinoma. Paclitaxel may be effective in treating papillary thyroid carcinoma, especially in combination with agents that target BCL2 or p53.",
+ "explanation": "Paclitaxel targets BCL2, a gene associated with papillary thyroid carcinoma. Paclitaxel may be effective in treating papillary thyroid carcinoma, especially in combination with agents that target BCL2 or p53.",
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "G1"
    ],
-   "status": "supported",
-   "reason": "graph: BCL2 associated with disease [G1]",
+   "status": "partially_supported",
+   "reason": "graph: BCL2 associated with disease [G1]; downgraded on recheck: evidence score 0.06 is below 0.10",
    "graph_check": {
     "result": "supports",
     "detail": "graph: BCL2 associated with disease [G1]"
@@ -48,6 +48,9 @@
     "pmid": null,
     "quote": "",
     "detail": "already decided"
+   },
+   "recheck": {
+    "weak_gene_disease": "evidence score 0.06 is below 0.10"
    }
   },
   {
@@ -153,6 +156,7 @@
   }
  ],
  "flagged_claims": [
+  "C2",
   "C3",
   "C4"
  ],
@@ -261,7 +265,7 @@
  "confidence": {
   "level": "High",
   "points": 4,
-  "support_ratio": 0.6,
+  "support_ratio": 0.5,
   "components": {
    "tier": 2,
    "claim_support": 1,
@@ -271,7 +275,9 @@
   }
  },
  "literature_evidence": "supported",
- "notes": [],
+ "notes": [
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
+ ],
  "status": "ok",
  "meta": {
   "model": "qwen2.5:7b",

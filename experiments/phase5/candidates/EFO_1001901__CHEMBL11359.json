@@ -4,7 +4,7 @@
  "disease_name": "neuroendocrine neoplasm",
  "drug_id": "CHEMBL11359",
  "drug_name": "cisplatin",
- "explanation": "Substituting carboplatin for cisplatin or irinotecan for etoposide is considered an alternative first-line regimen.",
+ "explanation": null,
  "claims": [
   {
    "id": "C1",
@@ -37,8 +37,8 @@
    "evidence": [
     "P1"
    ],
-   "status": "supported",
-   "reason": "supported by PMID 28161703",
+   "status": "partially_supported",
+   "reason": "supported by PMID 28161703; downgraded on recheck: the source reports a combination regimen, not this drug alone",
    "graph_check": {
     "result": "not_applicable",
     "detail": "checked against literature only"
@@ -48,6 +48,9 @@
     "pmid": "28161703",
     "quote": "Substituting carboplatin for cisplatin or irinotecan for etoposide is considered alternative first-line regimen.",
     "detail": "directly states the claim"
+   },
+   "recheck": {
+    "combination_evidence": "the source reports a combination regimen, not this drug alone"
    }
   },
   {
@@ -73,6 +76,7 @@
  ],
  "flagged_claims": [
   "C1",
+  "C2",
   "C3"
  ],
  "literature": [
@@ -136,7 +140,7 @@
  "confidence": {
   "level": "Low",
   "points": 2,
-  "support_ratio": 0.333,
+  "support_ratio": 0.167,
   "components": {
    "tier": 2,
    "claim_support": 0,
@@ -147,7 +151,8 @@
  },
  "literature_evidence": "none_found",
  "notes": [
-  "kept 3 of 5 claims (duplicates and per-type limits removed)"
+  "kept 3 of 5 claims (duplicates and per-type limits removed)",
+  "Excluded 1 partially supported claim(s) from the written explanation; they remain in claim validation."
  ],
  "status": "ok",
  "meta": {
