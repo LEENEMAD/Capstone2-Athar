@@ -467,9 +467,9 @@ function Gate() {
   if (user === null) return <LoginPage />
   if (user.must_change_password) return <ForcedPasswordChange />
 
-  const adminOnly = (page) => (user.role === 'admin'
+   const adminOnly = (page) => (user.role === 'admin'
     ? page
-    : <Layout><ErrorPanel message="This page is for administrators." /></Layout>)
+    : <Navigate to="/" replace />)
 
   return (
     <Routes>
