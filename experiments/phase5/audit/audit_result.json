@@ -1,0 +1,32 @@
+{
+ "sampled": 60,
+ "labelled": 55,
+ "wrongly_accepted": 10,
+ "false_acceptance_rate": 0.1818,
+ "ci95": [
+  0.1019,
+  0.3033
+ ],
+ "by_type": {
+  "literature": {
+   "labelled": 22,
+   "incorrect": 2
+  },
+  "drug_gene": {
+   "labelled": 16,
+   "incorrect": 7
+  },
+  "gene_disease": {
+   "labelled": 12,
+   "incorrect": 1
+  },
+  "hypothesis": {
+   "labelled": 3,
+   "incorrect": 0
+  },
+  "mechanism": {
+   "labelled": 2,
+   "incorrect": 0
+  }
+ }
+}
