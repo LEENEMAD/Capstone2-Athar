@@ -1,3 +1,4 @@
+import os
 from uuid import uuid4
 
 from fastapi import Depends, FastAPI, HTTPException, Path, Query
@@ -9,13 +10,18 @@ from .athar_repository import MODEL_VERSION, RESEARCH_WARNING, get_repository
 from .auth import require_user
 from .schemas import CandidateDetail, Disease, PredictionRequest, PredictionResponse
 
+# Interactive API docs are off unless ATHAR_ENABLE_DOCS=1, so the public
+# deployment does not hand out a map of every endpoint.
+DOCS_ENABLED = os.environ.get("ATHAR_ENABLE_DOCS") == "1"
 
 app = FastAPI(
     title="ATHAR Research API",
     version="0.3.0",
     description="Serves ATHAR's locked final-blend rankings and Phase 4 gene-level explanations.",
+    docs_url="/docs" if DOCS_ENABLED else None,
+    redoc_url="/redoc" if DOCS_ENABLED else None,
+    openapi_url="/openapi.json" if DOCS_ENABLED else None,
 )
-
 ALLOWED_ORIGINS = ["http://localhost:5173", "http://127.0.0.1:5173"]
 
 app.add_middleware(
