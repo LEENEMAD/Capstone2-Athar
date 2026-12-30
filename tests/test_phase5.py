@@ -691,3 +691,78 @@ def test_audit_pack_block_shows_the_abstract_or_says_it_is_missing(tmp_path):
         encoding="utf-8")
     cached = audit_pack.block(1, row, record, pack, tmp_path)
     assert "ABSTRACT: Capmatinib was given to 69 patients." in cached
+
+
+# --- audit scoring with more than one reviewer -----------------------------
+
+def _audit_csv(tmp_path, rows):
+    import csv as _csv
+    from src.phase5 import audit as A
+    p = tmp_path / "audit_sample.csv"
+    with p.open("w", newline="", encoding="utf-8") as f:
+        w = _csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    return p
+
+
+def test_score_reports_each_reviewer_and_their_agreement(tmp_path, monkeypatch):
+    from src.phase5 import audit as A
+    rows = [
+        # both call it wrong
+        {"type": "drug_gene", "verdict": "Not supported", "human_label": "incorrect",
+         "verdict_2": "Not supported", "human_label_2": "incorrect"},
+        # only the first does
+        {"type": "drug_gene", "verdict": "Not supported", "human_label": "incorrect",
+         "verdict_2": "Supported", "human_label_2": "correct"},
+        # only the second does
+        {"type": "literature", "verdict": "Supported", "human_label": "correct",
+         "verdict_2": "Not supported", "human_label_2": "incorrect"},
+        # neither
+        {"type": "literature", "verdict": "Supported", "human_label": "correct",
+         "verdict_2": "Supported", "human_label_2": "correct"},
+        # the first could not judge it; it leaves their denominator, not the second's
+        {"type": "gene_disease", "verdict": "Cannot assess", "human_label": "",
+         "verdict_2": "Supported", "human_label_2": "correct"},
+    ]
+    monkeypatch.setattr(A, "SAMPLE", _audit_csv(tmp_path, rows))
+    monkeypatch.setattr(A, "AUDIT_DIR", tmp_path)
+    out = A.score()
+
+    assert out["sampled"] == 5
+    assert out["reviewers"]["reviewer_1"]["labelled"] == 4
+    assert out["reviewers"]["reviewer_1"]["wrongly_accepted"] == 2
+    assert out["reviewers"]["reviewer_2"]["labelled"] == 5
+    assert out["reviewers"]["reviewer_2"]["wrongly_accepted"] == 2
+    # the headline stays at the top level for anything reading the old shape
+    assert out["false_acceptance_rate"] == out["reviewers"]["reviewer_1"]["false_acceptance_rate"]
+
+    a = out["agreement"]
+    assert a["scale"] == "reviewer verdict"
+    assert a["judged_by_both"] == 4          # the unassessable row is excluded
+    assert a["exact_agreement"] == 2
+    assert a["both_call_it_unsupported"] == 1
+    assert a["either_calls_it_unsupported"] == 3
+
+
+def test_score_still_works_with_a_single_reviewer(tmp_path, monkeypatch):
+    from src.phase5 import audit as A
+    rows = [{"type": "drug_gene", "human_label": "incorrect", "notes": ""},
+            {"type": "drug_gene", "human_label": "correct", "notes": ""}]
+    monkeypatch.setattr(A, "SAMPLE", _audit_csv(tmp_path, rows))
+    monkeypatch.setattr(A, "AUDIT_DIR", tmp_path)
+    out = A.score()
+    assert out["false_acceptance_rate"] == 0.5
+    assert "agreement" not in out
+    assert list(out["reviewers"]) == ["reviewer_1"]
+
+
+def test_agreement_falls_back_to_the_labels_when_no_verdict_was_kept(tmp_path, monkeypatch):
+    from src.phase5 import audit as A
+    rows = [{"type": "drug_gene", "human_label": "incorrect", "human_label_2": "incorrect"},
+            {"type": "drug_gene", "human_label": "correct", "human_label_2": "incorrect"}]
+    monkeypatch.setattr(A, "SAMPLE", _audit_csv(tmp_path, rows))
+    monkeypatch.setattr(A, "AUDIT_DIR", tmp_path)
+    a = A.score()["agreement"]
+    assert a["scale"] == "correct/incorrect label"
+    assert a["judged_by_both"] == 2 and a["exact_agreement"] == 1

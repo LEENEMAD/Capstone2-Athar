@@ -1,5 +1,88 @@
 {
  "sampled": 60,
+ "reviewers": {
+  "reviewer_1": {
+   "labelled": 55,
+   "wrongly_accepted": 10,
+   "false_acceptance_rate": 0.1818,
+   "ci95": [
+    0.1019,
+    0.3033
+   ],
+   "by_type": {
+    "literature": {
+     "labelled": 22,
+     "incorrect": 2
+    },
+    "drug_gene": {
+     "labelled": 16,
+     "incorrect": 7
+    },
+    "gene_disease": {
+     "labelled": 12,
+     "incorrect": 1
+    },
+    "hypothesis": {
+     "labelled": 3,
+     "incorrect": 0
+    },
+    "mechanism": {
+     "labelled": 2,
+     "incorrect": 0
+    }
+   }
+  },
+  "reviewer_2": {
+   "labelled": 60,
+   "wrongly_accepted": 8,
+   "false_acceptance_rate": 0.1333,
+   "ci95": [
+    0.0691,
+    0.2417
+   ],
+   "by_type": {
+    "literature": {
+     "labelled": 22,
+     "incorrect": 3
+    },
+    "gene_disease": {
+     "labelled": 17,
+     "incorrect": 0
+    },
+    "drug_gene": {
+     "labelled": 16,
+     "incorrect": 5
+    },
+    "hypothesis": {
+     "labelled": 3,
+     "incorrect": 0
+    },
+    "mechanism": {
+     "labelled": 2,
+     "incorrect": 0
+    }
+   }
+  }
+ },
+ "agreement": {
+  "scale": "reviewer verdict",
+  "judged_by_both": 55,
+  "exact_agreement": 34,
+  "exact_agreement_rate": 0.6182,
+  "cohens_kappa": 0.4265,
+  "both_call_it_unsupported": 6,
+  "both_rate": 0.1091,
+  "both_ci95": [
+   0.051,
+   0.2183
+  ],
+  "either_calls_it_unsupported": 12,
+  "either_rate": 0.2182,
+  "either_ci95": [
+   0.1295,
+   0.3437
+  ]
+ },
  "labelled": 55,
  "wrongly_accepted": 10,
  "false_acceptance_rate": 0.1818,
