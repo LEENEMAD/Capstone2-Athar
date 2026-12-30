@@ -144,7 +144,7 @@ class AtharRepository:
                 "validation_queries": int(row["validation_queries"]),
                 "median_rank": float(row["median_rank"]),
                 "disease_genes": int(row["disease_genes"]),
-                "candidate_count": len(self._by_disease[did]),
+                "candidate_count": len(self._served(did)),
             }
 
     # ---- diseases -------------------------------------------------------
@@ -217,15 +217,30 @@ class AtharRepository:
         scores = [r["model_score"] for r in self._by_disease.get(disease_id, [])]
         return (min(scores), max(scores)) if scores else (0.0, 0.0)
 
+    def _served(self, disease_id: str) -> list[dict]:
+        """Candidates served for a disease: only those with a validated Phase 5 explanation.
+
+        When no Phase 5 output is loaded at all, the full ranking is served, so a
+        checkout that has not run Phase 5 still works.
+        """
+        rows = self._by_disease.get(disease_id, [])
+        if not self._phase5:
+            return rows
+        return [r for r in rows
+                if self.candidate_id(r["disease_id"], r["drug_id"]) in self._phase5]
+
     def ranked_candidates(self, disease_id: str, limit: int) -> list[dict]:
         low, high = self._score_range(disease_id)
-        return [self._summary(r, low, high) for r in self._by_disease.get(disease_id, [])[:limit]]
+        return [self._summary(r, low, high) for r in self._served(disease_id)[:limit]]
 
     def candidate_detail(self, candidate_id: str) -> dict | None:
         key = self.split_candidate_id(candidate_id)
         if not key or key not in self._by_key:
             return None
         r = self._by_key[key]
+        # A candidate without a validated Phase 5 explanation is not served at all.
+        if self._phase5 and self.candidate_id(r["disease_id"], r["drug_id"]) not in self._phase5:
+            return None
         low, high = self._score_range(r["disease_id"])
         detail = self._summary(r, low, high)
 
