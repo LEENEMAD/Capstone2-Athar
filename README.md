@@ -62,9 +62,12 @@ Write-up: [`docs/reports/Phase3_Model_Results.docx`](docs/reports/Phase3_Model_R
 **Explanations (Phase 4–5).** 100 diseases × top-10 candidates = 1,000 explained
 candidates; 520 have Phase 5 validated claims (release audit:
 [`experiments/release_audit/athar_release_audit.md`](experiments/release_audit/athar_release_audit.md)).
-A clinician audit of 60 accepted claims found **18.2%** wrongly accepted
-(95% CI 10.2–30.3%); see [`experiments/phase5/audit/README.md`](experiments/phase5/audit/README.md)
-for how that figure is counted.
+Two clinicians independently graded the same 60 accepted claims: reviewer 1 found
+10 of 55 wrongly accepted (18.2%), reviewer 2 found 8 of 60 (13.3%), with 61.8%
+agreement (Cohen's kappa 0.43). ATHAR therefore reports a false-acceptance range of
+**13–18%**; see [`experiments/phase5/audit/README.md`](experiments/phase5/audit/README.md)
+for how these figures are counted. The reviewers' graded sheets are in the same folder
+(`ATHAR_Review_reviewer1.xlsx`, `ATHAR_Review_reviewer2.xlsx`).
 
 ---
 
