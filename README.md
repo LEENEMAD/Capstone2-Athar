@@ -235,11 +235,10 @@ before OptimusKG was chosen for its richer drug-disease supervision.
 
 ## Web application (ATHAR-web)
 
-A researcher picks one of the 100 explained diseases, reviews the top-10 ranked
-candidates, and inspects each candidate's shared-gene evidence, validated claims,
-literature and confidence level. It includes sign-in with Argon2id password
-hashing, admin and user roles, account lockout, an activity log, and strict input
-validation. The app only reads model outputs; it never retrains the model.
+A researcher picks one of the 100 explained diseases, reviews the ranked
+candidates that have a validated Phase 5 explanation, and inspects each
+candidate's shared-gene evidence, validated claims, literature and confidence
+level.
 
 ```bash
 cd ATHAR-web/backend
